@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1314 resources in 31 domains. 1308 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 1315 resources in 31 domains. 1309 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 6 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -87,7 +87,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md) | Mail flow and authentication (SPF, DKIM, DMARC), DNS operations and lookup tools, and collaboration platforms. | 48 |
 | [Databases and data platforms](domains/databases-and-data-platforms.md) | Relational and non-relational database engines and data platforms: documentation, tuning references, and administration tools. | 43 |
 | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md) | Vendor lifecycle and end-of-support pages, licensing references, and support portals. | 60 |
-| [The troubleshooting toolbox](domains/troubleshooting-toolbox.md) | The small utilities and lookups an administrator reaches for during an incident or an outage: converters, testers, decoders, and diagnostics. | 68 |
+| [The troubleshooting toolbox](domains/troubleshooting-toolbox.md) | The small utilities and lookups an administrator reaches for during an incident or an outage: converters, testers, decoders, and diagnostics. | 69 |
 
 The [domain list](domains/README.md) also defines 2 domains that hold no resources yet: AI and emerging tech; ICS, OT, and hardware.
 <!-- domains:end -->

@@ -4,7 +4,7 @@
 
 > The small utilities and lookups an administrator reaches for during an incident or an outage: converters, testers, decoders, and diagnostics.
 
-Part of the [domain list](README.md). 68 resources in 7 sections. A tool that belongs to one platform sits with that platform.
+Part of the [domain list](README.md). 69 resources in 7 sections. A tool that belongs to one platform sits with that platform.
 
 | Section | The question it answers | Resources |
 |---|---|---|
@@ -14,7 +14,7 @@ Part of the [domain list](README.md). 68 resources in 7 sections. A tool that be
 | [Decoders, encoders, and converters](#decoders-encoders-and-converters) | What does this token, timestamp, or blob say? | 10 |
 | [Packet capture and HTTP debugging](#packet-capture-and-http-debugging) | What is actually going over the wire? | 13 |
 | [Rescue and system diagnostics](#rescue-and-system-diagnostics) | How do I boot, test, or inspect a machine that is misbehaving? | 9 |
-| [Quick references and practice](#quick-references-and-practice) | Where is the short answer, and where can I practice? | 5 |
+| [Quick references and practice](#quick-references-and-practice) | Where is the short answer, and where can I practice? | 6 |
 
 ## Network reachability and speed
 
@@ -156,6 +156,7 @@ Where is the short answer, and where can I practice?
 | [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) | Joshua Levy (jlevy) | One-page guide to command-line fluency, in sections including one-liners, system debugging, everyday use, and processing files and data, with translations. *Last updated on July 12, 2023.* | Reference | Free |
 | [SadServers](https://sadservers.com/) | SadServers Inc. | Linux and DevOps troubleshooting challenges on live servers, for practice and for assessing hires; some open without signing up, and paid plans add more. | Training or lab | Freemium |
 | [Mess with DNS](https://messwithdns.net/) | Wizard Zines | A sandbox that gives you a subdomain to add DNS records to and shows each request that arrives for it, for learning by experiment. | Training or lab | Free |
+| [cheat.sh](https://cheat.sh/) | Igor Chubin (chubin) | Cheat sheets for commands and programming languages fetched with curl or the cht.sh client, including tab completion, an interactive shell, editor queries, and question lookups. | Reference | Free |
 | [DevDocs](https://devdocs.io/) | freeCodeCamp | Reader for the documentation of languages and tools such as CSS, HTTP, Bash, and Docker, enabled in preferences, with fuzzy search and offline storage. | Reference | Free |
 | [explainshell](https://explainshell.com/) | Idan Kamara (idank) | Type a command line and see each argument explained from its help text, with a choice of which distribution's manpages to use. | Online service | Free |
 | [Linux man pages online](https://man7.org/linux/man-pages/) | Michael Kerrisk | HTML versions of the Linux man-pages project's manual pages, plus a selection from other free software projects, listed by section, alphabetically, or by project. | Reference | Free |
