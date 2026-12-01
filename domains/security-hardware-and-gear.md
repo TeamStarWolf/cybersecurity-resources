@@ -4,20 +4,20 @@
 
 > Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools.
 
-Part of the [domain list](README.md). 115 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
+Part of the [domain list](README.md). 112 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/ics-ot-and-hardware.md).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [USB attack and test tools](#usb-attack-and-test-tools) | How do I script a keystroke injection device or inspect USB traffic? | 19 |
+| [USB attack and test tools](#usb-attack-and-test-tools) | How do I script a keystroke injection device or inspect USB traffic? | 18 |
 | [Network implants and LAN taps](#network-implants-and-lan-taps) | How do I operate an inline network test device? | 10 |
 | [Wi-Fi and Bluetooth test tools](#wi-fi-and-bluetooth-test-tools) | What do I audit a wireless network with? | 25 |
 | [Software-defined radio](#software-defined-radio) | How do I receive, analyze, or lawfully transmit a radio signal? | 22 |
 | [RFID and NFC research tools](#rfid-and-nfc-research-tools) | How do I read, emulate, or analyze an access card or tag? | 5 |
-| [Multi-tool handhelds](#multi-tool-handhelds) | How do I use or program a pocket multi-tool? | 9 |
+| [Multi-tool handhelds](#multi-tool-handhelds) | How do I use or program a pocket multi-tool? | 7 |
 | [Hardware debug and bus tools](#hardware-debug-and-bus-tools) | How do I talk to a chip, a bus, or a debug port? | 9 |
-| [Defending against rogue devices and radios](#defending-against-rogue-devices-and-radios) | How do I detect or block a planted device or a rogue access point? | 16 |
+| [Defending against rogue devices and radios](#defending-against-rogue-devices-and-radios) | How do I defend against planted devices, rogue access points, and attacks on wireless and RFID systems? | 16 |
 
 ## USB attack and test tools
 
@@ -40,7 +40,6 @@ How do I script a keystroke injection device or inspect USB traffic?
 | [O.MG Payloads](https://github.com/hak5/omg-payloads) | Hak5 | Official library of community-written payloads, with extensions, for O.MG hardware, hosted by Hak5, with naming and commenting rules for contributors. | Dataset or feed | Free |
 | [pico-ducky](https://github.com/dbisu/pico-ducky) | Dave (dbisu) | Makes a Raspberry Pi Pico work like a USB Rubber Ducky; sections include setup mode, multiple payloads, keyboard layouts, and a Pico W web service. | Tool | Free |
 | [WiFi Duck](https://github.com/SpacehuhnTech/WiFiDuck) | Spacehuhn Technologies | Open-source keystroke injection platform built from an ATmega32u4 and an ESP8266, with README sections including hardware build notes, flashing steps, and a scripting reference. | Tool | Free |
-| [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) | i-am-shodan | Firmware for a USB test device, with features including mass storage emulation, keyboard attacks, and network adapter impersonation, plus examples, supported hardware, and installation steps. | Tool | Free |
 | [Facedancer](https://facedancer.readthedocs.io/en/latest/) | Great Scott Gadgets | Library for emulating and proxying USB devices through supported boards, with documentation including its device model, board backends, examples, and writing a new backend. | Tool | Free |
 | [Cynthion Documentation](https://cynthion.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for Cynthion, a USB test instrument, including getting started, protocol analysis with Packetry, device emulation with Facedancer, and gateware and firmware development. | Vendor documentation | Free |
 | [Packetry](https://packetry.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for Packetry, software that captures and displays USB traffic through a Cynthion, including its interface panes, keyboard shortcuts, and a quick start. | Vendor documentation | Free |
@@ -78,21 +77,21 @@ What do I audit a wireless network with?
 | [Aircrack-ng Main Documentation](https://www.aircrack-ng.org/documentation.html) | Aircrack-ng | Index to the suite's documentation: a page for each tool, such as airbase-ng and airdecap-ng, then compatibility and drivers, installation, tutorials, an FAQ, and videos. | Reference | Free |
 | [Kismet](https://www.kismetwireless.net/) | Kismet Wireless | Wireless monitor and intrusion detector; features include distributed capture, protocols beyond Wi-Fi such as Bluetooth and Zigbee, a unified log file, and a REST API. | Tool | Free |
 | [Kismet Documentation](https://www.kismetwireless.net/docs/readme/intro/kismet/) | Kismet Wireless | Kismet's documentation, opening with what it captures and runs on, with sections including configuration, starting Kismet, the web interface, logging, and the kismetdb tools. | Vendor documentation | Free |
-| [bettercap](https://www.bettercap.org/) | bettercap | Framework for reconnaissance and attacks on Wi-Fi, wireless HID devices, Bluetooth Low Energy, CAN bus, and IP networks; it has a web interface and scripting. | Tool | Free |
-| [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | ZerBea | Captures packets from Wi-Fi adapters to find weak points in the tester's own networks, for use with hashcat mode 22000; built for small headless systems. | Tool | Free |
-| [hcxtools](https://github.com/ZerBea/hcxtools) | ZerBea | Tools that prepare Wi-Fi captures for password crackers; README sections include a workflow, installation, what the tools do not do, and the message-pair bitmask. | Tool | Free |
+| [bettercap](https://www.bettercap.org/) | bettercap | Go framework for reconnaissance and attacks, with features including Wi-Fi deauthentication and handshake capture, Bluetooth LE enumeration, wireless HID injection, and man-in-the-middle spoofers and proxies. | Tool | Free |
+| [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | Mike (ZerBea) | Attack tool for a tester's own Wi-Fi networks: runs layer 2 attacks against WPA and captures packets for hashcat mode 22000, on small headless systems. | Tool | Free |
+| [hcxtools](https://github.com/ZerBea/hcxtools) | Mike (ZerBea) | Tools that prepare Wi-Fi captures for password crackers; README sections include a workflow, installation, what the tools do not do, and the message-pair bitmask. | Tool | Free |
 | [Cracking WPA/WPA2 with hashcat](https://hashcat.net/wiki/doku.php?id=cracking_wpawpa2) | hashcat | hashcat wiki page on recovering WPA and WPA2 keys, including the mode 22000 hash format, an example capture, handling hash files, and three attack examples. | Reference | Free |
 | [airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon) | airgeddon | Wireless auditing script whose wiki is its manual, with sections including features, requirements, compatible cards and chipsets, and tips for hashcat, bettercap, and other tools. | Tool | Free |
 | [Wifite](https://github.com/kimocoder/wifite2) | Christian B. (kimocoder) | Python script that audits wireless networks by running existing tools for you; this fork documents dual-interface use and announces a successor, wifit3. | Tool | Free |
 | [hostapd-mana](https://github.com/sensepost/hostapd-mana) | SensePost | SensePost's modified hostapd for rogue access point testing, with features including KARMA and MANA modes, MANA loud, and taxonomy signatures; usage is in the wiki. | Tool | Free |
-| [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | Just Call Me Koko | Firmware that gives ESP32 boards Wi-Fi and Bluetooth test and detection functions, with releases, a project wiki, and a note on the maker's hardware. | Tool | Free |
-| [Pwnagotchi](https://pwnagotchi.ai/) | Simone Margaritelli (evilsocket) | Site of the original Pwnagotchi, which runs bettercap with reinforcement learning on a Pi Zero W to gather WPA key material as PCAP files. | Tool | Free |
-| [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony | Maintained Pwnagotchi fork for 64-bit Raspberry Pi boards, with installation in its wiki; the README says 32-bit Pi Zero W images get no new releases. | Tool | Free |
+| [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | Just Call Me Koko (justcallmekoko) | Firmware that turns ESP32 boards into offensive and defensive Wi-Fi and Bluetooth tools, with releases, a project wiki, FCC module identifiers, and the maker's boards. | Tool | Free |
+| [Pwnagotchi](https://pwnagotchi.ai/) | Simone Margaritelli (evilsocket) | The original Pwnagotchi: bettercap with reinforcement learning on a Pi Zero W, gathering WPA key material by listening or by deauthentication and association attacks. | Tool | Free |
+| [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony (jayofelony) | Maintained Pwnagotchi fork for 64-bit Raspberry Pi boards, with installation in its wiki; the README says 32-bit Pi Zero W images get no new releases. | Tool | Free |
 | [USB WiFi Adapter Information for Linux](https://github.com/morrownr/USB-WiFi) | morrownr | Reviews and compatibility notes for USB Wi-Fi adapters on Linux, including a list of adapters supported by in-kernel drivers and recommendations for Kali Linux. | Reference | Free |
 | [WLAN (IEEE 802.11) capture setup](https://wiki.wireshark.org/CaptureSetup/WLAN) | Wireshark Foundation | Wireshark wiki page on capturing 802.11 traffic, including which packets you can see, monitor and promiscuous modes, and turning monitor mode on per operating system. | Reference | Free |
 | [WiGLE](https://wigle.net/) | WiGLE.net | Catalog of user-submitted observations of Wi-Fi, Bluetooth, and cellular networks, including a map, statistics, an Android app, and an API; use starts with an account. | Online service | Free with account |
 | [Ubertooth Documentation](https://ubertooth.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for Ubertooth One, a device for capturing Bluetooth, including a build guide, getting started, capturing BLE in Wireshark, firmware programming, and release notes. | Vendor documentation | Free |
-| [Sniffle](https://github.com/nccgroup/Sniffle) | NCC Group | Captures Bluetooth Low Energy traffic, versions 4.x and 5, using TI CC1352 and CC26x2 hardware, with firmware installation for three boards and a Wireshark plugin. | Tool | Free |
+| [Sniffle](https://github.com/nccgroup/Sniffle) | NCC Group | Bluetooth LE sniffer firmware and tools; README sections include installing firmware on three boards, sniffer and scanner usage, a Wireshark plugin, transmitting, and relaying traffic. | Tool | Free |
 
 ## Software-defined radio
 
@@ -113,7 +112,7 @@ How do I receive, analyze, or lawfully transmit a radio signal?
 | [SDR++](https://www.sdrpp.org/) | AlexandreRouma (ryzerth) | Open-source SDR receiver for Linux, Windows, macOS, and BSD, with features including multiple VFOs, wide hardware support, and a modular plugin design, plus a manual. | Tool | Free |
 | [Gqrx SDR](https://www.gqrx.dk/) | Alexandru Csete (Gqrx SDR) | SDR receiver application with features including AM, SSB, CW, and FM demodulators, an FFT plot and waterfall, recording and playback, and remote control over TCP. | Tool | Free |
 | [SDRangel](https://www.sdrangel.org/) | Edouard Griffiths (f4exb) | Open-source SDR application that transmits as well as receives, with features including analog and digital modems, signal analysis, plugins, and a remote-control API. | Tool | Free |
-| [Universal Radio Hacker](https://github.com/jopohl/urh) | Johannes Pohl (jopohl) | Tool for working out unknown radio protocols from SDR captures, including demodulation with automatic parameter detection, customizable decodings, and fuzzing; its repository is archived. *Archived on March 29, 2026.* | Tool | Free |
+| [Universal Radio Hacker](https://github.com/jopohl/urh) | Dr.-Ing. Johannes Pohl (jopohl) | Tool for working out unknown radio protocols from SDR captures, including demodulation with automatic parameter detection, customizable decodings, and fuzzing; its repository is archived. *Archived on March 29, 2026.* | Tool | Free |
 | [rtl_433](https://github.com/merbanan/rtl_433) | Benjamin Larsson (merbanan) | Decodes signals that devices send on ISM bands, mainly 433.92, 868, 315, 345, and 915 MHz; README sections include building, installation, and running. | Tool | Free |
 | [inspectrum](https://github.com/miek/inspectrum) | Mike Walters (miek) | Viewer for recorded SDR signal files, with features including a spectrogram with zoom and pan, frequency, amplitude, phase, and IQ plots, measurement cursors, and export. | Tool | Free |
 | [Signal Identification Wiki](https://www.sigidwiki.com/wiki/Signal_Identification_Guide) | Signal Identification Wiki | Community wiki for identifying radio signals from example recordings and waterfall images, browsable by frequency band and category; anyone can edit it. | Reference | Free |
@@ -147,8 +146,6 @@ How do I use or program a pocket multi-tool?
 | [Flipper Lab](https://lab.flipper.net/) | Flipper Devices | Flipper's web platform for a connected Flipper Zero, with pages including apps, files, a command line, NFC tools, a paint tool, and a pulse plotter. | Online service | Free |
 | [Flipper IRDB](https://github.com/flipperdevices/IRDB) | Flipper Devices | Flipper's database of infrared remote signals, organized by device category, brand, and remote model, with a contribution guide. | Dataset or feed | Free |
 | [Momentum Firmware](https://github.com/Next-Flip/Momentum-Firmware) | Next-Flip | Custom Flipper Zero firmware from the makers of Xtreme, with README sections including settings, animations, asset packs, Bad Keyboard, a change list, and installation. | Tool | Free |
-| [Flipper Zero Unleashed Firmware](https://github.com/DarkFlippers/unleashed-firmware) | Unleashed Firmware Team | Community fork of the official Flipper Zero firmware that adds features and Sub-GHz protocols while staying compatible with official apps; its README calls it experimental. | Tool | Free |
-| [Bruce](https://github.com/BruceDevices/firmware) | Bruce Devices | Open-source ESP32 firmware with offensive security tools for boards including M5Stack and LILYGO devices, covering Wi-Fi, Bluetooth, RF, RFID, and infrared, with a web flasher. | Tool | Free |
 | [Kali NetHunter Documentation](https://www.kali.org/docs/nethunter/) | OffSec | Kali's documentation for NetHunter on Android, including editions, supported devices, downloading, building, installing, the NetHunter app, and install guides for specific phones. | Vendor documentation | Free |
 
 ## Hardware debug and bus tools
@@ -157,19 +154,19 @@ How do I talk to a chip, a bus, or a debug port?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [GreatFET Documentation](https://greatfet.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for the GreatFET boards, tools for reverse engineering, making, and hacking hardware, including getting started, host software APIs, firmware development, and designing neighbor boards. | Vendor documentation | Free |
-| [Bus Pirate Docs](https://docs.buspirate.com/) | Where Labs | Documentation for the Bus Pirate, a tool for probing serial protocols such as I2C, SPI, UART, and 1-Wire, including hardware, tutorials, device demos, and commands. | Vendor documentation | Free |
-| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Grand Idea Studio | Open-source hardware tool and firmware for finding on-chip debug interfaces among a board's test points, vias, pads, and connectors; documentation is in the wiki. | Tool | Free |
+| [GreatFET Documentation](https://greatfet.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for GreatFET interface boards, with sections including getting started, GNU Radio blocks, host software APIs, firmware development, and designing neighbor boards. | Vendor documentation | Free |
+| [Bus Pirate Docs](https://docs.buspirate.com/) | Where Labs | Documentation for the Bus Pirate, with sections including hardware and adapter boards, quick setup, firmware upgrades, tutorials, device demos, and a command reference. | Vendor documentation | Free |
+| [JTAGulator](https://github.com/grandideastudio/jtagulator) | EXPLIoT | Hardware and firmware for locating on-chip debug interfaces on a circuit board; the repository holds the Propeller-based firmware and links the wiki documentation and videos. | Tool | Free |
 | [Glasgow Interface Explorer](https://glasgow-embedded.org/en/intro.html) | Glasgow Embedded | Introduction to Glasgow, open hardware that connects to digital interfaces such as UART, I2C, SPI, JTAG, and SWD: what it can do and its software. | Vendor documentation | Free |
 | [sigrok](https://sigrok.org/wiki/Main_Page) | sigrok project | Signal analysis software for many instruments; among its features are wide hardware support, stackable protocol decoders, many file formats, and front ends such as PulseView. | Tool | Free |
-| [flashrom](https://www.flashrom.org/) | flashrom project | Reads, writes, verifies, and erases the flash chips that hold BIOS, EFI, and other firmware; the site includes supported hardware lists and build instructions. | Tool | Free |
+| [flashrom](https://www.flashrom.org/) | flashrom project | Firmware flashing utility for mainboards, controller cards, and programmer devices, working over SPI, LPC, FWH, and parallel interfaces; the site lists supported hardware. | Tool | Free |
 | [Open On-Chip Debugger](https://openocd.org/) | OpenOCD | Site of the Open On-Chip Debugger, with pages including release announcements, documentation, supported JTAG interfaces, the repository, and mailing lists. | Tool | Free |
 | [ChipWhisperer Documentation](https://chipwhisperer.readthedocs.io/en/latest/) | NewAE Technology | NewAE's documentation for ChipWhisperer, its toolchain for side-channel power analysis and glitching, including installation, the scope, target, and analyzer APIs, and firmware updates. | Vendor documentation | Free |
-| [Tigard](https://github.com/tigard-tools/tigard) | Tigard | Multi-protocol board built on the FTDI FT2232H for hardware hacking, with documented hookups including UART, SPI, I2C, JTAG, and SWD, and software notes. | Tool | Free |
+| [Tigard](https://github.com/tigard-tools/tigard) | Tigard | Board that lets existing tools, including OpenOCD and flashrom, talk protocols including UART, SPI, I2C, JTAG, and SWD; README sections include hookups, switches, and pinouts. | Tool | Free |
 
 ## Defending against rogue devices and radios
 
-How do I detect or block a planted device or a rogue access point?
+How do I defend against planted devices, rogue access points, and attacks on wireless and RFID systems?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
@@ -182,10 +179,10 @@ How do I detect or block a planted device or a rogue access point?
 | [Malicious Cable Detector Wiki](https://github.com/O-MG/MaliciousCableDetector/wiki) | O.MG (Mischief Gadgets) | Maker's documentation for a hardware detector that flags malicious USB cables by side-channel power analysis and can also block USB data for safe charging. | Vendor documentation | Free |
 | [NIST SP 800-153](https://csrc.nist.gov/pubs/sp/800/153/final) | NIST | NIST guidelines for securing wireless LANs across their life cycle, with recommendations for security configuration and for monitoring; published in February 2012. | Standard | Free |
 | [NIST SP 800-121 Rev. 2](https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final) | NIST | NIST guide to Bluetooth security: what security each Bluetooth version offers and recommendations for organizations using the technology; Revision 2, updated in January 2022. | Standard | Free |
-| [NIST SP 800-98](https://csrc.nist.gov/pubs/sp/800/98/final) | NIST | NIST guidelines on what can go wrong with RFID systems and security measures that reduce those risks, from design through operation; published in April 2007. | Standard | Free |
+| [NIST SP 800-98](https://csrc.nist.gov/pubs/sp/800/98/final) | NIST | NIST guidelines for securing RFID systems across their life cycle, with background on the technology's components, standards, and applications; published in April 2007. | Standard | Free |
 | [Wi-Fi Alliance: Security](https://www.wi-fi.org/security) | Wi-Fi Alliance | Wi-Fi Alliance overview of its security technologies, covering Wi-Fi Enhanced Open, WPA3, and Protected Management Frames, with vulnerability reporting and its security requirements. | Reference | Free |
 | [Air Marshal](https://documentation.meraki.com/Wireless/Operate_and_Maintain/User_Guides/Monitoring_and_Reporting/Air_Marshal) | Cisco | Cisco Meraki guide to its Air Marshal system, with threat classes including rogue SSIDs, packet floods, spoofs, and malicious broadcasts, and how containment is configured. | Vendor documentation | Free |
-| [Managing Rogue Devices (Catalyst 9800 configuration guide, IOS XE 17.12)](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html) | Cisco | Catalyst 9800 configuration guide chapter on rogue devices, including detection, containment, AP impersonation detection, management frame protection, and rogue policies, by GUI and CLI. | Vendor documentation | Free |
+| [Managing Rogue Devices](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html) | Cisco | Catalyst 9800 configuration guide chapter on rogue devices, including detection, containment, AP impersonation detection, management frame protection, and rogue policies, by GUI and CLI. | Vendor documentation | Free |
 | [Rogue, Neighbor, and Honeypot Access Points](https://networkingdocs.hpe.com/documentation/us/en/software/mist/mist-wireless/topics/topic-map/rogues-honeypots-neighbors.html) | Hewlett Packard Enterprise | HPE Mist documentation on rogue, neighbor, and honeypot access points: what they are, how they are detected, configuring threat protection, removing rogues, and banning clients. | Vendor documentation | Free |
 | [Nzyme](https://www.nzyme.org/) | Nzyme | System that monitors Wi-Fi, Bluetooth, and Ethernet for threats, with capabilities including rogue access point and evil-twin detection; source on GitHub under the SSPL. | Tool | Free |
 | [ATT&CK T1200: Hardware Additions](https://attack.mitre.org/techniques/T1200/) | MITRE | ATT&CK technique T1200, devices physically added to a system or network to gain access, with procedure examples, mitigations, a detection strategy, and references. | Reference | Free |

@@ -14,7 +14,7 @@
     status: 200
     final: "https://documentation.hak5.org/hak5-docs"
     how: script
-  notes: "https://docs.hak5.org/ redirects to this address. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The manuals document hardware that is sold."
+  notes: "https://docs.hak5.org/ redirects to this address. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The manuals document hardware that is sold. Placement: the hub covers every Hak5 device, not USB tools alone; it is listed in the domain's first section, where the family's records begin."
 
 - id: hak5-usb-rubber-ducky-docs
   name: "USB Rubber Ducky by Hak5"
@@ -29,7 +29,7 @@
     status: 200
     final: "https://documentation.hak5.org/hak5-usb-rubber-ducky/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it covers hardware mark I (2011) and II (2022) and DuckyScript 1.0 and 3.0, and that it was last updated three years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it covers hardware mark I (2011) and II (2022) and DuckyScript 1.0 and 3.0, and that it was last updated three years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2023-10-05. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: duckyscript-quick-reference
   name: "DuckyScript Quick Reference"
@@ -104,7 +104,7 @@
     status: 200
     final: "https://documentation.hak5.org/key-croc/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated two years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated two years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2023-12-14. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-keycroc-payloads
   name: "Key Croc Payloads"
@@ -149,7 +149,7 @@
     status: 200
     final: "https://payloadhub.com/"
     how: script
-  notes: "Publisher from the footer, which gives Hak5 LLC as the copyright holder. The payloads are for hardware that is sold. The site answered 200 to two script requests on 2026-11-30 and 403 to others the same day, so it is on the link-check ignore list; in a browser that day the address forwarded to https://payloadhub.com/blogs/payloads, the payload list with its device and category filters."
+  notes: "Publisher from the footer, which gives Hak5 LLC as the copyright holder. The payloads are for hardware that is sold. The site answered 200 to two script requests on 2026-11-30 and 403 to others the same day, so it is on the link-check ignore list for the CI check; in a browser that day the address forwarded to https://payloadhub.com/blogs/payloads, the payload list with its device and category filters."
 
 - id: hak5-download-portal
   name: "Hak5 Download Portal"
@@ -164,7 +164,7 @@
     status: 200
     final: "https://downloads.hak5.org/"
     how: browser
-  notes: "A script request returns the page's summary tag and no body text, so the page was read in a browser on 2026-11-30. It lists each device with a short description and says that downloading means agreeing to Hak5's software license agreement. The downloads are for hardware that is sold."
+  notes: "A script request returns the page's summary tag and no body text, so the page was read in a browser on 2026-11-30. It lists each device with a short description and says that downloading means agreeing to Hak5's software license agreement. The downloads are for hardware that is sold. Placement: the portal covers every Hak5 device and sits beside the documentation hub. Kind: it is the maker's own support page for downloads, which the taxonomy files under vendor documentation."
 
 - id: omg-firmware-wiki
   name: "O.MG Firmware Wiki"
@@ -226,21 +226,6 @@
     how: script
   notes: "Publisher is the GitHub organization that owns the repository. MIT license. The README points to https://wifiduck.com/ for newer documentation, which redirects to the publisher's documentation site. Last commit on the default branch: 2026-11-24, from GitHub's API on 2026-11-30."
 
-- id: usb-army-knife
-  name: "USB Army Knife"
-  url: "https://github.com/i-am-shodan/USBArmyKnife"
-  publisher: "i-am-shodan"
-  section: usb-attack-and-test-tools
-  kind: tool
-  cost: free
-  description: "Firmware for a USB test device, with features including mass storage emulation, keyboard attacks, and network adapter impersonation, plus examples, supported hardware, and installation steps."
-  checked:
-    date: "2026-11-30"
-    status: 200
-    final: "https://github.com/i-am-shodan/USBArmyKnife"
-    how: script
-  notes: "Publisher: the repository is under the personal account i-am-shodan, whose profile gives no display name, from GitHub's API on 2026-11-30. MIT license. The README announces a second version in preparation. Last commit on the default branch: 2026-11-24, from GitHub's API on 2026-11-30."
-
 - id: facedancer
   name: "Facedancer"
   url: "https://facedancer.readthedocs.io/en/latest/"
@@ -299,7 +284,7 @@
     status: 200
     final: "https://documentation.hak5.org/shark-jack/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2022-03-28. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-sharkjack-payloads
   name: "Shark Jack Payloads"
@@ -329,7 +314,7 @@
     status: 200
     final: "https://documentation.hak5.org/packet-squirrel-mark-ii/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says the manual is for firmware 4.0.0 or newer and that it was last updated three years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says the manual is for firmware 4.0.0 or newer and that it was last updated three years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2024-09-09. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-packetsquirrel-payloads
   name: "Packet Squirrel Payloads"
@@ -359,7 +344,7 @@
     status: 200
     final: "https://documentation.hak5.org/lan-turtle/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2023-07-12. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-lanturtle-modules
   name: "LAN Turtle Modules"
@@ -389,7 +374,7 @@
     status: 200
     final: "https://documentation.hak5.org/plunder-bug/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2022-03-16. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-screen-crab-docs
   name: "The Screen Crab by Hak5"
@@ -404,7 +389,7 @@
     status: 200
     final: "https://documentation.hak5.org/screen-crab/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated two years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated two years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2024-04-08. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-cloud-c2-docs
   name: "Cloud C2 by Hak5"
@@ -419,7 +404,7 @@
     status: 200
     final: "https://documentation.hak5.org/cloud-c2/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The page writes the name as Cloud C with a superscript 2. The manual has pages on licensing and on upgrading editions; the product's prices were not read."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The page writes the name as Cloud C with a superscript 2. The manual's licensing page says a free Community Edition licence is available that is not for commercial use, and that the Professional and Teams editions are for commercial use; the amounts are in the shop and were not read."
 
 - id: throwing-star-lan-tap
   name: "Throwing Star LAN Tap"
@@ -449,7 +434,7 @@
     status: 200
     final: "https://documentation.hak5.org/wifi-pineapple/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page links a PDF of the manual for 1.x firmware and says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page links a PDF of the manual for 1.x firmware and says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2024-04-10. It is not marked dormant: the maker's shop listed the product as in stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: hak5-pineapple-modules
   name: "WiFi Pineapple Mark VII Modules"
@@ -527,7 +512,7 @@
     status: 200
     final: "https://documentation.hak5.org/wifi-coconut/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2022-11-22. It is not marked dormant: the maker's shop listed the product as out of stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
 
 - id: aircrack-ng
   name: "Aircrack-ng"
@@ -596,33 +581,33 @@
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
-  description: "Framework for reconnaissance and attacks on Wi-Fi, wireless HID devices, Bluetooth Low Energy, CAN bus, and IP networks; it has a web interface and scripting."
+  description: "Go framework for reconnaissance and attacks, with features including Wi-Fi deauthentication and handshake capture, Bluetooth LE enumeration, wireless HID injection, and man-in-the-middle spoofers and proxies."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://www.bettercap.org/"
     how: browser
-  notes: "The front page is short; the capabilities are from the project introduction, https://www.bettercap.org/project/introduction/, read in a browser on 2026-11-30. Publisher is the project, which is also the name of the GitHub organization that owns bettercap/bettercap; last commit on its default branch: 2026-11-22, from GitHub's API on 2026-11-30."
+  notes: "The front page is short; the capabilities are from the project introduction, https://www.bettercap.org/project/introduction/, read in a browser on 2026-11-30. Publisher is the project, which is also the name of the GitHub organization that owns bettercap/bettercap; last commit on its default branch: 2026-11-22, from GitHub's API on 2026-11-30. The feature list is from the Main Features section of that introduction, which a script request on 2026-11-30 also returned."
 
 - id: hcxdumptool
   name: "hcxdumptool"
   url: "https://github.com/ZerBea/hcxdumptool"
-  publisher: "ZerBea"
+  publisher: "Mike (ZerBea)"
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
-  description: "Captures packets from Wi-Fi adapters to find weak points in the tester's own networks, for use with hashcat mode 22000; built for small headless systems."
+  description: "Attack tool for a tester's own Wi-Fi networks: runs layer 2 attacks against WPA and captures packets for hashcat mode 22000, on small headless systems."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://github.com/ZerBea/hcxdumptool"
     how: script
-  notes: "Publisher: the repository is under the personal account ZerBea; the display name GitHub's API gives is Mike. MIT license. The README has a section on what the tool does not do and a caution about use. Last commit on the default branch: 2026-11-30, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account ZerBea; the display name GitHub's API gives is Mike. MIT license. The README has a section on what the tool does not do and a caution about use. Last commit on the default branch: 2026-11-30, from GitHub's API on 2026-11-30. The README's opening says the tool looks for weak points in one's own networks by running layer 2 attacks against the WPA protocol."
 
 - id: hcxtools
   name: "hcxtools"
   url: "https://github.com/ZerBea/hcxtools"
-  publisher: "ZerBea"
+  publisher: "Mike (ZerBea)"
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
@@ -632,7 +617,7 @@
     status: 200
     final: "https://github.com/ZerBea/hcxtools"
     how: script
-  notes: "Publisher: the repository is under the personal account ZerBea; the display name GitHub's API gives is Mike. MIT license. Last commit on the default branch: 2026-11-30, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account ZerBea; the display name GitHub's API gives is Mike. MIT license. Last commit on the default branch: 2026-11-30, from GitHub's API on 2026-11-30. The README has a section titled What Don't hcxtools Do?, which lists what the tools leave to other software; the description's item comes from it."
 
 - id: hashcat-wpa-cracking
   name: "Cracking WPA/WPA2 with hashcat"
@@ -697,17 +682,17 @@
 - id: esp32-marauder
   name: "ESP32 Marauder"
   url: "https://github.com/justcallmekoko/ESP32Marauder"
-  publisher: "Just Call Me Koko"
+  publisher: "Just Call Me Koko (justcallmekoko)"
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
-  description: "Firmware that gives ESP32 boards Wi-Fi and Bluetooth test and detection functions, with releases, a project wiki, and a note on the maker's hardware."
+  description: "Firmware that turns ESP32 boards into offensive and defensive Wi-Fi and Bluetooth tools, with releases, a project wiki, FCC module identifiers, and the maker's boards."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://github.com/justcallmekoko/ESP32Marauder"
     how: script
-  notes: "Publisher: the repository is under the personal account justcallmekoko; the display name is from GitHub's API on 2026-11-30. GitHub's API reports no license for the repository, although its root holds a LICENSE file with the text of the MIT License. The README has a For Sale Now section for the maker's own boards. Last commit on the default branch: 2026-11-20, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account justcallmekoko; the display name is from GitHub's API on 2026-11-30. The README's own line calls it a suite of offensive and defensive tools. GitHub's API reports no license for the repository, although its root holds a LICENSE file with the text of the MIT License. The README has a For Sale Now section for the maker's own boards. Last commit on the default branch: 2026-11-20, from GitHub's API on 2026-11-30."
 
 - id: pwnagotchi
   name: "Pwnagotchi"
@@ -716,18 +701,18 @@
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
-  description: "Site of the original Pwnagotchi, which runs bettercap with reinforcement learning on a Pi Zero W to gather WPA key material as PCAP files."
+  description: "The original Pwnagotchi: bettercap with reinforcement learning on a Pi Zero W, gathering WPA key material by listening or by deauthentication and association attacks."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://pwnagotchi.ai/"
     how: script
-  notes: "Publisher: the page links its author's blog, and the project's repository is under the personal account evilsocket, whose display name is from GitHub's API on 2026-11-30. That repository's last commit on the default branch: 2026-08-19, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the page links its author's blog, and the project's repository is under the personal account evilsocket, whose display name is from GitHub's API on 2026-11-30. That repository's last commit on the default branch: 2026-08-19, from GitHub's API on 2026-11-30. The page says the key material is captured either through passive sniffing or by performing deauthentication and association attacks, and is collected on disk as PCAP files."
 
 - id: pwnagotchi-jayofelony
   name: "Pwnagotchi (jayofelony)"
   url: "https://github.com/jayofelony/pwnagotchi"
-  publisher: "Jayofelony"
+  publisher: "Jayofelony (jayofelony)"
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
@@ -806,13 +791,13 @@
   section: wifi-and-bluetooth-test-tools
   kind: tool
   cost: free
-  description: "Captures Bluetooth Low Energy traffic, versions 4.x and 5, using TI CC1352 and CC26x2 hardware, with firmware installation for three boards and a Wireshark plugin."
+  description: "Bluetooth LE sniffer firmware and tools; README sections include installing firmware on three boards, sniffer and scanner usage, a Wireshark plugin, transmitting, and relaying traffic."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://github.com/nccgroup/Sniffle"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as NCC Group Plc. GPL-3.0. Last commit on the default branch: 2025-09-25, from GitHub's API on 2026-11-30."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as NCC Group Plc. GPL-3.0. Last commit on the default branch: 2025-09-25, from GitHub's API on 2026-11-30. The README's opening line says it works with TI CC1352 and CC26x2 hardware; the three boards with installation sections are the TI Launchpad, a SONOFF USB dongle and the CatSniffer V3."
 
 - id: hackrf-docs
   name: "HackRF Documentation"
@@ -1012,7 +997,7 @@
 - id: universal-radio-hacker
   name: "Universal Radio Hacker"
   url: "https://github.com/jopohl/urh"
-  publisher: "Johannes Pohl (jopohl)"
+  publisher: "Dr.-Ing. Johannes Pohl (jopohl)"
   section: software-defined-radio
   kind: tool
   cost: free
@@ -1025,7 +1010,7 @@
     status: 200
     final: "https://github.com/jopohl/urh"
     how: script
-  notes: "Publisher: the repository is under the personal account jopohl; the display name is from GitHub's API on 2026-11-30. GPL-3.0. The repository page says it was archived by the owner on Mar 29, 2026 and is read-only. Last commit on the default branch: 2025-12-19, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account jopohl; the display name, title included, is as GitHub's API gives it on 2026-11-30. GPL-3.0. The repository page says it was archived by the owner on Mar 29, 2026 and is read-only. Last commit on the default branch: 2025-12-19, from GitHub's API on 2026-11-30."
 
 - id: rtl-433
   name: "rtl_433"
@@ -1115,7 +1100,7 @@
     status: 200
     final: "https://github.com/krakenrf/krakensdr_docs/wiki"
     how: script
-  notes: "Publisher: the repository is under the account krakenrf, and the maker's site footer reads KrakenRF Inc. The wiki home was last edited on Apr 21, 2023; the repository's last commit on the default branch: 2025-11-10, from GitHub's API on 2026-11-30. The receiver is sold."
+  notes: "Publisher: the repository is under the account krakenrf, and the maker's site footer reads KrakenRF Inc. The wiki home was last edited on Apr 21, 2023; the repository's last commit on the default branch: 2025-11-10, from GitHub's API on 2026-11-30. The receiver is sold. The wiki's own heading for the care notes is Caring for your KrakenSDR, followed by Safety and Environment."
 
 - id: fcc-jammer-enforcement
   name: "Jammer Enforcement"
@@ -1312,36 +1297,6 @@
     how: script
   notes: "Publisher is the GitHub organization that owns the repository, which shows no display name, from GitHub's API on 2026-11-30. Not made by the device's maker. GPL-3.0. Last commit on the default branch: 2026-08-18, from GitHub's API on 2026-11-30."
 
-- id: unleashed-firmware
-  name: "Flipper Zero Unleashed Firmware"
-  url: "https://github.com/DarkFlippers/unleashed-firmware"
-  publisher: "Unleashed Firmware Team"
-  section: multi-tool-handhelds
-  kind: tool
-  cost: free
-  description: "Community fork of the official Flipper Zero firmware that adds features and Sub-GHz protocols while staying compatible with official apps; its README calls it experimental."
-  checked:
-    date: "2026-11-30"
-    status: 200
-    final: "https://github.com/DarkFlippers/unleashed-firmware"
-    how: script
-  notes: "Publisher is the GitHub organization that owns the repository, DarkFlippers, shown as Unleashed Firmware Team. Not made by the device's maker. GPL-3.0. Last commit on the default branch: 2026-11-29, from GitHub's API on 2026-11-30."
-
-- id: bruce-firmware
-  name: "Bruce"
-  url: "https://github.com/BruceDevices/firmware"
-  publisher: "Bruce Devices"
-  section: multi-tool-handhelds
-  kind: tool
-  cost: free
-  description: "Open-source ESP32 firmware with offensive security tools for boards including M5Stack and LILYGO devices, covering Wi-Fi, Bluetooth, RF, RFID, and infrared, with a web flasher."
-  checked:
-    date: "2026-11-30"
-    status: 200
-    final: "https://github.com/BruceDevices/firmware"
-    how: script
-  notes: "Publisher is the GitHub organization that owns the repository; GitHub redirects the earlier address pr3y/Bruce to it. AGPL-3.0. The README promotes the project's own development board. Last commit on the default branch: 2026-11-12, from GitHub's API on 2026-11-30."
-
 - id: kali-nethunter-docs
   name: "Kali NetHunter Documentation"
   url: "https://www.kali.org/docs/nethunter/"
@@ -1364,7 +1319,7 @@
   section: hardware-debug-and-bus-tools
   kind: documentation
   cost: free
-  description: "Documentation for the GreatFET boards, tools for reverse engineering, making, and hacking hardware, including getting started, host software APIs, firmware development, and designing neighbor boards."
+  description: "Documentation for GreatFET interface boards, with sections including getting started, GNU Radio blocks, host software APIs, firmware development, and designing neighbor boards."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1379,7 +1334,7 @@
   section: hardware-debug-and-bus-tools
   kind: documentation
   cost: free
-  description: "Documentation for the Bus Pirate, a tool for probing serial protocols such as I2C, SPI, UART, and 1-Wire, including hardware, tutorials, device demos, and commands."
+  description: "Documentation for the Bus Pirate, with sections including hardware and adapter boards, quick setup, firmware upgrades, tutorials, device demos, and a command reference."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1390,17 +1345,17 @@
 - id: jtagulator
   name: "JTAGulator"
   url: "https://github.com/grandideastudio/jtagulator"
-  publisher: "Grand Idea Studio"
+  publisher: "EXPLIoT"
   section: hardware-debug-and-bus-tools
   kind: tool
   cost: free
-  description: "Open-source hardware tool and firmware for finding on-chip debug interfaces among a board's test points, vias, pads, and connectors; documentation is in the wiki."
+  description: "Hardware and firmware for locating on-chip debug interfaces on a circuit board; the repository holds the Propeller-based firmware and links the wiki documentation and videos."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://github.com/grandideastudio/jtagulator"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository. The README gives https://jtagulator.com/ as the project page; on 2026-11-30 that address redirected to a page at expliot.io that says the tool is manufactured and maintained by EXPLIoT. GitHub's API reports no license for the repository; the README's License section says the design is distributed under a Creative Commons Attribution-ShareAlike 4.0 International license and that the name and logo are registered trademarks of Grand Idea Studio. Last commit on the default branch: 2026-09-02, from GitHub's API on 2026-11-30. The tool is sold."
+  notes: "Publisher: the README says that, as of July 2025, the project is maintained and supported by EXPLIoT. The repository stays under the Grand Idea Studio organization; the README credits the creator there, and its License section says the name and logo are trademarks of Grand Idea Studio. The README gives https://jtagulator.com/ as the project page; on 2026-11-30 that address redirected to a page at expliot.io that says the tool is manufactured and maintained by EXPLIoT. GitHub's API reports no license for the repository; the README's License section says the design is distributed under a Creative Commons Attribution-ShareAlike 4.0 International license and that the name and logo are registered trademarks of Grand Idea Studio. Last commit on the default branch: 2026-09-02, from GitHub's API on 2026-11-30. The tool is sold."
 
 - id: glasgow-interface-explorer
   name: "Glasgow Interface Explorer"
@@ -1439,7 +1394,7 @@
   section: hardware-debug-and-bus-tools
   kind: tool
   cost: free
-  description: "Reads, writes, verifies, and erases the flash chips that hold BIOS, EFI, and other firmware; the site includes supported hardware lists and build instructions."
+  description: "Firmware flashing utility for mainboards, controller cards, and programmer devices, working over SPI, LPC, FWH, and parallel interfaces; the site lists supported hardware."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1484,13 +1439,13 @@
   section: hardware-debug-and-bus-tools
   kind: tool
   cost: free
-  description: "Multi-protocol board built on the FTDI FT2232H for hardware hacking, with documented hookups including UART, SPI, I2C, JTAG, and SWD, and software notes."
+  description: "Board that lets existing tools, including OpenOCD and flashrom, talk protocols including UART, SPI, I2C, JTAG, and SWD; README sections include hookups, switches, and pinouts."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://github.com/tigard-tools/tigard"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository. Last commit on the default branch: 2026-10-08, from GitHub's API on 2026-11-30. The README records the board's production batches."
+  notes: "Publisher is the GitHub organization that owns the repository. Last commit on the default branch: 2026-10-08, from GitHub's API on 2026-11-30. The README records the board's production batches. The README's own line calls it an FTDI FT2232H-based multi-protocol tool; its contents also list iCE40 programming, AVR ISP, cases and where to get the board."
 
 - id: defender-device-control
   name: "Device control in Microsoft Defender for Endpoint"
@@ -1633,7 +1588,7 @@
   section: defending-against-rogue-devices
   kind: standard
   cost: free
-  description: "NIST guidelines on what can go wrong with RFID systems and security measures that reduce those risks, from design through operation; published in April 2007."
+  description: "NIST guidelines for securing RFID systems across their life cycle, with background on the technology's components, standards, and applications; published in April 2007."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1671,7 +1626,7 @@
   notes: "Publisher in the form the catalog's other Meraki entry uses; the footer copyright reads Cisco Systems, Inc. The earlier address under /MR/Monitoring_and_Reporting/ redirects here. Documents a feature of paid products."
 
 - id: cisco-rogue-management
-  name: "Managing Rogue Devices (Catalyst 9800 configuration guide, IOS XE 17.12)"
+  name: "Managing Rogue Devices"
   url: "https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html"
   publisher: "Cisco"
   section: defending-against-rogue-devices
@@ -1683,7 +1638,7 @@
     status: 200
     final: "https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html"
     how: browser
-  notes: "A script request is refused with an access-denied page, so the chapter was read in a browser on 2026-11-30. It belongs to the configuration guide for Cisco IOS XE Dublin 17.12.x, one release among several. Documents a paid product."
+  notes: "A script request is refused with an access-denied page, so the chapter was read in a browser on 2026-11-30. It belongs to the configuration guide for Cisco IOS XE Dublin 17.12.x, one release among several. Documents a paid product. The name is the chapter's own title; the product and release are in the description and this note."
 
 - id: juniper-mist-rogue-aps
   name: "Rogue, Neighbor, and Honeypot Access Points"
