@@ -43,6 +43,9 @@
 ^https://www\.fcc\.gov/general/jammer\-enforcement$
 ^https://www\.cisco\.com/c/en/us/td/docs/wireless/controller/9800/17\-12/config\-guide/b_wl_17_12_cg/m_manage_rogue\.html$
 ^https://payloadhub\.com/$
+^https://clonezilla\.org/$
+^https://www\.nagios\.org/documentation/$
+^https://viewdns\.info/$
 ^https://defcon\.org/$
 ^https://defcongroups\.org/$
 ^https://infocon\.org/$

@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 112 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/ics-ot-and-hardware.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/ics-ot-and-hardware).
 
 | Section | The question it answers | Resources |
 |---|---|---|

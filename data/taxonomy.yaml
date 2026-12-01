@@ -39,6 +39,24 @@ groups:
     title: "Enterprise IT domains"
     note: "The systems an IT department runs and the references needed to run them."
 
+# The hub pages of the TeamStarWolf library: hubs/<name>.md in its repository, shown to a reader at
+# https://library.teamstarwolf.com/#/hubs/<name>. A domain's library_hub must be one of these names.
+# The site answers 200 for any name, so this list, not the link check, is what catches a wrong one.
+# Read from the library's repository on 2026-12-01.
+library_hubs:
+  - threat-informed-defense
+  - detection-and-response
+  - threat-intelligence
+  - offensive-security
+  - network-security
+  - cloud-and-infrastructure
+  - platform-hardening
+  - application-and-supply-chain
+  - identity-and-data-protection
+  - ai-and-emerging-tech
+  - ics-ot-and-hardware
+  - grc-and-security-program
+
 domains:
   # ---- security: mirrors hubs/ in TeamStarWolf/TeamStarWolf
   - id: threat-informed-defense

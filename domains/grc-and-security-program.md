@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 7 resources in 2 sections. Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/grc-and-security-program.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/grc-and-security-program).
 
 | Section | The question it answers | Resources |
 |---|---|---|

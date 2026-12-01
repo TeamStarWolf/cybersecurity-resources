@@ -6,12 +6,14 @@ Every page in this repository is generated from the files under `data/`. To chan
 
 | File | What it holds |
 |---|---|
-| `data/taxonomy.yaml` | The groups, domains, and sections; the list of kinds and costs; the rows of the front page's "Start here" table |
+| `data/taxonomy.yaml` | The groups, domains, and sections; the list of kinds and costs; the rows of the front page's "Start here" table; the names of the library's hub pages |
 | `data/resources/<domain>.yaml` | One record for each resource in that domain. The file name is the domain id |
 | `data/compact.yaml` | The compact bookmark set: folders, subsections, and for each link a resource id and the label to show |
 | `data/compact.lock` | The SHA-256 that `LINKS.md` and `bookmarks.html` must have |
 | `data/link-check-ignore.yaml` | Addresses the link check skips, each with a reason and the date it was last opened by hand, and the largest share of the catalog the list may cover |
 | `data/original-292.tsv` | The links this collection began with, kept so that the validator can confirm each one still maps to a record |
+
+A domain that names a `library_hub` gets a line on its page that links the matching hub of the TeamStarWolf library, at `https://library.teamstarwolf.com/#/hubs/<name>`. That site answers any address under `#/` with status 200, so the link check cannot tell a wrong hub name from a right one. `library_hubs` in the taxonomy lists the names the library has, and `scripts/validate.py` rejects any other. When the library adds or renames a hub, change that list in the same pull request.
 
 ## The record
 
