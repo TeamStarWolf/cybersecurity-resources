@@ -167,6 +167,8 @@ Either way, the address goes on the ignore list with the reason.
 
 An address that answered when its record was written can later stop answering: a timeout, a connection error, or a server error, to the script and in a browser. That is not a site refusing automated clients, and the address does not go on the ignore list. The ignore list is for addresses that answer a person; a failing link check is the truth about this one.
 
+Do not change a record for a short failure: a site can be down for an hour. Change it when the address has failed on checks at least a day apart, or sooner when the publisher's own pages say what has happened.
+
 Find out which case it is before changing the record. The project's repository, issue tracker, or status page often says.
 
 - **An outage.** The record gets `status: unverified`. `checked` records the failed request, and `notes` give what each client received and when, in UTC, and what the publisher's own pages say. The record keeps its other fields, stays off the domain pages, and is restored by a later check that opens the address.
