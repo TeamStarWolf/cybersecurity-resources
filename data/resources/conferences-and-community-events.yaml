@@ -1,0 +1,1040 @@
+# Resources in the domain "conferences-and-community-events". One record per resource; field rules are in docs/DATA.md.
+# The file name is the domain id from data/taxonomy.yaml.
+
+- id: chaos-communication-congress
+  name: "Chaos Communication Congress (CCC Event Blog)"
+  url: "https://events.ccc.de/"
+  publisher: "Chaos Computer Club"
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "The Chaos Computer Club's event blog; its yearly congress usually runs 27 to 30 December in Hamburg, with paid tickets and recordings published openly online."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://events.ccc.de/"
+    how: script
+  notes: "Publisher: the about page says the blog is kept by members and friends of the Chaos Computer Club; the legal page names Chaos Computer Club Veranstaltungsgesellschaft mbH as responsible. Usual dates and place: the start pages of the 38th and 39th congress give 27 to 30 December at CCH Hamburg, and the 40th congress ticket page gives Hamburg and an opening on the 27th. Cost: that ticket page lists paid ticket classes and free admission for children under 12. Recordings are at https://media.ccc.de/ and streams at https://streaming.media.ccc.de/, both in the blog's menu. The blog is mostly in German, with an English switch."
+
+- id: nullcon
+  name: "Nullcon"
+  url: "https://nullcon.net/"
+  publisher: "Nullcon"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "Security conference born from India's null community in 2010, with editions including Goa and Berlin, trainings, and CTFs; passes are paid, with a student rate."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://nullcon.net/"
+    how: script
+  notes: "Publisher from the footer copyright; the about page says Nullcon began in 2010 from null, which it calls a registered not-for-profit society. The site names only the coming edition's dates, so no usual month is given. Cost: the registration page of the coming Goa edition lists student, individual and corporate passes. The site links a YouTube channel, https://www.youtube.com/user/nullcon, and a past events page."
+
+- id: code-blue
+  name: "CODE BLUE"
+  url: "https://codeblue.jp/en/"
+  publisher: "CODE BLUE Executive Committee (ZESUROKU Inc.)"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "International security conference in Tokyo, usually in October or November, with trainings and a youth track; tickets are paid, and past editions are archived."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://codeblue.jp/en/"
+    how: script
+  notes: "Publisher: the about page names the CODE BLUE Executive Committee, the CODE BLUE Office and, as operating company, ZESUROKU Inc., which also holds the footer copyright. Usual season: the archives page lists each edition with its dates, in October for 2020 to 2022 and in November for 2023 to 2025. Cost: the registration page lists conference tickets in yen. A news item says archived session videos of the latest edition are available; who may watch them was not read."
+
+- id: ekoparty
+  name: "Ekoparty"
+  url: "https://ekoparty.org/"
+  publisher: "Ekoparty Security Conference"
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "Latin American hacking conference running since 2001, centred on Buenos Aires, with villages and trainings; tickets are sold online and talk playlists are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://ekoparty.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The home page is in Spanish; the About page, in English, dates the start to 2001. The site names only the current editions' dates, so no usual month is given. Cost: the home page's ticket button goes to an Eventbrite listing; the page also links YouTube playlists named by year, from 2007 on."
+
+- id: troopers
+  name: "TROOPERS"
+  url: "https://troopers.de/"
+  publisher: "ERNW Enno Rey Netzwerke GmbH"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "Security conference with trainings in Heidelberg, lately held in June and run by ERNW; packages are paid, and the sites of past editions stay online."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://troopers.de/"
+    how: script
+  notes: "Publisher from the footer copyright, 2008 to 2026. Season: the pages name June for the 2026 and 2027 editions; earlier years were not read, so the description says lately. Place: the home page signs off with Heidelberg. Cost: the tickets page lists paid packages. The archives page links the archived site of every edition from 2008."
+
+- id: brucon
+  name: "BruCON"
+  url: "https://www.brucon.org/"
+  publisher: "BruCON"
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "Yearly hacker and security conference in Belgium run by a non-profit, with spring and autumn training; all talks are recorded and put on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.brucon.org/"
+    how: script
+  notes: "Publisher from the footer, which reads BruCON NON-PROFIT with a Belgian VAT number. The home page gives only the coming edition's dates, so no usual month is given. Cost: the ticket shop lists paid conference tickets and says workshops are free with a registration ticket. The media page says all talks are recorded and made available on the YouTube channel, https://www.youtube.com/@brucontalks/playlists, and that presentation files are archived since 2010."
+
+- id: 44con
+  name: "44CON"
+  url: "https://44con.com/"
+  publisher: "Sense/Net Ltd"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "London conference and training event for security professionals, usually in September, run by Sense/Net Ltd; tickets are paid, and past editions are listed with talks."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://44con.com/"
+    how: script
+  notes: "Publisher: the footer gives the registered address as 44CON, Sense/Net Ltd, and the about page calls Sense/Net an events management company set up to run conferences. Usual month: the site's pages name September for 2019, 2022, 2025 and 2026. Cost: a news post gives a ticket price in pounds. The past events page lists each year with speakers, talks and schedule; the site also links a YouTube channel, https://www.youtube.com/44contv."
+
+- id: first-conference
+  name: "FIRST Annual Conference"
+  url: "https://www.first.org/conference/"
+  publisher: "FIRST"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "FIRST's yearly conference for incident response teams, four to five days, usually in June, in a different city each year; registration carries a fee."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.first.org/conference/"
+    how: script
+  notes: "Publisher from the footer: Forum of Incident Response and Security Teams, Inc. Usual month and place: the page lists every annual conference with city and dates, in June for nearly every year since 1997 and in a different city each time, among them Copenhagen and Denver. Cost: the registration terms page speaks of standard event registration fees. The same page lists FIRST's other events, including its threat intelligence conference and VulnCon; FIRST's YouTube channel is https://www.youtube.com/c/FIRSTdotorg. FIRST itself is already in the catalog."
+
+- id: auscert-conference
+  name: "AUSCERT Cyber Security Conference"
+  url: "https://conference.auscert.org.au/"
+  publisher: "AUSCERT"
+  section: international-conferences
+  kind: community
+  cost: paid
+  description: "AUSCERT's yearly conference in Australia, organized for over two decades, with tutorials, workshops, and talks; registration is paid, with lower member rates."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://conference.auscert.org.au/"
+    how: script
+  notes: "Publisher: the page is signed by the AUSCERT Conference Team and links auscert.org.au. The site gives the coming edition's dates and place only (it calls it the 26th annual conference), so no usual month or city is given. Cost: the registration information page lists member and standard prices in Australian dollars. The previous conferences page lists earlier editions by theme."
+
+- id: security-bsides
+  name: "Security BSides"
+  url: "https://bsides.org/"
+  publisher: "BSides Global Community"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: free
+  description: "Home of the BSides community: a framework for community-run security events, with a calendar of BSides events worldwide, a chapter list, history, and organizer guidelines."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://bsides.org/"
+    how: script
+  notes: "The older address https://www.securitybsides.com/ forwards here. Publisher from the site title and the footer copyright, BSides Community. Cost describes the site; each BSides event sets its own, and the calendar links them. On the day the events page listed 61 coming events."
+
+- id: bsides-las-vegas
+  name: "BSides Las Vegas"
+  url: "https://bsideslv.org/"
+  publisher: "Security BSides Las Vegas, Inc."
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Non-profit BSides conference in Las Vegas; entry needs a badge, obtained through a donor drive or other listed routes, and past talks are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://bsideslv.org/"
+    how: script
+  notes: "Publisher from the footer, which says Security BSides Las Vegas, Inc. is a 501(c)(3). The site named no dates between editions, so no usual month is given. Cost: the registration page says badges are required, that walk-ins are not permitted, names the donor-drive amount for the latest edition, and answers yes to whether a badge can be had without donating. The archive page says videos of past talks are on the YouTube page, https://www.youtube.com/c/BsideslvOrg/featured, and links each year's site back to 2012."
+
+- id: bsides-london
+  name: "BSides London"
+  url: "https://bsides.london/"
+  publisher: "Security B-Sides London"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: free-with-account
+  description: "Community security conference in London, in December in recent years, with talks and workshops; general admission tickets are free and released in batches through Eventbrite."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.securitybsides.org.uk/"
+    how: script
+  notes: "The earlier site, https://www.securitybsides.org.uk/, says the event has moved to this address and lists its earlier editions: April from 2011 to 2014, June from 2015 to 2020, November 2021, and December from 2022 to 2024; this site gives December again for the current edition. Publisher from the footer copyright. Cost: the tickets FAQ says general admission tickets are free and available only through the official Eventbrite page, in three releases."
+
+- id: summercon
+  name: "Summercon"
+  url: "https://summercon.org/"
+  publisher: "Summercon Foundation"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Hacker conference running since 1987, held in Brooklyn, New York, usually in July; tickets are sold online, and videos of the talks are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://summercon.org/"
+    how: script
+  notes: "Publisher from the footer: Summercon Foundation, a 501(c)(3). Usual month and place: the archive page lists Brooklyn in July for 2024, 2025 and 2026, and the home page gives the same for the coming edition. Cost: the ticket button goes to an Eventbrite listing; the archive links each year's talks and videos."
+
+- id: wild-west-hackin-fest
+  name: "Wild West Hackin' Fest"
+  url: "https://wildwesthackinfest.com/"
+  publisher: "Wild West Hackin' Fest"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Security conference with editions in Deadwood and Denver, offering talks, labs, villages, a CTF, and training classes; in-person and virtual tickets are paid."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://wildwesthackinfest.com/"
+    how: script
+  notes: "Publisher from the footer, which gives a South Dakota address. The site names the two editions as WWHF Deadwood and WWHF Mile High. Cost: the registration listing shows an in-person and a lower virtual conference ticket, and separately priced classes. The menu has a Past Talks entry, which was not read."
+
+- id: saintcon
+  name: "SAINTCON"
+  url: "https://saintcon.org/"
+  publisher: "UtahSAINT"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Utah's yearly security conference, run since 2001 by the non-profit UtahSAINT; tickets are paid, and the site links archives of past years and livestreams."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://saintcon.org/"
+    how: script
+  notes: "Publisher from the footer copyright; the about text calls UtahSAINT a 501(c)(6) non-profit. The site gives the current edition's dates and venue, in Provo, and not a usual month. Cost: the tickets and pricing page gives a ticket price. The footer links previous events from 2019, a YouTube channel, https://www.youtube.com/@SAINTCON, and a livestream site; whether the livestreams are free was not read."
+
+- id: thotcon
+  name: "THOTCON"
+  url: "https://www.thotcon.org/"
+  publisher: "THOTCON Infinity NFP"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Hacking conference in Chicago, run by a non-profit since 2010, whose venue is disclosed only to those attending; tickets are released in two halves."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.thotcon.org/"
+    how: script
+  notes: "Publisher from the copyright line, (c) 2009 to 2026 THOTCON Infinity NFP. The page says the location is disclosed to attendees and speakers during the two weeks before the event, and that tickets are sold through a ticketing provider. No usual month is given on the page."
+
+- id: grrcon
+  name: "GrrCON"
+  url: "https://grrcon.com/"
+  publisher: "Midwest InfoSec LLC"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Security and AI conference in Grand Rapids, Michigan; a free ticket may be earned through a crypto challenge or volunteering; past talks are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://grrcon.com/"
+    how: script
+  notes: "Publisher: the page says GrrCON is a registered service mark owned and operated by Midwest InfoSec LLC. The page gives the coming edition's dates at DeVos Place in Grand Rapids and no usual month. Cost: the page has a section on free ticket options beside its ticket sales. The archive links YouTube channels and playlists by year."
+
+- id: northsec
+  name: "NorthSec"
+  url: "https://nsec.io/"
+  publisher: "NorthSec"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Montreal security event with a two-day conference, workshops, and a 48-hour CTF; tickets are paid, and the conference is streamed on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://nsec.io/"
+    how: script
+  notes: "Publisher from the footer copyright, 2017 to 2025. The site gives the coming edition's dates only, so no usual month is given. Cost: the home page lists ticket prices in Canadian dollars and says the conference will be streamed on YouTube, linking https://www.youtube.com/channel/UCqVhMzTdQK5VAosAGkMtpJw."
+
+- id: hackfest
+  name: "Hackfest"
+  url: "https://hackfest.ca/"
+  publisher: "Hackfest Communication inc."
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Hacking and security conference in Quebec City, usually in October, with talks, training, a CTF, and villages; yearly talk playlists are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://hackfest.ca/"
+    how: script
+  notes: "The site is in French, and says the event's languages are French and English. Publisher: the page names Hackfest Communication inc. as organizer. Usual month: the pages give October for the 2026 and 2027 editions, the 19th being the coming one. Cost: the page has a buy-my-ticket button; no price was read. The page links a YouTube channel, https://www.youtube.com/user/hackfestca, and playlists by year."
+
+- id: disobey
+  name: "Disobey"
+  url: "https://disobey.fi/"
+  publisher: "Disobey ry"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Nordic hacker culture event in Helsinki, first held in 2016 and run by Disobey ry, with a community village and competitions; tickets are sold."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://disobey.fi/2027/"
+    how: script
+  notes: "The address forwards to the coming edition's page. Publisher: the privacy text names Disobey ry, with a Finnish business ID, as data controller. The page gives the coming edition's dates, in February at Kaapelitehdas in Helsinki, and no usual month. Cost: the page describes corporate tickets as helping to keep regular ticket prices low. It links a YouTube channel, https://www.youtube.com/channel/UCOtuVFYdy-Bu0zQ0rRyhQzg."
+
+- id: insomnihack
+  name: "Insomni'hack"
+  url: "https://www.insomnihack.ch"
+  publisher: "Insomni'hack Association (Orange Cyberdefense Switzerland)"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Swiss event founded in 2008 that pairs security talks and workshops with an on-site CTF closing the week, in Lausanne; tickets are paid."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.insomnihack.ch"
+    how: script
+  notes: "Publisher: the terms name the Insomni'hack Association, care of Orange Cyberdefense SA, as organizer; the footer copyright is Orange Cyberdefense, and the about text says the event has been powered by Orange Cyberdefense Switzerland since 2023. The page gives the coming edition's dates at the SwissTech Convention Center and no usual month. Cost: the page says tickets are on sale; no price was read. It links a YouTube channel, https://www.youtube.com/user/scrtinsomnihack."
+
+- id: bsides-canberra
+  name: "BSides Canberra"
+  url: "https://www.bsidescbr.com.au/"
+  publisher: "BSides Canberra"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: freemium
+  description: "Volunteer-led hacker conference in Canberra with technical talks, villages, and a CTF; tickets are sold, and its CSides meetup is free and monthly."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.bsidescbr.com.au/"
+    how: script
+  notes: "Publisher from the footer, which reads BSides Canberra, volunteer-led. The page gives the coming edition's dates at the National Convention Centre and no usual month. Cost: the page says ticket prices and the booking link will be published when sales open, and calls CSides its free monthly technical meetup. It links an archive and a YouTube channel, https://www.youtube.com/@bsidescanberra9688."
+
+- id: rootcon
+  name: "ROOTCON"
+  url: "https://www.rootcon.org/"
+  publisher: "ROOTCON"
+  section: regional-and-volunteer-run-conferences
+  kind: community
+  cost: paid
+  description: "Hacker conference in the Philippines, usually in September, with main tracks, villages, and a CTF; registration is paid."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.rootcon.org/"
+    how: script
+  notes: "Publisher from the footer copyright. Usual month: the site's archive pages name September for 2011 to 2019 and for the current edition, which the site calls its 20th year. Cost: the registration page lists paid tiers in pesos. The site links con archives and a YouTube channel, https://www.youtube.com/c/ROOTCONHackingConference."
+
+- id: offensivecon
+  name: "OffensiveCon"
+  url: "https://www.offensivecon.org/"
+  publisher: "Binary Gecko GmbH"
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Berlin conference built as one track of talks over two days, with trainings beforehand, on topics including vulnerability discovery and exploitation; tickets are sold."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.offensivecon.org/"
+    how: script
+  notes: "Publisher from the imprint. The page gives the coming edition's dates only, so no usual month is given; it also announces a Tokyo edition. Cost: the page speaks of ticket prices and says tickets go on sale soon. The page says talks cover topics such as vulnerability discovery and advanced exploitation techniques. The archive page lists every past conference with speakers, agenda and trainings; the site links a YouTube channel, https://www.youtube.com/c/offensivecon."
+
+- id: hexacon
+  name: "Hexacon"
+  url: "https://www.hexacon.fr/"
+  publisher: "Hexacon (Synacktiv)"
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Paris event on offensive security, usually in October: two days of talks, plus trainings and a challenge; tickets are sold, and editions are archived."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.hexacon.fr/"
+    how: script
+  notes: "Publisher: the team page says the organizers are 22 people and one company, and names Synacktiv as that company. Usual month: the site's archive pages for 2022 to 2025 and the current page all name October. Cost: the register page leads to a ticket checkout; no price was read."
+
+- id: hardwear-io
+  name: "Hardwear.io"
+  url: "https://hardwear.io/"
+  publisher: "Hardwear.io"
+  section: specialist-conferences
+  kind: community
+  cost: freemium
+  description: "Events where researchers show how hardware is attacked and defended, yearly in the Netherlands and the USA; tickets are paid, with videos on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://hardwear.io/"
+    how: script
+  notes: "Publisher from the footer copyright. Editions: the past events menu lists a Netherlands edition for every year from 2015 and a USA edition for 2019 and for 2021 onward, with Berlin or Germany in some years. Cost: the FAQ speaks of pricing tiers and says training and conference tickets are non-refundable. The home page links a YouTube playlist of all videos. The current page also names a CTF and webinars."
+
+- id: botconf
+  name: "Botconf"
+  url: "https://www.botconf.eu/"
+  publisher: "Alliance internationale de lutte contre les botnets"
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Conference on fighting botnets and malware, run by a French association, lately in April: a workshop day, then three conference days; tickets are sold."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.botconf.eu/"
+    how: script
+  notes: "Publisher from the footer copyright, 2013 to 2026, which calls it an association under the French law of 1901. Season: the site names December for 2013 to 2021 and April for 2022 to 2024, 2026 and 2027. The coming edition is the 14th. Cost: the call for proposals mentions early bird tickets and a free ticket for speakers. The site has a past editions page."
+
+- id: s4-ics-security
+  name: "S4 ICS Security Conference"
+  url: "https://s4xevents.com/"
+  publisher: "S4 Events Inc."
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Yearly conference on OT and ICS security from S4 Events Inc.; tickets are sold in numbered blocks and priced by the ticket number bought."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://s4xevents.com/"
+    how: script
+  notes: "Publisher from the footer copyright. The page gives the coming edition's dates and city only, so no usual month or place is given. Cost: the page says tickets are priced by the ticket number purchased and shows which block is on sale. The page embeds several videos; whether talks are published was not read."
+
+- id: dfrws
+  name: "DFRWS"
+  url: "https://dfrws.org/"
+  publisher: "DFRWS"
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Research conferences on digital forensics with peer-reviewed papers, held yearly in the USA, Europe, and Asia-Pacific; registration is paid, with student and virtual rates."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://dfrws.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The history text says the first Digital Forensic Research Workshop was held in August 2001 and that a conference has been held each year since in various cities. Cost: a registration table lists standard, law enforcement, student and virtual rates in US dollars. The site links a YouTube channel, https://www.youtube.com/channel/UC0MVaGW4AQc24anpUrWk6zA."
+
+- id: fwd-cloudsec
+  name: "fwd:cloudsec"
+  url: "https://fwdcloudsec.org/"
+  publisher: "Forward CloudSec Association"
+  section: specialist-conferences
+  kind: community
+  cost: freemium
+  description: "Volunteer-run conference on securing cloud platforms, with North American and European editions; tickets are sold, and talks are streamed and kept on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://fwdcloudsec.org/"
+    how: script
+  notes: "Publisher from the footer: the Forward CloudSec Association is a 501(c)(3) non-profit run by volunteers. Editions: the menu has North America, with archives from 2020, and Europe, with archives from 2024; the page gives June for the latest North American edition and September for the European one. Cost: the page says tickets are on sale through a ticketing service, and links a YouTube playlist of videos and each day's live stream."
+
+- id: attackcon
+  name: "ATT&CKcon"
+  url: "https://attack.mitre.org/resources/attackcon/"
+  publisher: "MITRE"
+  section: specialist-conferences
+  kind: community
+  cost: free
+  description: "MITRE ATT&CK's page for its annual conference, usually held in October in McLean, Virginia, and virtually, linking the presentations of each edition."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://attack.mitre.org/resources/attackcon/"
+    how: script
+  notes: "Publisher from the footer copyright, The MITRE Corporation. Usual month and place: the page lists each edition with its dates and place, October in McLean, VA and virtual for 2023 to 2026, with one earlier edition in March. Cost describes this page and the presentations it links; what attending costs is not on the page."
+
+- id: usenix-conferences
+  name: "USENIX Conferences"
+  url: "https://www.usenix.org/conferences"
+  publisher: "USENIX"
+  section: academic-conferences
+  kind: community
+  cost: free
+  description: "USENIX's list of its coming conferences and workshops, more than ten a year, including the USENIX Security Symposium and events co-located with it."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.usenix.org/conferences"
+    how: script
+  notes: "Publisher from the footer; the page calls the USENIX Association a 501(c)(3) nonprofit. This is the organizer's index of several events, so cost describes the index; the page mentions conference registration fees and USENIX's commitment to open access. On the day it listed SOUPS and other events co-located with USENIX Security, in August."
+
+- id: ieee-security-and-privacy
+  name: "IEEE Symposium on Security and Privacy (TCSP home)"
+  url: "https://www.ieee-security.org/TC/SP-Index.html"
+  publisher: "IEEE Computer Society Technical Community on Security and Privacy"
+  section: academic-conferences
+  kind: community
+  cost: free
+  description: "Home of the IEEE technical community behind the Symposium on Security and Privacy, held since 1980, linking the symposium, its European counterpart, and a newsletter."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.ieee-security.org/TC/SP-Index.html"
+    how: script
+  notes: "Publisher from the footer copyright, IEEE TC on Security and Privacy. This is the organizer's index, so cost describes the index; each year's symposium has its own site and registration. The menu also links a calendar of events and calls for papers."
+
+- id: ndss-symposium
+  name: "NDSS Symposium"
+  url: "https://www.ndss-symposium.org/"
+  publisher: "Internet Society"
+  section: academic-conferences
+  kind: community
+  cost: paid
+  description: "Symposium on the security of networks and distributed systems, hosted by the Internet Society for over 30 years, with co-located workshops; registration is paid."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.ndss-symposium.org/"
+    how: script
+  notes: "Publisher from the footer, Internet Society, which says it has hosted the symposium for over 30 years. The page gives the coming edition's venue only, so no usual month or place is given. Cost: the registration information lists early and regular rates, a student rate and a day pass."
+
+- id: iacr-conferences
+  name: "IACR Conferences"
+  url: "https://www.iacr.org/meetings/"
+  publisher: "IACR"
+  section: academic-conferences
+  kind: community
+  cost: free
+  description: "IACR's list of its meetings: three flagship cryptology conferences, four narrower ones, and a symposium each year; Crypto is in Santa Barbara every time."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.iacr.org/meetings/"
+    how: script
+  notes: "Publisher from the footer: International Association for Cryptologic Research, which the page calls a non-profit scientific organization. This is the organizer's index, so cost describes the index. The page links IACR's YouTube channel, https://youtube.com/TheIACR."
+
+- id: real-world-crypto
+  name: "Real World Crypto Symposium"
+  url: "https://rwc.iacr.org/"
+  publisher: "IACR"
+  section: academic-conferences
+  kind: community
+  cost: freemium
+  description: "Yearly symposium on cryptography in deployed systems, organized by the IACR since 2018; registration is paid, and recordings of talks are on YouTube."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://rwc.iacr.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The page lists the coming symposium with its city and says recordings of talks are available on the YouTube channel, https://www.youtube.com/c/RealWorldCrypto. Cost: the registration page of the latest symposium lists regular and student fees."
+
+- id: acsac
+  name: "ACSAC"
+  url: "https://www.acsac.org/"
+  publisher: "ACSAC"
+  section: academic-conferences
+  kind: community
+  cost: paid
+  description: "Yearly conference on applied computer security, with submissions including panels, posters, case studies, and technical papers; registration is paid, with IEEE member and student rates."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.acsac.org/"
+    how: script
+  notes: "Publisher is the conference's own name; the footer's sponsor names are images that the script did not read. The page's title calls it the IEEE Annual Computer Security Applications Conference. The page welcomes visitors to the 42nd edition and gives its dates and city only, so no usual month or place is given. The submissions menu also lists workshops, artifacts and a competition. Cost: the registration fees table lists regular and student prices and says IEEE members receive a discount."
+
+- id: pets
+  name: "Privacy Enhancing Technologies Symposium (PETS)"
+  url: "https://petsymposium.org/"
+  publisher: "PoPETs/PETS"
+  section: academic-conferences
+  kind: community
+  cost: freemium
+  description: "Home of the yearly Privacy Enhancing Technologies Symposium, usually in July, and of PoPETs, the open access journal that publishes its papers."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://petsymposium.org/"
+    how: script
+  notes: "Publisher is the site's own name; it names an advisory board and no legal entity. Usual month: the site names July for the 2026 and 2027 editions. The page calls PoPETs a scholarly, open access journal and links a YouTube channel, https://www.youtube.com/channel/UC-m6oi7a-8LffTk64J3tq-w. Cost: the registration page of the 2026 edition lists early and late fees."
+
+- id: 2600-meetings
+  name: "2600 Meetings"
+  url: "https://www.2600.com/meetings"
+  publisher: "2600 Enterprises, Inc."
+  section: local-groups-and-meetups
+  kind: community
+  cost: free
+  description: "2600 magazine's list of hacker meetings by country and city; they fall on each month's first Friday, from 5 pm, unless a listing says otherwise."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.2600.com/meetings"
+    how: script
+  notes: "Publisher from the footer copyright. The page states the first-Friday rule and lists each meeting's place. Cost describes the list; the page states no charge for meetings."
+
+- id: sectalks
+  name: "SecTalks"
+  url: "https://www.sectalks.org/"
+  publisher: "SecTalks"
+  section: local-groups-and-meetups
+  kind: community
+  cost: free
+  description: "Meetup series begun in Perth where each session joins talks with a CTF challenge; chapters in cities including Canberra, Berlin, Rotterdam, and São Paulo."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.sectalks.org/"
+    how: script
+  notes: "Publisher is the project's own name; the page calls SecTalks a non-profit community, and the footer invites edits through GitHub and offers help to run a local SecTalks. The about text gives Perth as the starting place. Cost describes the site; the page does not state a charge for meetups. Other chapters in the footer include Adelaide, Darwin, Ljubljana, Hobart and Christchurch."
+
+- id: ccc-local-groups
+  name: "CCC Erfa-Kreise (local groups)"
+  url: "https://www.ccc.de/en/club/erfas"
+  publisher: "Chaos Computer Club"
+  section: local-groups-and-meetups
+  kind: community
+  cost: free
+  description: "The Chaos Computer Club's list of its local and regional groups, with links, each group's regular open evening, and a calendar of coming meetings."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.ccc.de/en/club/erfas"
+    how: script
+  notes: "The page's own summary calls the groups Erfa-Kreise, short for information exchange circles. Listings give a weekday and time for each group's public meeting. Publisher is the club named in the page's title and summary; the imprint was not opened."
+
+- id: rf-village
+  name: "RF Hackers Sanctuary (RF Village)"
+  url: "https://rfhackers.com/"
+  publisher: "RF Hackers Sanctuary"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games, with a scoreboard and a call for DEF CON talks."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://rfhackers.com/"
+    how: script
+  notes: "Publisher is the group's own name; the footer carries a copyright year and no legal entity. The page describes the group, links its RFCTF scoreboard and a submission form for DEF CON 34. Cost describes the site; taking part at DEF CON needs that conference's badge."
+
+- id: hardware-hacking-village
+  name: "DEF CON Hardware Hacking Village"
+  url: "https://dchhv.org/"
+  publisher: "DEF CON Hardware Hacking Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "DEF CON's Hardware Hacking Village, where volunteers and supplied tools help visitors work on hardware; the site has challenges, a project blog, schedule, and tools."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://dchhv.org/"
+    how: script
+  notes: "Publisher is the village's own name. The about text says DEF CON provides the tools and supplies and volunteers help. Cost describes the site; the village is inside DEF CON, which needs a badge."
+
+- id: car-hacking-village
+  name: "Car Hacking Village"
+  url: "https://www.carhackingvillage.com/"
+  publisher: "Car Hacking Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Non-profit community for automotive security education that runs a village with a CTF and badges at DEF CON; the site links its talks by year."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.carhackingvillage.com/"
+    how: script
+  notes: "Publisher from the footer copyright; the page calls the village a 501(c)(3) nonprofit organization. The menu links talks for 2019 to 2024 and the page links a YouTube playlist from DEF CON 30. Cost describes the site and the talks it links."
+
+- id: ics-village
+  name: "ICS Village"
+  url: "https://icsvillage.com/"
+  publisher: "ICS Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: freemium
+  description: "Non-profit for ICS and OT security education, active since 2013, offering events, training, a podcast, and resources; some training courses carry a fee."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://icsvillage.com/"
+    how: script
+  notes: "Publisher from the footer copyright; the page's summary calls ICS Village a 501(c)(3) non-profit. Cost: the events list includes a priced training course; the podcast and the YouTube channel, https://www.youtube.com/@ICSVillage, are free to open."
+
+- id: aerospace-village
+  name: "Aerospace Village"
+  url: "https://www.aerospacevillage.org/"
+  publisher: "Aerospace Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Community devoted to aerospace security, present at DEF CON and other events, with a STARPWN section, community resources, and a YouTube channel."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.aerospacevillage.org/"
+    how: script
+  notes: "Publisher is the community's own name; the footer names no legal entity. The events list includes DEF CON, RSA Conference and a WiCyS conference. The YouTube channel is https://www.youtube.com/c/AerospaceVillage. Cost describes the site."
+
+- id: ai-village
+  name: "AI Village"
+  url: "https://aivillage.org/"
+  publisher: "AI Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Community that teaches how AI is used and abused in security and privacy, through workshops, red-team practice, and events including DEF CON and RSA."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://aivillage.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The sponsor text speaks of keeping AI Village free and open for the community. A team biography names RSA, DEF CON and local BSides events as places it plans content for."
+
+- id: biohacking-village
+  name: "Biohacking Village"
+  url: "https://www.villageb.io/"
+  publisher: "Biohacking Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Non-profit at the meeting point of healthcare, biotechnology, and security, at DEF CON since 2014, with medical device labs, capture-the-flag contests, and a speaker series."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.villageb.io/"
+    how: script
+  notes: "Publisher from the footer copyright; the about text calls it a 501(c)(3) nonprofit organization. One event listing says its tickets are free but limited. The YouTube channel is https://www.youtube.com/@BiohackingVillage. Cost describes the site; the village at DEF CON is inside that conference."
+
+- id: red-team-village
+  name: "Red Team Village"
+  url: "https://redteamvillage.io/"
+  publisher: "Red Team Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Red team community that runs workshops and events at DEF CON; the site has an attendee guide, a schedule, and a YouTube channel of videos."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://redteamvillage.io/"
+    how: script
+  notes: "Publisher from the footer copyright. On the day the home page was an attendee guide for DEF CON 34 with a call for volunteers. The YouTube channel is https://www.youtube.com/@RedTeamVillage/videos. Cost describes the site; the village is inside DEF CON, which needs a badge."
+
+- id: blue-team-village
+  name: "Blue Team Village"
+  url: "https://www.blueteamvillage.org/"
+  publisher: "Blue Team Village"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Non-profit community for defenders, begun in 2018, that runs a village at DEF CON each year and a Discord server; it also keeps a blog."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.blueteamvillage.org/"
+    how: script
+  notes: "Publisher from the footer copyright; the footer says donations are tax-deductible and names the Association of Blue Team Villages. The page counts nine years at DEF CON and says one of its events has free admission with a DEF CON badge."
+
+- id: social-engineering-community
+  name: "Social Engineering Community"
+  url: "https://se.community/"
+  publisher: "Social Engineering Community, LLC"
+  section: villages-and-hands-on-communities
+  kind: community
+  cost: free
+  description: "Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://se.community/"
+    how: script
+  notes: "Publisher from the footer copyright. The page describes itself as a DEF CON village and has an ethics and code of conduct page; on the day it marked the youth challenge call as discontinued. It links YouTube and Twitch channels. Cost describes the site; the village is inside DEF CON, which needs a badge."
+
+- id: media-ccc-de
+  name: "media.ccc.de"
+  url: "https://media.ccc.de/"
+  publisher: "Chaos Computer Club e.V."
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  description: "The Chaos Computer Club's video portal: recordings of talks from hundreds of events, to watch online or download, with feeds."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://media.ccc.de/"
+    how: script
+  notes: "Publisher from the footer. The page says media files can be viewed online and downloaded, with lecture slides and subtitles, and that older recordings may need proprietary players. On the day it counted recordings from 502 events."
+
+- id: def-con-media-server
+  name: "DEF CON Media Server"
+  url: "https://media.defcon.org/"
+  publisher: "DEF CON Communications, Inc."
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  description: "DEF CON's file server of past conferences: a folder per event with material including videos, music, documentaries, pictures, village content, and CTF data, plus torrents."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://media.defcon.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The folder list runs from DEF CON 1 and includes a torrents folder; the page links an FAQ."
+
+- id: usenix-proceedings
+  name: "USENIX Papers"
+  url: "https://www.usenix.org/publications/proceedings"
+  publisher: "USENIX"
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  description: "USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.usenix.org/publications/proceedings"
+    how: script
+  notes: "Publisher from the footer; the page speaks of USENIX's commitment to open access. The list can be filtered and searched by terms."
+
+- id: irongeek-hacking-illustrated
+  name: "Irongeek: Hacking Illustrated"
+  url: "https://www.irongeek.com/i.php?page=security/hackingillustrated"
+  publisher: "Irongeek"
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  maintenance:
+    state: dormant
+    since: "2023"
+  description: "Irongeek's numbered index of security videos, including recordings of BSides events, DerbyCon, and GrrCON, linked on YouTube or Archive.org; the list ends with OISF 2023."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.irongeek.com/i.php?page=security/hackingillustrated"
+    how: script
+  notes: "Publisher: the page is Irongeek's own site; the footer copyright reads 2020. The numbered list's newest entry is OISF 2023, printed with a July 2022 date, and the one before it is OISF 2022, so the list has not grown for more than two years; the state takes the year in the newest entry's name."
+
+- id: infosec-conferences
+  name: "InfoSec Conferences"
+  url: "https://infosec-conferences.com/"
+  publisher: "InfoSec Conferences"
+  section: calendars-and-calls-for-papers
+  kind: community
+  cost: free
+  description: "Commercial directory of security conferences worldwide, run by a cybersecurity marketing firm, filterable by online, physical, or hybrid format and by free or paid registration."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://infosec-conferences.com/"
+    how: script
+  notes: "Publisher is the site's own name; the about text says the operators are cybersecurity marketers who promote events, so listings are also a promotion channel. The title claims several thousand events."
+
+- id: sec-deadlines
+  name: "Security and Privacy Conference Deadlines"
+  url: "https://sec-deadlines.github.io/"
+  publisher: "Clement Fung and Hocheol Nam (maintainers)"
+  section: calendars-and-calls-for-papers
+  kind: community
+  cost: free
+  description: "Countdowns to the paper submission deadlines of security and privacy conferences, with calendar feeds; anyone can add or update a conference through a pull request."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://sec-deadlines.github.io/"
+    how: script
+  notes: "Publisher from the footer, which names the two maintainers and the site's creator, Bogdan Kulynych. The page showed a last update of 30 November 2026."
+
+- id: def-con
+  name: "DEF CON"
+  url: "https://defcon.org/"
+  publisher: "DEF CON Communications, Inc."
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "Hacker convention in Las Vegas, usually in late July or early August, with villages; entry needs a paid badge, and past talks are archived online."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://defcon.org/"
+    how: browser
+  notes: "Read in a browser: the site drops a script's connection. Publisher from the footer copyright. Usual time and place: the FAQ says DEF CON is generally in the last week of July or first week of August in Las Vegas, and that it started in 1993. Cost: the FAQ says DEF CON charges one badge price for everyone and that children under 8 need no badge; the home page announces the badge price and pre-registration for the coming edition. The footer links conference recordings, the DEF CON Media Server and InfoCon.org; the home page also announces a Singapore edition."
+
+- id: def-con-groups
+  name: "DEF CON Groups"
+  url: "https://defcongroups.org/"
+  publisher: "DEF CON Communications, Inc."
+  section: local-groups-and-meetups
+  kind: community
+  cost: free
+  description: "DEF CON's directory of local DEF CON Groups, with group news, an FAQ, and a guide to starting one; guests can browse without an account."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://forum.defcon.org/social-groups"
+    how: browser
+  notes: "Read in a browser: the address forwards to the groups section of the DEF CON Forums, which says defcongroups.org was redirected there to centralize group activity, and that guests can browse while posting needs a forum account. Publisher from the footer."
+
+- id: black-hat
+  name: "Black Hat"
+  url: "https://www.blackhat.com/"
+  publisher: "Informa PLC"
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "Informa's series of security conferences, with editions including USA, Europe, and Asia, built around Briefings, Trainings, and Arsenal; past presentations are archived free of charge."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.blackhat.com/"
+    how: browser
+  notes: "Read in a browser: the site answered the reading script with 403, though another plain client got 200 the same day. Publisher from the footer copyright. On the day the upcoming events page listed Europe, Asia, Middle East and Africa, and USA editions with their cities and dates, and the home page also named SecTor and India. Cost: the registration page of the Europe edition lists priced Briefings, Summit and Business passes; the archive, a separate record, is free."
+
+- id: black-hat-archives
+  name: "Black Hat Archives"
+  url: "https://www.blackhat.com/html/archives.html"
+  publisher: "Informa PLC"
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  description: "Black Hat's archive of presentations by event, free of charge: speaker materials appear days after an event; audio and video follow on YouTube months later."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.blackhat.com/html/archives.html"
+    how: browser
+  notes: "Read in a browser: the site answered the reading script with 403, though another plain client got 200 the same day. The page says speaker materials are generally posted a few days after an event and audio and video generally 90 to 120 days after it, on the Black Hat YouTube channel."
+
+- id: rsa-conference
+  name: "RSA Conference"
+  url: "https://www.rsaconference.com/"
+  publisher: "RSA Conference LLC"
+  section: international-conferences
+  kind: community
+  cost: freemium
+  description: "Organizer of a yearly security conference and other events, with paid passes; a free membership opens its library of presentations, webcasts, and virtual seminars."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.rsaconference.com/"
+    how: browser
+  notes: "Read in a browser: the site answered the reading script with 403, though another plain client got 200 the same day. Publisher from the footer copyright. The home page was selling passes for the coming conference and offered free membership to unlock the library; it did not state the conference's usual month or city in the text read, so none is given."
+
+- id: hitcon
+  name: "HITCON (Hacks In Taiwan Conference)"
+  url: "https://hitcon.org/"
+  publisher: "Association of Hackers in Taiwan"
+  section: international-conferences
+  kind: community
+  cost: free
+  description: "Index of the Hacks In Taiwan Conference's events by year since 2005, including HITCON Community, Enterprise, CISO Summit, and CyberRange CTF."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://hitcon.org/"
+    how: browser
+  notes: "Read in a browser: the site answered the reading script with 403, though another plain client got 200 the same day. Publisher from the footer, which names the association in Chinese and English. The page is mostly in Chinese. This is the organizer's index, so cost describes the index; each event has its own site and registration."
+
+- id: recon
+  name: "REcon"
+  url: "https://recon.cx/"
+  publisher: "recon.cx"
+  section: specialist-conferences
+  kind: community
+  cost: paid
+  description: "Reverse engineering and exploitation conference every year in Montreal since 2005: three days of talks and workshops after four days of training; registration is paid."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://recon.cx/2027/en/index.html"
+    how: browser
+  notes: "Read in a browser: the address loads the coming edition's page by script. Publisher from the copyright line, recon.cx 2005 to 2027. The page says the conference has been held annually in Montreal since 2005, with one track of presentations and two of workshops; prices are in Canadian dollars. The menu has an archives page."
+
+- id: objective-by-the-sea
+  name: "Objective by the Sea"
+  url: "https://objectivebythesea.org/"
+  publisher: "Objective-See Foundation"
+  section: specialist-conferences
+  kind: community
+  cost: freemium
+  description: "Conference on Apple security from the Objective-See Foundation, with training days before the talks; talks and slides are posted afterwards, and past editions are archived."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://objectivebythesea.org/v9/index.html"
+    how: browser
+  notes: "Read in a browser: the address loads the latest edition's page by script. Publisher from the footer, which calls the conference an Objective-See Foundation initiative. The page gave the latest edition's place and dates only, so no usual month or place is given. Cost: the page describes student scholarships that cover conference tickets, training, travel and lodging, so tickets are sold, and says talks and slides will be posted; no ticket price was read."
+
+- id: acm-ccs
+  name: "ACM CCS (Conference on Computer and Communications Security)"
+  url: "https://www.sigsac.org/ccs.html"
+  publisher: "ACM SIGSAC"
+  section: academic-conferences
+  kind: community
+  cost: free
+  description: "ACM SIGSAC's index for the Conference on Computer and Communications Security, held since 1993: proceedings, best paper and test-of-time awards, steering committee, and history."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.sigsac.org/ccs.html"
+    how: browser
+  notes: "Read in a browser: the page gives a script almost no text. Publisher from the page, which links ACM SIGSAC and carries an ACM copyright. The page said it was last updated in June 2024 and named the 2025 conference. This is the organizer's index, so cost describes the index."
+
+- id: owasp-chapters
+  name: "OWASP Local Chapters"
+  url: "https://owasp.org/chapters/"
+  publisher: "OWASP Foundation"
+  section: local-groups-and-meetups
+  kind: community
+  cost: free
+  description: "OWASP's directory of local chapters by region; meetings cost nothing and welcome non-members, with training, talks, and time to meet others in the field."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://owasp.org/chapters"
+    how: browser
+  notes: "Read in a browser: the page builds its text by script. The page says meetings are free and open to everyone, members and non-members alike, and counts chapters by region, among them Europe, India, South America and the United States."
+
+- id: infocon
+  name: "InfoCon"
+  url: "https://infocon.org/"
+  publisher: "InfoCon"
+  section: recorded-talks-and-proceedings
+  kind: reference
+  cost: free
+  description: "File archive of hacking and security conference material, in folders for conferences, documentaries, podcasts, and skills, plus word lists and rainbow tables."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://infocon.org/"
+    how: browser
+  notes: "Read in a browser: the site drops a script's connection. Publisher is the site's own name; DEF CON's footer lists InfoCon.org among its sites. The page is a file listing with links to an FAQ, supporters and RSS feeds; the folders were not opened."
+
+- id: cfptime
+  name: "CFPTime"
+  url: "https://www.cfptime.org/"
+  publisher: "CFPTime"
+  section: calendars-and-calls-for-papers
+  kind: community
+  cost: free
+  description: "Tracker of open calls for papers at security conferences, with a calendar file, an RSS feed, an API, and a way to add calls."
+  checked:
+    date: "2026-11-30"
+    status: 200
+    final: "https://www.cfptime.org/"
+    how: browser
+  notes: "Read in a browser: the page builds its list by script. Publisher is the project's own name; a banner asks for support through Ko-fi. The menu has Open CFPs, Upcoming, Add CFP and About."

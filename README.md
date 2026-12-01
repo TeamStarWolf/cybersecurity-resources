@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1318 resources in 31 domains. 1312 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 6 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 1387 resources in 32 domains. 1381 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 6 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -25,6 +25,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Analyze a suspicious file or investigate a host | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) |
 | Run an authorized penetration test | [Offensive security](domains/offensive-security.md) |
 | Operate, script, or defend against security test hardware | [Security hardware and gear](domains/security-hardware-and-gear.md) |
+| Find a conference, a local group, or recorded talks | [Conferences and community events](domains/conferences-and-community-events.md) |
 | Assess a cloud account or a Kubernetes cluster | [Cloud and infrastructure: Audit, posture, and runtime tools](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) |
 | Find the framework or control catalog an audit asks for | [GRC and security program](domains/grc-and-security-program.md) |
 | Practice in a lab or take a course | [Labs and training](domains/labs-and-training.md) |
@@ -64,11 +65,12 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Labs and training](domains/labs-and-training.md) | Practice labs, ranges, courses, and capture-the-flag events for building security skills. | 16 |
 | [News and research](domains/news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | 31 |
 
-**Hardware and gear.** Security test hardware, and the references for operating it, scripting it, and defending against it.
+**Gear and community.** Security test hardware and how to work with it, and the conferences, local groups, and recorded talks where practitioners meet.
 
 | Domain | What it covers | Resources |
 |---|---|---|
 | [Security hardware and gear](domains/security-hardware-and-gear.md) | Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools. | 115 |
+| [Conferences and community events](domains/conferences-and-community-events.md) | Security conferences, volunteer-run events, academic symposia, local groups, and DEF CON villages, with the organizers' own archives of recorded talks and the calendars that track events and calls for papers. | 69 |
 
 **Enterprise IT domains.** The systems an IT department runs and the references needed to run them.
 
@@ -197,7 +199,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 43 entries, 13 of which apply to the CI check alone. Together they cover 45 of the 1322 addresses the catalog publishes (3.4%). The validator fails if that share passes 10%.
+The ignore list holds 50 entries, 13 of which apply to the CI check alone. Together they cover 52 of the 1391 addresses the catalog publishes (3.7%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.
