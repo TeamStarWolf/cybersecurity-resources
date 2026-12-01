@@ -677,7 +677,7 @@
     status: 200
     final: "https://github.com/kimocoder/wifite2"
     how: script
-  notes: "Publisher: the repository is under the personal account kimocoder; the display name is from GitHub's API on 2026-11-30. It describes itself as a rewrite of wifite whose original is by derv82. GPL-2.0. Last commit on the default branch: 2026-11-21, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account kimocoder; GitHub's API on 2026-11-30 gives the display name as Christian B. with the nickname kimo between the two, in angle brackets, which the publisher field leaves out. It describes itself as a rewrite of wifite whose original is by derv82. GPL-2.0. Last commit on the default branch: 2026-11-21, from GitHub's API on 2026-11-30."
 
 - id: hostapd-mana
   name: "hostapd-mana"
