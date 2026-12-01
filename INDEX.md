@@ -2,7 +2,7 @@
 
 # Index, A to Z
 
-> Every resource in the catalog by name: 1318 entries. Each name links to the resource; the domain links to its place in the catalog.
+> Every resource in the catalog by name: 1315 entries. Each name links to the resource; the domain links to its place in the catalog.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -190,7 +190,6 @@
 | [Bosch PSIRT Security Advisories](https://psirt.bosch.com/security-advisories/) | Bosch | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Brent Ozar Unlimited blog](https://www.brentozar.com/blog/) | Brent Ozar Unlimited | [Databases and data platforms](domains/databases-and-data-platforms.md#learning-and-community) | News | Free |
 | [Broadcom TechDocs](https://techdocs.broadcom.com/) | Broadcom | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#virtualization) | Vendor documentation | Free |
-| [Bruce](https://github.com/BruceDevices/firmware) | Bruce Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Tool | Free |
 | [BSI (Federal Office for Information Security)](https://www.bsi.bund.de/EN/Home/home_node.html) | Federal Office for Information Security (BSI), Germany | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
 | [Build with Ping Identity](https://docs.pingidentity.com/) | Ping Identity | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
 | [Burp Suite](https://portswigger.net/burp) | PortSwigger | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Freemium |
@@ -447,7 +446,6 @@
 | [Flipper Lab](https://lab.flipper.net/) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Online service | Free |
 | [Flipper Zero Documentation](https://docs.flipper.net/zero) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Vendor documentation | Free |
 | [Flipper Zero Firmware](https://github.com/flipperdevices/flipperzero-firmware) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Tool | Free |
-| [Flipper Zero Unleashed Firmware](https://github.com/DarkFlippers/unleashed-firmware) | Unleashed Firmware Team | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Tool | Free |
 | [Fluent Bit documentation](https://docs.fluentbit.io/manual) | Fluent Bit, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [Fluentd Documentation](https://docs.fluentd.org/) | Fluentd, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [FOG Project](https://fogproject.org/) | FOG Project | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
@@ -1321,7 +1319,6 @@
 | [UrBackup](https://www.urbackup.org/) | Martin Raiber | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Freemium |
 | [URLhaus](https://urlhaus.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [urlscan.io](https://urlscan.io/) | urlscan GmbH | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Freemium |
-| [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) | i-am-shodan | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Tool | Free |
 | [USB Keystroke Injection Protection](https://github.com/google/ukip) | Google | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Tool | Free |
 | [USB Rubber Ducky by Hak5](https://documentation.hak5.org/hak5-usb-rubber-ducky/) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
 | [USB Rubber Ducky Payloads](https://github.com/hak5/usbrubberducky-payloads) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Dataset or feed | Free |

@@ -4,18 +4,18 @@
 
 > Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools.
 
-Part of the [domain list](README.md). 115 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
+Part of the [domain list](README.md). 112 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/ics-ot-and-hardware.md).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [USB attack and test tools](#usb-attack-and-test-tools) | How do I script a keystroke injection device or inspect USB traffic? | 19 |
+| [USB attack and test tools](#usb-attack-and-test-tools) | How do I script a keystroke injection device or inspect USB traffic? | 18 |
 | [Network implants and LAN taps](#network-implants-and-lan-taps) | How do I operate an inline network test device? | 10 |
 | [Wi-Fi and Bluetooth test tools](#wi-fi-and-bluetooth-test-tools) | What do I audit a wireless network with? | 25 |
 | [Software-defined radio](#software-defined-radio) | How do I receive, analyze, or lawfully transmit a radio signal? | 22 |
 | [RFID and NFC research tools](#rfid-and-nfc-research-tools) | How do I read, emulate, or analyze an access card or tag? | 5 |
-| [Multi-tool handhelds](#multi-tool-handhelds) | How do I use or program a pocket multi-tool? | 9 |
+| [Multi-tool handhelds](#multi-tool-handhelds) | How do I use or program a pocket multi-tool? | 7 |
 | [Hardware debug and bus tools](#hardware-debug-and-bus-tools) | How do I talk to a chip, a bus, or a debug port? | 9 |
 | [Defending against rogue devices and radios](#defending-against-rogue-devices-and-radios) | How do I detect or block a planted device or a rogue access point? | 16 |
 
@@ -40,7 +40,6 @@ How do I script a keystroke injection device or inspect USB traffic?
 | [O.MG Payloads](https://github.com/hak5/omg-payloads) | Hak5 | Official library of community-written payloads, with extensions, for O.MG hardware, hosted by Hak5, with naming and commenting rules for contributors. | Dataset or feed | Free |
 | [pico-ducky](https://github.com/dbisu/pico-ducky) | Dave (dbisu) | Makes a Raspberry Pi Pico work like a USB Rubber Ducky; sections include setup mode, multiple payloads, keyboard layouts, and a Pico W web service. | Tool | Free |
 | [WiFi Duck](https://github.com/SpacehuhnTech/WiFiDuck) | Spacehuhn Technologies | Open-source keystroke injection platform built from an ATmega32u4 and an ESP8266, with README sections including hardware build notes, flashing steps, and a scripting reference. | Tool | Free |
-| [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) | i-am-shodan | Firmware for a USB test device, with features including mass storage emulation, keyboard attacks, and network adapter impersonation, plus examples, supported hardware, and installation steps. | Tool | Free |
 | [Facedancer](https://facedancer.readthedocs.io/en/latest/) | Great Scott Gadgets | Library for emulating and proxying USB devices through supported boards, with documentation including its device model, board backends, examples, and writing a new backend. | Tool | Free |
 | [Cynthion Documentation](https://cynthion.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for Cynthion, a USB test instrument, including getting started, protocol analysis with Packetry, device emulation with Facedancer, and gateware and firmware development. | Vendor documentation | Free |
 | [Packetry](https://packetry.readthedocs.io/en/latest/) | Great Scott Gadgets | Documentation for Packetry, software that captures and displays USB traffic through a Cynthion, including its interface panes, keyboard shortcuts, and a quick start. | Vendor documentation | Free |
@@ -147,8 +146,6 @@ How do I use or program a pocket multi-tool?
 | [Flipper Lab](https://lab.flipper.net/) | Flipper Devices | Flipper's web platform for a connected Flipper Zero, with pages including apps, files, a command line, NFC tools, a paint tool, and a pulse plotter. | Online service | Free |
 | [Flipper IRDB](https://github.com/flipperdevices/IRDB) | Flipper Devices | Flipper's database of infrared remote signals, organized by device category, brand, and remote model, with a contribution guide. | Dataset or feed | Free |
 | [Momentum Firmware](https://github.com/Next-Flip/Momentum-Firmware) | Next-Flip | Custom Flipper Zero firmware from the makers of Xtreme, with README sections including settings, animations, asset packs, Bad Keyboard, a change list, and installation. | Tool | Free |
-| [Flipper Zero Unleashed Firmware](https://github.com/DarkFlippers/unleashed-firmware) | Unleashed Firmware Team | Community fork of the official Flipper Zero firmware that adds features and Sub-GHz protocols while staying compatible with official apps; its README calls it experimental. | Tool | Free |
-| [Bruce](https://github.com/BruceDevices/firmware) | Bruce Devices | Open-source ESP32 firmware with offensive security tools for boards including M5Stack and LILYGO devices, covering Wi-Fi, Bluetooth, RF, RFID, and infrared, with a web flasher. | Tool | Free |
 | [Kali NetHunter Documentation](https://www.kali.org/docs/nethunter/) | OffSec | Kali's documentation for NetHunter on Android, including editions, supported devices, downloading, building, installing, the NetHunter app, and install guides for specific phones. | Vendor documentation | Free |
 
 ## Hardware debug and bus tools

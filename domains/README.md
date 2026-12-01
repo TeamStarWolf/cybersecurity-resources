@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1318 resources in 31 domains. A domain is listed without a link until it holds its first resource.
+1315 resources in 31 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -44,7 +44,7 @@ Security test hardware, and the references for operating it, scripting it, and d
 
 | Domain | What it covers | Where its boundary is | Resources |
 |---|---|---|---|
-| [Security hardware and gear](security-hardware-and-gear.md) | Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools. | Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security. | 115 |
+| [Security hardware and gear](security-hardware-and-gear.md) | Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools. | Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security. | 112 |
 
 ## Enterprise IT domains
 
