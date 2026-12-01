@@ -92,9 +92,11 @@ A paid tier makes an entry `freemium` when it adds content or features to what t
 
 A conference, a meetup series, or a village is a record like any other. Three fields are read in a particular way.
 
-- **Where and when.** The description says where an event is held and in which part of the year only as its usual place and season, and only when the event's own site shows that for more than one edition or states it. It never gives one year's dates, prices, or deadlines; the link carries those. When the site names the coming edition only, the description leaves the season out and `notes` says so.
+- **Where and when.** The description says where an event is held and in which part of the year only as its usual place and season, and only when the event's own site shows that for more than one edition or states it. It never gives one year's dates, prices, or deadlines; the link carries those. A season is not called unstated on the strength of the landing page alone: read the site's past-edition pages first. When they show no pattern, or the site has none, the description leaves the season out and `notes` says which pages were read.
 - **Cost** describes attending, read on the event's registration, ticket, or FAQ page: `paid` when tickets or registration are sold; `freemium` when the talks can also be watched without paying, live or recorded, or a free way in is offered; `free-with-account` when a free ticket must be booked; `free` when no ticket is needed. For an organizer's index of several events, and for an archive of talks, cost describes the page itself, and `notes` says so. A village or track that runs inside a larger event takes that event's cost, and its description says that the event's badge is needed. An event whose cost could not be read is left out until it can be.
-- **Publisher** is the organizer. The organizer's own archive or channel of recorded talks is named in `notes`, or is a record of its own when it stands alone.
+- **Publisher** is the organizer, as the event's own site states it: on a legal, privacy, or about page when the footer gives only the event's name. The organizer's own archive or channel of recorded talks is named in `notes`, or is a record of its own when it stands alone.
+
+An event that has ended is recorded as `retired`, with the organizers' own words in `notes`. When the live site is gone, an archived copy of the organizers' page may be cited for those words, with its date. The record stays in the data and is not shown.
 
 ### Maintenance
 

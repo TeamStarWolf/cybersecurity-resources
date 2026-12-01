@@ -23,18 +23,18 @@ Which large conferences does the field gather at?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [Chaos Communication Congress (CCC Event Blog)](https://events.ccc.de/) | Chaos Computer Club | The Chaos Computer Club's event blog; its yearly congress usually runs 27 to 30 December in Hamburg, with paid tickets and recordings published openly online. | Community | Freemium |
+| [Chaos Communication Congress](https://events.ccc.de/en/congress/) | Chaos Computer Club | The Chaos Computer Club's yearly congress, in the days after Christmas and lately back in Hamburg; tickets are paid and recordings are published openly. | Community | Freemium |
 | [Nullcon](https://nullcon.net/) | Nullcon | Security conference born from India's null community in 2010, with editions including Goa and Berlin, trainings, and CTFs; passes are paid, with a student rate. | Community | Paid |
 | [CODE BLUE](https://codeblue.jp/en/) | CODE BLUE Executive Committee (ZESUROKU Inc.) | International security conference in Tokyo, usually in October or November, with trainings and a youth track; tickets are paid, and past editions are archived. | Community | Paid |
 | [Ekoparty](https://ekoparty.org/) | Ekoparty Security Conference | Latin American hacking conference running since 2001, centred on Buenos Aires, with villages and trainings; tickets are sold online and talk playlists are on YouTube. | Community | Freemium |
-| [TROOPERS](https://troopers.de/) | ERNW Enno Rey Netzwerke GmbH | Security conference with trainings in Heidelberg, lately held in June and run by ERNW; packages are paid, and the sites of past editions stay online. | Community | Paid |
+| [TROOPERS](https://troopers.de/) | ERNW Enno Rey Netzwerke GmbH | Security conference with trainings in Heidelberg, usually in late June and run by ERNW; packages are paid, and the sites of past editions stay online. | Community | Paid |
 | [BruCON](https://www.brucon.org/) | BruCON | Yearly hacker and security conference in Belgium run by a non-profit, with spring and autumn training; all talks are recorded and put on YouTube. | Community | Freemium |
 | [44CON](https://44con.com/) | Sense/Net Ltd | London conference and training event for security professionals, usually in September, run by Sense/Net Ltd; tickets are paid, and past editions are listed with talks. | Community | Paid |
 | [FIRST Annual Conference](https://www.first.org/conference/) | FIRST | FIRST's yearly conference for incident response teams, four to five days, usually in June, in a different city each year; registration carries a fee. | Community | Paid |
-| [AUSCERT Cyber Security Conference](https://conference.auscert.org.au/) | AUSCERT | AUSCERT's yearly conference in Australia, organized for over two decades, with tutorials, workshops, and talks; registration is paid, with lower member rates. | Community | Paid |
+| [AUSCERT Cyber Security Conference](https://conference.auscert.org.au/) | AUSCERT | AUSCERT's yearly conference, usually in May on Australia's Gold Coast, with tutorials, workshops, and talks; registration is paid, with lower member rates. | Community | Paid |
 | [DEF CON](https://defcon.org/) | DEF CON Communications, Inc. | Hacker convention in Las Vegas, usually in late July or early August, with villages; entry needs a paid badge, and past talks are archived online. | Community | Freemium |
 | [Black Hat](https://www.blackhat.com/) | Informa PLC | Informa's series of security conferences, with editions including USA, Europe, and Asia, built around Briefings, Trainings, and Arsenal; past presentations are archived free of charge. | Community | Freemium |
-| [RSA Conference](https://www.rsaconference.com/) | RSA Conference LLC | Organizer of a yearly security conference and other events, with paid passes; a free membership opens its library of presentations, webcasts, and virtual seminars. | Community | Freemium |
+| [RSA Conference](https://www.rsaconference.com/) | RSA Conference LLC | RSAC's site for RSA Conference, its yearly security conference with paid passes, and for RSAC Membership, which is free to join. | Community | Freemium |
 | [HITCON (Hacks In Taiwan Conference)](https://hitcon.org/) | Association of Hackers in Taiwan | Index of the Hacks In Taiwan Conference's events by year since 2005, including HITCON Community, Enterprise, CISO Summit, and CyberRange CTF. | Community | Free |
 
 ## Regional and volunteer-run conferences
@@ -44,19 +44,19 @@ Which community-run conference is near me?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [Security BSides](https://bsides.org/) | BSides Global Community | Home of the BSides community: a framework for community-run security events, with a calendar of BSides events worldwide, a chapter list, history, and organizer guidelines. | Community | Free |
-| [BSides Las Vegas](https://bsideslv.org/) | Security BSides Las Vegas, Inc. | Non-profit BSides conference in Las Vegas; entry needs a badge, obtained through a donor drive or other listed routes, and past talks are on YouTube. | Community | Freemium |
+| [BSides Las Vegas](https://bsideslv.org/) | Security BSides Las Vegas, Inc. | Non-profit BSides conference in Las Vegas, usually in early August; a badge is required, through a donor drive or other routes; talks are on YouTube. | Community | Freemium |
 | [BSides London](https://bsides.london/) | Security B-Sides London | Community security conference in London, in December in recent years, with talks and workshops; standard tickets cost nothing and are released in batches through Eventbrite. | Community | Free with account |
 | [Summercon](https://summercon.org/) | Summercon Foundation | Hacker conference running since 1987, held in Brooklyn, New York, usually in July; tickets are sold online, and videos of the talks are on YouTube. | Community | Freemium |
-| [Wild West Hackin' Fest](https://wildwesthackinfest.com/) | Wild West Hackin' Fest | Security conference with editions in Deadwood and Denver, offering talks, labs, villages, a CTF, and training classes; in-person and virtual tickets are paid. | Community | Paid |
-| [SAINTCON](https://saintcon.org/) | UtahSAINT | Utah's yearly security conference, run since 2001 by the non-profit UtahSAINT; tickets are paid, and the site links archives of past years and livestreams. | Community | Paid |
+| [Wild West Hackin' Fest](https://wildwesthackinfest.com/) | Wild West Hackin' Fest (Black Hills Information Security) | Security conference in Deadwood each fall and Denver each winter, with talks, labs, villages, a CTF, and training classes; in-person and virtual tickets are paid. | Community | Paid |
+| [SAINTCON](https://saintcon.org/) | UtahSAINT | Utah's yearly security conference, usually in late October in Provo, run since 2001 by the non-profit UtahSAINT; tickets are paid, and past years are archived. | Community | Paid |
 | [THOTCON](https://www.thotcon.org/) | THOTCON Infinity NFP | Hacking conference in Chicago, run by a non-profit since 2010, whose venue is disclosed only to those attending; tickets are released in two halves. | Community | Paid |
 | [GrrCON](https://grrcon.com/) | Midwest InfoSec LLC | Security and AI conference in Grand Rapids, Michigan; a free ticket may be earned through a crypto challenge or volunteering; past talks are on YouTube. | Community | Freemium |
-| [NorthSec](https://nsec.io/) | NorthSec | Montreal security event with a two-day conference, workshops, and a 48-hour CTF; tickets are paid, and the conference is streamed on YouTube. | Community | Freemium |
-| [Hackfest](https://hackfest.ca/) | Hackfest Communication inc. | Hacking and security conference in Quebec City, lately in October, with talks, training, a CTF, and villages; yearly talk playlists are on YouTube. | Community | Freemium |
-| [Disobey](https://disobey.fi/) | Disobey ry | Nordic hacker culture event in Helsinki, first held in 2016 and run by Disobey ry, with a community village and competitions; tickets are sold. | Community | Paid |
+| [NorthSec](https://nsec.io/) | NorthSec (NorthSec Competition) | Montreal security event with a two-day conference, workshops, and a 48-hour CTF; tickets are paid, and the conference is streamed on YouTube. | Community | Freemium |
+| [Hackfest](https://hackfest.ca/) | Hackfest Communication inc. | Hacking and security conference in Quebec City, with talks, training, a CTF, and villages; yearly talk playlists are on YouTube. | Community | Freemium |
+| [Disobey](https://disobey.fi/) | Disobey ry | Nordic hacker culture event in Helsinki, usually in February and first held in 2016, with a community village and competitions; tickets are sold. | Community | Paid |
 | [Insomni'hack](https://www.insomnihack.ch) | Insomni'hack Association (Orange Cyberdefense Switzerland) | Swiss event founded in 2008 that pairs security talks and workshops with an on-site CTF closing the week, in Lausanne; tickets are paid. | Community | Paid |
-| [BSides Canberra](https://www.bsidescbr.com.au/) | BSides Canberra | Volunteer-led hacker conference in Canberra with technical talks, villages, and a CTF; tickets are sold, and its CSides meetup is free and monthly. | Community | Freemium |
-| [ROOTCON](https://www.rootcon.org/) | ROOTCON | Hacker conference in the Philippines, usually in September, with main tracks, villages, and a CTF; registration is paid. | Community | Paid |
+| [BSides Canberra](https://www.bsidescbr.com.au/) | BSides Canberra | Volunteer-led hacker conference in Canberra, usually in September, with talks, villages, and a CTF; tickets are sold, and its CSides meetup is free and monthly. | Community | Freemium |
+| [ROOTCON](https://www.rootcon.org/) | ROOTCON Conference Inc. | Hacker conference in the Philippines, usually in September, with main tracks, villages, and a CTF; registration is paid. | Community | Paid |
 
 ## Specialist conferences
 
@@ -64,9 +64,9 @@ Where does my specialty meet?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [OffensiveCon](https://www.offensivecon.org/) | Binary Gecko GmbH | Berlin conference built as one track of talks over two days, with trainings beforehand, on topics including vulnerability discovery and exploitation; tickets are sold. | Community | Paid |
+| [OffensiveCon](https://www.offensivecon.org/) | Binary Gecko GmbH | Berlin conference devoted to offensive security alone: one track of deeply technical talks over two days, with trainings in the days before; tickets are sold. | Community | Paid |
 | [Hexacon](https://www.hexacon.fr/) | Hexacon (Synacktiv) | Paris event on offensive security, usually in October: two days of talks, plus trainings and a challenge; tickets are sold, and editions are archived. | Community | Paid |
-| [Hardwear.io](https://hardwear.io/) | Hardwear.io | Events where researchers show how hardware is attacked and defended, yearly in the Netherlands and the USA; tickets are paid, with videos on YouTube. | Community | Freemium |
+| [Hardwear.io](https://hardwear.io/) | Payatu BV and Hardwear Inc | Events where researchers show how hardware is attacked and defended, yearly in the Netherlands and the USA; tickets are paid, with videos on YouTube. | Community | Freemium |
 | [Botconf](https://www.botconf.eu/) | Alliance internationale de lutte contre les botnets | Conference on fighting botnets and malware, run by a French association, lately in April: a workshop day, then three conference days; tickets are sold. | Community | Paid |
 | [S4 ICS Security Conference](https://s4xevents.com/) | S4 Events Inc. | Yearly conference on OT and ICS security from S4 Events Inc.; tickets are sold in numbered blocks and priced by the ticket number bought. | Community | Paid |
 | [DFRWS](https://dfrws.org/) | DFRWS | Research conferences on digital forensics with peer-reviewed papers, held yearly in the USA, Europe, and Asia-Pacific; registration is paid, with student and virtual rates. | Community | Paid |
@@ -81,12 +81,12 @@ Where is peer-reviewed security research presented?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [USENIX Conferences](https://www.usenix.org/conferences) | USENIX | USENIX's list of its coming conferences and workshops, more than ten a year, including the USENIX Security Symposium and events co-located with it. | Community | Free |
-| [IEEE Symposium on Security and Privacy (TCSP home)](https://www.ieee-security.org/TC/SP-Index.html) | IEEE Computer Society Technical Community on Security and Privacy | Home of the IEEE technical community behind the Symposium on Security and Privacy, held since 1980, linking the symposium, its European counterpart, and a newsletter. | Community | Free |
+| [IEEE TCSP (Technical Community on Security and Privacy)](https://www.ieee-security.org/TC/SP-Index.html) | IEEE Computer Society Technical Community on Security and Privacy | Home of the IEEE technical community that sponsors S&P, its security and privacy symposium held since 1980, linking its European counterpart and a newsletter. | Community | Free |
 | [NDSS Symposium](https://www.ndss-symposium.org/) | Internet Society | Symposium on the security of networks and distributed systems, hosted by the Internet Society for over 30 years, with co-located workshops; registration is paid. | Community | Paid |
 | [IACR Conferences](https://www.iacr.org/meetings/) | IACR | IACR's list of its meetings: three flagship cryptology conferences, four narrower ones, and a symposium each year; Crypto is in Santa Barbara every time. | Community | Free |
 | [Real World Crypto Symposium](https://rwc.iacr.org/) | IACR | Yearly symposium on cryptography in deployed systems, organized by the IACR since 2018; registration is paid, and recordings of talks are on YouTube. | Community | Freemium |
-| [ACSAC](https://www.acsac.org/) | ACSAC | Yearly conference on applied computer security, with submissions including panels, posters, case studies, and technical papers; registration is paid, with IEEE member and student rates. | Community | Paid |
-| [Privacy Enhancing Technologies Symposium (PETS)](https://petsymposium.org/) | PoPETs/PETS | Home of the yearly Privacy Enhancing Technologies Symposium, usually in July, and of PoPETs, the open access journal that publishes its papers. | Community | Freemium |
+| [IEEE Annual Computer Security Applications Conference (ACSAC)](https://www.acsac.org/) | Applied Computer Security Associates (ACSA) | Applied computer security conference, usually in early December, with submissions including technical papers, case studies, and panels; registration is paid, with member and student rates. | Community | Paid |
+| [Privacy Enhancing Technologies Symposium (PETS)](https://petsymposium.org/) | Privacy Enhancing Technologies Board | Home of the yearly Privacy Enhancing Technologies Symposium, usually in July, and of PoPETs, the open access journal that publishes its papers. | Community | Freemium |
 | [ACM CCS (Conference on Computer and Communications Security)](https://www.sigsac.org/ccs.html) | ACM SIGSAC | ACM SIGSAC's index for the Conference on Computer and Communications Security, held since 1993: proceedings, best paper and test-of-time awards, steering committee, and history. | Community | Free |
 
 ## Local groups and meetups
@@ -97,7 +97,7 @@ How do I meet practitioners near me?
 |---|---|---|---|---|
 | [2600 Meetings](https://www.2600.com/meetings) | 2600 Enterprises, Inc. | 2600 magazine's list of hacker meetings by country and city; they fall on each month's first Friday, from 5 pm, unless a listing says otherwise. | Community | Free |
 | [SecTalks](https://www.sectalks.org/) | SecTalks | Meetup series begun in Perth where each session joins talks with a CTF challenge; chapters in cities including Canberra, Berlin, Rotterdam, and São Paulo. | Community | Free |
-| [CCC Erfa-Kreise (local groups)](https://www.ccc.de/en/club/erfas) | Chaos Computer Club | The Chaos Computer Club's list of its local and regional groups, with links, each group's regular open evening, and a calendar of coming meetings. | Community | Free |
+| [CCC Erfa-Kreise](https://www.ccc.de/en/club/erfas) | Chaos Computer Club e.V. | The Chaos Computer Club's list of its local and regional groups, with links, each group's regular open evening, and a calendar of coming meetings. | Community | Free |
 | [DEF CON Groups](https://defcongroups.org/) | DEF CON Communications, Inc. | DEF CON's directory of local DEF CON Groups, with group news, an FAQ, and a guide to starting one; guests can browse without an account. | Community | Free |
 | [OWASP Local Chapters](https://owasp.org/chapters/) | OWASP Foundation | OWASP's directory of local chapters by region; meetings cost nothing and welcome non-members, with training, talks, and time to meet others in the field. | Community | Free |
 
@@ -107,7 +107,7 @@ Where can I get hands-on with a specialty at an event?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [RF Hackers Sanctuary (RF Village)](https://rfhackers.com/) | RF Hackers Sanctuary | Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games; its sessions at DEF CON need that conference's paid badge. | Community | Paid |
+| [RF Hackers Sanctuary](https://rfhackers.com/) | RF Hackers Sanctuary | Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games; its sessions at DEF CON need that conference's paid badge. | Community | Paid |
 | [DEF CON Hardware Hacking Village](https://dchhv.org/) | DEF CON Hardware Hacking Village | Village inside DEF CON, entered with that conference's paid badge, where volunteers and supplied tools help visitors hack hardware; challenges and a blog are online. | Community | Freemium |
 | [Car Hacking Village](https://www.carhackingvillage.com/) | Car Hacking Village | Non-profit community for automotive security education; its village at DEF CON, with a CTF, needs that conference's paid badge; past talks are linked by year. | Community | Freemium |
 | [ICS Village](https://icsvillage.com/) | ICS Village | Non-profit for ICS and OT security education, active since 2013, offering events, training, a podcast, and resources; some training courses carry a fee. | Community | Freemium |
@@ -115,7 +115,7 @@ Where can I get hands-on with a specialty at an event?
 | [AI Village](https://aivillage.org/) | AI Village | Community teaching how AI is used and abused in security, through workshops and open resources; sessions at events including DEF CON need the event's badge. | Community | Freemium |
 | [Biohacking Village](https://www.villageb.io/) | Biohacking Village | Non-profit joining healthcare, biotechnology, and security, with medical device labs, capture-the-flag contests, and talks; at DEF CON since 2014, where entry needs a paid badge. | Community | Paid |
 | [Red Team Village](https://redteamvillage.io/) | Red Team Village | Red team community whose workshops run inside DEF CON, which needs a paid badge; the site has an attendee guide, and videos are on YouTube. | Community | Freemium |
-| [Blue Team Village](https://www.blueteamvillage.org/) | Blue Team Village | Non-profit community for defenders, begun in 2018, with a Discord server and blog; its yearly village is inside DEF CON, which needs a paid badge. | Community | Freemium |
+| [Blue Team Village](https://www.blueteamvillage.org/) | Blue Team Village (Association of Blue Team Villages) | Non-profit community for defenders, begun in 2018, with a Discord server and blog; its yearly village is inside DEF CON, which needs a paid badge. | Community | Freemium |
 | [Social Engineering Community](https://se.community/) | Social Engineering Community, LLC | Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations; entry needs DEF CON's paid badge. | Community | Paid |
 
 ## Recorded talks and proceedings
@@ -128,7 +128,7 @@ Where do I watch or read what was presented?
 | [media.ccc.de](https://media.ccc.de/) | Chaos Computer Club e.V. | The Chaos Computer Club's video portal: recordings of talks from hundreds of events, to watch online or download, with feeds. | Reference | Free |
 | [DEF CON Media Server](https://media.defcon.org/) | DEF CON Communications, Inc. | DEF CON's file server of past conferences: a folder per event with material including videos, music, documentaries, pictures, village content, and CTF data, plus torrents. | Reference | Free |
 | [USENIX Papers](https://www.usenix.org/publications/proceedings) | USENIX | USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors. | Reference | Free |
-| [Irongeek: Hacking Illustrated](https://www.irongeek.com/i.php?page=security/hackingillustrated) | Irongeek | Irongeek's numbered index of security videos, including recordings of BSides events, DerbyCon, and GrrCON, linked on YouTube or Archive.org; the list ends with OISF 2023. *Last updated in 2023.* | Reference | Free |
+| [Irongeek: Hacking Illustrated](https://www.irongeek.com/i.php?page=security/hackingillustrated) | Adrian Crenshaw (Irongeek) | Irongeek's numbered index of security videos, including recordings of BSides events, DerbyCon, and GrrCON, linked on YouTube or Archive.org; the list ends with OISF 2023. *Last updated in 2023.* | Reference | Free |
 | [Black Hat Archives](https://www.blackhat.com/html/archives.html) | Informa PLC | Black Hat's archive of presentations by event, free of charge: speaker materials appear days after an event; audio and video follow on YouTube months later. | Reference | Free |
 | [InfoCon](https://infocon.org/) | InfoCon | File archive of hacking and security conference material, in folders for conferences, documentaries, podcasts, and skills, plus word lists and rainbow tables. | Reference | Free |
 
@@ -138,11 +138,11 @@ What is coming up, and where can I submit a talk?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [InfoSec Conferences](https://infosec-conferences.com/) | InfoSec Conferences | Commercial directory of security conferences worldwide, run by a cybersecurity marketing firm, filterable by online, physical, or hybrid format and by free or paid registration. | Community | Free |
-| [Security and Privacy Conference Deadlines](https://sec-deadlines.github.io/) | Clement Fung and Hocheol Nam (maintainers) | Countdowns to the paper submission deadlines of security and privacy conferences, with calendar feeds; anyone can add or update a conference through a pull request. | Community | Free |
+| [InfoSec Conferences](https://infosec-conferences.com/) | Concise AC | Commercial directory of security conferences worldwide, run by a cybersecurity marketing firm, filterable by online, physical, or hybrid format and by free or paid registration. | Community | Free |
+| [Security and Privacy Conference Deadlines](https://sec-deadlines.github.io/) | Clement Fung (clementfung) and Hocheol Nam (hcnam) | Countdowns to the paper submission deadlines of security and privacy conferences, with calendar feeds; anyone can add or update a conference through a pull request. | Community | Free |
 | [CFPTime](https://www.cfptime.org/) | CFPTime | Tracker of open calls for papers at security conferences, with a calendar file, an RSS feed, an API, and a way to add calls. | Community | Free |
 | [CTFtime](https://ctftime.org/) | CTFtime team | Calendar of capture-the-flag events, with team ratings, an archive of past CTFs, and writeups. | Community | Free |
 
 Listed here from another domain: CTFtime ([Labs and training](labs-and-training.md#capture-the-flag)).
 
-Every address on this page was opened and read between 2026-11-25 and 2026-11-30. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-01. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
