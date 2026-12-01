@@ -32,6 +32,9 @@ groups:
   - id: own
     title: "Vulnerability, advisory, and practice domains"
     note: "The areas this collection started from."
+  - id: gear-and-community
+    title: "Hardware and gear"
+    note: "Security test hardware, and the references for operating it, scripting it, and defending against it."
   - id: enterprise-it
     title: "Enterprise IT domains"
     note: "The systems an IT department runs and the references needed to run them."
@@ -229,6 +232,23 @@ domains:
       - {id: analysis-and-commentary, title: "Analysis, newsletters, and podcasts", question: "Who explains what it means?"}
       - {id: communities, title: "Communities", question: "Where do practitioners discuss it?"}
 
+  # ---- gear and community
+  - id: security-hardware-and-gear
+    group: gear-and-community
+    title: "Security hardware and gear"
+    covers: "Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools."
+    boundary: "Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security."
+    library_hub: ics-ot-and-hardware
+    sections:
+      - {id: usb-attack-and-test-tools, title: "USB attack and test tools", question: "How do I script a keystroke injection device or inspect USB traffic?"}
+      - {id: network-implants-and-lan-taps, title: "Network implants and LAN taps", question: "How do I operate an inline network test device?"}
+      - {id: wifi-and-bluetooth-test-tools, title: "Wi-Fi and Bluetooth test tools", question: "What do I audit a wireless network with?"}
+      - {id: software-defined-radio, title: "Software-defined radio", question: "How do I receive, analyze, or lawfully transmit a radio signal?"}
+      - {id: rfid-and-nfc-research-tools, title: "RFID and NFC research tools", question: "How do I read, emulate, or analyze an access card or tag?"}
+      - {id: multi-tool-handhelds, title: "Multi-tool handhelds", question: "How do I use or program a pocket multi-tool?"}
+      - {id: hardware-debug-and-bus-tools, title: "Hardware debug and bus tools", question: "How do I talk to a chip, a bus, or a debug port?"}
+      - {id: defending-against-rogue-devices, title: "Defending against rogue devices and radios", question: "How do I defend against planted devices, rogue access points, and attacks on wireless and RFID systems?"}
+
   # ---- enterprise IT
   - id: identity-and-directory-administration
     group: enterprise-it
@@ -396,6 +416,7 @@ start_here:
   - {want: "Find or write a detection", to: "detection-and-response/rules-and-analytics"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
+  - {want: "Operate, script, or defend against security test hardware", to: "security-hardware-and-gear"}
   - {want: "Assess a cloud account or a Kubernetes cluster", to: "cloud-and-infrastructure/assessment-tools"}
   - {want: "Find the framework or control catalog an audit asks for", to: "grc-and-security-program"}
   - {want: "Practice in a lab or take a course", to: "labs-and-training"}

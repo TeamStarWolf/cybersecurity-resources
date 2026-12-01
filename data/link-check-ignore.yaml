@@ -187,6 +187,19 @@ entries:
     only: ci
     reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
     opened: "2026-11-25"
+  - url: "https://www.fcc.gov/general/jammer-enforcement"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-11-30"
+  - url: "https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-11-30"
+  - url: "https://payloadhub.com/"
+    match: exact
+    only: ci
+    reason: "Returned 403 to GitHub-hosted runners on two runs; a script on a desktop network receives 200 on most requests."
+    opened: "2026-11-30"
   - url: "https://clonezilla.org/"
     match: exact
     only: ci
