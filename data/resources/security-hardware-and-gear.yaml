@@ -59,7 +59,7 @@
     status: 200
     final: "https://github.com/hak5/usbrubberducky-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-09-01, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2026-09-01, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-bash-bunny-docs
   name: "Bash Bunny by Hak5"
@@ -89,7 +89,7 @@
     status: 200
     final: "https://github.com/hak5/bashbunny-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-06-13, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2026-06-13, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-key-croc-docs
   name: "The Key Croc by Hak5"
@@ -119,7 +119,7 @@
     status: 200
     final: "https://github.com/hak5/keycroc-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-01-17, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2026-01-17, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-payload-studio
   name: "PayloadStudio"
@@ -314,7 +314,7 @@
     status: 200
     final: "https://github.com/hak5/sharkjack-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2025-10-26, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2025-10-26, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-packet-squirrel-mark-ii-docs
   name: "Packet Squirrel Mark II by Hak5"
@@ -344,7 +344,7 @@
     status: 200
     final: "https://github.com/hak5/packetsquirrel-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-06-19, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2026-06-19, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-lan-turtle-docs
   name: "LAN Turtle by Hak5"
@@ -512,7 +512,7 @@
     status: 200
     final: "https://github.com/hak5/wifipineapplepager-payloads"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-11-29, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. GitHub's API reports no license for the repository; the README reserves all rights to Hak5 LLC and says the device and DuckyScript are subject to the Hak5 license agreement, which it links. Last commit on the default branch: 2026-11-29, from GitHub's API on 2026-11-30. The payloads are for hardware that is sold."
 
 - id: hak5-wifi-coconut-docs
   name: "The WiFi Coconut by Hak5"
@@ -707,7 +707,7 @@
     status: 200
     final: "https://github.com/justcallmekoko/ESP32Marauder"
     how: script
-  notes: "Publisher: the repository is under the personal account justcallmekoko; the display name is from GitHub's API on 2026-11-30. GitHub's API reports no license for the repository. The README has a For Sale Now section for the maker's own boards. Last commit on the default branch: 2026-11-20, from GitHub's API on 2026-11-30."
+  notes: "Publisher: the repository is under the personal account justcallmekoko; the display name is from GitHub's API on 2026-11-30. GitHub's API reports no license for the repository, although its root holds a LICENSE file with the text of the MIT License. The README has a For Sale Now section for the maker's own boards. Last commit on the default branch: 2026-11-20, from GitHub's API on 2026-11-30."
 
 - id: pwnagotchi
   name: "Pwnagotchi"
@@ -1400,7 +1400,7 @@
     status: 200
     final: "https://github.com/grandideastudio/jtagulator"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository. The README gives https://jtagulator.com/ as the project page; on 2026-11-30 that address redirected to a page at expliot.io that says the tool is manufactured and maintained by EXPLIoT. GitHub's API reports no license for the repository. Last commit on the default branch: 2026-09-02, from GitHub's API on 2026-11-30. The tool is sold."
+  notes: "Publisher is the GitHub organization that owns the repository. The README gives https://jtagulator.com/ as the project page; on 2026-11-30 that address redirected to a page at expliot.io that says the tool is manufactured and maintained by EXPLIoT. GitHub's API reports no license for the repository; the README's License section says the design is distributed under a Creative Commons Attribution-ShareAlike 4.0 International license and that the name and logo are registered trademarks of Grand Idea Studio. Last commit on the default branch: 2026-09-02, from GitHub's API on 2026-11-30. The tool is sold."
 
 - id: glasgow-interface-explorer
   name: "Glasgow Interface Explorer"
