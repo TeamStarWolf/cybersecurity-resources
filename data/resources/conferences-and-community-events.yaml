@@ -622,14 +622,14 @@
   publisher: "RF Hackers Sanctuary"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games, with a scoreboard and a call for DEF CON talks."
+  cost: paid
+  description: "Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games; its sessions at DEF CON need that conference's paid badge."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://rfhackers.com/"
     how: script
-  notes: "Publisher is the group's own name; the footer carries a copyright year and no legal entity. The page describes the group, links its RFCTF scoreboard and a submission form for DEF CON 34. Cost describes the site; taking part at DEF CON needs that conference's badge."
+  notes: "Publisher is the group's own name; the footer carries a copyright year and no legal entity. The page describes the group, links its RFCTF scoreboard and a submission form for DEF CON 34. Cost: the group names no charge of its own; the page carries its call for DEF CON talks, and DEF CON's badge is paid (see the DEF CON record). The page also links the capture-the-flag scoreboard."
 
 - id: hardware-hacking-village
   name: "DEF CON Hardware Hacking Village"
@@ -637,14 +637,14 @@
   publisher: "DEF CON Hardware Hacking Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "DEF CON's Hardware Hacking Village, where volunteers and supplied tools help visitors work on hardware; the site has challenges, a project blog, schedule, and tools."
+  cost: freemium
+  description: "Village inside DEF CON, entered with that conference's paid badge, where volunteers and supplied tools help visitors hack hardware; challenges and a blog are online."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://dchhv.org/"
     how: script
-  notes: "Publisher is the village's own name. The about text says DEF CON provides the tools and supplies and volunteers help. Cost describes the site; the village is inside DEF CON, which needs a badge."
+  notes: "Publisher is the village's own name. The about text says DEF CON provides the tools and supplies and volunteers help. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record). What the description names online is free to open."
 
 - id: car-hacking-village
   name: "Car Hacking Village"
@@ -652,14 +652,14 @@
   publisher: "Car Hacking Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Non-profit community for automotive security education that runs a village with a CTF and badges at DEF CON; the site links its talks by year."
+  cost: freemium
+  description: "Non-profit community for automotive security education; its village at DEF CON, with a CTF, needs that conference's paid badge; past talks are linked by year."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://www.carhackingvillage.com/"
     how: script
-  notes: "Publisher from the footer copyright; the page calls the village a 501(c)(3) nonprofit organization. The menu links talks for 2019 to 2024 and the page links a YouTube playlist from DEF CON 30. Cost describes the site and the talks it links."
+  notes: "Publisher from the footer copyright; the page calls the village a 501(c)(3) nonprofit organization. The menu links talks for 2019 to 2024 and the page links a YouTube playlist from DEF CON 30. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record). What the description names online is free to open."
 
 - id: ics-village
   name: "ICS Village"
@@ -682,14 +682,14 @@
   publisher: "Aerospace Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Community devoted to aerospace security, present at DEF CON and other events, with a STARPWN section, community resources, and a YouTube channel."
+  cost: freemium
+  description: "Community devoted to aerospace security, present at DEF CON and other events, which have their own admission; its resources and YouTube channel are free."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://www.aerospacevillage.org/"
     how: script
-  notes: "Publisher is the community's own name; the footer names no legal entity. The events list includes DEF CON, RSA Conference and a WiCyS conference. The YouTube channel is https://www.youtube.com/c/AerospaceVillage. Cost describes the site."
+  notes: "Publisher is the community's own name; the footer names no legal entity. The events list includes DEF CON, RSA Conference and a WiCyS conference. The YouTube channel is https://www.youtube.com/c/AerospaceVillage. Cost: the community names no charge of its own; DEF CON's badge is paid (see the DEF CON record), and each other event sets its own admission. The site also has a STARPWN section."
 
 - id: ai-village
   name: "AI Village"
@@ -697,14 +697,14 @@
   publisher: "AI Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Community that teaches how AI is used and abused in security and privacy, through workshops, red-team practice, and events including DEF CON and RSA."
+  cost: freemium
+  description: "Community teaching how AI is used and abused in security, through workshops and open resources; sessions at events including DEF CON need the event's badge."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://aivillage.org/"
     how: script
-  notes: "Publisher from the footer copyright. The sponsor text speaks of keeping AI Village free and open for the community. A team biography names RSA, DEF CON and local BSides events as places it plans content for."
+  notes: "Publisher from the footer copyright. The sponsor text speaks of keeping AI Village free and open for the community. A team biography names RSA, DEF CON and local BSides events as places it plans content for. Cost: the community's own resources are open, and DEF CON's badge is paid (see the DEF CON record)."
 
 - id: biohacking-village
   name: "Biohacking Village"
@@ -712,14 +712,14 @@
   publisher: "Biohacking Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Non-profit at the meeting point of healthcare, biotechnology, and security, at DEF CON since 2014, with medical device labs, capture-the-flag contests, and a speaker series."
+  cost: paid
+  description: "Non-profit joining healthcare, biotechnology, and security, with medical device labs, capture-the-flag contests, and talks; at DEF CON since 2014, where entry needs a paid badge."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://www.villageb.io/"
     how: script
-  notes: "Publisher from the footer copyright; the about text calls it a 501(c)(3) nonprofit organization. One event listing says its tickets are free but limited. The YouTube channel is https://www.youtube.com/@BiohackingVillage. Cost describes the site; the village at DEF CON is inside that conference."
+  notes: "Publisher from the footer copyright; the about text calls it a 501(c)(3) nonprofit organization. One event listing says its tickets are free but limited. The YouTube channel is https://www.youtube.com/@BiohackingVillage. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record). Its YouTube channel is free to open."
 
 - id: red-team-village
   name: "Red Team Village"
@@ -727,14 +727,14 @@
   publisher: "Red Team Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Red team community that runs workshops and events at DEF CON; the site has an attendee guide, a schedule, and a YouTube channel of videos."
+  cost: freemium
+  description: "Red team community whose workshops run inside DEF CON, which needs a paid badge; the site has an attendee guide, and videos are on YouTube."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://redteamvillage.io/"
     how: script
-  notes: "Publisher from the footer copyright. On the day the home page was an attendee guide for DEF CON 34 with a call for volunteers. The YouTube channel is https://www.youtube.com/@RedTeamVillage/videos. Cost describes the site; the village is inside DEF CON, which needs a badge."
+  notes: "Publisher from the footer copyright. On the day the home page was an attendee guide for DEF CON 34 with a call for volunteers. The YouTube channel is https://www.youtube.com/@RedTeamVillage/videos. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record). What the description names online is free to open."
 
 - id: blue-team-village
   name: "Blue Team Village"
@@ -742,14 +742,14 @@
   publisher: "Blue Team Village"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Non-profit community for defenders, begun in 2018, that runs a village at DEF CON each year and a Discord server; it also keeps a blog."
+  cost: freemium
+  description: "Non-profit community for defenders, begun in 2018, with a Discord server and blog; its yearly village is inside DEF CON, which needs a paid badge."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://www.blueteamvillage.org/"
     how: script
-  notes: "Publisher from the footer copyright; the footer says donations are tax-deductible and names the Association of Blue Team Villages. The page counts nine years at DEF CON and says one of its events has free admission with a DEF CON badge."
+  notes: "Publisher from the footer copyright; the footer says donations are tax-deductible and names the Association of Blue Team Villages. The page counts nine years at DEF CON and says one of its events has free admission with a DEF CON badge. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record). What the description names online is free to open."
 
 - id: social-engineering-community
   name: "Social Engineering Community"
@@ -757,14 +757,14 @@
   publisher: "Social Engineering Community, LLC"
   section: villages-and-hands-on-communities
   kind: community
-  cost: free
-  description: "Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations."
+  cost: paid
+  description: "Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations; entry needs DEF CON's paid badge."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://se.community/"
     how: script
-  notes: "Publisher from the footer copyright. The page describes itself as a DEF CON village and has an ethics and code of conduct page; on the day it marked the youth challenge call as discontinued. It links YouTube and Twitch channels. Cost describes the site; the village is inside DEF CON, which needs a badge."
+  notes: "Publisher from the footer copyright. The page describes itself as a DEF CON village and has an ethics and code of conduct page; on the day it marked the youth challenge call as discontinued. It links YouTube and Twitch channels. Cost: the village charges nothing of its own, but it is inside DEF CON, whose badge is paid (see the DEF CON record)."
 
 - id: media-ccc-de
   name: "media.ccc.de"

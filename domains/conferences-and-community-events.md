@@ -108,16 +108,16 @@ Where can I get hands-on with a specialty at an event?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [RF Hackers Sanctuary (RF Village)](https://rfhackers.com/) | RF Hackers Sanctuary | Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games, with a scoreboard and a call for DEF CON talks. | Community | Free |
-| [DEF CON Hardware Hacking Village](https://dchhv.org/) | DEF CON Hardware Hacking Village | DEF CON's Hardware Hacking Village, where volunteers and supplied tools help visitors work on hardware; the site has challenges, a project blog, schedule, and tools. | Community | Free |
-| [Car Hacking Village](https://www.carhackingvillage.com/) | Car Hacking Village | Non-profit community for automotive security education that runs a village with a CTF and badges at DEF CON; the site links its talks by year. | Community | Free |
+| [RF Hackers Sanctuary (RF Village)](https://rfhackers.com/) | RF Hackers Sanctuary | Group that teaches Wi-Fi and software-defined radio security through classes, guest speakers, and capture-the-flag games; its sessions at DEF CON need that conference's paid badge. | Community | Paid |
+| [DEF CON Hardware Hacking Village](https://dchhv.org/) | DEF CON Hardware Hacking Village | Village inside DEF CON, entered with that conference's paid badge, where volunteers and supplied tools help visitors hack hardware; challenges and a blog are online. | Community | Freemium |
+| [Car Hacking Village](https://www.carhackingvillage.com/) | Car Hacking Village | Non-profit community for automotive security education; its village at DEF CON, with a CTF, needs that conference's paid badge; past talks are linked by year. | Community | Freemium |
 | [ICS Village](https://icsvillage.com/) | ICS Village | Non-profit for ICS and OT security education, active since 2013, offering events, training, a podcast, and resources; some training courses carry a fee. | Community | Freemium |
-| [Aerospace Village](https://www.aerospacevillage.org/) | Aerospace Village | Community devoted to aerospace security, present at DEF CON and other events, with a STARPWN section, community resources, and a YouTube channel. | Community | Free |
-| [AI Village](https://aivillage.org/) | AI Village | Community that teaches how AI is used and abused in security and privacy, through workshops, red-team practice, and events including DEF CON and RSA. | Community | Free |
-| [Biohacking Village](https://www.villageb.io/) | Biohacking Village | Non-profit at the meeting point of healthcare, biotechnology, and security, at DEF CON since 2014, with medical device labs, capture-the-flag contests, and a speaker series. | Community | Free |
-| [Red Team Village](https://redteamvillage.io/) | Red Team Village | Red team community that runs workshops and events at DEF CON; the site has an attendee guide, a schedule, and a YouTube channel of videos. | Community | Free |
-| [Blue Team Village](https://www.blueteamvillage.org/) | Blue Team Village | Non-profit community for defenders, begun in 2018, that runs a village at DEF CON each year and a Discord server; it also keeps a blog. | Community | Free |
-| [Social Engineering Community](https://se.community/) | Social Engineering Community, LLC | Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations. | Community | Free |
+| [Aerospace Village](https://www.aerospacevillage.org/) | Aerospace Village | Community devoted to aerospace security, present at DEF CON and other events, which have their own admission; its resources and YouTube channel are free. | Community | Freemium |
+| [AI Village](https://aivillage.org/) | AI Village | Community teaching how AI is used and abused in security, through workshops and open resources; sessions at events including DEF CON need the event's badge. | Community | Freemium |
+| [Biohacking Village](https://www.villageb.io/) | Biohacking Village | Non-profit joining healthcare, biotechnology, and security, with medical device labs, capture-the-flag contests, and talks; at DEF CON since 2014, where entry needs a paid badge. | Community | Paid |
+| [Red Team Village](https://redteamvillage.io/) | Red Team Village | Red team community whose workshops run inside DEF CON, which needs a paid badge; the site has an attendee guide, and videos are on YouTube. | Community | Freemium |
+| [Blue Team Village](https://www.blueteamvillage.org/) | Blue Team Village | Non-profit community for defenders, begun in 2018, with a Discord server and blog; its yearly village is inside DEF CON, which needs a paid badge. | Community | Freemium |
+| [Social Engineering Community](https://se.community/) | Social Engineering Community, LLC | Runs the social engineering village at DEF CON, with events including a vishing competition, cold calls, improv, and presentations; entry needs DEF CON's paid badge. | Community | Paid |
 
 ## Recorded talks and proceedings
 
