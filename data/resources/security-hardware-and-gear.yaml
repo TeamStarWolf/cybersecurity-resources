@@ -347,7 +347,7 @@
     status: 200
     final: "https://documentation.hak5.org/lan-turtle/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2023-07-12. On 2026-11-30 the maker's shop listed a next-generation LAN Turtle Hub, which its page describes as a USB-C Ethernet hub, and no page for the LAN Turtle this manual documents, so the exception for a product still listed does not apply and the manual is marked dormant."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The newest page in the manual's sitemap is dated 2023-07-12. On 2026-11-30 the maker's shop listed a next-generation LAN Turtle Hub, which its page describes as a USB-C Ethernet hub, and no page for the LAN Turtle this manual documents, so the exception for a product still listed does not apply and the manual is marked dormant."
 
 - id: hak5-lanturtle-modules
   name: "LAN Turtle Modules"
@@ -362,7 +362,7 @@
     status: 200
     final: "https://github.com/hak5/lanturtle-modules"
     how: script
-  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. Last commit on the default branch: 2025-02-21, from GitHub's API on 2026-11-30. The modules are for hardware that is sold."
+  notes: "Publisher is the GitHub organization that owns the repository, shown as Hak5. Last commit on the default branch: 2025-02-21, from GitHub's API on 2026-11-30. On 2026-11-30 the maker's shop had no page for the original LAN Turtle and listed a next-generation LAN Turtle Hub; the README, a title only, does not say which model the modules are for."
 
 - id: hak5-plunder-bug-docs
   name: "Plunder Bug by Hak5"
@@ -515,7 +515,7 @@
     status: 200
     final: "https://documentation.hak5.org/wifi-coconut/"
     how: browser
-  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The manual documents hardware that is sold. The newest page in the manual's sitemap is dated 2022-11-22. It is not marked dormant: the maker's shop listed the product as out of stock on 2026-11-30, and docs/DATA.md treats a manual for a product still listed as complete, not abandoned."
+  notes: "The table of contents is built by script, so it was read in a browser on 2026-11-30; the landing page text also answers a script request. Publisher: the manuals carry a Hak5 LLC copyright line, and the shop's terms of service say the site is operated by Hak5 LLC. The landing page says it was last updated four years ago, as of 2026-11-30. The newest page in the manual's sitemap is dated 2022-11-22. On 2026-11-30 the maker's shop still had a page for the WiFi Coconut, marked sold out; its availability notice says that production of new units has been temporarily suspended because of manufacturing shortages, that devices already purchased will continue to receive support, and that visitors can sign up to be told when it is back in stock. It is not marked dormant: docs/DATA.md treats a manual for a product the maker still lists as complete, not abandoned."
 
 - id: aircrack-ng
   name: "Aircrack-ng"
