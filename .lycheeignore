@@ -47,9 +47,9 @@
 ^https://www\.nagios\.org/documentation/$
 ^https://viewdns\.info/$
 ^https://defcon\.org/$
-^https://defcongroups\.org/$
+^https://forum\.defcon\.org/social\-groups$
 ^https://infocon\.org/$
-^https://www\.blackhat\.com/$
-^https://www\.blackhat\.com/html/archives\.html$
+^https://blackhat\.com/$
+^https://blackhat\.com/html/archives\.html$
 ^https://www\.rsaconference\.com/$
 ^https://hitcon\.org/$
