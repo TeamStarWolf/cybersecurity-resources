@@ -187,3 +187,18 @@ entries:
     only: ci
     reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
     opened: "2026-11-25"
+  - url: "https://clonezilla.org/"
+    match: exact
+    only: ci
+    reason: "Returned 403 to GitHub-hosted runners on three of the link-check runs of 2026-12-01 and 200 on the rest; answers 200 from a desktop network and opens in a browser."
+    opened: "2026-12-01"
+  - url: "https://www.nagios.org/documentation/"
+    match: exact
+    only: ci
+    reason: "Returned 403 to GitHub-hosted runners on two of the link-check runs of 2026-12-01 and 200 on the rest; answers 200 from a desktop network and opens in a browser."
+    opened: "2026-12-01"
+  - url: "https://viewdns.info/"
+    match: exact
+    only: ci
+    reason: "Returned 403 to GitHub-hosted runners on two of the link-check runs of 2026-12-01 and 200 on the rest; answers 200 from a desktop network and opens in a browser."
+    opened: "2026-12-01"
