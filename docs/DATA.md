@@ -97,6 +97,8 @@ A resource that is still developed has no `maintenance` field. One that is not c
 | `unmaintained` | The maintainers say it is no longer maintained or developed | No longer actively maintained, as of January 1, 2023. |
 | `dormant` | No such statement, but no update for about two years. For a news site, blog, newsletter, or podcast, six months without a new item is enough, because new items are what a reader comes for | Last updated in November 2020. |
 
+A maker's manual for a product that the maker still lists in its shop is not marked `dormant` on age alone: a manual for a finished product may simply be complete. Its `notes` give the date of the manual's newest page and say what the shop showed on the day it was checked.
+
 `since` is written `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`, as precisely as the source gives it. It is required for `dormant` and optional otherwise.
 
 Measure activity by the last commit on the repository's default branch, not by the date of the last push: a push to any branch, including an automated one, moves the push date. `gh api "repos/OWNER/REPO/commits?per_page=1"` returns that commit. For a site, use the newest dated item it lists. Put the date and where it was read in `notes`.

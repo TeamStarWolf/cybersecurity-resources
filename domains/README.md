@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1202 resources in 30 domains. A domain is listed without a link until it holds its first resource.
+1314 resources in 31 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -37,6 +37,14 @@ The areas this collection started from.
 | [DFIR and malware analysis](dfir-and-malware-analysis.md) | Malware sandboxes, forensic collection and analysis tools, and reverse engineering tools. | Detection rules and platforms sit in Detection and response; indicator lookup sits in Threat intelligence and adversaries. | 20 |
 | [Labs and training](labs-and-training.md) | Practice labs, ranges, courses, and capture-the-flag events for building security skills. | Reference material you read rather than practice on sits in the domain it is about. | 16 |
 | [News and research](news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains. | 31 |
+
+## Hardware and gear
+
+Security test hardware, and the references for operating it, scripting it, and defending against it.
+
+| Domain | What it covers | Where its boundary is | Resources |
+|---|---|---|---|
+| [Security hardware and gear](security-hardware-and-gear.md) | Security test hardware and the references for operating it, scripting it, and defending against it: USB tools, network implants, Wi-Fi and Bluetooth tools, software-defined radio, RFID and NFC tools, handhelds, and debug tools. | Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security. | 112 |
 
 ## Enterprise IT domains
 

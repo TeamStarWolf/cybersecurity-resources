@@ -358,6 +358,7 @@
   url: "https://usbguard.github.io/"
   publisher: "USBGuard"
   section: linux-and-container-hardening
+  also_in: [security-hardware-and-gear/defending-against-rogue-devices]
   kind: tool
   cost: free
   description: "Allows or blocks USB devices on Linux by rule, through kernel device authorization: a daemon, rule language, command-line and GUI interfaces, and C++ API."
