@@ -10,11 +10,11 @@ Part of the [domain list](README.md). 69 resources in 8 sections. Capture-the-fl
 |---|---|---|
 | [International conferences](#international-conferences) | Which large conferences does the field gather at? | 13 |
 | [Regional and volunteer-run conferences](#regional-and-volunteer-run-conferences) | Which community-run conference is near me? | 14 |
-| [Specialist conferences](#specialist-conferences) | Where does my specialty meet? | 10 |
+| [Specialist conferences](#specialist-conferences) | Where does my specialty meet? | 9 |
 | [Academic conferences](#academic-conferences) | Where is peer-reviewed security research presented? | 8 |
 | [Local groups and meetups](#local-groups-and-meetups) | How do I meet practitioners near me? | 5 |
 | [Villages and hands-on communities](#villages-and-hands-on-communities) | Where can I get hands-on with a specialty at an event? | 10 |
-| [Recorded talks and proceedings](#recorded-talks-and-proceedings) | Where do I watch or read what was presented? | 6 |
+| [Recorded talks and proceedings](#recorded-talks-and-proceedings) | Where do I watch or read what was presented? | 7 |
 | [Calendars and calls for papers](#calendars-and-calls-for-papers) | What is coming up, and where can I submit a talk? | 3 |
 
 ## International conferences
@@ -71,7 +71,6 @@ Where does my specialty meet?
 | [S4 ICS Security Conference](https://s4xevents.com/) | S4 Events Inc. | Yearly conference on OT and ICS security from S4 Events Inc.; tickets are sold in numbered blocks and priced by the ticket number bought. | Community | Paid |
 | [DFRWS](https://dfrws.org/) | DFRWS | Research conferences on digital forensics with peer-reviewed papers, held yearly in the USA, Europe, and Asia-Pacific; registration is paid, with student and virtual rates. | Community | Paid |
 | [fwd:cloudsec](https://fwdcloudsec.org/) | Forward CloudSec Association | Volunteer-run conference on securing cloud platforms, with North American and European editions; tickets are sold, and talks are streamed and kept on YouTube. | Community | Freemium |
-| [ATT&CKcon](https://attack.mitre.org/resources/attackcon/) | MITRE | MITRE ATT&CK's page for its annual conference, usually held in October in McLean, Virginia, and virtually, linking the presentations of each edition. | Community | Free |
 | [REcon](https://recon.cx/) | recon.cx | Reverse engineering and exploitation conference every year in Montreal since 2005: three days of talks and workshops after four days of training; registration is paid. | Community | Paid |
 | [Objective by the Sea](https://objectivebythesea.org/) | Objective-See Foundation | Conference on Apple security from the Objective-See Foundation, with training days before the talks; talks and slides are posted afterwards, and past editions are archived. | Community | Freemium |
 
@@ -125,6 +124,7 @@ Where do I watch or read what was presented?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
+| [ATT&CKcon](https://attack.mitre.org/resources/attackcon/) | MITRE | MITRE ATT&CK's page for ATT&CKcon, its annual conference, linking each edition's presentations; recent editions were in October in McLean, Virginia, and virtual. | Reference | Free |
 | [media.ccc.de](https://media.ccc.de/) | Chaos Computer Club e.V. | The Chaos Computer Club's video portal: recordings of talks from hundreds of events, to watch online or download, with feeds. | Reference | Free |
 | [DEF CON Media Server](https://media.defcon.org/) | DEF CON Communications, Inc. | DEF CON's file server of past conferences: a folder per event with material including videos, music, documentaries, pictures, village content, and CTF data, plus torrents. | Reference | Free |
 | [USENIX Papers](https://www.usenix.org/publications/proceedings) | USENIX | USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors. | Reference | Free |
