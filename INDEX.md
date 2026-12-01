@@ -402,7 +402,7 @@
 | [Epoch Converter](https://www.epochconverter.com/) | Misja.com | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
 | [EPSS data](https://www.first.org/epss/data) | FIRST | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Dataset or feed | Free |
 | [Eric Zimmerman's Tools](https://ericzimmerman.github.io/) | Eric Zimmerman | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
-| [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | Just Call Me Koko | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | Just Call Me Koko (justcallmekoko) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [European Cybercrime Centre (EC3)](https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3) | Europol | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
 | [European Union Vulnerability Database (EUVD)](https://euvd.enisa.europa.eu/) | ENISA | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Everything curl](https://everything.curl.dev/) | curl | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Reference | Free |
@@ -541,8 +541,8 @@
 | [HardeningKitty](https://github.com/scipag/HardeningKitty) | scip AG | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Tool | Free |
 | [HashiCorp security updates](https://discuss.hashicorp.com/c/security/52) | HashiCorp | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [Havoc](https://github.com/HavocFramework/Havoc) | Havoc Framework | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Free |
-| [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | ZerBea | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
-| [hcxtools](https://github.com/ZerBea/hcxtools) | ZerBea | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | Mike (ZerBea) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [hcxtools](https://github.com/ZerBea/hcxtools) | Mike (ZerBea) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Healthchecks.io](https://healthchecks.io/) | SIA Monkey See Monkey Do | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Online service | Freemium |
 | [Helm documentation](https://helm.sh/docs/) | Helm, a CNCF project | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
 | [Help Net Security](https://www.helpnetsecurity.com/) | Help Net Security | [News and research](domains/news-and-research.md#news-sites) | News | Free |
@@ -633,7 +633,7 @@
 | [jq playground](https://play.jqlang.org/) | jqlang | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
 | [JSON Schema](https://json-schema.org/) | JSON Schema | [Automation and scripting](domains/automation-and-scripting.md#apis-and-workflow-automation) | Standard | Free |
 | [JSONLint](https://jsonlint.com/) | Todd Garland | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Freemium |
-| [JTAGulator](https://github.com/grandideastudio/jtagulator) | Grand Idea Studio | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
+| [JTAGulator](https://github.com/grandideastudio/jtagulator) | EXPLIoT | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [Juniper Support Portal](https://supportportal.juniper.net/s/) | Juniper Networks | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Vendor documentation | Free with account |
 | [jwt.io](https://www.jwt.io/) | Okta | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
 | [jwt.ms](https://jwt.ms/) | Microsoft | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
@@ -724,7 +724,7 @@
 | [MalwareBazaar](https://bazaar.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [Manage Device Installation with Group Policy](https://learn.microsoft.com/en-us/windows/client-management/client-tools/manage-device-installation-with-group-policy) | Microsoft | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Vendor documentation | Free |
 | [Manage Windows client](https://learn.microsoft.com/en-us/windows/client-management/) | Microsoft | [Endpoint and device management](domains/endpoint-and-device-management.md#windows-management-and-deployment) | Vendor documentation | Free |
-| [Managing Rogue Devices (Catalyst 9800 configuration guide, IOS XE 17.12)](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html) | Cisco | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Vendor documentation | Free |
+| [Managing Rogue Devices](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/17-12/config-guide/b_wl_17_12_cg/m_manage_rogue.html) | Cisco | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Vendor documentation | Free |
 | [Mappings Explorer](https://ctid.mitre.org/mappings/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [MariaDB Documentation](https://mariadb.com/docs/) | MariaDB | [Databases and data platforms](domains/databases-and-data-platforms.md#relational-databases) | Vendor documentation | Free |
 | [masscan](https://github.com/robertdavidgraham/masscan) | Robert David Graham (robertdavidgraham) | [Offensive security](domains/offensive-security.md#network-scanning) | Tool | Free |
@@ -1031,7 +1031,7 @@
 | [Purple Knight](https://www.semperis.com/purple-knight/) | Semperis | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Tool | Free with account |
 | [pwn.college](https://pwn.college/) | Arizona State University | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [Pwnagotchi](https://pwnagotchi.ai/) | Simone Margaritelli (evilsocket) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
-| [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony (jayofelony) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Pwned Passwords](https://haveibeenpwned.com/Passwords) | Have I Been Pwned (Superlative Enterprises Pty Ltd) | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Online service | Free |
 | [pwntools](https://github.com/Gallopsled/pwntools) | Gallopsled | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [PyPA Advisory Database](https://github.com/pypa/advisory-database) | Python Packaging Authority | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
@@ -1312,7 +1312,7 @@
 | [Uncoder IO](https://uncoder.io/) | SOC Prime | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Online service | Paid |
 | [Unit 42](https://unit42.paloaltonetworks.com/) | Palo Alto Networks | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Unit 42 Global Incident Response Report](https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report) | Palo Alto Networks | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
-| [Universal Radio Hacker](https://github.com/jopohl/urh) | Johannes Pohl (jopohl) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
+| [Universal Radio Hacker](https://github.com/jopohl/urh) | Dr.-Ing. Johannes Pohl (jopohl) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
 | [UnpacMe](https://www.unpac.me/) | OpenAnalysis Inc | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Online service | Freemium |
 | [Update history for Microsoft 365 Apps (listed by date)](https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Reference | Free |
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Louis Lam (louislam) | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Tool | Free |

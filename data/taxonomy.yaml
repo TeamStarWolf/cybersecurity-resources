@@ -232,7 +232,7 @@ domains:
       - {id: analysis-and-commentary, title: "Analysis, newsletters, and podcasts", question: "Who explains what it means?"}
       - {id: communities, title: "Communities", question: "Where do practitioners discuss it?"}
 
-  # ---- enterprise IT
+  # ---- gear and community
   - id: security-hardware-and-gear
     group: gear-and-community
     title: "Security hardware and gear"
@@ -247,7 +247,9 @@ domains:
       - {id: rfid-and-nfc-research-tools, title: "RFID and NFC research tools", question: "How do I read, emulate, or analyze an access card or tag?"}
       - {id: multi-tool-handhelds, title: "Multi-tool handhelds", question: "How do I use or program a pocket multi-tool?"}
       - {id: hardware-debug-and-bus-tools, title: "Hardware debug and bus tools", question: "How do I talk to a chip, a bus, or a debug port?"}
-      - {id: defending-against-rogue-devices, title: "Defending against rogue devices and radios", question: "How do I detect or block a planted device or a rogue access point?"}
+      - {id: defending-against-rogue-devices, title: "Defending against rogue devices and radios", question: "How do I defend against planted devices, rogue access points, and attacks on wireless and RFID systems?"}
+
+  # ---- enterprise IT
   - id: identity-and-directory-administration
     group: enterprise-it
     title: "Identity and directory services administration"
