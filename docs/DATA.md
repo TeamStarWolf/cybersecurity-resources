@@ -163,6 +163,17 @@ Some sites refuse automated clients. When an address cannot be opened by the scr
 
 Either way, the address goes on the ignore list with the reason.
 
+## An address that stops answering
+
+An address that answered when its record was written can later stop answering: a timeout, a connection error, or a server error, to the script and in a browser. That is not a site refusing automated clients, and the address does not go on the ignore list. The ignore list is for addresses that answer a person; a failing link check is the truth about this one.
+
+Find out which case it is before changing the record. The project's repository, issue tracker, or status page often says.
+
+- **An outage.** The record gets `status: unverified`. `checked` records the failed request, and `notes` give what each client received and when, in UTC, and what the publisher's own pages say. The record keeps its other fields, stays off the domain pages, and is restored by a later check that opens the address.
+- **Gone.** The publisher says the resource has ended, the domain has lapsed, or the address now serves something else: `status: retired`, with `replaced_by` when another record took its place.
+
+Neither changes a link in the compact set. The link check keeps failing on `LINKS.md` until the address answers again or the compact set is changed on purpose.
+
 ## Pages held out for safety
 
 An entry has to be safe to link. When a check finds a sign that a page may have been tampered with, such as a hidden link to an unrelated site in its HTML, the record gets `status: unverified` and `notes` that say what was seen, where, and on what date. It keeps its other fields, stays in the data, and stays off the domain pages until a later check finds the sign gone. Do not open whatever the sign points to.
