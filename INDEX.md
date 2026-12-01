@@ -952,7 +952,7 @@
 | [Packet Squirrel Mark II by Hak5](https://documentation.hak5.org/packet-squirrel-mark-ii/) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#network-implants-and-lan-taps) | Vendor documentation | Free |
 | [Packet Squirrel Payloads](https://github.com/hak5/packetsquirrel-payloads) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#network-implants-and-lan-taps) | Dataset or feed | Free |
 | [Packet Storm Security](https://packetstorm.news/) | Packet Storm Security, LLC | [Vulnerability management](domains/vulnerability-management.md#exploits-and-proof-of-concept) | Dataset or feed | Freemium |
-| [Packetry](https://packetry.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Tool | Free |
+| [Packetry](https://packetry.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
 | [Pacu](https://github.com/RhinoSecurityLabs/pacu) | Rhino Security Labs | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
 | [PageSpeed Insights](https://pagespeed.web.dev/) | Google | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#web-and-tls-testers) | Online service | Free |
 | [Palo Alto Networks End-of-Life Summary](https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary) | Palo Alto Networks | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#hardware-and-network-vendors) | Reference | Free |

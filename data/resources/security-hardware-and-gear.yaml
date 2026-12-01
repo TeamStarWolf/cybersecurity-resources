@@ -149,7 +149,7 @@
     status: 200
     final: "https://payloadhub.com/"
     how: script
-  notes: "Publisher from the footer, which gives Hak5 LLC as the copyright holder. The payloads are for hardware that is sold."
+  notes: "Publisher from the footer, which gives Hak5 LLC as the copyright holder. The payloads are for hardware that is sold. The site answered 200 to two script requests on 2026-11-30 and 403 to others the same day, so it is on the link-check ignore list; in a browser that day the address forwarded to https://payloadhub.com/blogs/payloads, the payload list with its device and category filters."
 
 - id: hak5-download-portal
   name: "Hak5 Download Portal"
@@ -276,7 +276,7 @@
   url: "https://packetry.readthedocs.io/en/latest/"
   publisher: "Great Scott Gadgets"
   section: usb-attack-and-test-tools
-  kind: tool
+  kind: documentation
   cost: free
   description: "Documentation for Packetry, software that captures and displays USB traffic through a Cynthion, including its interface panes, keyboard shortcuts, and a quick start."
   checked:
@@ -1124,7 +1124,7 @@
   section: software-defined-radio
   kind: reference
   cost: free
-  description: "FCC page on radio jammers: federal law bans acts including operating, marketing, and selling them, with what they are, why, and signs of jamming."
+  description: "FCC page on radio jammers: federal law bans acts including operating, marketing, and selling them; it explains what jammers are and signs of jamming."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1677,7 +1677,7 @@
   section: defending-against-rogue-devices
   kind: documentation
   cost: free
-  description: "Chapter of Catalyst 9800 configuration guide on rogue devices, including detection, containment, AP impersonation detection, management frame protection, and rogue policies, by GUI and CLI."
+  description: "Catalyst 9800 configuration guide chapter on rogue devices, including detection, containment, AP impersonation detection, management frame protection, and rogue policies, by GUI and CLI."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1707,7 +1707,7 @@
   section: defending-against-rogue-devices
   kind: tool
   cost: free
-  description: "Open-source system that monitors Wi-Fi, Bluetooth, and Ethernet for threats, with capabilities including rogue access point and evil-twin detection; licensed under the SSPL."
+  description: "System that monitors Wi-Fi, Bluetooth, and Ethernet for threats, with capabilities including rogue access point and evil-twin detection; source on GitHub under the SSPL."
   checked:
     date: "2026-11-30"
     status: 200
