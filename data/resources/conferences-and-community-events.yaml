@@ -314,7 +314,7 @@
     status: 200
     final: "https://www.insomnihack.ch"
     how: script
-  notes: "Publisher: the terms name the Insomni'hack Association, care of Orange Cyberdefense SA, as organizer; the footer copyright is Orange Cyberdefense, and the about text says the event has been powered by Orange Cyberdefense Switzerland since 2023. The page gives the coming edition's dates at the SwissTech Convention Center and no usual month. Cost: the page says tickets are on sale; no price was read. It links a YouTube channel, https://www.youtube.com/user/scrtinsomnihack."
+  notes: "Publisher: the terms name the Insomni'hack Association, care of Orange Cyberdefense SA, as organizer; the footer copyright is Orange Cyberdefense, and the about text says the event has been powered by Orange Cyberdefense Switzerland since 2023. The page gives the coming edition's dates at the SwissTech Convention Center and no usual month. Cost: the registration page lists early bird and standard day tickets with prices in Swiss francs. It links a YouTube channel, https://www.youtube.com/user/scrtinsomnihack."
 
 - id: bsides-canberra
   name: "BSides Canberra"
