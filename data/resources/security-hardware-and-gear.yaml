@@ -203,7 +203,7 @@
   section: usb-attack-and-test-tools
   kind: tool
   cost: free
-  description: "Turns a Raspberry Pi Pico into a keystroke injection device; README sections include setup mode, multiple payloads, keyboard layouts, and the Pico W web service."
+  description: "Makes a Raspberry Pi Pico work like a USB Rubber Ducky; sections include setup mode, multiple payloads, keyboard layouts, and a Pico W web service."
   checked:
     date: "2026-11-30"
     status: 200
@@ -248,7 +248,7 @@
   section: usb-attack-and-test-tools
   kind: tool
   cost: free
-  description: "Python library for emulating and proxying USB devices through supported boards, with documentation including its device model, board backends, examples, and writing a new backend."
+  description: "Library for emulating and proxying USB devices through supported boards, with documentation including its device model, board backends, examples, and writing a new backend."
   checked:
     date: "2026-11-30"
     status: 200
@@ -278,13 +278,13 @@
   section: usb-attack-and-test-tools
   kind: tool
   cost: free
-  description: "USB 2.0 protocol analysis application for captures made with Cynthion, with documentation including its interface panes, keyboard shortcuts, and a quick start."
+  description: "Documentation for Packetry, software that captures and displays USB traffic through a Cynthion, including its interface panes, keyboard shortcuts, and a quick start."
   checked:
     date: "2026-11-30"
     status: 200
     final: "https://packetry.readthedocs.io/en/latest/"
     how: script
-  notes: "Publisher from the footer copyright. BSD-3-Clause per GitHub's API for greatscottgadgets/packetry. Last commit on that repository's default branch: 2026-11-19, from GitHub's API on 2026-11-30. Capturing needs a Cynthion, which is sold."
+  notes: "Publisher from the footer copyright. BSD-3-Clause per GitHub's API for greatscottgadgets/packetry. Last commit on that repository's default branch: 2026-11-19, from GitHub's API on 2026-11-30. Capturing needs a Cynthion, which is sold. The repository's own description calls it a USB 2.0 protocol analysis application."
 
 - id: hak5-shark-jack-docs
   name: "The Shark Jack by Hak5"
@@ -476,7 +476,7 @@
   section: wifi-and-bluetooth-test-tools
   kind: documentation
   cost: free
-  description: "Developer documentation for WiFi Pineapple Mark VII modules: an introduction to module development, the REST API, and the TypeScript and Python libraries with their helpers."
+  description: "Developer documentation for WiFi Pineapple Mark VII modules: an introduction to module development, REST documentation, and TypeScript and Python documentation with helpers."
   checked:
     date: "2026-11-30"
     status: 200
@@ -791,7 +791,7 @@
   section: wifi-and-bluetooth-test-tools
   kind: documentation
   cost: free
-  description: "Documentation for the Ubertooth One Bluetooth test tool, including a build guide, getting started, capturing Bluetooth Low Energy in Wireshark, firmware programming, and release notes."
+  description: "Documentation for Ubertooth One, a device for capturing Bluetooth, including a build guide, getting started, capturing BLE in Wireshark, firmware programming, and release notes."
   checked:
     date: "2026-11-30"
     status: 200
@@ -956,7 +956,7 @@
   section: software-defined-radio
   kind: tool
   cost: free
-  description: "Open-source framework for building software radios from signal processing blocks, with resources including official tutorials, installers for Linux, macOS, and Windows, and a browser version."
+  description: "Open-source framework for building software radios from signal processing blocks, with resources including official tutorials, installation on Linux, macOS, and Windows, and a browser version."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1556,7 +1556,7 @@
   section: defending-against-rogue-devices
   kind: documentation
   cost: free
-  description: "Kernel documentation for USB authorization: deciding through sysfs whether a device or interface may be used, with an example lockdown script."
+  description: "Kernel documentation for USB authorization: allowing or refusing a device or interface by writing to its authorized file, with an example lockdown script."
   checked:
     date: "2026-11-30"
     status: 200
@@ -1604,7 +1604,7 @@
   section: defending-against-rogue-devices
   kind: standard
   cost: free
-  description: "NIST guidelines for securing wireless LANs across their life cycle, with recommendations for standardized security configuration and for monitoring; published in February 2012."
+  description: "NIST guidelines for securing wireless LANs across their life cycle, with recommendations for security configuration and for monitoring; published in February 2012."
   checked:
     date: "2026-11-30"
     status: 200
