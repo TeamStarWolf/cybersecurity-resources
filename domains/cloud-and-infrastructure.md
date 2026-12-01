@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 13 resources in 3 sections. Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/cloud-and-infrastructure.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/cloud-and-infrastructure).
 
 | Section | The question it answers | Resources |
 |---|---|---|

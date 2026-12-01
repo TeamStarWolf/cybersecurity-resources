@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 55 resources in 6 sections. Administering a directory or identity provider sits in Identity and directory services administration; Active Directory attack tools sit in Offensive security.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/identity-and-data-protection.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/identity-and-data-protection).
 
 | Section | The question it answers | Resources |
 |---|---|---|

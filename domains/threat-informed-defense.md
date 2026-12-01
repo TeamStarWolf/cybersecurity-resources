@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 10 resources in 3 sections. Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/threat-informed-defense.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/threat-informed-defense).
 
 | Section | The question it answers | Resources |
 |---|---|---|

@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 39 resources in 6 sections. Cloud attack tooling sits in Cloud and infrastructure; exploit databases sit in Vulnerability management; practice ranges sit in Labs and training.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/offensive-security.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/offensive-security).
 
 | Section | The question it answers | Resources |
 |---|---|---|

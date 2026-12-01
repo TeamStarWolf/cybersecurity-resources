@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 7 resources in 2 sections. Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/application-and-supply-chain.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/application-and-supply-chain).
 
 | Section | The question it answers | Resources |
 |---|---|---|
