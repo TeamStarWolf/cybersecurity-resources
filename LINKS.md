@@ -732,3 +732,131 @@ A bookmark collection for cybersecurity and enterprise IT work. This page lists 
 - [SPDX License List](https://spdx.org/licenses/)
 - [Azure Support Plans](https://azure.microsoft.com/en-us/support/plans)
 - [AWS Support Plans](https://aws.amazon.com/premiumsupport/plans/)
+
+## 📡 Gear & Community
+
+
+### USB Attack & Test Tools
+
+- [Hak5 Documentation](https://documentation.hak5.org/hak5-docs)
+- [USB Rubber Ducky Docs](https://documentation.hak5.org/hak5-usb-rubber-ducky)
+- [Bash Bunny Docs](https://documentation.hak5.org/bash-bunny)
+- [DuckyScript Quick Reference](https://documentation.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference)
+- [O.MG Firmware Wiki](https://github.com/O-MG/O.MG-Firmware/wiki)
+
+### Network Implants & LAN Taps
+
+- [Packet Squirrel Mark II Docs](https://documentation.hak5.org/packet-squirrel-mark-ii)
+- [Shark Jack Docs](https://documentation.hak5.org/shark-jack)
+- [Plunder Bug Docs](https://documentation.hak5.org/plunder-bug)
+- [Screen Crab Docs](https://documentation.hak5.org/screen-crab)
+- [Throwing Star LAN Tap](https://greatscottgadgets.com/throwingstar/)
+
+### Wi-Fi & Bluetooth Test Tools
+
+- [WiFi Pineapple Mark VII Docs](https://documentation.hak5.org/wifi-pineapple)
+- [Kismet Documentation](https://www.kismetwireless.net/docs/readme/intro/kismet/)
+- [Aircrack-ng Documentation](https://www.aircrack-ng.org/documentation.html)
+- [Wireshark: WLAN Capture Setup](https://wiki.wireshark.org/CaptureSetup/WLAN)
+- [Ubertooth Documentation](https://ubertooth.readthedocs.io/en/latest/)
+
+### Software-Defined Radio
+
+- [HackRF Documentation](https://hackrf.readthedocs.io/en/latest/)
+- [SDR with HackRF (course)](https://greatscottgadgets.com/sdr/)
+- [RTL-SDR Quick Start Guide](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)
+- [GNU Radio](https://www.gnuradio.org/)
+- [PySDR](https://pysdr.org/)
+
+### RFID & NFC Research Tools
+
+- [Proxmark3 (Iceman fork)](https://github.com/RfidResearchGroup/proxmark3)
+- [ChameleonUltra](https://github.com/RfidResearchGroup/ChameleonUltra)
+- [libnfc](https://github.com/nfc-tools/libnfc)
+- [NFC Forum Specifications](https://nfc-forum.org/build/specifications)
+
+### Multi-Tool Handhelds
+
+- [Flipper Zero Documentation](https://docs.flipper.net/zero)
+- [Flipper Developer Docs](https://developer.flipper.net/flipperzero/doxygen/)
+- [Flipper Lab](https://lab.flipper.net/)
+- [Kali NetHunter Documentation](https://www.kali.org/docs/nethunter/)
+
+### Hardware Debug & Bus Tools
+
+- [GreatFET Documentation](https://greatfet.readthedocs.io/en/latest/)
+- [Bus Pirate Docs](https://docs.buspirate.com/)
+- [Glasgow Interface Explorer](https://glasgow-embedded.org/en/intro.html)
+- [ChipWhisperer Documentation](https://chipwhisperer.readthedocs.io/en/latest/)
+- [OpenOCD](https://openocd.org/)
+
+### Defending Against Rogue Devices
+
+- [Defender for Endpoint Device Control](https://learn.microsoft.com/en-us/defender-endpoint/device-control-overview)
+- [Kernel DMA Protection (Windows)](https://learn.microsoft.com/en-us/windows/security/hardware-security/kernel-dma-protection-for-thunderbolt)
+- [Linux USB Authorization](https://docs.kernel.org/usb/authorization.html)
+- [USBGuard](https://usbguard.github.io/)
+- [NIST SP 800-153 (Wireless LANs)](https://csrc.nist.gov/pubs/sp/800/153/final)
+- [ATT&CK T1200: Hardware Additions](https://attack.mitre.org/techniques/T1200/)
+
+### International Conferences
+
+- [DEF CON](https://defcon.org/)
+- [Black Hat](https://blackhat.com/)
+- [Chaos Communication Congress](https://events.ccc.de/en/congress/)
+- [RSA Conference](https://www.rsaconference.com/)
+- [FIRST Annual Conference](https://www.first.org/conference/)
+
+### Regional & Volunteer-Run Conferences
+
+- [Security BSides](https://bsides.org/)
+- [BSides Las Vegas](https://bsideslv.org/)
+- [BSides London](https://bsides.london/)
+- [Wild West Hackin' Fest](https://wildwesthackinfest.com/)
+- [NorthSec](https://nsec.io/)
+
+### Specialist Conferences
+
+- [OffensiveCon](https://www.offensivecon.org/)
+- [REcon](https://recon.cx/)
+- [Hardwear.io](https://hardwear.io/)
+- [fwd:cloudsec](https://fwdcloudsec.org/)
+- [Objective by the Sea](https://objectivebythesea.org/)
+
+### Academic Conferences
+
+- [USENIX Conferences](https://www.usenix.org/conferences)
+- [IEEE Security & Privacy (S&P)](https://www.ieee-security.org/TC/SP-Index.html)
+- [NDSS Symposium](https://www.ndss-symposium.org/)
+- [ACM CCS](https://www.sigsac.org/ccs.html)
+- [Real World Crypto](https://rwc.iacr.org/)
+
+### Local Groups & Meetups
+
+- [DEF CON Groups](https://forum.defcon.org/social-groups)
+- [OWASP Local Chapters](https://owasp.org/chapters)
+- [2600 Meetings](https://www.2600.com/meetings)
+- [SecTalks](https://www.sectalks.org/)
+- [CCC Local Groups (Erfa-Kreise)](https://www.ccc.de/en/club/erfas)
+
+### Villages & Hands-On Communities
+
+- [DEF CON Hardware Hacking Village](https://dchhv.org/)
+- [RF Hackers Sanctuary](https://rfhackers.com/)
+- [Car Hacking Village](https://www.carhackingvillage.com/)
+- [Red Team Village](https://redteamvillage.io/)
+- [Blue Team Village](https://www.blueteamvillage.org/)
+
+### Recorded Talks & Proceedings
+
+- [DEF CON Media Server](https://media.defcon.org/)
+- [media.ccc.de](https://media.ccc.de/)
+- [Black Hat Archives](https://blackhat.com/html/archives.html)
+- [InfoCon](https://infocon.org/)
+- [USENIX Papers](https://www.usenix.org/publications/proceedings)
+
+### Calendars & Calls for Papers
+
+- [CFPTime](https://www.cfptime.org/)
+- [InfoSec Conferences](https://infosec-conferences.com/)
+- [Security & Privacy Conference Deadlines](https://sec-deadlines.github.io/)

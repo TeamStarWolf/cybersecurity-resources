@@ -658,3 +658,114 @@ folders:
           - {id: spdx-license-list, label: "SPDX License List"}
           - {id: azure-support-plans, label: "Azure Support Plans"}
           - {id: aws-support-plans, label: "AWS Support Plans"}
+  - title: "📡 Gear & Community"
+    sections:
+      - title: "USB Attack & Test Tools"
+        links:
+          - {id: hak5-documentation, label: "Hak5 Documentation"}
+          - {id: hak5-usb-rubber-ducky-docs, label: "USB Rubber Ducky Docs"}
+          - {id: hak5-bash-bunny-docs, label: "Bash Bunny Docs"}
+          - {id: duckyscript-quick-reference, label: "DuckyScript Quick Reference"}
+          - {id: omg-firmware-wiki, label: "O.MG Firmware Wiki"}
+      - title: "Network Implants & LAN Taps"
+        links:
+          - {id: hak5-packet-squirrel-mark-ii-docs, label: "Packet Squirrel Mark II Docs"}
+          - {id: hak5-shark-jack-docs, label: "Shark Jack Docs"}
+          - {id: hak5-plunder-bug-docs, label: "Plunder Bug Docs"}
+          - {id: hak5-screen-crab-docs, label: "Screen Crab Docs"}
+          - {id: throwing-star-lan-tap, label: "Throwing Star LAN Tap"}
+      - title: "Wi-Fi & Bluetooth Test Tools"
+        links:
+          - {id: hak5-wifi-pineapple-docs, label: "WiFi Pineapple Mark VII Docs"}
+          - {id: kismet-documentation, label: "Kismet Documentation"}
+          - {id: aircrack-ng-documentation, label: "Aircrack-ng Documentation"}
+          - {id: wireshark-wlan-capture-setup, label: "Wireshark: WLAN Capture Setup"}
+          - {id: ubertooth-docs, label: "Ubertooth Documentation"}
+      - title: "Software-Defined Radio"
+        links:
+          - {id: hackrf-docs, label: "HackRF Documentation"}
+          - {id: sdr-with-hackrf-course, label: "SDR with HackRF (course)"}
+          - {id: rtl-sdr-quick-start-guide, label: "RTL-SDR Quick Start Guide"}
+          - {id: gnu-radio, label: "GNU Radio"}
+          - {id: pysdr, label: "PySDR"}
+      - title: "RFID & NFC Research Tools"
+        links:
+          - {id: proxmark3-iceman, label: "Proxmark3 (Iceman fork)"}
+          - {id: chameleon-ultra, label: "ChameleonUltra"}
+          - {id: libnfc, label: "libnfc"}
+          - {id: nfc-forum-specifications, label: "NFC Forum Specifications"}
+      - title: "Multi-Tool Handhelds"
+        links:
+          - {id: flipper-zero-docs, label: "Flipper Zero Documentation"}
+          - {id: flipper-developer-docs, label: "Flipper Developer Docs"}
+          - {id: flipper-lab, label: "Flipper Lab"}
+          - {id: kali-nethunter-docs, label: "Kali NetHunter Documentation"}
+      - title: "Hardware Debug & Bus Tools"
+        links:
+          - {id: greatfet-docs, label: "GreatFET Documentation"}
+          - {id: bus-pirate-docs, label: "Bus Pirate Docs"}
+          - {id: glasgow-interface-explorer, label: "Glasgow Interface Explorer"}
+          - {id: chipwhisperer-docs, label: "ChipWhisperer Documentation"}
+          - {id: openocd, label: "OpenOCD"}
+      - title: "Defending Against Rogue Devices"
+        links:
+          - {id: defender-device-control, label: "Defender for Endpoint Device Control"}
+          - {id: kernel-dma-protection, label: "Kernel DMA Protection (Windows)"}
+          - {id: linux-usb-authorization, label: "Linux USB Authorization"}
+          - {id: usbguard, label: "USBGuard"}
+          - {id: nist-sp-800-153, label: "NIST SP 800-153 (Wireless LANs)"}
+          - {id: mitre-attack-hardware-additions, label: "ATT&CK T1200: Hardware Additions"}
+      - title: "International Conferences"
+        links:
+          - {id: def-con, label: "DEF CON"}
+          - {id: black-hat, label: "Black Hat"}
+          - {id: chaos-communication-congress, label: "Chaos Communication Congress"}
+          - {id: rsa-conference, label: "RSA Conference"}
+          - {id: first-conference, label: "FIRST Annual Conference"}
+      - title: "Regional & Volunteer-Run Conferences"
+        links:
+          - {id: security-bsides, label: "Security BSides"}
+          - {id: bsides-las-vegas, label: "BSides Las Vegas"}
+          - {id: bsides-london, label: "BSides London"}
+          - {id: wild-west-hackin-fest, label: "Wild West Hackin' Fest"}
+          - {id: northsec, label: "NorthSec"}
+      - title: "Specialist Conferences"
+        links:
+          - {id: offensivecon, label: "OffensiveCon"}
+          - {id: recon, label: "REcon"}
+          - {id: hardwear-io, label: "Hardwear.io"}
+          - {id: fwd-cloudsec, label: "fwd:cloudsec"}
+          - {id: objective-by-the-sea, label: "Objective by the Sea"}
+      - title: "Academic Conferences"
+        links:
+          - {id: usenix-conferences, label: "USENIX Conferences"}
+          - {id: ieee-security-and-privacy, label: "IEEE Security & Privacy (S&P)"}
+          - {id: ndss-symposium, label: "NDSS Symposium"}
+          - {id: acm-ccs, label: "ACM CCS"}
+          - {id: real-world-crypto, label: "Real World Crypto"}
+      - title: "Local Groups & Meetups"
+        links:
+          - {id: def-con-groups, label: "DEF CON Groups"}
+          - {id: owasp-chapters, label: "OWASP Local Chapters"}
+          - {id: 2600-meetings, label: "2600 Meetings"}
+          - {id: sectalks, label: "SecTalks"}
+          - {id: ccc-local-groups, label: "CCC Local Groups (Erfa-Kreise)"}
+      - title: "Villages & Hands-On Communities"
+        links:
+          - {id: hardware-hacking-village, label: "DEF CON Hardware Hacking Village"}
+          - {id: rf-village, label: "RF Hackers Sanctuary"}
+          - {id: car-hacking-village, label: "Car Hacking Village"}
+          - {id: red-team-village, label: "Red Team Village"}
+          - {id: blue-team-village, label: "Blue Team Village"}
+      - title: "Recorded Talks & Proceedings"
+        links:
+          - {id: def-con-media-server, label: "DEF CON Media Server"}
+          - {id: media-ccc-de, label: "media.ccc.de"}
+          - {id: black-hat-archives, label: "Black Hat Archives"}
+          - {id: infocon, label: "InfoCon"}
+          - {id: usenix-proceedings, label: "USENIX Papers"}
+      - title: "Calendars & Calls for Papers"
+        links:
+          - {id: cfptime, label: "CFPTime"}
+          - {id: infosec-conferences, label: "InfoSec Conferences"}
+          - {id: sec-deadlines, label: "Security & Privacy Conference Deadlines"}
