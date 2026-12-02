@@ -296,7 +296,7 @@
     status: 200
     final: "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"
     how: script
-  notes: "The page title names both tools. It says SecureDesignStudio runs on Windows, macOS, and Linux and adds scenario-based modeling and a combined security and privacy review; it is MIT-licensed, and its AI-assisted features are optional and need a separately configured model provider."
+  notes: "The page title names both tools. It says SecureDesignStudio runs on Windows, macOS, and Linux and adds scenario-based modeling and a combined security and privacy review; it is MIT-licensed, and its AI-assisted features are optional and need a separately configured model provider. The Threat Modeling Tool's releases page, read the same day, calls it a free click-to-download application for Windows."
 
 - id: threagile
   name: "Threagile"
@@ -350,7 +350,7 @@
   section: design-tools
   kind: tool
   cost: free
-  description: "Adam Shostack's card game for getting started with threat modeling; its files can be downloaded under a Creative Commons license, and physical copies are sold."
+  description: "Adam Shostack's card game for getting started with threat modeling; its files can be downloaded under a Creative Commons license."
   checked:
     date: "2026-12-02"
     status: 200
@@ -425,13 +425,13 @@
   section: code-and-application-testing
   kind: tool
   cost: freemium
-  description: "Scans Ruby on Rails code for security flaws by static analysis; free for non-commercial use, while commercial use needs a paid license."
+  description: "Finds security flaws in Ruby on Rails code; free for your own software, but offering it as a service or product needs a commercial license."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://brakemanscanner.org/"
     how: script
-  notes: "The site calls Brakeman a free scanner. Its repository's LICENSE.md, read the same day, is the Brakeman Public Use License from Synopsys, Inc.: commercial uses, such as offering it as a service or shipping it in a product, need a commercial license; other use is without charge. Publisher is the repository's owner."
+  notes: "The site calls Brakeman a free scanner. Its repository's LICENSE.md, read the same day, is the Brakeman Public Use License from Synopsys, Inc.: commercial uses, such as offering it as a service or shipping it in a product, need a commercial license; analyzing your own software is named as not a commercial use and is without charge. Publisher is the repository's owner."
 
 - id: find-security-bugs
   name: "Find Security Bugs"
@@ -680,13 +680,13 @@
   section: supply-chain-frameworks
   kind: organization
   cost: free
-  description: "Linux Foundation body where companies and maintainers collaborate to make open source software more secure: working groups, projects, guides, and free courses."
+  description: "Linux Foundation body where companies and maintainers collaborate to make open source software more secure: working groups, projects, and guides."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://openssf.org/"
     how: script
-  notes: "The page title calls it a Linux Foundation project. Membership is for organizations; the guides and courses the page links are open to anyone."
+  notes: "The page title calls it a Linux Foundation project. Membership is for organizations. The page also advertises free courses; enrolling in one was not tried, so the sentence does not name them."
 
 - id: openssf-scorecard
   name: "OpenSSF Scorecard"
@@ -709,14 +709,14 @@
   publisher: "OpenSSF"
   section: supply-chain-frameworks
   kind: service
-  cost: free
+  cost: free-with-account
   description: "Program in which open-source projects self-certify against published criteria to earn a badge; the site shows the criteria and the projects taking part."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.bestpractices.dev/en"
     how: script
-  notes: "The page says projects certify voluntarily and at no cost. Entering a project needs a sign-in, which was not done; the criteria and project pages open without one. The lead, bestpractices.dev, serves this page at /en."
+  notes: "The page says projects certify voluntarily and at no cost. Adding a project needs a sign-in (its page says so and offers a GitHub login), which was not done, hence the cost; the criteria and project pages open without one. The lead, bestpractices.dev, serves this page at /en."
 
 - id: s2c2f
   name: "Secure Supply Chain Consumption Framework (S2C2F)"
@@ -874,14 +874,14 @@
   publisher: "Google"
   section: fuzzing
   kind: service
-  cost: free
+  cost: free-with-account
   description: "Google's continuous fuzzing service for open-source projects it accepts as widely used or critical; the documentation covers integrating a project in each supported language."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://google.github.io/oss-fuzz/"
     how: script
-  notes: "The page says OSS-Fuzz was launched in 2016 and supports C/C++, Rust, Go, Python, Java/JVM, JavaScript, and Lua. Its page on accepting projects says a project must have a significant user base or be critical to global IT infrastructure."
+  notes: "The page says OSS-Fuzz was launched in 2016 and supports C/C++, Rust, Go, Python, Java/JVM, JavaScript, and Lua. Its page on accepting projects says a project must have a significant user base or be critical to global IT infrastructure. Applying takes a pull request and a contact address tied to a Google account, hence the cost; reading the documentation needs neither."
 
 - id: clusterfuzz
   name: "ClusterFuzz"
@@ -889,14 +889,14 @@
   publisher: "Google"
   section: fuzzing
   kind: tool
-  cost: free
+  cost: free-with-account
   description: "Google's open-source fuzzing infrastructure, the backend of OSS-Fuzz; production use runs in your own Google Cloud project, while a local instance works for testing."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://google.github.io/clusterfuzz/"
     how: script
-  notes: "The prerequisites page, read the same day, says many features depend on Google Cloud Platform services and that local development is supported on Linux only. The production setup page says one added service should not incur additional charges, which implies the cloud project itself is charged; no price was read. The code is under Apache-2.0 in its repository. Cost is for the software."
+  notes: "The prerequisites page, read the same day, says many features depend on Google Cloud Platform services and that local development is supported on Linux only. The production setup page says one added service should not incur additional charges, which implies the cloud project itself is charged; no price was read. The code is under Apache-2.0 in its repository. The prerequisites include logging in to a Google Cloud account, hence the cost; the software itself is free."
 
 - id: honggfuzz
   name: "Honggfuzz"

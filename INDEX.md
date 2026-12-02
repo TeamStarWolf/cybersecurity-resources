@@ -326,7 +326,7 @@
 | [Cloudflare Radar](https://radar.cloudflare.com/) | Cloudflare | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Free |
 | [Cloudflare Speed Test](https://speed.cloudflare.com/) | Cloudflare | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Free |
 | [CloudFox](https://github.com/BishopFox/cloudfox) | Bishop Fox | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
-| [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
+| [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free with account |
 | [CNCF Landscape](https://landscape.cncf.io/) | Cloud Native Computing Foundation (The Linux Foundation) | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Reference | Free |
 | [Coalition for Content Provenance and Authenticity (C2PA)](https://c2pa.org/) | Coalition for Content Provenance and Authenticity | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Organization | Free |
 | [Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/) | OASIS Open | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Organization | Free |
@@ -1121,7 +1121,7 @@
 | [OpenSearch Documentation](https://docs.opensearch.org/latest/index.html) | OpenSearch, a Linux Foundation project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [OpenShift Container Platform (Red Hat Documentation)](https://docs.redhat.com/en/documentation/openshift_container_platform/) | Red Hat | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
 | [OpenSSF AI/ML Security Working Group](https://github.com/ossf/ai-ml-security) | Open Source Security Foundation (OpenSSF) | [AI and emerging tech](domains/ai-and-emerging-tech.md#model-and-supply-chain-security) | Community | Free |
-| [OpenSSF Best Practices Badge](https://www.bestpractices.dev/en) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Online service | Free |
+| [OpenSSF Best Practices Badge](https://www.bestpractices.dev/en) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Online service | Free with account |
 | [OpenSSF Scorecard](https://scorecard.dev/) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Tool | Free with account |
 | [OpenSSH guidelines](https://infosec.mozilla.org/guidelines/openssh) | Mozilla | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Reference | Free |
 | [OpenSSH Security](https://www.openssh.org/security.html) | OpenSSH | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
@@ -1148,7 +1148,7 @@
 | [ORKL](https://orkl.eu/) | ORKL | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
 | [OSCAL](https://pages.nist.gov/OSCAL/) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [osquery](https://osquery.io/) | osquery, a Linux Foundation project | [Endpoint and device management](domains/endpoint-and-device-management.md#android-chromeos-and-cross-platform) | Tool | Free |
-| [OSS-Fuzz](https://google.github.io/oss-fuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Online service | Free |
+| [OSS-Fuzz](https://google.github.io/oss-fuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Online service | Free with account |
 | [oss-security mailing list](https://www.openwall.com/lists/oss-security/) | Openwall | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Community | Free |
 | [osTicket](https://osticket.com/) | Enhancesoft | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
 | [OSV](https://osv.dev/) | Google | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
