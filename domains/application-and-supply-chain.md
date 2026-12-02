@@ -119,7 +119,7 @@ How do I show where software came from and that nobody tampered with it?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | SLSA Framework | Security framework that sets graded levels of assurance for how software is built and its integrity protected, as a common language for supply chain security. | Standard | Free |
+| [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | OpenSSF | Security framework that sets graded levels of assurance for how software is built and its integrity protected, as a common language for supply chain security. | Standard | Free |
 | [in-toto](https://in-toto.io/) | in-toto Authors | Open metadata standard and tools that record which supply chain steps ran, who ran them, and in what order, so a consumer can verify them. | Standard | Free |
 | [Sigstore](https://www.sigstore.dev/) | The Linux Foundation | Open-source tools for signing and verifying software artifacts with short-lived certificates and a transparent public ledger, so signers need not guard long-lived keys. | Tool | Free |
 | [The Update Framework (TUF)](https://theupdateframework.io/) | TUF Authors | Specification and reference framework that protects software update systems, keeping them safe even when a repository or signing key is compromised. | Standard | Free |

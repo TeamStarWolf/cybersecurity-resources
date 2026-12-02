@@ -616,7 +616,7 @@
 - id: slsa
   name: "SLSA (Supply-chain Levels for Software Artifacts)"
   url: "https://slsa.dev/"
-  publisher: "SLSA Framework"
+  publisher: "OpenSSF"
   section: supply-chain-frameworks
   kind: standard
   cost: free
@@ -626,7 +626,7 @@
     status: 200
     final: "https://slsa.dev/"
     how: script
-  notes: "The site offered versions 1.2 and 1.1 of the specification and a working draft on the day. Publisher is the project's own name; the site's footer names no organization."
+  notes: "The site offered versions 1.2 and 1.1 of the specification and a working draft on the day. The page says SLSA is part of the Open Source Security Foundation; its footer copyright is The Linux Foundation, under the Community Specification License 1.0."
 
 - id: in-toto
   name: "in-toto"

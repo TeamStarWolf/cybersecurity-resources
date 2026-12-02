@@ -1492,7 +1492,7 @@
 | [Slither](https://github.com/crytic/slither) | Crytic | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Tool | Free |
 | [Sliver](https://github.com/BishopFox/sliver) | Bishop Fox | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Free |
 | [SlowMist Hacked](https://hacked.slowmist.io/) | SlowMist | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
-| [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | SLSA Framework | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
+| [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
 | [Smart contract security](https://ethereum.org/developers/docs/smart-contracts/security/) | ethereum.org | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Reference | Free |
 | [SNIA Online Dictionary](https://www.snia.org/resources/online-dictionary) | SNIA | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#storage-and-hardware) | Reference | Free |
 | [Sniffle](https://github.com/nccgroup/Sniffle) | NCC Group | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
