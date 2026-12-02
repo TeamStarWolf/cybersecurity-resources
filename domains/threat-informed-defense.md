@@ -2,17 +2,19 @@
 
 # Threat-informed defense and ATT&CK
 
-> ATT&CK and the related MITRE knowledge bases, the projects built on them, and the tools that emulate adversary behavior to test defenses.
+> ATT&CK and the related knowledge bases, the tools and data for working with ATT&CK, the projects built on it, adversary emulation and control testing, and places to learn it.
 
-Part of the [domain list](README.md). 10 resources in 3 sections. Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries.
+Part of the [domain list](README.md). 57 resources in 5 sections. Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/threat-informed-defense).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Knowledge bases](#knowledge-bases) | Where is the shared map of how attacks and defenses work? | 5 |
-| [Center for Threat-Informed Defense projects](#center-for-threat-informed-defense-projects) | What has been built on top of ATT&CK? | 3 |
-| [Adversary emulation and control testing](#adversary-emulation-and-control-testing) | How do I test whether a defense works? | 2 |
+| [Knowledge bases](#knowledge-bases) | Where is the shared map of how attacks and defenses work? | 12 |
+| [ATT&CK tools and data](#attck-tools-and-data) | What do I use to browse, query, or build on ATT&CK? | 9 |
+| [Center for Threat-Informed Defense projects](#center-for-threat-informed-defense-projects) | What has been built on top of ATT&CK? | 20 |
+| [Adversary emulation and control testing](#adversary-emulation-and-control-testing) | How do I test whether a defense works? | 11 |
+| [Learning ATT&CK](#learning-attck) | Where do I learn to use ATT&CK well? | 5 |
 
 ## Knowledge bases
 
@@ -25,11 +27,39 @@ Where is the shared map of how attacks and defenses work?
 | [MITRE ATLAS](https://atlas.mitre.org/) | MITRE | Knowledge base of adversary tactics and techniques involving AI systems, with mitigations and case studies. | Reference | Free |
 | [MITRE Engage](https://engage.mitre.org/) \* | MITRE | MITRE's framework for denying, deceiving, and engaging an adversary. | Reference | Free |
 | [MITRE EMB3D](https://emb3d.mitre.org/) | MITRE | MITRE's catalog of threats to embedded devices, organized by device properties and paired with mitigations, for vendors, asset owners, and security testers. | Reference | Free |
+| [MITRE FiGHT](https://fight.mitre.org/) | MITRE | MITRE's catalog of how 5G systems can be attacked, modeled on ATT&CK, with each technique marked theoretical, proof of concept, or observed. | Reference | Free |
+| [MITRE AADAPT](https://aadapt.mitre.org/) | MITRE | MITRE's catalog of attack tactics and techniques against digital asset and payment systems, modeled on ATT&CK, with a fraud tactic of its own. | Reference | Free |
+| [SPARTA](https://sparta.aerospace.org/) | The Aerospace Corporation | The Aerospace Corporation's matrix of tactics, techniques, and countermeasures for attacks on space systems, covering spacecraft and ground segments. | Reference | Free |
+| [ATT&CK Mobile Matrix](https://attack.mitre.org/matrices/mobile/) | MITRE | ATT&CK's matrix for mobile devices: tactics and techniques against Android and iOS, including effects achieved over the network without access to the device. | Reference | Free |
+| [ATT&CK Mitigations (Enterprise)](https://attack.mitre.org/mitigations/enterprise/) | MITRE | ATT&CK's list of enterprise mitigations, the security measures that can keep a technique from succeeding, each linked to the techniques it addresses. | Reference | Free |
+| [ATT&CK Detection Strategies](https://attack.mitre.org/detectionstrategies/) | MITRE | ATT&CK's detection strategies: one approach per technique, each grouping analytics for particular platforms, across the Enterprise, Mobile, and ICS domains. | Reference | Free |
+| [ATT&CK Updates](https://attack.mitre.org/resources/updates/) | MITRE | ATT&CK's release notes: what each version added or changed, with its dates and machine-readable changelogs. | Reference | Free |
 | [MITRE Cyber Analytics Repository (CAR)](https://car.mitre.org/) | MITRE | Knowledge base of detection analytics based on the ATT&CK model, with pseudocode and some direct implementations. | Reference | Free |
+| [MITRE ATT&CK Matrix for ICS](https://attack.mitre.org/matrices/ics/) | MITRE | The ATT&CK matrix of tactics and techniques seen against industrial control systems, covering embedded devices, Windows, Linux, and network devices. | Reference | Free |
 | [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE | MITRE's community-developed catalog of software and hardware weakness types, with root cause mapping guidance, top-N lists such as the Top 25, and a REST API. | Reference | Free |
 | [Common Attack Pattern Enumeration and Classification (CAPEC)](https://capec.mitre.org/) | MITRE | Community catalog of attack patterns, for identifying and understanding how attacks are carried out. *Last updated in January 2023.* | Reference | Free |
 
-Listed here from another domain: MITRE Cyber Analytics Repository (CAR) ([Detection and response](detection-and-response.md#rules-and-analytics)), Common Weakness Enumeration (CWE) ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)), Common Attack Pattern Enumeration and Classification (CAPEC) ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)).
+Listed here from another domain: MITRE Cyber Analytics Repository (CAR) ([Detection and response](detection-and-response.md#rules-and-analytics)), MITRE ATT&CK Matrix for ICS ([ICS, OT, and hardware](ics-ot-and-hardware.md#threats-and-research)), Common Weakness Enumeration (CWE) ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)), Common Attack Pattern Enumeration and Classification (CAPEC) ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)).
+
+## ATT&CK tools and data
+
+What do I use to browse, query, or build on ATT&CK?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) | MITRE | Browser tool for marking up ATT&CK matrices in layers, to show which techniques you cover, plan exercises, or record what was detected. | Tool | Free |
+| [ATT&CK STIX data](https://github.com/mitre-attack/attack-stix-data) | MITRE | ATT&CK's full dataset in STIX 2.1, as JSON collections, the form that tools read; the README points to another repository for STIX 2.0. | Dataset or feed | Free |
+| [mitreattack-python](https://github.com/mitre-attack/mitreattack-python) | MITRE | MITRE's Python library for ATT&CK: its main module reads the STIX content and queries objects and their relationships. | Tool | Free |
+| [ATT&CK Data and Tools](https://attack.mitre.org/resources/attack-data-and-tools/) | MITRE | ATT&CK's own page of ways to use the knowledge base: the Navigator, Workbench, Python utilities, the data in STIX, and spreadsheets. | Reference | Free |
+| [ATT&CK Workbench](https://github.com/mitre-attack/attack-workbench-frontend) | MITRE | Application for exploring, creating, annotating, and sharing your own extensions of ATT&CK, run as a local copy of the knowledge base. | Tool | Free |
+| [ATT&CK Powered Suit](https://github.com/center-for-threat-informed-defense/attack-powered-suit) | Center for Threat-Informed Defense | Browser extension for searching ATT&CK from the address bar or a right-click and jumping straight to a technique, group, or software page. | Tool | Free |
+| [Threat Report ATT&CK Mapper (TRAM)](https://github.com/center-for-threat-informed-defense/tram) | Center for Threat-Informed Defense | Open-source platform from the Center for Threat-Informed Defense for automating the mapping of threat intelligence reports to ATT&CK techniques. | Tool | Free |
+| [ATT&CK Python Client (attackcti)](https://github.com/OTRF/ATTACK-Python-Client) | Open Threat Research | Python module for pulling current ATT&CK content in STIX from a public TAXII server, built on MITRE's STIX and TAXII libraries. | Tool | Free |
+| [Decider](https://github.com/cisagov/decider) | CISA | CISA's web application that helps an analyst map observed adversary behavior to the right ATT&CK technique by guided questions. | Tool | Free |
+| [DeTT&CT](https://github.com/rabobank-cdc/DeTTECT) | Rabobank | Rabobank's tool for scoring the quality of your log sources, your visibility, and your detection coverage against ATT&CK. | Tool | Free |
+| [STIX and TAXII documentation](https://oasis-open.github.io/cti-documentation/) | OASIS Cyber Threat Intelligence Technical Committee | OASIS documentation for STIX, the language and serialization format for exchanging cyber threat intelligence, and for TAXII. | Standard | Free |
+
+Listed here from another domain: DeTT&CT ([Detection and response](detection-and-response.md#detection-engineering-and-soc-practice)), STIX and TAXII documentation ([Threat intelligence and adversaries](threat-intelligence.md#platforms-and-standards)).
 
 ## Center for Threat-Informed Defense projects
 
@@ -40,9 +70,27 @@ What has been built on top of ATT&CK?
 | [Center for Threat-Informed Defense](https://ctid.mitre.org/) | MITRE | MITRE-run nonprofit that does collaborative research with participant organizations; its site lists the projects, the impact report, and how to join. | Organization | Free |
 | [Mappings Explorer](https://ctid.mitre.org/mappings/) | Center for Threat-Informed Defense | Searchable mappings from ATT&CK techniques to frameworks and platforms, among them NIST 800-53, CIS Controls, CSA CCM, VERIS, Azure, and Microsoft 365. | Reference | Free |
 | [Attack Flow](https://center-for-threat-informed-defense.github.io/attack-flow/) | Center for Threat-Informed Defense | Language for describing how adversaries combine and sequence offensive techniques; the documentation covers version 4.0. | Standard | Free |
+| [Center for Threat-Informed Defense: published projects](https://ctid.mitre.org/projects/) | Center for Threat-Informed Defense | The Center's list of published projects, newest first, each with a summary, its resources, and its date. | Reference | Free |
+| [CIS Controls for Threat Mitigations](https://ctid.mitre.org/projects/cis-controls-for-threat-mitigations/) | Center for Threat-Informed Defense | Mappings from the CIS Critical Security Controls to the ATT&CK techniques they mitigate. | Reference | Free |
+| [Fight Financial Fraud](https://ctid.mitre.org/projects/fight-financial-fraud/) | Center for Threat-Informed Defense | The Fight Fraud Framework, a behavioral structure for analyzing financial fraud so that fraud and security teams can describe it the same way. | Reference | Free |
+| [Ambiguous Techniques](https://ctid.mitre.org/projects/ambiguous-techniques/) | Center for Threat-Informed Defense | Method for designing detections of ATT&CK techniques that look like normal activity, aimed at fewer false positives and a better choice of log sources. | Reference | Free |
+| [Threat-Informed Defense for Cloud Security](https://ctid.mitre.org/projects/tid-for-cloud/) | Center for Threat-Informed Defense | Mappings that tie cloud platforms' security capabilities to ATT&CK techniques, for choosing cloud defenses on evidence. | Reference | Free |
+| [INFORM Your Defense](https://ctid.mitre.org/projects/inform-your-defense/) | Center for Threat-Informed Defense | MITRE INFORM, a program-level assessment that scores how far an organization's defenses are shaped by threat knowledge and points to the next improvement. | Reference | Free |
+| [Threat-Informed Defense for the Financial Sector](https://ctid.mitre.org/projects/tid-financial-sector/) | Center for Threat-Informed Defense | Mappings that connect ATT&CK mitigations to the profile the Cyber Risk Institute publishes for financial institutions. | Reference | Free |
+| [Technique Inference Engine](https://ctid.mitre.org/projects/technique-inference-engine/) | Center for Threat-Informed Defense | Machine learning tool that, given the techniques already seen in an intrusion, infers which others the adversary is likely to have used. | Tool | Free |
+| [Defending OT with ATT&CK](https://ctid.mitre.org/projects/defending-ot-with-attack/) | Center for Threat-Informed Defense | Selection of ATT&CK techniques that matter to operational technology environments, drawn together for their threat model. | Reference | Free |
+| [Top ATT&CK Techniques](https://ctid.mitre.org/projects/top-attack-techniques/) | Center for Threat-Informed Defense | Method and calculator for ranking ATT&CK techniques by how common, how pivotal, and how actionable they are, to decide where a defender starts. | Tool | Free |
+| [Threat Modeling with ATT&CK](https://ctid.mitre.org/projects/threat-modeling-with-attack/) | Center for Threat-Informed Defense | Process for bringing ATT&CK into the threat modeling method an organization already uses. | Reference | Free |
+| [Measure, Maximize, and Mature Threat-Informed Defense (M3TID)](https://ctid.mitre.org/projects/measure-maximize-and-mature-threat-informed-defense-m3tid/) | Center for Threat-Informed Defense | Sets out what threat-informed defense means and which activities make it up, with a way to measure how far a security program has adopted them. | Reference | Free |
+| [Sightings Ecosystem](https://ctid.mitre.org/projects/sightings-ecosystem/) | Center for Threat-Informed Defense | Data and analysis on which ATT&CK techniques are seen in real incidents, gathered from contributing organizations. | Reference | Free |
+| [Insider Threat TTP Knowledge Base](https://ctid.mitre.org/projects/insider-threat-ttp-knowledge-base/) | Center for Threat-Informed Defense | Knowledge base of the technical means insiders have used against their own organizations, built from contributed case data. | Reference | Free |
+| [ATT&CK Sync](https://ctid.mitre.org/projects/attack-sync/) | Center for Threat-Informed Defense | Tools and resources for moving a project that depends on ATT&CK from one version of the knowledge base to the next. | Tool | Free |
+| [Sensor Mappings to ATT&CK](https://ctid.mitre.org/projects/sensor-mappings-to-attack/) | Center for Threat-Informed Defense | Mappings from sensors and the events they record to ATT&CK, for judging what a given tool or log lets a defender see. | Reference | Free |
+| [CTI Blueprints](https://ctid.mitre.org/projects/cti-blueprints/) | Center for Threat-Informed Defense | Method, with a prototype tool, for writing narrative threat intelligence reports that also carry structured, machine-readable content. | Tool | Free |
+| [Summiting the Pyramid](https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/) | Center for Threat-Informed Defense | Research project on building and scoring analytics that are harder for an adversary to evade; version 4.0.0 on the day. | Reference | Free |
 | [KEV mappings (Mappings Explorer)](https://ctid.mitre.org/mappings/external/kev/) | Center for Threat-Informed Defense | Mappings Explorer's view of the Known Exploited Vulnerabilities catalog, tying its entries to ATT&CK behaviors; the newest mapped KEV version is from July 2025. | Reference | Free |
 
-Listed here from another domain: KEV mappings (Mappings Explorer) ([Vulnerability management](vulnerability-management.md#prioritization-and-scoring)).
+Listed here from another domain: Summiting the Pyramid ([Detection and response](detection-and-response.md#detection-engineering-and-soc-practice)), KEV mappings (Mappings Explorer) ([Vulnerability management](vulnerability-management.md#prioritization-and-scoring)).
 
 ## Adversary emulation and control testing
 
@@ -52,5 +100,32 @@ How do I test whether a defense works?
 |---|---|---|---|---|
 | [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) | Red Canary, a Zscaler company | Library of small, portable detection tests mapped to ATT&CK techniques; run one to check whether a detection fires. | Dataset or feed | Free |
 | [Apache Caldera](https://github.com/apache/caldera) (formerly MITRE Caldera) | Apache Software Foundation | Adversary emulation platform built on ATT&CK that automates security assessments and assists red teams; started at MITRE. | Tool | Free |
+| [Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) | Center for Threat-Informed Defense | The Center's public collection of emulation plans for known adversaries, which organizations use to test their defenses against the threats they face. | Dataset or feed | Free |
+| [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) | Red Canary | Red Canary's PowerShell module for running the tests defined in the Atomic Red Team project, technique by technique. | Tool | Free |
+| [Atomic Red Team (atomicredteam.io)](https://www.atomicredteam.io/) | Red Canary | Site that explains Atomic Red Team and its companion tools and gathers the documentation and tests from GitHub in one place. | Reference | Free |
+| [ATT&CK Evaluations](https://evals.mitre.org/) | MITRE | MITRE's public evaluations of security products against emulated adversary behavior, with the methodology and results of each round. | Report | Free |
+| [VECTR](https://vectr.io/) | Security Risk Advisors | Platform for planning purple team exercises, recording each test's outcome, and reporting the trend over time; the community edition is free behind a form. | Tool | Free with account |
+| [OpenAEV](https://github.com/OpenAEV-Platform/openaev) | Filigran | Filigran's open platform for validating defenses: it builds scenarios from threat intelligence, runs simulations and atomic tests, and shows what was prevented or detected. | Tool | Freemium |
+| [Infection Monkey](https://github.com/guardicore/monkey) | Guardicore | Guardicore's adversary emulation platform, open source, for gathering evidence of how well a network's defenses hold up. | Tool | Free |
+| [Purple Team Exercise Framework (PTEF)](https://github.com/scythe-io/purple-team-exercise-framework) | SCYTHE | SCYTHE's methodology for designing and running purple team exercises that bring threat intelligence, red, and blue teams together. | Reference | Free |
+| [TIBER-EU](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html) | European Central Bank | The ECB's framework for red team tests led by threat intelligence, setting out how authorities, testers, and tested entities work together. | Standard | Free |
+| [MITRE Caldera for OT Plugins](https://github.com/mitre/caldera-ot) | MITRE | Plugins that extend the Caldera adversary emulation platform to OT protocols such as IEC 61850 and IEC 104, built on ATT&CK for ICS. | Tool | Free |
 
-Of the 14 addresses on this page, 13 were opened and read on 2026-11-25. The one marked \* refused every client used for checking, a script and a browser, so that entry was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: MITRE Caldera for OT Plugins ([ICS, OT, and hardware](ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools)).
+
+## Learning ATT&CK
+
+Where do I learn to use ATT&CK well?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [ATT&CK: Get Started](https://attack.mitre.org/resources/) | MITRE | ATT&CK's own starting page: what the knowledge base is, how to use it and how not to, and where its community meets. | Reference | Free |
+| [ATT&CK FAQ](https://attack.mitre.org/resources/faq/) | MITRE | ATT&CK's answers to common questions about its content, its resources, its relation to other models, and its terms of use. | Reference | Free |
+| [Best Practices for MITRE ATT&CK Mapping](https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping) | CISA | CISA's guide, developed with HSSEDI and the ATT&CK team's help, to mapping observed adversary behavior to ATT&CK techniques. | Reference | Free |
+| [MAD20 (MITRE ATT&CK Defender)](https://mad20.com/) | MAD20 | Paid ATT&CK training and certification program that MITRE originally developed as ATT&CK Defender and MAD20 now runs. | Training or lab | Paid |
+| [AttackIQ Academy](https://www.academy.attackiq.com/) | AttackIQ | AttackIQ's free courses on threat-informed defense, ATT&CK, purple teaming, and breach and attack simulation; taking one needs registration. | Training or lab | Free with account |
+| [ATT&CKcon](https://attack.mitre.org/resources/attackcon/) | MITRE | MITRE ATT&CK's page for ATT&CKcon, its annual conference, linking each edition's presentations; recent editions were in October in McLean, Virginia, and virtual. | Reference | Free |
+
+Listed here from another domain: ATT&CKcon ([Conferences and community events](conferences-and-community-events.md#recorded-talks-and-proceedings)).
+
+Of the 67 addresses on this page, 66 were opened and read between 2026-11-25 and 2026-12-02. The one marked \* refused every client used for checking, a script and a browser, so that entry was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

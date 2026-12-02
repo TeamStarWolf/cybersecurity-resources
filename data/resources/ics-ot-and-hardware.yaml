@@ -232,6 +232,7 @@
   url: "https://attack.mitre.org/matrices/ics/"
   publisher: "MITRE"
   section: threats-and-research
+  also_in: [threat-informed-defense/knowledge-bases]
   kind: reference
   cost: free
   description: "The ATT&CK matrix of tactics and techniques seen against industrial control systems, covering embedded devices, Windows, Linux, and network devices."
@@ -608,6 +609,7 @@
   url: "https://github.com/mitre/caldera-ot"
   publisher: "MITRE"
   section: assessment-and-monitoring-tools
+  also_in: [threat-informed-defense/adversary-emulation]
   kind: tool
   cost: free
   description: "Plugins that extend the Caldera adversary emulation platform to OT protocols such as IEC 61850 and IEC 104, built on ATT&CK for ICS."
