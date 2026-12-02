@@ -295,3 +295,11 @@ entries:
     match: exact
     reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
     opened: "2026-12-02"
+  - url: "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client on most requests; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"

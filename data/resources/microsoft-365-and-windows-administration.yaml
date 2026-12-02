@@ -320,6 +320,7 @@
   url: "https://learn.microsoft.com/en-us/sysinternals/"
   publisher: "Microsoft"
   section: tools-and-references
+  also_in: [detection-and-response/telemetry-and-logging]
   kind: tool
   cost: free
   description: "Microsoft's Sysinternals utilities for diagnosing Windows and Linux systems, with downloads, documentation, and learning resources."

@@ -584,6 +584,7 @@
   url: "https://github.com/Neo23x0/auditd"
   publisher: "Florian Roth (Neo23x0)"
   section: audit-and-assessment-tools
+  also_in: [detection-and-response/telemetry-and-logging]
   kind: dataset
   cost: free
   description: "An audit.rules file for the Linux audit daemon, with README sections including coverage, related projects, validation, the UID_MIN setting, and sources."

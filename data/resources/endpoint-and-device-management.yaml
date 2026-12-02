@@ -362,7 +362,7 @@
   url: "https://osquery.io/"
   publisher: "osquery, a Linux Foundation project"
   section: android-chromeos-and-cross-platform
-  also_in: [detection-and-response/platforms]
+  also_in: [detection-and-response/platforms, detection-and-response/telemetry-and-logging]
   kind: tool
   cost: free
   description: "Exposes an operating system as SQL tables, so that you can query processes, users, and configuration on macOS, Windows, and Linux."

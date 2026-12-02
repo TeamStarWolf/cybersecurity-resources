@@ -20,6 +20,7 @@
   url: "https://www.cisa.gov/stopransomware"
   publisher: "CISA"
   section: united-states
+  also_in: [detection-and-response/incident-response]
   kind: reference
   cost: free
   description: "CISA's ransomware site: guidance on preparation and response, alerts, and a route to report an incident."
@@ -469,6 +470,7 @@
   url: "https://www.first.org/"
   publisher: "FIRST"
   section: coordination-and-law-enforcement
+  also_in: [detection-and-response/incident-response]
   kind: organization
   cost: free
   description: "Membership organization for computer security response teams worldwide; home of CVSS, EPSS, TLP, and the PSIRT framework."
@@ -511,6 +513,7 @@
   url: "https://www.nomoreransom.org/"
   publisher: "Europol, the Dutch police, Kaspersky, and McAfee"
   section: coordination-and-law-enforcement
+  also_in: [detection-and-response/incident-response]
   kind: service
   cost: free
   description: "Help for ransomware victims to recover files without paying, including a check for available decryption tools."
