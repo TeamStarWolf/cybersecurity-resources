@@ -35,6 +35,7 @@
   url: "https://atlas.mitre.org/"
   publisher: "MITRE"
   section: knowledge-bases
+  also_in: [ai-and-emerging-tech/threats-and-incidents]
   kind: reference
   cost: free
   description: "Knowledge base of adversary tactics and techniques involving AI systems, with mitigations and case studies."
