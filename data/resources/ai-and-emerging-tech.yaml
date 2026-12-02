@@ -586,7 +586,7 @@
     status: 200
     final: "https://simonwillison.net/tags/prompt-injection/"
     how: script
-  notes: "The page title is Simon Willison on prompt-injection. Its opening line defines prompt injection as an attack against applications built on large language models and links the post that introduced it. The weblog offers a paid sponsor newsletter option; the posts are free to read."
+  notes: "The page title is Simon Willison on prompt-injection. Its opening line defines prompt injection as an attack against applications built on large language models and links the post that introduced it. The page carries a sponsor's banner and links a newsletter; the posts open without an account."
 
 - id: microsoft-failure-modes-in-machine-learning
   name: "Failure Modes in Machine Learning"
