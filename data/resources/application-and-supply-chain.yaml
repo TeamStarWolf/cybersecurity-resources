@@ -102,3 +102,918 @@
     status: 200
     final: "https://owasp.org/projects/threat-dragon"
     how: script
+
+- id: owasp-api-security-top-10
+  name: "OWASP API Security Top 10"
+  url: "https://api-security.owasp.org/"
+  publisher: "OWASP Foundation"
+  section: standards-and-guides
+  kind: standard
+  cost: free
+  description: "OWASP's ranking of the ten biggest risks to APIs, led by broken object level authorization; the 2023 edition is current and 2019 remains available."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://api-security.owasp.org/"
+    how: script
+  notes: "The lead, owasp.org/API-Security/, redirects to api-security.owasp.org. The site's menu offers the 2023 and 2019 editions."
+
+- id: owasp-proactive-controls
+  name: "OWASP Top 10 Proactive Controls"
+  url: "https://top10proactive.owasp.org/"
+  publisher: "OWASP Foundation"
+  section: standards-and-guides
+  kind: standard
+  cost: free
+  description: "Ten security techniques OWASP wants built into every software project, written for developers; the 2024 list starts with access control and cryptography."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://top10proactive.owasp.org/"
+    how: script
+  notes: "The site keeps the 2024, 2018, 2016, and 2014 lists and a draft of the next one."
+
+- id: owasp-devsecops-guideline
+  name: "OWASP DevSecOps Guideline"
+  url: "https://owasp.org/projects/devsecops-guideline"
+  publisher: "OWASP Foundation"
+  section: standards-and-guides
+  kind: reference
+  cost: free
+  description: "OWASP's guide to adding security checks to a DevOps pipeline while keeping delivery fast, with a vendor-neutral selection of tools for each control."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/devsecops-guideline"
+    how: script
+  notes: "The lead, owasp.org/www-project-devsecops-guideline/, redirects to owasp.org/projects/devsecops-guideline."
+
+- id: owasp-top-10-ci-cd
+  name: "OWASP Top 10 CI/CD Security Risks"
+  url: "https://owasp.org/projects/top-10-cicd-security-risks"
+  publisher: "OWASP Foundation"
+  section: standards-and-guides
+  kind: standard
+  cost: free
+  description: "OWASP's ten main risks to build and deployment pipelines, among them insufficient flow control, dependency chain abuse, and poisoned pipeline execution."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/top-10-cicd-security-risks"
+    how: script
+  notes: "The lead, owasp.org/www-project-top-10-ci-cd-security-risks/, redirects to owasp.org/projects/top-10-cicd-security-risks. The page calls it an OWASP lab project."
+
+- id: owasp-secure-headers
+  name: "OWASP Secure Headers Project"
+  url: "https://owasp.org/projects/secure-headers-project"
+  publisher: "OWASP Foundation"
+  section: standards-and-guides
+  kind: reference
+  cost: free
+  description: "OWASP project on the HTTP response headers that harden a site in the browser: what each header does, with technical references and tools."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/secure-headers-project"
+    how: script
+  notes: "The lead, owasp.org/www-project-secure-headers/, redirects to owasp.org/projects/secure-headers-project. The project also calls itself OSHP."
+
+- id: nist-ssdf
+  name: "NIST SP 800-218"
+  url: "https://csrc.nist.gov/pubs/sp/800/218/final"
+  publisher: "NIST"
+  section: standards-and-guides
+  kind: standard
+  cost: free
+  description: "NIST's Secure Software Development Framework, version 1.1 of 2022: a core set of secure development practices to fold into any software life cycle model."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/218/final"
+    how: script
+  notes: "Title: Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities. Published February 2022; it superseded a 2020 white paper. The catalog's record for SP 800-218A, the companion for generative AI, sits in AI and emerging tech."
+
+- id: microsoft-sdl
+  name: "Microsoft Security Development Lifecycle (SDL)"
+  url: "https://www.microsoft.com/en-us/securityengineering/sdl"
+  publisher: "Microsoft"
+  section: standards-and-guides
+  kind: reference
+  cost: free
+  description: "Microsoft's account of how it builds security into development and operations, with its SDL practices and guidance for adopting them in another organization."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.microsoft.com/en-us/securityengineering/sdl"
+    how: script
+  notes: "The site's menu also leads to Microsoft's pages on the Secure Supply Chain Consumption Framework."
+
+- id: mdn-web-security
+  name: "Security on the web (MDN)"
+  url: "https://developer.mozilla.org/en-US/docs/Web/Security"
+  publisher: "Mozilla"
+  section: standards-and-guides
+  kind: documentation
+  cost: free
+  description: "Mozilla's developer documentation on web security: how websites and their users are attacked, with guides to the defenses a website should have."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://developer.mozilla.org/en-US/docs/Web/Security"
+    how: script
+  notes: "The page heading is Security. It groups its guides by topic, such as authentication and third-party resources."
+
+- id: openssf-concise-guide
+  name: "Concise Guide for Developing More Secure Software"
+  url: "https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software"
+  publisher: "OpenSSF Best Practices Working Group"
+  section: standards-and-guides
+  kind: reference
+  cost: free
+  description: "Short checklist from OpenSSF's best practices group for any developer: steps for securing development, builds, and distribution, with links to further reading."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software"
+    how: script
+  notes: "The page carries the date 2023-06-14 and says the tools and services it names are examples only."
+
+- id: cisa-memory-safe-roadmaps
+  name: "The Case for Memory Safe Roadmaps"
+  url: "https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps"
+  publisher: "CISA"
+  section: standards-and-guides
+  kind: reference
+  cost: free
+  description: "CISA guidance of December 2023 urging software makers to move to memory-safe languages and to publish a roadmap showing customers how they will."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps"
+    how: script
+  notes: "Published December 6, 2023. The full title continues: Why Both C-Suite Executives and Technical Experts Need to Take Memory Safe Coding Seriously. The page links the document, which was not downloaded."
+
+- id: threat-modeling-manifesto
+  name: "Threat Modeling Manifesto"
+  url: "https://www.threatmodelingmanifesto.org/"
+  publisher: "Threat Modeling Manifesto authors"
+  section: design-tools
+  kind: reference
+  cost: free
+  description: "Short statement of what threat modeling is, the four questions it asks, and the values, principles, patterns, and anti-patterns its authors agree on."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.threatmodelingmanifesto.org/"
+    how: script
+  notes: "Publisher: the page names no organization in its footer; the manifesto is written in the first person plural by its group of authors."
+
+- id: owasp-pytm
+  name: "pytm"
+  url: "https://github.com/OWASP/pytm"
+  publisher: "OWASP Foundation"
+  section: design-tools
+  kind: tool
+  cost: free
+  description: "Python framework in which a system is described in code and pytm generates data flow diagrams, sequence diagrams, and a list of threats to it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/OWASP/pytm"
+    how: script
+  notes: "Publisher is the repository's owner, the OWASP organization on GitHub. The repository carries a license file GitHub does not classify. Last commit 2026-11-24."
+
+- id: microsoft-threat-modeling-tool
+  name: "Microsoft threat modeling tools"
+  url: "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"
+  publisher: "Microsoft"
+  section: design-tools
+  kind: tool
+  cost: free
+  description: "Microsoft's page comparing its two threat modeling tools: the browser-based, open-source SecureDesignStudio and the Windows Threat Modeling Tool with STRIDE-based threat generation."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"
+    how: script
+  notes: "The page title names both tools. It says SecureDesignStudio runs on Windows, macOS, and Linux and adds scenario-based modeling and a combined security and privacy review; it is MIT-licensed, and its AI-assisted features are optional and need a separately configured model provider."
+
+- id: threagile
+  name: "Threagile"
+  url: "https://threagile.io/"
+  publisher: "Christian Schneider"
+  section: design-tools
+  kind: tool
+  cost: free
+  description: "Open-source toolkit that reads an architecture described in YAML, runs risk rules against it, and writes a report with data flow diagrams and mitigation advice."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://threagile.io/"
+    how: script
+  notes: "Publisher from the footer copyright. The code is under MIT in its repository, whose last commit on the day was 2026-04-08."
+
+- id: owasp-cornucopia
+  name: "OWASP Cornucopia"
+  url: "https://owasp.org/projects/cornucopia"
+  publisher: "OWASP Foundation"
+  section: design-tools
+  kind: tool
+  cost: free
+  description: "Card game from OWASP that helps development teams draw out application security requirements and turn them into user stories."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/cornucopia"
+    how: script
+  notes: "The lead, owasp.org/www-project-cornucopia/, redirects to owasp.org/projects/cornucopia. The page says the game was first used in 2012 and has grown in 2023, 2024, and 2025."
+
+- id: linddun
+  name: "LINDDUN"
+  url: "https://linddun.org/"
+  publisher: "DistriNet Research Unit, KU Leuven"
+  section: design-tools
+  kind: reference
+  cost: free
+  description: "Privacy threat modeling framework from KU Leuven: its seven threat types, support for analyzing a system early in development, and the LINDDUN GO threat cards."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://linddun.org/"
+    how: script
+  notes: "Publisher from the footer. The name spells out the threat types, beginning with linking, identifying, and non-repudiation."
+
+- id: elevation-of-privilege-game
+  name: "Elevation of Privilege card game"
+  url: "https://shostack.org/games/elevation-of-privilege"
+  publisher: "Shostack + Associates"
+  section: design-tools
+  kind: tool
+  cost: free
+  description: "Adam Shostack's card game for getting started with threat modeling; its files can be downloaded under a Creative Commons license, and physical copies are sold."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://shostack.org/games/elevation-of-privilege"
+    how: script
+  notes: "The page says the game dates from 2010, that printed copies come from a games company, and that the files are on GitHub and at Microsoft. No file was downloaded."
+
+- id: semgrep
+  name: "Semgrep Community Edition"
+  url: "https://github.com/semgrep/semgrep"
+  publisher: "Semgrep"
+  section: code-and-application-testing
+  kind: tool
+  cost: freemium
+  description: "Open-source code scanner that matches code against patterns written like source code, in 30+ languages; the maker's commercial platform adds cross-file analysis and proprietary rules."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/semgrep/semgrep"
+    how: script
+  notes: "LGPL-2.1. The README says the Community Edition analyzes within a single function or file and recommends the maker's AppSec Platform for security work; the maker's pricing page, read the same day, lists a Free Edition beside paid plans. Last commit 2026-11-30."
+
+- id: codeql
+  name: "CodeQL"
+  url: "https://codeql.github.com/"
+  publisher: "GitHub"
+  section: code-and-application-testing
+  kind: tool
+  cost: freemium
+  description: "GitHub's code analysis engine, which treats code as data to query for vulnerability patterns; no charge for open-source projects and research, licensed for other use."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://codeql.github.com/"
+    how: script
+  notes: "The page says CodeQL is free for research and open source and that downloading means accepting the GitHub CodeQL Terms and Conditions; what other use costs was not read. The queries and libraries are under MIT in their repository."
+
+- id: bandit
+  name: "Bandit"
+  url: "https://github.com/PyCQA/bandit"
+  publisher: "PyCQA (Python Code Quality Authority)"
+  section: code-and-application-testing
+  kind: tool
+  cost: free
+  description: "Scanner that builds a syntax tree from each Python file and runs plugins against it to flag common security problems."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/PyCQA/bandit"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository's owner. Last commit 2026-11-30."
+
+- id: gosec
+  name: "gosec"
+  url: "https://github.com/securego/gosec"
+  publisher: "Secure Go"
+  section: code-and-application-testing
+  kind: tool
+  cost: free
+  description: "Security checker for Go that scans the code's syntax tree and SSA form with pattern rules and taint analysis."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/securego/gosec"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository's owner. An optional feature asks an AI provider for fix suggestions and needs that provider's API key; scanning does not. Last commit 2026-12-01."
+
+- id: brakeman
+  name: "Brakeman"
+  url: "https://brakemanscanner.org/"
+  publisher: "Justin Collins"
+  section: code-and-application-testing
+  kind: tool
+  cost: freemium
+  description: "Scans Ruby on Rails code for security flaws by static analysis; free for non-commercial use, while commercial use needs a paid license."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://brakemanscanner.org/"
+    how: script
+  notes: "The site calls Brakeman a free scanner. Its repository's LICENSE.md, read the same day, is the Brakeman Public Use License from Synopsys, Inc.: commercial uses, such as offering it as a service or shipping it in a product, need a commercial license; other use is without charge. Publisher is the repository's owner."
+
+- id: find-security-bugs
+  name: "Find Security Bugs"
+  url: "https://find-sec-bugs.github.io/"
+  publisher: "Find Security Bugs project"
+  section: code-and-application-testing
+  kind: tool
+  cost: free
+  description: "SpotBugs plugin that audits Java web applications for 144 vulnerability types, with IDE plugins and Maven, Ant, Jenkins, and SonarQube integration."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://find-sec-bugs.github.io/"
+    how: script
+  notes: "LGPL. Version 1.14.0 on the day. The footer says the project was created by Philippe Arteau; its GitHub organization is named OWASP Find Security Bugs."
+
+- id: sonarqube-community
+  name: "SonarQube Community Build"
+  url: "https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/"
+  publisher: "SonarSource"
+  section: code-and-application-testing
+  kind: tool
+  cost: freemium
+  description: "Free, open-source edition of SonarQube that reviews code for quality and security problems in CI; paid editions add deeper security analysis, languages, and reporting."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/"
+    how: script
+  notes: "Publisher from the footer copyright, SonarSource Sarl. The page's comparison lists what the paid editions add, among them dependency analysis, secret detection, and compliance reporting."
+
+- id: mobsf
+  name: "Mobile Security Framework (MobSF)"
+  url: "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
+  publisher: "MobSF"
+  section: code-and-application-testing
+  kind: tool
+  cost: free
+  description: "Tests mobile apps on Android, iOS, and Windows with static and dynamic analysis; used for malware analysis, privacy review, and penetration testing."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
+    how: script
+  notes: "GPL-3.0. Publisher is the repository's owner, the Mobile Security Framework organization. Last commit 2026-11-18."
+
+- id: checkov
+  name: "Checkov"
+  url: "https://www.checkov.io/"
+  publisher: "Palo Alto Networks (Prisma Cloud)"
+  section: code-and-application-testing
+  kind: tool
+  cost: free
+  description: "Open-source scanner that checks infrastructure as code, including Terraform, CloudFormation, Kubernetes, and Helm, for cloud misconfigurations before deployment."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.checkov.io/"
+    how: script
+  notes: "The page's summary says Checkov by Bridgecrew and its footer links Prisma Cloud; the repository's owner is the PANW AppSec organization, and the code is under Apache-2.0 there."
+
+- id: sarif
+  name: "SARIF 2.1.0"
+  url: "https://www.oasis-open.org/standard/sarif-v2-1-0/"
+  publisher: "OASIS"
+  section: code-and-application-testing
+  kind: standard
+  cost: free
+  description: "OASIS standard, approved in 2019, that gives static analysis tools one shared format for their results; the page links the specification."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.oasis-open.org/standard/sarif-v2-1-0/"
+    how: script
+  notes: "The lead, a site at azurewebsites.net, returned 403 with a no-permission page; this record is the standard's page at OASIS. SARIF stands for Static Analysis Results Interchange Format. Approved 23 July 2019; the latest specification text adds errata of 2023."
+
+- id: deps-dev
+  name: "Open Source Insights (deps.dev)"
+  url: "https://deps.dev/"
+  publisher: "Google"
+  section: dependencies-secrets-and-sboms
+  kind: service
+  cost: free
+  description: "Google's service for exploring a package's dependency graph, with advisories, licenses, and releases, across npm, Go, Maven, PyPI, NuGet, Cargo, and RubyGems."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://deps.dev/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. It says the data is also offered through a free API and a BigQuery dataset. Publisher from the footer copyright, Google LLC."
+
+- id: pip-audit
+  name: "pip-audit"
+  url: "https://github.com/pypa/pip-audit"
+  publisher: "Python Packaging Authority (PyPA)"
+  section: dependencies-secrets-and-sboms
+  kind: tool
+  cost: free
+  description: "Checks the packages in a Python environment or requirements file against PyPA's advisory database and can upgrade the vulnerable ones."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/pypa/pip-audit"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository's owner. Last commit 2026-11-19."
+
+- id: govulncheck
+  name: "Go Vulnerability Management"
+  url: "https://go.dev/doc/security/vuln/"
+  publisher: "Go team"
+  section: dependencies-secrets-and-sboms
+  kind: documentation
+  cost: free
+  description: "How Go handles known vulnerabilities: the curated Go vulnerability database, the govulncheck command, and the same data on the package discovery site."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://go.dev/doc/security/vuln/"
+    how: script
+  notes: "The page says the Go team curates the reports and calls the project a work in progress under active development. Publisher as the page names it."
+
+- id: dependabot-documentation
+  name: "Securing your supply chain (GitHub Docs)"
+  url: "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain"
+  publisher: "GitHub"
+  section: dependencies-secrets-and-sboms
+  kind: documentation
+  cost: free
+  description: "GitHub's how-to guides for its supply chain features: the dependency graph, dependency review, Dependabot alerts and updates, and releases and artifacts that can be audited."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain"
+    how: script
+  notes: "The lead was the Dependabot documentation address, which redirects to this page. This record is the documentation; which GitHub plans include each feature was not read."
+
+- id: renovate
+  name: "Renovate"
+  url: "https://docs.renovatebot.com/"
+  publisher: "Mend"
+  section: dependencies-secrets-and-sboms
+  kind: tool
+  cost: free
+  description: "Opens pull requests to update dependencies and lock files across many languages and code hosts, on a schedule you set; documentation for the open-source CLI."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.renovatebot.com/"
+    how: script
+  notes: "The page title is Mend Renovate CLI Docs. The code is under AGPL-3.0 in its repository. The docs list Mend-hosted apps as another way to run it; their terms were not read."
+
+- id: detect-secrets
+  name: "detect-secrets"
+  url: "https://github.com/Yelp/detect-secrets"
+  publisher: "Yelp"
+  section: dependencies-secrets-and-sboms
+  kind: tool
+  cost: free
+  description: "Finds secrets in a code base and records them in a baseline file, so later scans flag only newly added ones."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Yelp/detect-secrets"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-04-02."
+
+- id: github-secret-scanning
+  name: "Secret scanning (GitHub Docs)"
+  url: "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"
+  publisher: "GitHub"
+  section: dependencies-secrets-and-sboms
+  kind: documentation
+  cost: free
+  description: "GitHub's explanation of secret scanning: how committed credentials are detected and reported; free on public repositories, and part of a paid product on private ones."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"
+    how: script
+  notes: "The lead address redirects to this page. The page says scanning runs automatically for free on public repositories and needs GitHub Secret Protection on organization-owned private and internal ones. Cost is for reading the documentation."
+
+- id: slsa
+  name: "SLSA (Supply-chain Levels for Software Artifacts)"
+  url: "https://slsa.dev/"
+  publisher: "SLSA Framework"
+  section: supply-chain-frameworks
+  kind: standard
+  cost: free
+  description: "Security framework that sets graded levels of assurance for how software is built and its integrity protected, as a common language for supply chain security."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://slsa.dev/"
+    how: script
+  notes: "The site offered versions 1.2 and 1.1 of the specification and a working draft on the day. Publisher is the project's own name; the site's footer names no organization."
+
+- id: in-toto
+  name: "in-toto"
+  url: "https://in-toto.io/"
+  publisher: "in-toto Authors"
+  section: supply-chain-frameworks
+  kind: standard
+  cost: free
+  description: "Open metadata standard and tools that record which supply chain steps ran, who ran them, and in what order, so a consumer can verify them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://in-toto.io/"
+    how: script
+  notes: "Publisher from the footer copyright. The page says its libraries and tools are Apache-licensed."
+
+- id: sigstore
+  name: "Sigstore"
+  url: "https://www.sigstore.dev/"
+  publisher: "The Linux Foundation"
+  section: supply-chain-frameworks
+  kind: tool
+  cost: free
+  description: "Open-source tools for signing and verifying software artifacts with short-lived certificates and a transparent public ledger, so signers need not guard long-lived keys."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sigstore.dev/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. Publisher from the footer copyright. The page names Cosign as the signing tool."
+
+- id: tuf
+  name: "The Update Framework (TUF)"
+  url: "https://theupdateframework.io/"
+  publisher: "TUF Authors"
+  section: supply-chain-frameworks
+  kind: standard
+  cost: free
+  description: "Specification and reference framework that protects software update systems, keeping them safe even when a repository or signing key is compromised."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://theupdateframework.io/"
+    how: script
+  notes: "Publisher from the footer copyright. Site content is under CC BY 4.0."
+
+- id: openssf
+  name: "Open Source Security Foundation (OpenSSF)"
+  url: "https://openssf.org/"
+  publisher: "Linux Foundation"
+  section: supply-chain-frameworks
+  kind: organization
+  cost: free
+  description: "Linux Foundation body where companies and maintainers collaborate to make open source software more secure: working groups, projects, guides, and free courses."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://openssf.org/"
+    how: script
+  notes: "The page title calls it a Linux Foundation project. Membership is for organizations; the guides and courses the page links are open to anyone."
+
+- id: openssf-scorecard
+  name: "OpenSSF Scorecard"
+  url: "https://scorecard.dev/"
+  publisher: "OpenSSF"
+  section: supply-chain-frameworks
+  kind: tool
+  cost: free-with-account
+  description: "Automated checks that rate an open-source repository for risky practices, run as a GitHub Action on your code or from the command line on anyone's."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://scorecard.dev/"
+    how: script
+  notes: "The page says running it needs a GitHub personal access token, which takes a GitHub account. The code is under Apache-2.0 in its repository."
+
+- id: openssf-best-practices-badge
+  name: "OpenSSF Best Practices Badge"
+  url: "https://www.bestpractices.dev/en"
+  publisher: "OpenSSF"
+  section: supply-chain-frameworks
+  kind: service
+  cost: free
+  description: "Program in which open-source projects self-certify against published criteria to earn a badge; the site shows the criteria and the projects taking part."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.bestpractices.dev/en"
+    how: script
+  notes: "The page says projects certify voluntarily and at no cost. Entering a project needs a sign-in, which was not done; the criteria and project pages open without one. The lead, bestpractices.dev, serves this page at /en."
+
+- id: s2c2f
+  name: "Secure Supply Chain Consumption Framework (S2C2F)"
+  url: "https://github.com/ossf/s2c2f"
+  publisher: "OpenSSF"
+  section: supply-chain-frameworks
+  kind: standard
+  cost: free
+  description: "Framework for taking open-source dependencies into a developer workflow safely: practices that apply whatever the tooling, and an implementation guide organized as a maturity model."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ossf/s2c2f"
+    how: script
+  notes: "The README says the project sits in OpenSSF's Supply Chain Integrity Working Group. The repository carries a license file GitHub does not classify. Last commit 2025-05-26."
+
+- id: cisa-sbom
+  name: "Software Bill of Materials (SBOM)"
+  url: "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom"
+  publisher: "CISA"
+  section: supply-chain-frameworks
+  kind: reference
+  cost: free
+  description: "CISA's SBOM hub: what a software bill of materials is, the community work CISA convenes on it, and its published guidance and resources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom"
+    how: script
+  notes: "The lead, cisa.gov/sbom, redirects to this page under the agency's supply chain security topic."
+
+- id: nist-sp-800-161
+  name: "NIST SP 800-161 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  publisher: "NIST"
+  section: supply-chain-frameworks
+  kind: standard
+  cost: free
+  description: "NIST's guidance on identifying, assessing, and reducing cybersecurity risk in the supply chain at every level of an organization; first published 2022, updated November 2024."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+    how: script
+  notes: "Title: Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations. The page's date line reads May 2022, includes updates as of 11-01-2024. A planning note of December 2, 2025 announces a fillable assessment questionnaire."
+
+- id: github-actions-security-hardening
+  name: "Secure use reference (GitHub Actions)"
+  url: "https://docs.github.com/en/actions/reference/security/secure-use"
+  publisher: "GitHub"
+  section: supply-chain-frameworks
+  kind: documentation
+  cost: free
+  description: "GitHub's security practices for writing Actions workflows: handling secrets, avoiding script injection, vetting third-party actions, limiting token permissions, and securing self-hosted runners."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.github.com/en/actions/reference/security/secure-use"
+    how: script
+  notes: "The lead was the older security hardening address, which redirects to this page."
+
+- id: npm-provenance
+  name: "Generating provenance statements (npm Docs)"
+  url: "https://docs.npmjs.com/generating-provenance-statements/"
+  publisher: "npm"
+  section: supply-chain-frameworks
+  kind: documentation
+  cost: free
+  description: "npm's guide to publishing packages with provenance statements, public records of a package's build origin and publisher."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.npmjs.com/generating-provenance-statements/"
+    how: script
+  notes: "Part of the npm registry documentation."
+
+- id: pypi-trusted-publishers
+  name: "PyPI Trusted Publishers"
+  url: "https://docs.pypi.org/trusted-publishers/"
+  publisher: "Python Software Foundation"
+  section: supply-chain-frameworks
+  kind: documentation
+  cost: free
+  description: "PyPI's documentation for Trusted Publishing: uploading from automation with short-lived OpenID Connect tokens instead of stored API tokens, and how to set it up."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.pypi.org/trusted-publishers/"
+    how: script
+  notes: "The page heading is Publishing to PyPI with a Trusted Publisher. Publisher as on the catalog's other PyPI records."
+
+- id: reproducible-builds
+  name: "Reproducible Builds"
+  url: "https://reproducible-builds.org/"
+  publisher: "Reproducible Builds project"
+  section: supply-chain-frameworks
+  kind: organization
+  cost: free
+  description: "Project promoting build practices that let anyone verify a binary really comes from its source, with a getting-started guide for delivering such software."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://reproducible-builds.org/"
+    how: script
+  notes: "Publisher is the project's own name; the page read names no legal body."
+
+- id: guac
+  name: "GUAC (Graph for Understanding Artifact Composition)"
+  url: "https://guac.sh/"
+  publisher: "GUAC (LF Projects)"
+  section: supply-chain-frameworks
+  kind: tool
+  cost: free
+  description: "Open-source tool that builds a graph from SBOMs and other security metadata about software, so the relationships between pieces of software can be queried."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://guac.sh/"
+    how: script
+  notes: "Publisher from the footer, GUAC a Series of LF Projects, LLC. The same page also introduces the Trustify project. The code is under Apache-2.0 in its repository."
+
+- id: aflplusplus
+  name: "AFL++"
+  url: "https://aflplus.plus/"
+  publisher: "AFLplusplus"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Community-maintained successor to the AFL fuzzer: afl-fuzz with many mutators, source and binary instrumentation modes, and corpus minimization tools."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aflplus.plus/"
+    how: script
+  notes: "The page says AFL itself has not been updated since November 2017. Publisher is the project's own name."
+
+- id: libfuzzer
+  name: "libFuzzer"
+  url: "https://llvm.org/docs/LibFuzzer.html"
+  publisher: "LLVM Project"
+  section: fuzzing
+  kind: documentation
+  cost: free
+  description: "LLVM's documentation for libFuzzer, a coverage-guided fuzzing engine that runs inside the process of the code being tested: writing a target, options, and corpus handling."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://llvm.org/docs/LibFuzzer.html"
+    how: script
+  notes: "Part of the LLVM documentation."
+
+- id: oss-fuzz
+  name: "OSS-Fuzz"
+  url: "https://google.github.io/oss-fuzz/"
+  publisher: "Google"
+  section: fuzzing
+  kind: service
+  cost: free
+  description: "Google's continuous fuzzing service for open-source projects it accepts as widely used or critical; the documentation covers integrating a project in each supported language."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://google.github.io/oss-fuzz/"
+    how: script
+  notes: "The page says OSS-Fuzz was launched in 2016 and supports C/C++, Rust, Go, Python, Java/JVM, JavaScript, and Lua. Its page on accepting projects says a project must have a significant user base or be critical to global IT infrastructure."
+
+- id: clusterfuzz
+  name: "ClusterFuzz"
+  url: "https://google.github.io/clusterfuzz/"
+  publisher: "Google"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Google's open-source fuzzing infrastructure, the backend of OSS-Fuzz; production use runs in your own Google Cloud project, while a local instance works for testing."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://google.github.io/clusterfuzz/"
+    how: script
+  notes: "The prerequisites page, read the same day, says many features depend on Google Cloud Platform services and that local development is supported on Linux only. The production setup page says one added service should not incur additional charges, which implies the cloud project itself is charged; no price was read. The code is under Apache-2.0 in its repository. Cost is for the software."
+
+- id: honggfuzz
+  name: "Honggfuzz"
+  url: "https://github.com/google/honggfuzz"
+  publisher: "Google"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "General-purpose fuzzer guided by software and hardware code coverage; it uses multiple processes and threads and has a persistent fuzzing mode."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/google/honggfuzz"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository's owner. Last commit 2026-09-25."
+
+- id: fuzzing-book
+  name: "The Fuzzing Book"
+  url: "https://www.fuzzingbook.org/"
+  publisher: "Andreas Zeller's group at CISPA"
+  section: fuzzing
+  kind: training
+  cost: free
+  description: "Textbook, readable in the browser, on generating software tests automatically; each chapter comes with executable code."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fuzzingbook.org/"
+    how: script
+  notes: "Publisher from the name of the book's GitHub organization. The repository's last commit on the day was 2026-01-22."
+
+- id: rust-fuzz-book
+  name: "Rust Fuzz Book"
+  url: "https://rust-fuzz.github.io/book/"
+  publisher: "Rust Fuzzing Authority"
+  section: fuzzing
+  kind: documentation
+  cost: free
+  description: "Guide to fuzz testing Rust code with the two tools it documents, cargo-fuzz and afl.rs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rust-fuzz.github.io/book/"
+    how: script
+  notes: "Publisher is the name of the book's GitHub organization."
+
+- id: go-fuzzing
+  name: "Go Fuzzing"
+  url: "https://go.dev/doc/security/fuzz/"
+  publisher: "Go team"
+  section: fuzzing
+  kind: documentation
+  cost: free
+  description: "Go's documentation for the fuzzing built into its toolchain since Go 1.18: writing fuzz tests, running them, and reading the output."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://go.dev/doc/security/fuzz/"
+    how: script
+  notes: "The page says native Go fuzz tests are supported by OSS-Fuzz and links a tutorial."
+
+- id: jazzer
+  name: "Jazzer"
+  url: "https://github.com/CodeIntelligenceTesting/jazzer"
+  publisher: "Code Intelligence"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Fuzzer for Java and other JVM languages that runs inside the process with coverage feedback; based on libFuzzer, from Code Intelligence."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/CodeIntelligenceTesting/jazzer"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-11-09."
+
+- id: atheris
+  name: "Atheris"
+  url: "https://github.com/google/atheris"
+  publisher: "Google"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Python fuzzing engine with coverage feedback, based on libFuzzer, that can also fuzz extension modules compiled for CPython."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/google/atheris"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository's owner. Last commit 2026-06-17."
+
+- id: restler
+  name: "RESTler"
+  url: "https://github.com/microsoft/restler-fuzzer"
+  publisher: "Microsoft"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Stateful fuzzer for REST APIs: it reads an OpenAPI specification, infers dependencies between requests, and sends sequences of calls to find security and reliability bugs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/microsoft/restler-fuzzer"
+    how: script
+  notes: "MIT license. Last commit 2026-02-13."
+
+- id: boofuzz
+  name: "boofuzz"
+  url: "https://github.com/jtpereyda/boofuzz"
+  publisher: "Joshua Pereyda"
+  section: fuzzing
+  kind: tool
+  cost: free
+  description: "Network protocol fuzzing framework, a fork of and successor to Sulley, written in Python and built to be extended."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/jtpereyda/boofuzz"
+    how: script
+  notes: "GPL-2.0. Publisher is the repository's owner. Last commit 2026-09-21."

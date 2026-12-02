@@ -394,6 +394,7 @@
   url: "https://github.com/gitleaks/gitleaks"
   publisher: "Gitleaks"
   section: passwords-and-secrets
+  also_in: [application-and-supply-chain/dependencies-secrets-and-sboms]
   kind: tool
   cost: free
   maintenance:
@@ -411,6 +412,7 @@
   url: "https://github.com/trufflesecurity/trufflehog"
   publisher: "Truffle Security Co."
   section: passwords-and-secrets
+  also_in: [application-and-supply-chain/dependencies-secrets-and-sboms]
   kind: tool
   cost: freemium
   description: "Scans places including Git, logs, object stores, and filesystems for credentials, classifies them, and can report only verified ones; the enterprise edition is paid."

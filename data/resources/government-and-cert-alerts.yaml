@@ -34,6 +34,7 @@
   url: "https://www.cisa.gov/securebydesign"
   publisher: "CISA"
   section: united-states
+  also_in: [application-and-supply-chain/standards-and-guides]
   kind: reference
   cost: free
   description: "CISA's Secure by Design pages: what the idea means, a pledge for software manufacturers, guidance on implementing the principles, and resources on memory safety."

@@ -279,6 +279,7 @@
   url: "https://securityheaders.com/"
   publisher: "Snyk"
   section: web-and-tls-testers
+  also_in: [application-and-supply-chain/code-and-application-testing]
   kind: service
   cost: free
   description: "Scans a site's HTTP response headers and grades them from A+ to F, with boards of recent scans and of the best and worst results."
@@ -294,6 +295,7 @@
   url: "https://developer.mozilla.org/en-US/observatory"
   publisher: "Mozilla"
   section: web-and-tls-testers
+  also_in: [application-and-supply-chain/code-and-application-testing]
   kind: service
   cost: free
   description: "Mozilla's free scanner on MDN: enter a site to have its HTTP headers and related security settings graded; the FAQ covers its limits."
@@ -309,6 +311,7 @@
   url: "https://csp-evaluator.withgoogle.com/"
   publisher: "Google"
   section: web-and-tls-testers
+  also_in: [application-and-supply-chain/code-and-application-testing]
   kind: service
   cost: free
   description: "Google's checker for how well a Content Security Policy blocks cross-site scripting, by CSP version, with sample policies; also a Chrome extension."

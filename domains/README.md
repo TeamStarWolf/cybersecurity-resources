@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1584 resources in 34 domains. A domain is listed without a link until it holds its first resource.
+1645 resources in 34 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -19,7 +19,7 @@ These follow the domain pages of the TeamStarWolf library, in the same order.
 | [Network security](network-security.md) | Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols. | Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security. | 2 |
 | [Cloud and infrastructure](cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages. | Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs. | 13 |
 | [Platform hardening](platform-hardening.md) | Security baselines and hardening guidance for Windows, Linux, macOS, and mobile devices. | Managing fleets of devices sits in Endpoint and device management; framework-level control catalogs sit in GRC and security program. | 44 |
-| [Application and supply chain security](application-and-supply-chain.md) | Standards, testing guides, and tools for building and verifying secure software and its supply chain. | Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management. | 7 |
+| [Application and supply chain security](application-and-supply-chain.md) | Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing. | Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management; securing AI models and their supply chain sits in AI and emerging tech. | 68 |
 | [Identity and data protection](identity-and-data-protection.md) | Identity and access security, Active Directory defense, passwords, zero trust, cryptography, and protecting data. | Administering a directory or identity provider sits in Identity and directory services administration; Active Directory attack tools sit in Offensive security. | 55 |
 | [AI and emerging tech](ai-and-emerging-tech.md) | Securing AI and machine learning systems and testing them, AI agents and the Model Context Protocol, synthetic media and content provenance, and blockchain and smart contract security. | General application security standards sit in Application and supply chain security; cryptography sits in Identity and data protection. | 122 |
 | [ICS, OT, and hardware](ics-ot-and-hardware.md) | Industrial control systems and operational technology, their protocols and assessment tools, firmware and embedded analysis, IoT and connected products, and the security of hardware and platform firmware. | ICS vendor advisories sit in Vendor advisories and PSIRTs; government ICS advisories sit in Government and CERT alerts; test hardware and how to operate it sit in Security hardware and gear. | 78 |

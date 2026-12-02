@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1584 resources in 34 domains. 1578 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 1645 resources in 34 domains. 1639 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -24,6 +24,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Find or write a detection | [Detection and response: Rules and analytics](domains/detection-and-response.md#rules-and-analytics) |
 | Analyze a suspicious file or investigate a host | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) |
 | Run an authorized penetration test | [Offensive security](domains/offensive-security.md) |
+| Build, scan, or sign software and check its supply chain | [Application and supply chain security](domains/application-and-supply-chain.md) |
 | Secure, test, or govern an AI system | [AI and emerging tech](domains/ai-and-emerging-tech.md) |
 | Secure or assess a control system, a device, or its firmware | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md) |
 | Operate, script, or defend against security test hardware | [Security hardware and gear](domains/security-hardware-and-gear.md) |
@@ -52,7 +53,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Network security](domains/network-security.md) | Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols. | 2 |
 | [Cloud and infrastructure](domains/cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages. | 13 |
 | [Platform hardening](domains/platform-hardening.md) | Security baselines and hardening guidance for Windows, Linux, macOS, and mobile devices. | 44 |
-| [Application and supply chain security](domains/application-and-supply-chain.md) | Standards, testing guides, and tools for building and verifying secure software and its supply chain. | 7 |
+| [Application and supply chain security](domains/application-and-supply-chain.md) | Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing. | 68 |
 | [Identity and data protection](domains/identity-and-data-protection.md) | Identity and access security, Active Directory defense, passwords, zero trust, cryptography, and protecting data. | 55 |
 | [AI and emerging tech](domains/ai-and-emerging-tech.md) | Securing AI and machine learning systems and testing them, AI agents and the Model Context Protocol, synthetic media and content provenance, and blockchain and smart contract security. | 122 |
 | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md) | Industrial control systems and operational technology, their protocols and assessment tools, firmware and embedded analysis, IoT and connected products, and the security of hardware and platform firmware. | 78 |
@@ -201,7 +202,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 63 entries, 21 of which apply to the CI check alone. Together they cover 66 of the 1588 addresses the catalog publishes (4.2%). The validator fails if that share passes 10%.
+The ignore list holds 63 entries, 21 of which apply to the CI check alone. Together they cover 66 of the 1649 addresses the catalog publishes (4.0%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.
