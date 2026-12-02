@@ -457,6 +457,7 @@
   url: "https://attack.mitre.org/resources/attackcon/"
   publisher: "MITRE"
   section: recorded-talks-and-proceedings
+  also_in: [threat-informed-defense/learning-and-guides]
   kind: reference
   cost: free
   description: "MITRE ATT&CK's page for ATT&CKcon, its annual conference, linking each edition's presentations; recent editions were in October in McLean, Virginia, and virtual."

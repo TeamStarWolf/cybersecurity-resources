@@ -652,6 +652,7 @@
   url: "https://oasis-open.github.io/cti-documentation/"
   publisher: "OASIS Cyber Threat Intelligence Technical Committee"
   section: platforms-and-standards
+  also_in: [threat-informed-defense/attack-tools-and-data]
   kind: standard
   cost: free
   description: "OASIS documentation for STIX, the language and serialization format for exchanging cyber threat intelligence, and for TAXII."

@@ -2,7 +2,7 @@
 
 # Index, A to Z
 
-> Every resource in the catalog by name: 1879 entries. Each name links to the resource; the domain links to its place in the catalog.
+> Every resource in the catalog by name: 1926 entries. Each name links to the resource; the domain links to its place in the catalog.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -41,6 +41,7 @@
 | [Advanced hunting schema (Microsoft Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables) | Microsoft | [Detection and response](domains/detection-and-response.md#telemetry-and-logging) | Vendor documentation | Free |
 | [Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2 E2025)](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Free |
 | [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | LF AI & Data Foundation | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
+| [Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Dataset or feed | Free |
 | [Aerospace Village](https://www.aerospacevillage.org/) | Aerospace Village | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [AFL++](https://aflplus.plus/) | AFLplusplus | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
 | [AFRINIC](https://afrinic.net/) | African Network Information Centre (AFRINIC) | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Organization | Freemium |
@@ -80,6 +81,7 @@
 | [Amazon Linux Security Center (ALAS)](https://alas.aws.amazon.com/) | Amazon Web Services | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [Amazon RDS and Aurora Documentation](https://docs.aws.amazon.com/rds/) | Amazon Web Services | [Databases and data platforms](domains/databases-and-data-platforms.md#cloud-database-services) | Vendor documentation | Free |
 | [Amazon Route 53 Documentation](https://docs.aws.amazon.com/route53/) | Amazon Web Services | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
+| [Ambiguous Techniques](https://ctid.mitre.org/projects/ambiguous-techniques/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [AMD Product Security](https://www.amd.com/en/resources/product-security.html) | AMD | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#hardware-firmware-and-chips) | Advisory source | Free |
 | [American Registry for Internet Numbers (ARIN)](https://www.arin.net/) | American Registry for Internet Numbers | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Organization | Freemium |
 | [Android Enterprise](https://www.android.com/enterprise/) | Google | [Endpoint and device management](domains/endpoint-and-device-management.md#android-chromeos-and-cross-platform) | Vendor documentation | Free |
@@ -125,14 +127,30 @@
 | [Atlassian Incident Management Handbook](https://www.atlassian.com/incident-management/handbook) | Atlassian | [IT service management and operations](domains/it-service-management-and-operations.md#incident-and-change-practice) | Reference | Free |
 | [Atlassian Security Advisories & Bulletins](https://www.atlassian.com/trust/security/advisories) | Atlassian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Dataset or feed | Free |
+| [Atomic Red Team (atomicredteam.io)](https://www.atomicredteam.io/) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Reference | Free |
 | [ATT&CK Campaigns](https://attack.mitre.org/campaigns/) | MITRE | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
+| [ATT&CK Data and Tools](https://attack.mitre.org/resources/attack-data-and-tools/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Reference | Free |
+| [ATT&CK Detection Strategies](https://attack.mitre.org/detectionstrategies/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [ATT&CK Evaluations](https://evals.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Report | Free |
+| [ATT&CK FAQ](https://attack.mitre.org/resources/faq/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Reference | Free |
 | [ATT&CK Groups](https://attack.mitre.org/groups/) | MITRE | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
+| [ATT&CK Mitigations (Enterprise)](https://attack.mitre.org/mitigations/enterprise/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [ATT&CK Mobile Matrix](https://attack.mitre.org/matrices/mobile/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
+| [ATT&CK Powered Suit](https://github.com/center-for-threat-informed-defense/attack-powered-suit) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
+| [ATT&CK Python Client (attackcti)](https://github.com/OTRF/ATTACK-Python-Client) | Open Threat Research | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
 | [ATT&CK Software](https://attack.mitre.org/software/) | MITRE | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
+| [ATT&CK STIX data](https://github.com/mitre-attack/attack-stix-data) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Dataset or feed | Free |
+| [ATT&CK Sync](https://ctid.mitre.org/projects/attack-sync/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Tool | Free |
 | [ATT&CK T1200: Hardware Additions](https://attack.mitre.org/techniques/T1200/) | MITRE | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Reference | Free |
+| [ATT&CK Updates](https://attack.mitre.org/resources/updates/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [ATT&CK Workbench](https://github.com/mitre-attack/attack-workbench-frontend) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
+| [ATT&CK: Get Started](https://attack.mitre.org/resources/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Reference | Free |
 | [ATT&CKcon](https://attack.mitre.org/resources/attackcon/) | MITRE | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
 | [Attack and Defense Playbook for Microsoft Entra](https://github.com/Cloud-Architekt/AzureAD-Attack-Defense) | Thomas Naunheim (Cloud-Architekt) | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Reference | Free |
 | [Attack Flow](https://center-for-threat-informed-defense.github.io/attack-flow/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Standard | Free |
 | [Attack surface reduction (ASR) rules reference](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference) | Microsoft | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Vendor documentation | Free |
+| [AttackIQ Academy](https://www.academy.attackiq.com/) | AttackIQ | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Training or lab | Free with account |
 | [AUSCERT Cyber Security Conference](https://conference.auscert.org.au/) | AUSCERT | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [Authelia](https://www.authelia.com/) | Authelia | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
 | [Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) | OWASP Foundation | [Identity and data protection](domains/identity-and-data-protection.md#authentication-standards-and-guidance) | Reference | Free |
@@ -207,6 +225,7 @@
 | [Berryville Institute of Machine Learning](https://berryvilleiml.com/) | Berryville Institute of Machine Learning | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Research blog | Free |
 | [Best Practice Auditd Configuration](https://github.com/Neo23x0/auditd) | Florian Roth (Neo23x0) | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Dataset or feed | Free |
 | [Best Practices for Event Logging and Threat Detection](https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection) | ASD's ACSC, with CISA and partner agencies | [Detection and response](domains/detection-and-response.md#telemetry-and-logging) | Reference | Free |
+| [Best Practices for MITRE ATT&CK Mapping](https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping) | CISA | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Reference | Free |
 | [Best practices for securing Active Directory](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory) | Microsoft | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Vendor documentation | Free |
 | [bettercap](https://www.bettercap.org/) | bettercap | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [BGP.Tools](https://bgp.tools/) | Port 179 Ltd | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Online service | Freemium |
@@ -271,6 +290,7 @@
 | [Censys Platform](https://platform.censys.io/) | Censys | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Freemium |
 | [Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)](https://www.nist.gov/caissi) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Organization | Free |
 | [Center for Threat-Informed Defense](https://ctid.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Organization | Free |
+| [Center for Threat-Informed Defense: published projects](https://ctid.mitre.org/projects/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Ceph Documentation](https://docs.ceph.com/en/latest/) | Ceph | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#storage-and-hardware) | Vendor documentation | Free |
 | [The CERT Guide to Coordinated Vulnerability Disclosure](https://certcc.github.io/CERT-Guide-to-CVD/) | CERT/CC | [Vulnerability management](domains/vulnerability-management.md#program-guidance-and-directives) | Reference | Free |
 | [CERT Polska](https://cert.pl/en/) | CERT Polska, part of NASK | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Research blog | Free |
@@ -304,6 +324,7 @@
 | [CIDR.xyz](https://cidr.xyz/) | Magic Monad LLC | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Free |
 | [CIS Advisories](https://www.cisecurity.org/advisory) | Center for Internet Security | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Advisory source | Free |
 | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free with account |
+| [CIS Controls for Threat Mitigations](https://ctid.mitre.org/projects/cis-controls-for-threat-mitigations/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [CIS Controls Navigator](https://www.cisecurity.org/controls/cis-controls-navigator) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Online service | Free |
 | [CIS Critical Security Controls](https://www.cisecurity.org/controls) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [CIS RAM (Risk Assessment Method)](https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Free with account |
@@ -396,6 +417,7 @@
 | [CSO Online](https://www.csoonline.com/) | Foundry (FoundryCo, Inc.) | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [CSP Evaluator](https://csp-evaluator.withgoogle.com/) | Google | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#web-and-tls-testers) | Online service | Free |
 | [CTFtime](https://ctftime.org/) | CTFtime team | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Community | Free |
+| [CTI Blueprints](https://ctid.mitre.org/projects/cti-blueprints/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Tool | Free |
 | [curl CVEs](https://curl.se/docs/security.html) | curl | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
 | [curl documentation overview](https://curl.se/docs/) | curl | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Vendor documentation | Free |
 | [curlconverter](https://curlconverter.com/) | Nick Carneiro | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
@@ -460,12 +482,14 @@
 | [Debian Releases](https://www.debian.org/releases/) | Debian | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
 | [Debian Security Bug Tracker](https://security-tracker.debian.org/tracker/) | Debian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Dataset or feed | Free |
 | [Debian Security Information](https://www.debian.org/security/) | Debian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
+| [Decider](https://github.com/cisagov/decider) | CISA | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
 | [Decompiler Explorer](https://dogbolt.org/) | Decompiler Explorer | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Online service | Free |
 | [DEF CON](https://defcon.org/) | DEF CON Communications, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [DEF CON Groups](https://forum.defcon.org/social-groups) | DEF CON Communications, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
 | [DEF CON Hardware Hacking Village](https://dchhv.org/) | DEF CON Hardware Hacking Village | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [DEF CON Media Server](https://media.defcon.org/) | DEF CON Communications, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
 | [DefectDojo](https://defectdojo.com/) | DefectDojo | [Vulnerability management](domains/vulnerability-management.md#triage-and-remediation-tracking) | Tool | Freemium |
+| [Defending OT with ATT&CK](https://ctid.mitre.org/projects/defending-ot-with-attack/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | SunWeb3Sec | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
 | [DefiLlama: Hacks](https://defillama.com/hacks) | DefiLlama | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
 | [Dell Security Advisories, Notices and Resources](https://www.dell.com/support/security/en-us/) | Dell Technologies | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#hardware-firmware-and-chips) | Advisory source | Free |
@@ -599,6 +623,7 @@
 | [Fiddler](https://www.telerik.com/fiddler) | Progress Software Corporation | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Tool | Freemium |
 | [FIDO Passkeys](https://fidoalliance.org/passkeys/) | FIDO Alliance | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
 | [FIDO User Authentication Specifications](https://fidoalliance.org/specifications/) | FIDO Alliance | [Identity and data protection](domains/identity-and-data-protection.md#authentication-standards-and-guidance) | Standard | Free |
+| [Fight Financial Fraud](https://ctid.mitre.org/projects/fight-financial-fraud/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Find Security Bugs](https://find-sec-bugs.github.io/) | Find Security Bugs project | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
 | [FinOps Framework](https://www.finops.org/framework/) | FinOps Foundation, a Linux Foundation project | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Standard | Free |
 | [Firefox Network Monitor](https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/) | Mozilla | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Vendor documentation | Free |
@@ -826,13 +851,16 @@
 | [Incident response playbooks (Microsoft)](https://learn.microsoft.com/en-us/security/zero-trust/security-operations-incident-response-playbooks) | Microsoft | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Vendor documentation | Free |
 | [Industrial Control Systems and Operational Technology Cybersecurity Training](https://www.cisa.gov/resources-tools/programs/industrial-control-systems-and-operational-technology-cybersecurity-training) | CISA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Training or lab | Free with account |
 | [Industrial Cyber](https://industrialcyber.co/) | Industrial Cyber | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | News | Free |
+| [Infection Monkey](https://github.com/guardicore/monkey) | Guardicore | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Free |
 | [InfoCon](https://infocon.org/) | InfoCon | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
+| [INFORM Your Defense](https://ctid.mitre.org/projects/inform-your-defense/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Information and Communications Technology Supply Chain Security (CISA)](https://www.cisa.gov/topics/information-communications-technology-supply-chain-security) | CISA | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Reference | Free |
 | [Information Risk Insights Study (IRIS)](https://www.cyentia.com/iris/) | Cyentia Institute | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Report | Free |
 | [Information security manual (ISM)](https://www.cyber.gov.au/ism) | Australian Signals Directorate | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [InfoSec Conferences](https://infosec-conferences.com/) | Concise AC | [Conferences and community events](domains/conferences-and-community-events.md#calendars-and-calls-for-papers) | Community | Free |
 | [Infosec Exchange](https://infosec.exchange/) | Infosec Exchange | [News and research](domains/news-and-research.md#communities) | Community | Free |
 | [Infosecurity Magazine](https://www.infosecurity-magazine.com/) | Reed Exhibitions | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [Insider Threat TTP Knowledge Base](https://ctid.mitre.org/projects/insider-threat-ttp-knowledge-base/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [InsightVM](https://www.rapid7.com/products/insightvm/) | Rapid7 | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Paid |
 | [Insomni'hack](https://www.insomnihack.ch/) | Insomni'hack Association (Orange Cyberdefense Switzerland) | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
 | [Inspect](https://inspect.aisi.org.uk/) | UK AI Security Institute | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
@@ -842,6 +870,7 @@
 | [Internet Crime Complaint Center (IC3)](https://www.ic3.gov/) | FBI | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Organization | Free |
 | [Internet Organised Crime Threat Assessment (IOCTA)](https://www.europol.europa.eu/publications-events/main-reports/iocta-report) | Europol | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
 | [Internet.nl](https://internet.nl/) | Dutch Internet Standards Platform | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Free |
+| [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Free |
 | [IoT Security Foundation (IoTSF)](https://www.iotsecurityfoundation.org/) | IoT Security Foundation | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Organization | Free |
 | [IoTGoat](https://github.com/OWASP/IoTGoat) | OWASP | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#firmware-and-embedded-analysis) | Training or lab | Free |
 | [ipcalc (IP Calculator)](https://jodies.de/ipcalc) | Krischan Jodies | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Free |
@@ -992,6 +1021,7 @@
 | [Machine Learning Bill of Materials (ML-BOM)](https://cyclonedx.org/capabilities/mlbom/) | OWASP Foundation | [AI and emerging tech](domains/ai-and-emerging-tech.md#model-and-supply-chain-security) | Standard | Free |
 | [macOS Security and Privacy Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) | drduh | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Reference | Free |
 | [macOS Security Compliance Project](https://pages.nist.gov/macos_security/) | NIST | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Dataset or feed | Free |
+| [MAD20 (MITRE ATT&CK Defender)](https://mad20.com/) | MAD20 | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Training or lab | Paid |
 | [Maester](https://maester.dev/) | Maester Team | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Tool | Freemium |
 | [Mail-in-a-Box](https://mailinabox.email/) | Joshua Tauberer | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Tool | Free |
 | [mail-tester](https://mail-tester.com/) | MAIL TESTER LLC | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Freemium |
@@ -1013,6 +1043,7 @@
 | [masscan](https://github.com/robertdavidgraham/masscan) | Robert David Graham (robertdavidgraham) | [Offensive security](domains/offensive-security.md#network-scanning) | Tool | Free |
 | [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) | Cisco | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Tool | Free |
 | [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) | Mozilla | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#quick-references-and-practice) | Reference | Free |
+| [Measure, Maximize, and Mature Threat-Informed Defense (M3TID)](https://ctid.mitre.org/projects/measure-maximize-and-mature-threat-informed-defense-m3tid/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [media.ccc.de](https://media.ccc.de/) | Chaos Computer Club e.V. | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
 | [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) | Wikimedia Foundation | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
 | [Medical Device Cybersecurity](https://www.fda.gov/medical-devices/medical-device-cybersecurity) | U.S. Food and Drug Administration | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Reference | Free |
@@ -1078,6 +1109,7 @@
 | [MIT AI Risk Initiative](https://airisk.mit.edu/) | MIT FutureTech | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Dataset or feed | Free |
 | [Mitigate jailbreaks and prompt injections](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) | Anthropic | [AI and emerging tech](domains/ai-and-emerging-tech.md#guardrails-and-runtime-defenses) | Vendor documentation | Free |
 | [mitmproxy](https://www.mitmproxy.org/) | Mitmproxy Project | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Tool | Free |
+| [MITRE AADAPT](https://aadapt.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE ATLAS](https://atlas.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE ATLAS Data](https://github.com/mitre-atlas/atlas-data) | MITRE | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Dataset or feed | Free |
 | [MITRE ATT&CK](https://attack.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
@@ -1087,7 +1119,9 @@
 | [MITRE D3FEND](https://d3fend.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE EMB3D](https://emb3d.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE Engage](https://engage.mitre.org/) \* | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [MITRE FiGHT](https://fight.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE Security Automation Framework (SAF)](https://saf.mitre.org/) | MITRE | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
+| [mitreattack-python](https://github.com/mitre-attack/mitreattack-python) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
 | [Mitsubishi Electric Vulnerability Information](https://www.mitsubishielectric.com/psirt/vulnerability/index.html) | Mitsubishi Electric | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Mobile Security Framework (MobSF)](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | MobSF | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
 | [Modbus Organization](https://www.modbus.org/) | Modbus Organization | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Organization | Free |
@@ -1262,6 +1296,7 @@
 | [Open On-Chip Debugger](https://openocd.org/) | OpenOCD | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [Open Source Insights (deps.dev)](https://deps.dev/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#dependencies-secrets-and-sbom-tools) | Online service | Free |
 | [Open Source Security Foundation (OpenSSF)](https://openssf.org/) | Linux Foundation | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Organization | Free |
+| [OpenAEV](https://github.com/OpenAEV-Platform/openaev) | Filigran | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Freemium |
 | [OpenAPI Specification](https://spec.openapis.org/oas/latest.html) | OpenAPI Initiative, a Linux Foundation project | [Automation and scripting](domains/automation-and-scripting.md#apis-and-workflow-automation) | Standard | Free |
 | [OpenBSD Errata and Patches](https://www.openbsd.org/errata.html) | OpenBSD | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [OpenBSD PF: User's Guide](https://www.openbsd.org/faq/pf/) | OpenBSD | [Network security](domains/network-security.md#firewalls-and-segmentation) | Vendor documentation | Free |
@@ -1456,6 +1491,7 @@
 | [Puppet Documentation](https://help.puppet.com/) | Puppet, Inc., a Perforce company | [Automation and scripting](domains/automation-and-scripting.md#configuration-management) | Vendor documentation | Free |
 | [Purple Knight](https://www.semperis.com/purple-knight/) | Semperis | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Tool | Free with account |
 | [Purple Llama](https://github.com/meta-llama/PurpleLlama) | Meta | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
+| [Purple Team Exercise Framework (PTEF)](https://github.com/scythe-io/purple-team-exercise-framework) | SCYTHE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Reference | Free |
 | [pwn.college](https://pwn.college/) | Arizona State University | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [Pwnagotchi](https://pwnagotchi.ai/) | Simone Margaritelli (evilsocket) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony (jayofelony) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
@@ -1654,6 +1690,7 @@
 | [The SELinux Notebook](https://github.com/SELinuxProject/selinux-notebook) | SELinux Project | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Reference | Free |
 | [Semantic Versioning 2.0.0](https://semver.org/) | Tom Preston-Werner | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Standard | Free |
 | [Semgrep Community Edition](https://github.com/semgrep/semgrep) | Semgrep | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Freemium |
+| [Sensor Mappings to ATT&CK](https://ctid.mitre.org/projects/sensor-mappings-to-attack/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Sentinel-Queries (reprise99)](https://github.com/reprise99/Sentinel-Queries) | reprise99 | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
 | [SentinelLABS](https://www.sentinelone.com/labs/) | SentinelOne | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Server Fault](https://serverfault.com/) | Stack Exchange Inc | [IT service management and operations](domains/it-service-management-and-operations.md#incident-and-change-practice) | Community | Free |
@@ -1670,6 +1707,7 @@
 | [Shodan: Industrial Control Systems](https://www.shodan.io/explore/category/industrial-control-systems) | Shodan | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Online service | Freemium |
 | [Shuffle](https://shuffler.io/) | Shuffle | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Freemium |
 | [Siemens ProductCERT](https://productcert.siemens.com/) | Siemens | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
+| [Sightings Ecosystem](https://ctid.mitre.org/projects/sightings-ecosystem/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Sigma (sigmahq.io)](https://sigmahq.io/) | SigmaHQ | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Reference | Free |
 | [Sigma CLI](https://github.com/SigmaHQ/sigma-cli) | SigmaHQ | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Tool | Free |
 | [Sigma rules](https://github.com/SigmaHQ/sigma) | SigmaHQ | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
@@ -1713,6 +1751,7 @@
 | [Sophos Security Advisories](https://www.sophos.com/en-us/security-advisories) | Sophos | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
 | [SOPS: Secrets OPerationS](https://getsops.io/) | SOPS Authors | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Tool | Free |
 | [Spamhaus](https://www.spamhaus.org/) | The Spamhaus Project | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Freemium |
+| [SPARTA](https://sparta.aerospace.org/) | The Aerospace Corporation | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [SPDX](https://spdx.dev/) | Linux Foundation | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
 | [SPDX License List](https://spdx.org/licenses/) | Linux Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Reference | Free |
 | [SpecterOps Blog](https://specterops.io/blog/) | SpecterOps | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1791,6 +1830,7 @@
 | [Team Cymru Blog](https://www.team-cymru.com/blog) | Team Cymru | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Team82](https://claroty.com/team82) | Claroty | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Research blog | Free |
 | [TechCrunch: Security](https://techcrunch.com/category/security/) | TechCrunch | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [Technique Inference Engine](https://ctid.mitre.org/projects/technique-inference-engine/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Tool | Free |
 | [Telegraf documentation](https://docs.influxdata.com/telegraf/v1/) | InfluxData | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [Temurin Support](https://adoptium.net/support/) | Eclipse Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Reference | Free |
 | [Tenable Blog](https://www.tenable.com/blog) | Tenable | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1811,9 +1851,14 @@
 | [Threat Hunter Playbook](https://threathunterplaybook.com/) | Open Threat Research | [Detection and response](domains/detection-and-response.md#threat-hunting) | Reference | Free |
 | [Threat Modeling AI/ML Systems and Dependencies](https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml) | Microsoft | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Reference | Free |
 | [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | Threat Modeling Manifesto authors | [Application and supply chain security](domains/application-and-supply-chain.md#design-and-review-tools) | Reference | Free |
+| [Threat Modeling with ATT&CK](https://ctid.mitre.org/projects/threat-modeling-with-attack/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
+| [Threat Report ATT&CK Mapper (TRAM)](https://github.com/center-for-threat-informed-defense/tram) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
+| [Threat-Informed Defense for Cloud Security](https://ctid.mitre.org/projects/tid-for-cloud/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
+| [Threat-Informed Defense for the Financial Sector](https://ctid.mitre.org/projects/tid-financial-sector/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [ThreatFox](https://threatfox.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [ThreatHunting-Keywords](https://github.com/mthcht/ThreatHunting-Keywords) | mthcht | [Detection and response](domains/detection-and-response.md#threat-hunting) | Dataset or feed | Free |
 | [Throwing Star LAN Tap](https://greatscottgadgets.com/throwingstar/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#network-implants-and-lan-taps) | Vendor documentation | Free |
+| [TIBER-EU](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html) | European Central Bank | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Standard | Free |
 | [Tigard](https://github.com/tigard-tools/tigard) | Tigard | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [Timesketch](https://github.com/google/timesketch) | Google | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [tl;dr sec](https://tldrsec.com/) | tl;dr sec | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
@@ -1822,6 +1867,7 @@
 | [TLS Configurator](https://configurator.tlsref.org/) | TLSRef | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Online service | Free |
 | [TLSRef Docs](https://docs.tlsref.org/) | TLSRef | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Reference | Free |
 | [Top 20 Secure PLC Coding Practices](https://plc-security.com/) | admeritia GmbH | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Reference | Free |
+| [Top ATT&CK Techniques](https://ctid.mitre.org/projects/top-attack-techniques/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Tool | Free |
 | [Tracecat](https://github.com/TracecatHQ/tracecat) | Tracecat | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Free |
 | [Tracee](https://github.com/aquasecurity/tracee) | Aqua Security | [Detection and response](domains/detection-and-response.md#detection-platforms) | Tool | Free |
 | [Track new and changed features in the Microsoft 365 Message center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Vendor documentation | Free |
@@ -1885,6 +1931,7 @@
 | [Valkey Documentation](https://valkey.io/docs/) | Valkey contributors | [Databases and data platforms](domains/databases-and-data-platforms.md#non-relational-streaming-and-data-platforms) | Vendor documentation | Free |
 | [Various Licenses and Comments about Them](https://www.gnu.org/licenses/license-list.html) | GNU Project (Free Software Foundation) | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Reference | Free |
 | [The Vector documentation](https://vector.dev/docs/) | Datadog | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
+| [VECTR](https://vectr.io/) | Security Risk Advisors | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Free with account |
 | [Veeam Help Center](https://helpcenter.veeam.com/) | Veeam Software | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#platform-and-vendor-backup) | Vendor documentation | Free |
 | [Velero](https://velero.io/) | Velero, a CNCF project | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Free |
 | [Velociraptor](https://github.com/Velocidex/velociraptor) | Rapid7 (Velocidex) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |

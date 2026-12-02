@@ -363,3 +363,8 @@ entries:
     match: exact
     reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
     opened: "2026-12-02"
+  - url: "https://sparta.aerospace.org/"
+    match: exact
+    only: ci
+    reason: "GitHub-hosted runners do not trust the site's certificate chain (unknown issuer, on two runs in a row); the page opens in a browser, and scripts/check_links.py reaches it."
+    opened: "2026-12-02"
