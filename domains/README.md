@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1506 resources in 33 domains. A domain is listed without a link until it holds its first resource.
+1556 resources in 33 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -16,7 +16,7 @@ These follow the domain pages of the TeamStarWolf library, in the same order.
 | [Detection and response](detection-and-response.md) | Detection rules and analytics, the platforms that run them, and the data and labs used to build and test detections. | Forensic and malware analysis tools sit in DFIR and malware analysis; adversary emulation sits in Threat-informed defense and ATT&CK. | 9 |
 | [Threat intelligence and adversaries](threat-intelligence.md) | Indicator lookup, internet scan data, adversary and malware tracking, research blogs, annual threat reports, and intelligence platforms. | Vulnerability and exploit data sit in Vulnerability management; malware sandboxes sit in DFIR and malware analysis. | 111 |
 | [Offensive security](offensive-security.md) | Tools and references for authorized penetration testing and red teaming: reconnaissance, web testing, Active Directory, command and control, and payload references. | Cloud attack tooling sits in Cloud and infrastructure; exploit databases sit in Vulnerability management; practice ranges sit in Labs and training. | 39 |
-| [Network security](network-security.md) | Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols. | Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security. | 2 |
+| [Network security](network-security.md) | Capturing and analyzing network traffic, intrusion detection and honeypots, firewalls and segmentation, hardening network devices, routing and DNS security, and encrypting traffic in transit. | Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security; certificates and cryptography standards sit in Identity and data protection. | 52 |
 | [Cloud and infrastructure](cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages. | Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs. | 13 |
 | [Platform hardening](platform-hardening.md) | Security baselines and hardening guidance for Windows, Linux, macOS, and mobile devices. | Managing fleets of devices sits in Endpoint and device management; framework-level control catalogs sit in GRC and security program. | 44 |
 | [Application and supply chain security](application-and-supply-chain.md) | Standards, testing guides, and tools for building and verifying secure software and its supply chain. | Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management. | 7 |

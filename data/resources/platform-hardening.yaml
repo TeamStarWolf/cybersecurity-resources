@@ -328,6 +328,7 @@
   url: "https://github.com/fail2ban/fail2ban"
   publisher: "Fail2Ban"
   section: linux-and-container-hardening
+  also_in: [network-security/intrusion-detection-and-honeypots]
   kind: tool
   cost: free
   description: "Blocks the source of repeated failed logins to services such as sshd for a set time; README includes installation, configuration, documentation links, and contact channels."

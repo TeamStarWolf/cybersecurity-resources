@@ -509,7 +509,7 @@
   url: "https://dnsviz.net/"
   publisher: "Casey Deccio"
   section: lookup-and-diagnostic-tools
-  also_in: [troubleshooting-toolbox/dns-ip-and-registration-lookups]
+  also_in: [troubleshooting-toolbox/dns-ip-and-registration-lookups, network-security/hardening-and-routing-security]
   kind: service
   cost: free
   description: "Enter a domain name to get a diagram of its DNSSEC authentication chain, with the configuration errors the tool found."
@@ -603,7 +603,7 @@
   url: "https://www.tcpdump.org/"
   publisher: "The Tcpdump Group"
   section: lookup-and-diagnostic-tools
-  also_in: [troubleshooting-toolbox/packet-capture-and-http-debugging]
+  also_in: [troubleshooting-toolbox/packet-capture-and-http-debugging, network-security/traffic-analysis]
   kind: tool
   cost: free
   description: "Project site for the tcpdump packet analyzer, a command-line tool, and for libpcap, a library for capturing network traffic, with releases, man pages, and documentation."

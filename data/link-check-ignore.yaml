@@ -257,3 +257,11 @@ entries:
     only: ci
     reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
     opened: "2026-12-02"
+  - url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/2949885/nsa-details-network-infrastructure-best-practices/"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"

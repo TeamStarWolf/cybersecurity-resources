@@ -2,15 +2,19 @@
 
 # Network security
 
-> Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols.
+> Capturing and analyzing network traffic, intrusion detection and honeypots, firewalls and segmentation, hardening network devices, routing and DNS security, and encrypting traffic in transit.
 
-Part of the [domain list](README.md). 2 resources in 1 section. Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security.
+Part of the [domain list](README.md). 52 resources in 5 sections. Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security; certificates and cryptography standards sit in Identity and data protection.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/network-security).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Traffic capture and analysis](#traffic-capture-and-analysis) | What is on the wire? | 2 |
+| [Traffic capture and analysis](#traffic-capture-and-analysis) | What is on the wire? | 15 |
+| [Intrusion detection and honeypots](#intrusion-detection-and-honeypots) | What watches the network and raises the alarm? | 11 |
+| [Firewalls and segmentation](#firewalls-and-segmentation) | How do I filter traffic and split a network into zones? | 9 |
+| [Device hardening, routing, and DNS security](#device-hardening-routing-and-dns-security) | How do I harden network devices and keep routing and DNS honest? | 11 |
+| [Transport encryption and VPNs](#transport-encryption-and-vpns) | How do I encrypt traffic in transit and check that it is set up well? | 6 |
 
 ## Traffic capture and analysis
 
@@ -20,8 +24,109 @@ What is on the wire?
 |---|---|---|---|---|
 | [Wireshark](https://www.wireshark.org/) | Wireshark Foundation | Captures packets and decodes them protocol by protocol for close inspection; installers for Windows and macOS, with source for other systems. | Tool | Free |
 | [Zeek](https://zeek.org/) | The Zeek Project | Open source, scriptable network monitor, originally developed under the name Bro. | Tool | Free |
+| [Arkime](https://arkime.com/) | Arkime | Open-source tool that indexes sessions for search and can keep the full packets, so an analyst can go from a session to its raw bytes. | Tool | Free |
+| [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) | Netresec | Forensics tool that pulls passwords, emails, images, and files out of packet captures and inventories the hosts seen; free edition, paid Professional edition. | Tool | Freemium |
+| [ntopng](https://www.ntop.org/products/traffic-analysis/ntopng/) | ntop | Web-based traffic monitor from ntop that shows hosts, flows, and applications live and historically; a free Community edition, with licensed editions that add features. | Tool | Freemium |
+| [nfdump](https://github.com/phaag/nfdump) | Peter Haag | Command-line tools that collect NetFlow, IPFIX, and sFlow records from routers and switches, store them, and filter, aggregate, and enrich them for analysis. | Tool | Free |
+| [SiLK](https://tools.netsa.cert.org/silk/) | CERT Network Situational Awareness Team (Carnegie Mellon University) | CERT's suite of flow analysis tools: it collects flow records, stores them efficiently, and lets analysts question long histories of traffic on big networks. | Tool | Free |
+| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections. | Tool | Free |
+| [JA4+ network fingerprinting](https://github.com/FoxIO-LLC/ja4) | FoxIO | FoxIO's JA4+ fingerprinting methods with reference code, for TLS, HTTP, SSH, and more; the TLS client method is BSD-licensed, the others may not be monetized. | Tool | Free |
+| [Scapy](https://scapy.net/) | Scapy community | Python library and interactive shell that builds, sends, captures, and decodes packets for many protocols and pairs each reply with its request. | Tool | Free |
+| [tshark(1) manual page](https://www.wireshark.org/docs/man-pages/tshark.html) | Wireshark Foundation | Manual page for TShark, Wireshark's command-line analyzer: capture and read options, filters, output formats, field extraction, and statistics. | Vendor documentation | Free |
+| [Zeek documentation](https://docs.zeek.org/en/master/) | The Zeek Project | The Zeek manual: installing and running Zeek, cluster setup, what its logs record, the scripting language, and reference for its frameworks and scripts. | Vendor documentation | Free |
+| [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net/) | Malware-Traffic-Analysis.net | Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on. | Dataset or feed | Free |
+| [Publicly available PCAP files](https://www.netresec.com/?page=PcapFiles) | Netresec | Netresec's directory of public packet capture collections, grouped by kind: forensics training and contests, defence exercises, capture-the-flag events, malware traffic, and SCADA networks. | Dataset or feed | Free |
+| [Stratosphere Laboratory datasets](https://www.stratosphereips.org/datasets-overview) | Stratosphere Laboratory | Research lab's labeled traffic datasets: malware, normal, and mixed captures, the CTU-13 botnet scenarios, IoT-23 device traffic, and an Android set. | Dataset or feed | Free |
+| [tcpdump and libpcap](https://www.tcpdump.org/) | The Tcpdump Group | Project site for the tcpdump packet analyzer, a command-line tool, and for libpcap, a library for capturing network traffic, with releases, man pages, and documentation. | Tool | Free |
 | [Nmap](https://nmap.org/) | Nmap Project | Free and open source security scanner for port scanning and network exploration. | Tool | Free |
+| [Wireshark Wiki: SampleCaptures](https://wiki.wireshark.org/SampleCaptures) | Wireshark Foundation | Wireshark wiki page of capture files to download, grouped by protocol, with notes on adding a capture and pointers to capture collections elsewhere. | Dataset or feed | Free |
+| [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/) | Wireshark Foundation | Contents page of the Wireshark manual, with chapters including building and installing, the user interface, capturing live network data, and working with captured packets. | Vendor documentation | Free |
 
-Listed here from another domain: Nmap ([Offensive security](offensive-security.md#network-scanning)).
+Listed here from another domain: tcpdump and libpcap ([Networking and connectivity](networking-and-connectivity.md#lookup-and-diagnostic-tools)), Nmap ([Offensive security](offensive-security.md#network-scanning)), Wireshark Wiki: SampleCaptures ([The troubleshooting toolbox](troubleshooting-toolbox.md#packet-capture-and-http-debugging)), Wireshark User's Guide ([The troubleshooting toolbox](troubleshooting-toolbox.md#packet-capture-and-http-debugging)).
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+## Intrusion detection and honeypots
+
+What watches the network and raises the alarm?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads, features, and training. | Tool | Free |
+| [Suricata User Guide](https://docs.suricata.io/en/latest/) | Open Information Security Foundation (OISF) | Suricata's manual: installation, rule syntax and rule management, reading alerts, configuration, performance tuning, output formats, and Lua scripting. | Vendor documentation | Free |
+| [Snort](https://www.snort.org/) | Cisco | Cisco's intrusion prevention engine, released as open source; it and a community ruleset are free, while the ruleset Talos writes for subscribers is sold. | Tool | Freemium |
+| [Security Onion](https://securityonionsolutions.com/software/) | Security Onion Solutions, LLC | Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features. | Tool | Freemium |
+| [Proofpoint Emerging Threats Rules](https://rules.emergingthreats.net/) | Proofpoint | Download server for the Emerging Threats rulesets for Suricata and Snort: the Open set, block rules, and changelogs; the Pro set needs a purchased code. | Dataset or feed | Freemium |
+| [Zeek Package Browser](https://packages.zeek.org/) | The Zeek Project | Browsable index of third-party Zeek scripts and plugins, by name or tag; each installs with the zkg command-line tool. | Dataset or feed | Free |
+| [Maltrail](https://github.com/stamparm/maltrail) | Miroslav Stampar | Traffic detection system that checks observed domains, URLs, addresses, and User-Agent strings against lists of known malicious indicators, called trails, and flags some anomalies. | Tool | Free |
+| [CrowdSec Security Engine](https://github.com/crowdsecurity/crowdsec) | CrowdSec | Open-source engine that spots attacks in logs and HTTP requests and blocks the sources at a firewall, proxy, or CDN; reports feed a shared blocklist. | Tool | Freemium |
+| [OpenCanary](https://github.com/thinkst/opencanary) | Thinkst Applied Research | Honeypot daemon that imitates common network services on an internal host and alerts when someone connects, to catch intruders already inside a network. | Tool | Free |
+| [T-Pot](https://github.com/telekom-security/tpotce) | Deutsche Telekom Security GmbH | Platform that runs more than twenty honeypots together and shows what they catch with the Elastic Stack and live attack maps. | Tool | Free |
+| [Cowrie](https://github.com/cowrie/cowrie) | Cowrie | SSH and Telnet honeypot that records brute-force logins and attacker shell sessions, in an emulated UNIX system or as a proxy to a real one. | Tool | Free |
+| [Fail2Ban](https://github.com/fail2ban/fail2ban) | Fail2Ban | Blocks the source of repeated failed logins to services such as sshd for a set time; README includes installation, configuration, documentation links, and contact channels. | Tool | Free |
+
+Listed here from another domain: Fail2Ban ([Platform hardening](platform-hardening.md#linux-and-container-hardening)).
+
+## Firewalls and segmentation
+
+How do I filter traffic and split a network into zones?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [pfSense](https://www.pfsense.org/) | Netgate | Firewall and routing distribution with an open-source Community Edition that is free; Netgate sells pfSense Plus, cloud images, appliances, and support. | Tool | Freemium |
+| [OPNsense](https://opnsense.org/) | Deciso B.V. | Open-source firewall and routing platform under a BSD license, with VPN, intrusion prevention, and reporting; free to download, with a paid Business Edition and appliances. | Tool | Freemium |
+| [VyOS](https://vyos.io/) | VyOS Networks | Open-source network operating system providing routing, firewall, and VPN for hardware, cloud, and edge deployments; rolling builds are free, long-term-support images need a subscription. | Tool | Freemium |
+| [nftables wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) | Netfilter project | How-to documentation for nftables, the packet filtering system in Linux: installing it, moving from iptables, tables and chains, matching packets, sets and maps, and examples. | Vendor documentation | Free |
+| [firewalld](https://firewalld.org/) | firewalld project | Linux firewall daemon that assigns interfaces to zones of trust and changes rules at runtime without a restart; the default on RHEL, Fedora, and SUSE. | Tool | Free |
+| [OpenBSD PF: User's Guide](https://www.openbsd.org/faq/pf/) | OpenBSD | OpenBSD's guide to PF, its packet filter: rules, tables, address translation, redirection, anchors, logging, redundancy with CARP, and example rulesets including building a router. | Vendor documentation | Free |
+| [NIST SP 800-41 Rev. 1](https://csrc.nist.gov/pubs/sp/800/41/r1/final) | NIST | NIST's 2009 guideline on firewalls: the kinds of firewall technology and their trade-offs, plus recommendations on policy and on choosing, configuring, testing, and managing firewalls. | Standard | Free |
+| [NIST SP 800-215](https://csrc.nist.gov/pubs/sp/800/215/final) | NIST | NIST's 2022 guide to securing enterprise networks spread across clouds and data centers: limits of current access solutions, then approaches like ZTNA and SASE. | Standard | Free |
+| [Network security fundamentals](https://www.ncsc.gov.uk/guidance/network-security-fundamentals) | NCSC, a part of GCHQ | UK NCSC's introduction to secure networks: identifying assets and threats, restricting access, protecting data in transit, architecture, perimeters, updating systems, and monitoring. | Reference | Free |
+| [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) | NIST | Defines zero trust tenets and the logical components of an architecture, then deployment scenarios, threats, links to federal guidance, and migrating a perimeter-based network. | Standard | Free |
+
+Listed here from another domain: NIST SP 800-207 ([Identity and data protection](identity-and-data-protection.md#zero-trust-and-privileged-access)).
+
+## Device hardening, routing, and DNS security
+
+How do I harden network devices and keep routing and DNS honest?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Enhanced Visibility and Hardening Guidance for Communications Infrastructure](https://www.cisa.gov/resources-tools/resources/enhanced-visibility-and-hardening-guidance-communications-infrastructure) | CISA | Joint guidance of December 2024 for defenders of telecom networks: what to monitor and log, and how to harden devices against state-backed intruders. | Reference | Free |
+| [NSA Network Infrastructure Security Guide](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/2949885/nsa-details-network-infrastructure-best-practices/) | National Security Agency | NSA's release page for its Network Infrastructure Security Guide, a technical report on network design and device configuration for administrators; it links the PDF. | Reference | Free |
+| [Harden IOS Devices](https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html) | Cisco | Cisco's guide to securing IOS devices by management, control, and data plane: passwords, AAA, SNMP, logging, access lists, and a hardening checklist. | Vendor documentation | Free |
+| [NIST SP 800-189](https://csrc.nist.gov/pubs/sp/800/189/final) | NIST | NIST's 2019 recommendations for securing BGP between networks: RPKI and route origin validation, prefix filtering, and source address validation against spoofed denial-of-service traffic. | Standard | Free |
+| [NIST SP 800-81 Rev. 3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | NIST | NIST's 2026 guide to securing an organization's DNS: protective DNS, encrypted DNS, DNSSEC, logging, and the separate roles of authoritative and recursive servers. | Standard | Free |
+| [MANRS (Mutually Agreed Norms for Routing Security)](https://manrs.org/) | MANRS | Routing security initiative backed by Global Cyber Alliance: actions for operators, exchange points, content and cloud networks, and equipment makers, plus an Observatory measuring progress. | Organization | Free |
+| [Is BGP safe yet?](https://isbgpsafeyet.com/) | Cloudflare | Cloudflare's page that tests whether your provider rejects routes RPKI marks invalid, explains the problem in plain terms, and logs which networks have started filtering. | Online service | Free |
+| [NIST RPKI Monitor](https://rpki-monitor.antd.nist.gov/) | NIST | NIST's measurement of RPKI deployment: how many announced routes validate, fail, or have no record, by registry and over time; lookups by prefix or ASN. | Online service | Free |
+| [Resource Public Key Infrastructure (RPKI)](https://www.ripe.net/manage-ips-and-asns/resource-management/rpki/) | RIPE NCC | RIPE NCC's pages on RPKI: what resource certification proves, how origin validation uses it to protect routing, and where its documentation and tools are. | Vendor documentation | Free |
+| [Bogon Networks](https://www.team-cymru.com/bogon-networks) | Team Cymru | Team Cymru's lists of address space that should never be routed, IPv4 and IPv6 blocks that are unallocated or reserved, over HTTP, DNS, and BGP. | Dataset or feed | Free |
+| [Quad9](https://quad9.net/) | Quad9 | Free public DNS resolver, based in Switzerland, that blocks lookups of hostnames on threat lists gathered from many intelligence providers. | Online service | Free |
+| [DNSViz](https://dnsviz.net/) | Casey Deccio | Enter a domain name to get a diagram of its DNSSEC authentication chain, with the configuration errors the tool found. | Online service | Free |
+| [Cloudflare Radar](https://radar.cloudflare.com/) | Cloudflare | Internet trends as seen by Cloudflare's network: traffic, outages, bots, and domain popularity. | Online service | Free |
+| [Hurricane Electric BGP Toolkit](https://bgp.he.net/) | Hurricane Electric | Lookups for BGP prefixes, peers, and autonomous systems, with looking glass and traceroute tools. | Online service | Free |
+
+Listed here from another domain: DNSViz ([Networking and connectivity](networking-and-connectivity.md#lookup-and-diagnostic-tools)), Cloudflare Radar ([Threat intelligence and adversaries](threat-intelligence.md#internet-scan-and-exposure-data)), Hurricane Electric BGP Toolkit ([Threat intelligence and adversaries](threat-intelligence.md#internet-scan-and-exposure-data)).
+
+## Transport encryption and VPNs
+
+How do I encrypt traffic in transit and check that it is set up well?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [SSLyze](https://github.com/nabla-c0d3/sslyze) | Alban Diquet | Python tool and library that scans a server's TLS configuration: certificates, cipher suites, and known attacks such as Heartbleed and ROBOT; can run in CI. | Tool | Free |
+| [NIST SP 800-52 Rev. 2](https://csrc.nist.gov/pubs/sp/800/52/r2/final) | NIST | NIST's 2019 guidelines for TLS on US government servers and clients: required versions, cipher suites, certificates, and extensions; a revision was announced in November 2026. | Standard | Free |
+| [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) | NIST | NIST's 2020 guide to IPsec VPNs: how IPsec and IKE protect traffic at the network layer, how to implement them, and when an alternative fits. | Standard | Free |
+| [WireGuard](https://www.wireguard.com/) | Jason A. Donenfeld | Project site of the WireGuard VPN: conceptual overview, quick start, installation for each platform, the protocol and its cryptography, formal verification work, and the whitepaper. | Tool | Free |
+| [OpenVPN Community Edition](https://openvpn.net/community/) | OpenVPN Inc. | Downloads, source code, and documentation for the open-source OpenVPN software, plus the community's forum, meetings, and mailing lists; the company's commercial products are separate. | Tool | Free |
+| [strongSwan](https://strongswan.org/) | The strongSwan Team | Open-source IPsec VPN implementing IKEv2 and IKEv1 for Linux, FreeBSD, macOS, Windows, and Android, under GPLv2; the site has documentation, downloads, and security advisories. | Tool | Free |
+| [RFC 9846: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/info/rfc9846/) | IETF | The TLS 1.3 specification that replaces RFC 8446, including the protocol overview, presentation language, handshake and record protocols, anti-replay mechanisms, and compliance requirements. | Standard | Free |
+| [TLSRef Docs](https://docs.tlsref.org/) (formerly Security/Server Side TLS on MozillaWiki) | TLSRef | Community-run successor to Mozilla's server-side TLS guidelines: recommended settings for the Modern and Intermediate profiles and a cross-reference of cipher suite names between TLS libraries. | Reference | Free |
+| [TLS Configurator](https://configurator.tlsref.org/) (formerly Mozilla SSL Configuration Generator) | TLSRef | TLS configuration form: a server software list including Apache, nginx, HAProxy, and Postfix, the Modern, Intermediate, and Old profiles, and server and OpenSSL version fields. | Online service | Free |
+| [Qualys SSL Labs SSL Server Test](https://www.ssllabs.com/ssltest/) | Qualys | Qualys test of a public server's SSL/TLS setup, by hostname; an option keeps the result off its boards of recent, best, and worst hosts. | Online service | Free |
+| [testssl.sh](https://testssl.sh/) | Dr. Wetter IT-Consulting | Command-line TLS tester for any service, STARTTLS included, not just web servers; runs with nothing to install on systems including Linux and macOS; GPLv2. | Tool | Free |
+| [badssl.com](https://badssl.com/) | The Chromium Project | Test hosts with broken or unusual TLS setups, grouped by kind, including expired and self-signed certificates, RC4 and 3DES cipher suites, and mixed content. | Online service | Free |
+| [SSH Configuration Auditor](https://www.ssh-audit.com/) | Positron Security | Web form for auditing an SSH server by hostname or address, as a scored standard audit or a pass-or-fail policy audit; also audits clients. | Online service | Free |
+
+Listed here from another domain: RFC 9846: The Transport Layer Security (TLS) Protocol Version 1.3 ([Identity and data protection](identity-and-data-protection.md#cryptography-and-pki)), TLSRef Docs ([Identity and data protection](identity-and-data-protection.md#cryptography-and-pki)), TLS Configurator ([Identity and data protection](identity-and-data-protection.md#cryptography-and-pki)), Qualys SSL Labs SSL Server Test ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), testssl.sh ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), badssl.com ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), SSH Configuration Auditor ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)).
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
