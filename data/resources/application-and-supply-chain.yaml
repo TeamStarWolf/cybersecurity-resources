@@ -483,6 +483,7 @@
   url: "https://www.checkov.io/"
   publisher: "Palo Alto Networks (Prisma Cloud)"
   section: code-and-application-testing
+  also_in: [cloud-and-infrastructure/assessment-tools]
   kind: tool
   cost: free
   description: "Open-source scanner that checks infrastructure as code, including Terraform, CloudFormation, Kubernetes, and Helm, for cloud misconfigurations before deployment."
@@ -1008,7 +1009,7 @@
 - id: boofuzz
   name: "boofuzz"
   url: "https://github.com/jtpereyda/boofuzz"
-  publisher: "Joshua Pereyda"
+  publisher: "Joshua Pereyda (jtpereyda)"
   section: fuzzing
   kind: tool
   cost: free

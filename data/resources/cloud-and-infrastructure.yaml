@@ -38,7 +38,7 @@
   url: "https://github.com/aquasecurity/kube-bench"
   publisher: "Aqua Security"
   section: assessment-tools
-  also_in: [platform-hardening/linux-and-container-hardening]
+  also_in: [platform-hardening/linux-and-container-hardening, cloud-and-infrastructure/kubernetes-and-containers]
   kind: tool
   cost: free
   description: "Checks a Kubernetes cluster against the CIS Kubernetes Benchmark, with tests defined in YAML and job files for EKS, AKS, GKE, and other managed services."
@@ -54,6 +54,7 @@
   url: "https://github.com/aquasecurity/kube-hunter"
   publisher: "Aqua Security"
   section: assessment-tools
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: tool
   cost: free
   maintenance:
@@ -71,7 +72,7 @@
   url: "https://github.com/falcosecurity/falco"
   publisher: "The Falco Project"
   section: assessment-tools
-  also_in: [detection-and-response/platforms]
+  also_in: [detection-and-response/platforms, cloud-and-infrastructure/kubernetes-and-containers]
   kind: tool
   cost: free
   description: "CNCF graduated project, created by Sysdig, that watches Linux kernel events and raises alerts when they match its rules for abnormal behavior."
@@ -193,3 +194,815 @@
     status: 200
     final: "https://www.wiz.io/blog"
     how: script
+
+- id: steampipe
+  name: "Steampipe"
+  url: "https://steampipe.io/"
+  publisher: "Turbot"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Open-source command-line tool from Turbot that queries cloud services and other APIs with SQL through plugins, with no database to set up."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://steampipe.io/"
+    how: script
+  notes: "The page counted more than 150 data sources on the day and offers a hosted service, Turbot Pipes, which the sentence does not name. AGPL-3.0 per GitHub for turbot/steampipe, whose last commit was 2026-12-02."
+
+- id: powerpipe
+  name: "Powerpipe"
+  url: "https://powerpipe.io/"
+  publisher: "Turbot"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Turbot's open-source tool for dashboards over cloud configuration, with a library of benchmarks for grading an account's security posture and custom dashboards written as code."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://powerpipe.io/"
+    how: script
+  notes: "The page also offers the hosted Turbot Pipes, which the sentence does not name. AGPL-3.0 per GitHub for turbot/powerpipe, whose last commit was 2026-12-02."
+
+- id: cloud-custodian
+  name: "Cloud Custodian"
+  url: "https://cloudcustodian.io/"
+  publisher: "Cloud Custodian, a CNCF project"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Rules engine for managing cloud resources: YAML policies filter resources and apply actions to them, for security and cost control across AWS, Azure, and GCP."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudcustodian.io/"
+    how: script
+  notes: "The page calls it open source and free for everyone to use, and a CNCF Incubating Project under the Apache 2.0 license. The last commit on the default branch of its repository, cloud-custodian/cloud-custodian, was 2026-11-30."
+
+- id: cartography
+  name: "Cartography"
+  url: "https://github.com/cartography-cncf/cartography"
+  publisher: "Cartography project"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Python tool that loads infrastructure assets and the relationships between them into a Neo4j graph, across AWS, Azure, GCP, Kubernetes, Okta, GitHub, and other platforms."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cartography-cncf/cartography"
+    how: script
+  notes: "Apache-2.0. The repository sits in a GitHub organization named cartography-cncf, and the README sends readers to the CNCF Slack. Last commit 2026-12-01."
+
+- id: cloudsploit
+  name: "CloudSploit"
+  url: "https://github.com/aquasecurity/cloudsploit"
+  publisher: "Aqua Security"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations and other security risks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/aquasecurity/cloudsploit"
+    how: script
+  notes: "GPL-3.0. The README describes two options: the open-source version run on the reader's own machine, which the sentence describes, and a commercial version hosted at Aqua Wave. It examines accounts the reader already has. Last commit 2026-09-22."
+
+- id: cloudsplaining
+  name: "Cloudsplaining"
+  url: "https://github.com/salesforce/cloudsplaining"
+  publisher: "Salesforce"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Salesforce's assessment tool for AWS IAM: it finds policies that grant more than least privilege and writes an HTML report ranked by risk."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/salesforce/cloudsplaining"
+    how: script
+  notes: "BSD-3-Clause. It examines an AWS account the reader already has. Last commit 2026-10-26."
+
+- id: parliament
+  name: "Parliament"
+  url: "https://github.com/duo-labs/parliament"
+  publisher: "Duo Labs"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Duo Labs' linting library for AWS IAM policies: it flags malformed JSON, wrong action names, mismatched resources and conditions, and risky policy patterns."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/duo-labs/parliament"
+    how: script
+  notes: "BSD-3-Clause. Last commit 2025-04-25."
+
+- id: policy-sentry
+  name: "Policy Sentry"
+  url: "https://github.com/salesforce/policy_sentry"
+  publisher: "Salesforce"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Salesforce's generator of least-privilege AWS IAM policies: you list resource ARNs under access levels in a template, and it writes the policy."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/salesforce/policy_sentry"
+    how: script
+  notes: "MIT license. Last commit 2026-11-10."
+
+- id: scubagear
+  name: "ScubaGear"
+  url: "https://github.com/cisagov/ScubaGear"
+  publisher: "CISA"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "CISA's tool that checks a Microsoft 365 tenant's configuration against the SCuBA secure configuration baselines and writes a report of the results."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisagov/ScubaGear"
+    how: script
+  notes: "CC0-1.0. Written for administrators of a Microsoft 365 tenant; it examines a tenant the reader already has. Last commit 2026-12-01."
+
+- id: kics
+  name: "KICS"
+  url: "https://kics.io/"
+  publisher: "Checkmarx"
+  section: assessment-tools
+  kind: tool
+  cost: free
+  description: "Checkmarx's open-source static analyzer for infrastructure as code: it finds security flaws, compliance issues, and misconfigurations in Terraform, CloudFormation, Kubernetes, Docker, Ansible, and other formats."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kics.io/"
+    how: script
+  notes: "KICS stands for Keeping Infrastructure as Code Secure; the page says the project is powered by Checkmarx. Apache-2.0 per GitHub for Checkmarx/kics, whose last commit was 2026-11-27."
+
+- id: kubescape
+  name: "Kubescape"
+  url: "https://kubescape.io/"
+  publisher: "Kubescape, a CNCF project"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Open-source security platform for Kubernetes: it looks for misconfigurations and vulnerabilities in live clusters, Helm charts, and manifests, and can detect threats at runtime."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kubescape.io/"
+    how: script
+  notes: "The page says Kubescape was created by ARMO and is a CNCF incubating project. Apache-2.0 per GitHub for kubescape/kubescape, whose last commit was 2026-12-02."
+
+- id: kube-linter
+  name: "KubeLinter"
+  url: "https://github.com/stackrox/kube-linter"
+  publisher: "StackRox (now powered by Red Hat)"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "StackRox's linter for Kubernetes: it checks Kustomize manifests, Helm charts, and plain YAML against practices for production readiness and for security."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/stackrox/kube-linter"
+    how: script
+  notes: "The README says KubeLinter was created by StackRox and is now powered by Red Hat; GitHub names the owner as StackRox. Apache-2.0. Last commit 2026-11-25."
+
+- id: kube-score
+  name: "kube-score"
+  url: "https://github.com/zegl/kube-score"
+  publisher: "Gustav Westling (zegl)"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Static checker for Kubernetes object definitions that lists the changes that would make a workload safer and more resilient."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/zegl/kube-score"
+    how: script
+  notes: "MIT license. GitHub names the owner as Gustav Westling. Last commit 2026-12-01."
+
+- id: polaris
+  name: "Polaris"
+  url: "https://github.com/FairwindsOps/polaris"
+  publisher: "Fairwinds"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Fairwinds' Kubernetes policy engine, with built-in and custom checks of resource configuration; it runs as a dashboard, an admission controller, or a command-line tool."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/FairwindsOps/polaris"
+    how: script
+  notes: "The README calls the project open source and counts more than 30 built-in policies. Apache-2.0. Last commit 2026-11-30."
+
+- id: popeye
+  name: "Popeye"
+  url: "https://github.com/derailed/popeye"
+  publisher: "Fernand Galiana (derailed)"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Utility that scans a live Kubernetes cluster and reports misconfigurations and stale resources in what is deployed, as opposed to manifests on disk."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/derailed/popeye"
+    how: script
+  notes: "GitHub names the owner as Fernand Galiana and does not classify the license file. Last commit 2025-04-14."
+
+- id: gatekeeper
+  name: "Gatekeeper"
+  url: "https://open-policy-agent.github.io/gatekeeper/website/"
+  publisher: "Open Policy Agent, a CNCF project"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Policy controller for Kubernetes built on Open Policy Agent: it enforces policies when objects are admitted and audits what already runs in the cluster."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://open-policy-agent.github.io/gatekeeper/website/"
+    how: script
+  notes: "The site carries a library of ready-made policies. Apache-2.0 per GitHub for open-policy-agent/gatekeeper, whose last commit was 2026-12-02."
+
+- id: open-policy-agent
+  name: "Open Policy Agent (OPA)"
+  url: "https://www.openpolicyagent.org/"
+  publisher: "Open Policy Agent, a CNCF project"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Policy engine that evaluates rules written in its Rego language against JSON input, so policy lives outside application code."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.openpolicyagent.org/"
+    how: script
+  notes: "The page calls OPA a Cloud Native Computing Foundation Graduated project. Apache-2.0 per GitHub for open-policy-agent/opa, whose last commit was 2026-12-01."
+
+- id: kyverno
+  name: "Kyverno"
+  url: "https://kyverno.io/"
+  publisher: "Kyverno, a CNCF project"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Policy engine that began in Kubernetes: policies written in YAML and CEL validate, mutate, generate, and clean up resources, and the site shows sample policies."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kyverno.io/"
+    how: script
+  notes: "The page says Kyverno was created by Nirmata and is a CNCF Graduated Project. Apache-2.0 per GitHub for kyverno/kyverno, whose last commit was 2026-12-02."
+
+- id: dockle
+  name: "Dockle"
+  url: "https://github.com/goodwithtech/dockle"
+  publisher: "GOODWITH LLC"
+  section: kubernetes-and-containers
+  kind: tool
+  cost: free
+  description: "Linter for container images that checks a built image against items from the CIS Benchmarks and good practice for Docker images."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/goodwithtech/dockle"
+    how: script
+  notes: "Apache-2.0. GitHub names the owner as GOODWITH LLC. Last commit 2026-12-01."
+
+- id: kubernetes-security-docs
+  name: "Kubernetes Security Concepts"
+  url: "https://kubernetes.io/docs/concepts/security/"
+  publisher: "Kubernetes"
+  section: kubernetes-and-containers
+  kind: documentation
+  cost: free
+  description: "Kubernetes' own security documentation: protecting the control plane and workloads, handling Secrets, controlling admission and API access, and auditing."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kubernetes.io/docs/concepts/security/"
+    how: script
+
+- id: kubernetes-pod-security-standards
+  name: "Pod Security Standards"
+  url: "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
+  publisher: "Kubernetes"
+  section: kubernetes-and-containers
+  kind: standard
+  cost: free
+  description: "Kubernetes' three pod security policies, Privileged, Baseline, and Restricted, with the settings each one allows or forbids."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
+    how: script
+
+- id: owasp-kubernetes-top-ten
+  name: "OWASP Kubernetes Top Ten"
+  url: "https://kubernetes-top10.owasp.org/"
+  publisher: "OWASP Foundation"
+  section: kubernetes-and-containers
+  kind: standard
+  cost: free
+  description: "OWASP's ranked list of the ten main risks in running Kubernetes, written for security practitioners, administrators, and developers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://kubernetes-top10.owasp.org/"
+    how: script
+  notes: "The lead, on owasp.org, redirects to this address. On the day the page headed its list with the year 2025."
+
+- id: cncf-tag-security
+  name: "CNCF TAG Security"
+  url: "https://tag-security.cncf.io/"
+  publisher: "Cloud Native Computing Foundation"
+  section: kubernetes-and-containers
+  kind: organization
+  cost: free
+  description: "The CNCF's technical advisory group for security, which publishes papers on cloud native security and software supply chains, including a controls catalog."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://tag-security.cncf.io/"
+    how: script
+  notes: "The page lists the group's publications with their dates, among them Software Supply Chain Best Practices, dated March 2025."
+
+- id: threat-matrix-for-kubernetes
+  name: "Threat Matrix for Kubernetes"
+  url: "https://microsoft.github.io/Threat-Matrix-for-Kubernetes/"
+  publisher: "Microsoft"
+  section: kubernetes-and-containers
+  kind: reference
+  cost: free
+  description: "Matrix of the tactics and techniques used against Kubernetes clusters, from initial access to impact, with a list of mitigations; published by Microsoft."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://microsoft.github.io/Threat-Matrix-for-Kubernetes/"
+    how: script
+  notes: "The site is served from Microsoft's GitHub organization. GitHub does not classify the license file of microsoft/Threat-Matrix-for-Kubernetes, whose last commit was 2026-08-24."
+
+- id: kubernetes-goat
+  name: "Kubernetes Goat"
+  url: "https://github.com/madhuakula/kubernetes-goat"
+  publisher: "Madhu Akula (madhuakula)"
+  section: kubernetes-and-containers
+  kind: training
+  cost: free
+  description: "Deliberately vulnerable Kubernetes environment with guided scenarios for learning cluster security; it installs into a cluster you run, which can be a local one."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/madhuakula/kubernetes-goat"
+    how: script
+  notes: "MIT license. The README points to setup instructions for KIND and K3S, which need no cloud account, and for GKE, EKS, and AKS, which the cloud provider bills. Last commit 2026-04-16."
+
+- id: stratus-red-team
+  name: "Stratus Red Team"
+  url: "https://stratus-red-team.cloud/"
+  publisher: "Datadog"
+  section: attack-techniques
+  kind: tool
+  cost: free
+  description: "Datadog's tool that runs attack techniques to test detections, against a local Kubernetes cluster or an AWS, Azure, or GCP account, which the provider bills."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://stratus-red-team.cloud/"
+    how: script
+  notes: "Apache-2.0 per GitHub for DataDog/stratus-red-team, whose last commit was 2026-11-24. The guide says to use a sandbox account with no production workloads and has sections for AWS, EKS, Azure, GCP, and Kubernetes. Its Kubernetes techniques run against whichever test cluster kubectl points to, and the guide says they were tested with Minikube and EKS, so the record takes the cost of that local use. Its AWS, Azure, and GCP techniques need an account that the provider bills."
+
+- id: cloudgoat
+  name: "CloudGoat"
+  url: "https://github.com/RhinoSecurityLabs/cloudgoat"
+  publisher: "Rhino Security Labs"
+  section: attack-techniques
+  kind: training
+  cost: paid
+  description: "Rhino Security Labs' builder of deliberately vulnerable capture-the-flag scenarios; free code that deploys into your own AWS or Azure account, which the provider bills."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/RhinoSecurityLabs/cloudgoat"
+    how: script
+  notes: "BSD-3-Clause. The README's requirements name an AWS account and an Azure account with rights to create and destroy resources; it gives no cost figures. Last commit 2026-11-19."
+
+- id: iam-vulnerable
+  name: "IAM Vulnerable"
+  url: "https://github.com/BishopFox/iam-vulnerable"
+  publisher: "Bishop Fox"
+  section: attack-techniques
+  kind: training
+  cost: paid
+  description: "Bishop Fox's Terraform playground for AWS IAM privilege escalation; free code that deploys into your own AWS account, which AWS bills for the non-default modules."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/BishopFox/iam-vulnerable"
+    how: script
+  notes: "MIT license. The README says there is no cost to anything in its two default modules and lists non-default modules that AWS bills, the first at 4.50 US dollars a month for an EC2 instance; it also points to CloudFoxable as the newer playground. Last commit 2025-09-11."
+
+- id: cloudfoxable
+  name: "CloudFoxable"
+  url: "https://github.com/BishopFox/cloudfoxable"
+  publisher: "Bishop Fox"
+  section: attack-techniques
+  kind: training
+  cost: paid
+  description: "Bishop Fox's deliberately vulnerable AWS environment with flags to capture using CloudFox; free code that deploys into your own AWS account, which AWS bills."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/BishopFox/cloudfoxable"
+    how: script
+  notes: "MIT license. The README says the challenges switched on by default have little or no cost and that the others, off by default, incur cost when deployed. Last commit 2026-05-01."
+
+- id: awsgoat
+  name: "AWSGoat"
+  url: "https://github.com/ine-labs/AWSGoat"
+  publisher: "INE"
+  section: attack-techniques
+  kind: training
+  cost: paid
+  description: "INE's deliberately vulnerable AWS infrastructure, in modules that are each a web application; free code that deploys into your own AWS account, which AWS bills."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ine-labs/AWSGoat"
+    how: script
+  notes: "MIT license. GitHub names the owner as INE Lab Infrastructure. The README's pricing section says there is no charge while the account is in the AWS free tier or trial period, and otherwise gives 0.0125 US dollars an hour for module 1 and 0.0505 for module 2 in the US-East region. Last commit 2026-11-04."
+
+- id: attack-cloud-matrix
+  name: "ATT&CK Cloud Matrix"
+  url: "https://attack.mitre.org/matrices/enterprise/cloud/"
+  publisher: "MITRE"
+  section: attack-techniques
+  kind: reference
+  cost: free
+  description: "ATT&CK's matrix for cloud platforms: the tactics and techniques recorded against office suites, identity providers, SaaS, and IaaS."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/matrices/enterprise/cloud/"
+    how: script
+
+- id: attack-containers-matrix
+  name: "ATT&CK Containers Matrix"
+  url: "https://attack.mitre.org/matrices/enterprise/containers/"
+  publisher: "MITRE"
+  section: attack-techniques
+  kind: reference
+  cost: free
+  description: "ATT&CK's matrix for containers: tactics and techniques seen against containers and the systems that orchestrate them, Kubernetes among them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/matrices/enterprise/containers/"
+    how: script
+
+- id: cloud-threat-landscape
+  name: "Cloud Threat Landscape"
+  url: "https://threats.wiz.io/"
+  publisher: "Wiz (part of Google Cloud)"
+  section: attack-techniques
+  kind: reference
+  cost: free
+  description: "Wiz Research's catalog of security incidents in the cloud, the actors behind them, and the tools and techniques they used."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://threats.wiz.io/"
+    how: script
+  notes: "The landing page's footer gives a last-updated date of April 3, 2025; its incidents list, opened the same day, had entries dated October 2026."
+
+- id: cloudvulndb
+  name: "Open Cloud Vulnerability & Security Issue Database"
+  url: "https://www.cloudvulndb.org/"
+  publisher: "Wiz (part of Google Cloud)"
+  section: attack-techniques
+  kind: reference
+  cost: free
+  description: "Open project that lists known vulnerabilities and security issues in cloud providers' own services, with tags for provider and severity."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cloudvulndb.org/"
+    how: script
+  notes: "The content is under a Creative Commons Attribution 4.0 license. The newest entry listed on the day was dated September 17, 2025. The page names no publisher in its text; the project's repository, wiz-sec/open-cvdb, belongs to Wiz on GitHub, and its last commit was 2026-05-10."
+
+- id: aws-customer-security-incidents
+  name: "AWS Customer Security Incidents"
+  url: "https://github.com/ramimac/aws-customer-security-incidents"
+  publisher: "Rami McCarthy (ramimac)"
+  section: attack-techniques
+  kind: reference
+  cost: free
+  description: "Rami McCarthy's index of publicly disclosed security incidents at AWS customers whose root cause is known, leaving out exposed data stores."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ramimac/aws-customer-security-incidents"
+    how: script
+  notes: "GPL-3.0. GitHub names the owner as Rami McCarthy. Last commit 2026-11-13."
+
+- id: roadtools
+  name: "ROADtools"
+  url: "https://github.com/dirkjanm/ROADtools"
+  publisher: "Dirk-jan (dirkjanm)"
+  section: attack-techniques
+  kind: tool
+  cost: free
+  description: "Framework for Azure AD and Entra: a library, the ROADrecon exploration tool, and the roadtx token exchange tool, for attack and defense."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/dirkjanm/ROADtools"
+    how: script
+  notes: "MIT license. GitHub names the owner as Dirk-jan; the repository's description speaks of Azure AD and Entra. It works on a tenant the reader already has. Last commit 2026-11-20."
+
+- id: aws-security-pillar
+  name: "AWS Well-Architected Framework: Security Pillar"
+  url: "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html"
+  publisher: "Amazon Web Services"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "The security pillar of AWS's Well-Architected Framework, in four areas: data protection, identity and access, governance and operations, and the protection of infrastructure and applications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html"
+    how: script
+  notes: "The address of the pillar's separate guide redirects to this page of the framework with tracking parameters added; the record gives the page's plain address."
+
+- id: aws-security-reference-architecture
+  name: "AWS Security Reference Architecture (AWS SRA)"
+  url: "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/introduction.html"
+  publisher: "Amazon Web Services"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "AWS's guidelines for deploying its security services across a multi-account environment, built around a one-page architecture diagram and revised with a change log."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/introduction.html"
+    how: script
+  notes: "Part of AWS Prescriptive Guidance. The guide's welcome address lands on this introduction page."
+
+- id: aws-shared-responsibility-model
+  name: "AWS Shared Responsibility Model"
+  url: "https://aws.amazon.com/compliance/shared-responsibility-model/"
+  publisher: "Amazon Web Services"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "AWS's statement of who secures what: AWS answers for the infrastructure under its services, the customer for what they run and configure on top."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    how: script
+
+- id: microsoft-cloud-security-benchmark
+  name: "Microsoft Cloud Security Benchmark"
+  url: "https://learn.microsoft.com/en-us/security/benchmark/azure/overview"
+  publisher: "Microsoft"
+  section: frameworks-and-guidance
+  kind: standard
+  cost: free
+  description: "Microsoft's benchmark of security controls and implementation guidance for Azure, organized by security domain and mapped to Azure Policy."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/security/benchmark/azure/overview"
+    how: script
+  notes: "On the day the page presented version 2 as a preview that supersedes version 1 and adds a domain for artificial intelligence security."
+
+- id: azure-shared-responsibility
+  name: "Shared Responsibility in the Cloud"
+  url: "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"
+  publisher: "Microsoft"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "Microsoft's account of the security work that falls to the provider and the work that stays with the customer, across SaaS, PaaS, IaaS, and on-premises."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"
+    how: script
+
+- id: google-cloud-security-foundations-blueprint
+  name: "Enterprise Foundations Blueprint"
+  url: "https://docs.cloud.google.com/architecture/blueprints/security-foundations"
+  publisher: "Google Cloud"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "Google Cloud's blueprint for an organization's foundation: a guide to its design and security controls, with a GitHub repository of Terraform to deploy it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.cloud.google.com/architecture/blueprints/security-foundations"
+    how: script
+  notes: "The page gives a last-reviewed date of 2025-05-15 UTC. The lead address, under cloud.google.com, redirects to Google's documentation site."
+
+- id: google-cloud-security-best-practices-center
+  name: "Google Cloud Security Best Practices Center"
+  url: "https://cloud.google.com/security/best-practices"
+  publisher: "Google Cloud"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "Google Cloud's index of its security guides and blueprints for deploying workloads on its platform and meeting compliance objectives."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloud.google.com/security/best-practices"
+    how: script
+
+- id: csa-security-guidance
+  name: "CSA Security Guidance for Cloud Computing"
+  url: "https://cloudsecurityalliance.org/research/guidance"
+  publisher: "Cloud Security Alliance"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free-with-account
+  description: "Cloud Security Alliance's body of knowledge for securing cloud computing, in twelve domains summarized on the page; the full document downloads after a sign-in."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudsecurityalliance.org/research/guidance"
+    how: script
+  notes: "Version 5.0 on the day. The download page offers the file after a login or a new account and shows no price; no account was made and the file was not opened."
+
+- id: nist-sp-800-144
+  name: "NIST SP 800-144: Guidelines on Security and Privacy in Public Cloud Computing"
+  url: "https://csrc.nist.gov/pubs/sp/800/144/final"
+  publisher: "NIST"
+  section: frameworks-and-guidance
+  kind: standard
+  cost: free
+  description: "NIST's 2011 publication on keeping data secure and private in a public cloud: the problems it raises and what to weigh before outsourcing to one."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/144/final"
+    how: script
+  notes: "Dated December 2011; the page shows no withdrawal notice. The PDF was not opened."
+
+- id: nist-sp-800-210
+  name: "NIST SP 800-210: General Access Control Guidance for Cloud Systems"
+  url: "https://csrc.nist.gov/pubs/sp/800/210/final"
+  publisher: "NIST"
+  section: frameworks-and-guidance
+  kind: standard
+  cost: free
+  description: "NIST's 2020 guidance on access control in the cloud, with the characteristics and recommendations for IaaS, PaaS, and SaaS taken in turn."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/210/final"
+    how: script
+  notes: "Dated July 2020. The PDF was not opened."
+
+- id: cisa-scuba
+  name: "Secure Cloud Business Applications (SCuBA)"
+  url: "https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba"
+  publisher: "CISA"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "CISA's project of secure configuration baselines for Microsoft 365 and Google Workspace, with the ScubaGear and ScubaGoggles tools that assess a tenant against them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba"
+    how: script
+  notes: "The lead address redirects to this one. On the day the page cited Binding Operational Directive 25-01, released December 17, 2024, which requires federal civilian agencies to comply with a set of the baselines."
+
+- id: ncsc-cloud-security-guidance
+  name: "Cloud Security Guidance"
+  url: "https://www.ncsc.gov.uk/collection/cloud"
+  publisher: "NCSC, a part of GCHQ"
+  section: frameworks-and-guidance
+  kind: reference
+  cost: free
+  description: "The UK NCSC's guidance on choosing, configuring, and using cloud services securely, including its fourteen cloud security principles and a lightweight approach."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/cloud"
+    how: script
+
+- id: aws-security-blog
+  name: "AWS Security Blog"
+  url: "https://aws.amazon.com/blogs/security/"
+  publisher: "Amazon Web Services"
+  section: provider-security
+  kind: news
+  cost: free
+  description: "AWS's own blog on securing workloads on AWS: announcements of security services and features, how-to posts, and compliance news."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aws.amazon.com/blogs/security/"
+    how: script
+
+- id: aws-security-documentation
+  name: "AWS Security Documentation"
+  url: "https://docs.aws.amazon.com/security/"
+  publisher: "Amazon Web Services"
+  section: provider-security
+  kind: documentation
+  cost: free
+  description: "AWS's index to the security documentation of each of its services, grouped by product category, for configuring them to meet security and compliance objectives."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.aws.amazon.com/security/"
+    how: script
+
+- id: microsoft-security-blog
+  name: "Microsoft Security Blog"
+  url: "https://www.microsoft.com/en-us/security/blog/"
+  publisher: "Microsoft"
+  section: provider-security
+  kind: news
+  cost: free
+  description: "Microsoft's security blog: product news, research, and best-practice posts, on topics from cloud security to threat intelligence and Zero Trust."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.microsoft.com/en-us/security/blog/"
+    how: script
+
+- id: google-cloud-security-blog
+  name: "Google Cloud Blog: Security & Identity"
+  url: "https://cloud.google.com/blog/products/identity-security"
+  publisher: "Google Cloud"
+  section: provider-security
+  kind: news
+  cost: free
+  description: "The security and identity section of Google Cloud's blog, including its Cloud CISO Perspectives posts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloud.google.com/blog/products/identity-security"
+    how: script
+
+- id: datadog-state-of-cloud-security
+  name: "State of Cloud Security"
+  url: "https://www.datadoghq.com/state-of-cloud-security/"
+  publisher: "Datadog"
+  section: provider-security
+  kind: report
+  cost: free
+  description: "Datadog's study of security posture across thousands of organizations, covering Azure, AWS, and Google Cloud, set out as numbered facts with graphs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.datadoghq.com/state-of-cloud-security/"
+    how: script
+  notes: "Updated November 2026 on the day; the page says it builds on the edition published in October 2025."
+
+- id: cloudsecdocs
+  name: "CloudSecDocs"
+  url: "https://cloudsecdocs.com/"
+  publisher: "Marco Lancini"
+  section: provider-security
+  kind: reference
+  cost: free
+  description: "Marco Lancini's technical notes on cloud-native technologies and their security, added to each week from the articles picked for his CloudSecList newsletter."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudsecdocs.com/"
+    how: script
+
+- id: cloudseclist
+  name: "CloudSecList"
+  url: "https://cloudseclist.com/"
+  publisher: "Marco Lancini"
+  section: provider-security
+  kind: news
+  cost: free
+  description: "Weekly newsletter of hand-picked cloud security news and research, with past issues readable on the site."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudseclist.com/"
+    how: script
+  notes: "Issue 366 was dated 2026-11-29. The page's own summary says the newsletter has been hand-curated by Marco Lancini since 2019. Subscribing by email is free and optional; nothing was submitted."

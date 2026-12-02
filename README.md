@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1926 resources in 34 domains. 1920 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 1981 resources in 34 domains. 1975 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -33,6 +33,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Operate, script, or defend against security test hardware | [Security hardware and gear](domains/security-hardware-and-gear.md) |
 | Find a conference, a local group, or recorded talks | [Conferences and community events](domains/conferences-and-community-events.md) |
 | Assess a cloud account or a Kubernetes cluster | [Cloud and infrastructure: Audit, posture, and runtime tools](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) |
+| Find a cloud provider's security guidance or a reference architecture | [Cloud and infrastructure: Frameworks and guidance](domains/cloud-and-infrastructure.md#frameworks-and-guidance) |
 | Find the framework or control catalog an audit asks for | [GRC and security program](domains/grc-and-security-program.md) |
 | Check what a security law or regulation requires | [GRC and security program: Laws and regulations](domains/grc-and-security-program.md#laws-and-regulations) |
 | Practice in a lab or take a course | [Labs and training](domains/labs-and-training.md) |
@@ -55,7 +56,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Threat intelligence and adversaries](domains/threat-intelligence.md) | Indicator lookup, internet scan data, adversary and malware tracking, research blogs, annual threat reports, and intelligence platforms. | 111 |
 | [Offensive security](domains/offensive-security.md) | Tools and references for authorized penetration testing and red teaming: reconnaissance, web testing, Active Directory, command and control, and payload references. | 39 |
 | [Network security](domains/network-security.md) | Capturing and analyzing network traffic, intrusion detection and honeypots, firewalls and segmentation, hardening network devices, routing and DNS security, and encrypting traffic in transit. | 52 |
-| [Cloud and infrastructure](domains/cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages. | 13 |
+| [Cloud and infrastructure](domains/cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, securing containers and Kubernetes, the frameworks and guidance for building in the cloud, and the providers' own security pages and research. | 68 |
 | [Platform hardening](domains/platform-hardening.md) | Security baselines and hardening guidance for Windows, Linux, macOS, and mobile devices. | 44 |
 | [Application and supply chain security](domains/application-and-supply-chain.md) | Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing. | 68 |
 | [Identity and data protection](domains/identity-and-data-protection.md) | Identity and access security, Active Directory defense, passwords, zero trust, cryptography, and protecting data. | 55 |
@@ -206,7 +207,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 1930 addresses the catalog publishes (4.5%). The validator fails if that share passes 10%.
+The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 1985 addresses the catalog publishes (4.4%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.

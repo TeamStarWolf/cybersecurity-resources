@@ -375,6 +375,7 @@
   url: "https://docs.docker.com/engine/security/"
   publisher: "Docker Inc"
   section: linux-and-container-hardening
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: documentation
   cost: free
   description: "Docker's review of Engine security: kernel namespaces, control groups, the daemon's attack surface, Linux capabilities, content trust signature verification, and other kernel security features."
@@ -390,6 +391,7 @@
   url: "https://github.com/docker/docker-bench-security"
   publisher: "Docker"
   section: linux-and-container-hardening
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: tool
   cost: free
   description: "Script that tests a Docker host and its containers against the CIS Docker Benchmark; runs from the host or as a container."
@@ -405,6 +407,7 @@
   url: "https://kubernetes.io/docs/concepts/security/security-checklist/"
   publisher: "Kubernetes"
   section: linux-and-container-hardening
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: documentation
   cost: free
   description: "Checklist from Kubernetes documentation with items grouped under network security, authentication and authorization, secrets, images, pod security and placement, admission controllers, and logs and auditing."
@@ -601,6 +604,7 @@
   url: "https://csrc.nist.gov/pubs/sp/800/190/final"
   publisher: "NIST"
   section: baselines-and-benchmarks
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: standard
   cost: free
   description: "Explains container technology, risks to images, registries, orchestrators, containers, and host operating systems, countermeasures for those risks, threat scenarios, and security across the life cycle."

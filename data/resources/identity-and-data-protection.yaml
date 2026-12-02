@@ -202,6 +202,7 @@
   url: "https://github.com/Cloud-Architekt/AzureAD-Attack-Defense"
   publisher: "Thomas Naunheim (Cloud-Architekt)"
   section: active-directory-and-entra-defense
+  also_in: [cloud-and-infrastructure/attack-techniques]
   kind: reference
   cost: free
   description: "Chapters on attacks against Entra ID, including password spray, consent grants, token replay, and adversary-in-the-middle, with detection rule templates and a MITRE ATT&CK mapping."
@@ -217,6 +218,7 @@
   url: "https://maester.dev/"
   publisher: "Maester Team"
   section: active-directory-and-entra-defense
+  also_in: [cloud-and-infrastructure/assessment-tools]
   kind: tool
   cost: freemium
   description: "PowerShell test framework for Microsoft 365 tenants whose checks follow published baselines and can be extended with packs; the Maester Cloud edition is paid."

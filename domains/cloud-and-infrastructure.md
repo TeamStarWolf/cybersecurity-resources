@@ -2,17 +2,19 @@
 
 # Cloud and infrastructure
 
-> Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages.
+> Assessing and attacking cloud accounts, securing containers and Kubernetes, the frameworks and guidance for building in the cloud, and the providers' own security pages and research.
 
-Part of the [domain list](README.md). 13 resources in 3 sections. Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs.
+Part of the [domain list](README.md). 68 resources in 5 sections. Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs; control catalogs and certification schemes sit in GRC and security program.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/cloud-and-infrastructure).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Audit, posture, and runtime tools](#audit-posture-and-runtime-tools) | Is this account or cluster configured safely? | 5 |
-| [Cloud attack techniques and practice](#cloud-attack-techniques-and-practice) | How are cloud environments attacked? | 4 |
-| [Provider security pages and research](#provider-security-pages-and-research) | What does the provider say about security? | 4 |
+| [Audit, posture, and runtime tools](#audit-posture-and-runtime-tools) | Is this account or cluster configured safely? | 15 |
+| [Kubernetes and container security](#kubernetes-and-container-security) | How do I check and lock down containers and clusters? | 15 |
+| [Cloud attack techniques and practice](#cloud-attack-techniques-and-practice) | How are cloud environments attacked? | 15 |
+| [Frameworks and guidance](#frameworks-and-guidance) | What does a securely built cloud environment look like? | 12 |
+| [Provider security pages and research](#provider-security-pages-and-research) | What does the provider say about security? | 11 |
 
 ## Audit, posture, and runtime tools
 
@@ -25,9 +27,57 @@ Is this account or cluster configured safely?
 | [kube-bench](https://github.com/aquasecurity/kube-bench) | Aqua Security | Checks a Kubernetes cluster against the CIS Kubernetes Benchmark, with tests defined in YAML and job files for EKS, AKS, GKE, and other managed services. | Tool | Free |
 | [kube-hunter](https://github.com/aquasecurity/kube-hunter) | Aqua Security | Probes a Kubernetes cluster from outside or from inside a pod for weaknesses; its README now recommends Trivy for this work. *No longer actively maintained.* | Tool | Free |
 | [Falco](https://github.com/falcosecurity/falco) | The Falco Project | CNCF graduated project, created by Sysdig, that watches Linux kernel events and raises alerts when they match its rules for abnormal behavior. | Tool | Free |
+| [Steampipe](https://steampipe.io/) | Turbot | Open-source command-line tool from Turbot that queries cloud services and other APIs with SQL through plugins, with no database to set up. | Tool | Free |
+| [Powerpipe](https://powerpipe.io/) | Turbot | Turbot's open-source tool for dashboards over cloud configuration, with a library of benchmarks for grading an account's security posture and custom dashboards written as code. | Tool | Free |
+| [Cloud Custodian](https://cloudcustodian.io/) | Cloud Custodian, a CNCF project | Rules engine for managing cloud resources: YAML policies filter resources and apply actions to them, for security and cost control across AWS, Azure, and GCP. | Tool | Free |
+| [Cartography](https://github.com/cartography-cncf/cartography) | Cartography project | Python tool that loads infrastructure assets and the relationships between them into a Neo4j graph, across AWS, Azure, GCP, Kubernetes, Okta, GitHub, and other platforms. | Tool | Free |
+| [CloudSploit](https://github.com/aquasecurity/cloudsploit) | Aqua Security | Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations and other security risks. | Tool | Free |
+| [Cloudsplaining](https://github.com/salesforce/cloudsplaining) | Salesforce | Salesforce's assessment tool for AWS IAM: it finds policies that grant more than least privilege and writes an HTML report ranked by risk. | Tool | Free |
+| [Parliament](https://github.com/duo-labs/parliament) | Duo Labs | Duo Labs' linting library for AWS IAM policies: it flags malformed JSON, wrong action names, mismatched resources and conditions, and risky policy patterns. | Tool | Free |
+| [Policy Sentry](https://github.com/salesforce/policy_sentry) | Salesforce | Salesforce's generator of least-privilege AWS IAM policies: you list resource ARNs under access levels in a template, and it writes the policy. | Tool | Free |
+| [ScubaGear](https://github.com/cisagov/ScubaGear) | CISA | CISA's tool that checks a Microsoft 365 tenant's configuration against the SCuBA secure configuration baselines and writes a report of the results. | Tool | Free |
+| [KICS](https://kics.io/) | Checkmarx | Checkmarx's open-source static analyzer for infrastructure as code: it finds security flaws, compliance issues, and misconfigurations in Terraform, CloudFormation, Kubernetes, Docker, Ansible, and other formats. | Tool | Free |
+| [Checkov](https://www.checkov.io/) | Palo Alto Networks (Prisma Cloud) | Open-source scanner that checks infrastructure as code, including Terraform, CloudFormation, Kubernetes, and Helm, for cloud misconfigurations before deployment. | Tool | Free |
+| [Maester](https://maester.dev/) | Maester Team | PowerShell test framework for Microsoft 365 tenants whose checks follow published baselines and can be extended with packs; the Maester Cloud edition is paid. | Tool | Freemium |
 | [Trivy](https://github.com/aquasecurity/trivy) | Aqua Security | Scanner that finds vulnerabilities, misconfigurations, secrets, and SBOM contents in container images, filesystems, Git repositories, virtual machine images, and Kubernetes. | Tool | Free |
 
-Listed here from another domain: Trivy ([Vulnerability management](vulnerability-management.md#scanners)).
+Listed here from another domain: Checkov ([Application and supply chain security](application-and-supply-chain.md#code-scanning-and-application-testing)), Maester ([Identity and data protection](identity-and-data-protection.md#active-directory-and-entra-defense)), Trivy ([Vulnerability management](vulnerability-management.md#scanners)).
+
+## Kubernetes and container security
+
+How do I check and lock down containers and clusters?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Kubescape](https://kubescape.io/) | Kubescape, a CNCF project | Open-source security platform for Kubernetes: it looks for misconfigurations and vulnerabilities in live clusters, Helm charts, and manifests, and can detect threats at runtime. | Tool | Free |
+| [KubeLinter](https://github.com/stackrox/kube-linter) | StackRox (now powered by Red Hat) | StackRox's linter for Kubernetes: it checks Kustomize manifests, Helm charts, and plain YAML against practices for production readiness and for security. | Tool | Free |
+| [kube-score](https://github.com/zegl/kube-score) | Gustav Westling (zegl) | Static checker for Kubernetes object definitions that lists the changes that would make a workload safer and more resilient. | Tool | Free |
+| [Polaris](https://github.com/FairwindsOps/polaris) | Fairwinds | Fairwinds' Kubernetes policy engine, with built-in and custom checks of resource configuration; it runs as a dashboard, an admission controller, or a command-line tool. | Tool | Free |
+| [Popeye](https://github.com/derailed/popeye) | Fernand Galiana (derailed) | Utility that scans a live Kubernetes cluster and reports misconfigurations and stale resources in what is deployed, as opposed to manifests on disk. | Tool | Free |
+| [Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/) | Open Policy Agent, a CNCF project | Policy controller for Kubernetes built on Open Policy Agent: it enforces policies when objects are admitted and audits what already runs in the cluster. | Tool | Free |
+| [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) | Open Policy Agent, a CNCF project | Policy engine that evaluates rules written in its Rego language against JSON input, so policy lives outside application code. | Tool | Free |
+| [Kyverno](https://kyverno.io/) | Kyverno, a CNCF project | Policy engine that began in Kubernetes: policies written in YAML and CEL validate, mutate, generate, and clean up resources, and the site shows sample policies. | Tool | Free |
+| [Dockle](https://github.com/goodwithtech/dockle) | GOODWITH LLC | Linter for container images that checks a built image against items from the CIS Benchmarks and good practice for Docker images. | Tool | Free |
+| [Kubernetes Security Concepts](https://kubernetes.io/docs/concepts/security/) | Kubernetes | Kubernetes' own security documentation: protecting the control plane and workloads, handling Secrets, controlling admission and API access, and auditing. | Vendor documentation | Free |
+| [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) | Kubernetes | Kubernetes' three pod security policies, Privileged, Baseline, and Restricted, with the settings each one allows or forbids. | Standard | Free |
+| [OWASP Kubernetes Top Ten](https://kubernetes-top10.owasp.org/) | OWASP Foundation | OWASP's ranked list of the ten main risks in running Kubernetes, written for security practitioners, administrators, and developers. | Standard | Free |
+| [CNCF TAG Security](https://tag-security.cncf.io/) | Cloud Native Computing Foundation | The CNCF's technical advisory group for security, which publishes papers on cloud native security and software supply chains, including a controls catalog. | Organization | Free |
+| [Threat Matrix for Kubernetes](https://microsoft.github.io/Threat-Matrix-for-Kubernetes/) | Microsoft | Matrix of the tactics and techniques used against Kubernetes clusters, from initial access to impact, with a list of mitigations; published by Microsoft. | Reference | Free |
+| [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | Madhu Akula (madhuakula) | Deliberately vulnerable Kubernetes environment with guided scenarios for learning cluster security; it installs into a cluster you run, which can be a local one. | Training or lab | Free |
+| [kube-bench](https://github.com/aquasecurity/kube-bench) | Aqua Security | Checks a Kubernetes cluster against the CIS Kubernetes Benchmark, with tests defined in YAML and job files for EKS, AKS, GKE, and other managed services. | Tool | Free |
+| [kube-hunter](https://github.com/aquasecurity/kube-hunter) | Aqua Security | Probes a Kubernetes cluster from outside or from inside a pod for weaknesses; its README now recommends Trivy for this work. *No longer actively maintained.* | Tool | Free |
+| [Falco](https://github.com/falcosecurity/falco) | The Falco Project | CNCF graduated project, created by Sysdig, that watches Linux kernel events and raises alerts when they match its rules for abnormal behavior. | Tool | Free |
+| [Falco rules](https://github.com/falcosecurity/rules) | The Falco Project | The Falco project's officially managed rules: predefined detections for security threats and abnormal behavior, with a registry of rule files. | Dataset or feed | Free |
+| [Tetragon](https://tetragon.io/) | Cilium (a CNCF project) | eBPF-based tool that watches runtime behavior for security and can enforce policy as events happen, with Kubernetes awareness; a sub-project of Cilium. | Tool | Free |
+| [Tracee](https://github.com/aquasecurity/tracee) | Aqua Security | Aqua Security's eBPF tool for runtime security on Linux, which turns system and application activity into events you can consume. | Tool | Free |
+| [Docker Engine security](https://docs.docker.com/engine/security/) | Docker Inc | Docker's review of Engine security: kernel namespaces, control groups, the daemon's attack surface, Linux capabilities, content trust signature verification, and other kernel security features. | Vendor documentation | Free |
+| [Docker Bench for Security](https://github.com/docker/docker-bench-security) | Docker | Script that tests a Docker host and its containers against the CIS Docker Benchmark; runs from the host or as a container. | Tool | Free |
+| [Kubernetes Security Checklist](https://kubernetes.io/docs/concepts/security/security-checklist/) | Kubernetes | Checklist from Kubernetes documentation with items grouped under network security, authentication and authorization, secrets, images, pod security and placement, admission controllers, and logs and auditing. | Vendor documentation | Free |
+| [NIST SP 800-190](https://csrc.nist.gov/pubs/sp/800/190/final) | NIST | Explains container technology, risks to images, registries, orchestrators, containers, and host operating systems, countermeasures for those risks, threat scenarios, and security across the life cycle. | Standard | Free |
+| [Kubernetes Official CVE Feed](https://kubernetes.io/docs/reference/issues-security/official-cve-feed/) | Kubernetes | Kubernetes's list of the CVEs its Security Response Committee has announced, kept by the community and also offered as JSON and RSS feeds. | Dataset or feed | Free |
+| [Clair](https://github.com/quay/clair) | Quay | Quay's open source service that statically analyzes container images for known vulnerabilities; clients submit images to its API to be indexed and matched. | Tool | Free |
+
+Listed here from another domain: kube-bench ([Cloud and infrastructure](cloud-and-infrastructure.md#audit-posture-and-runtime-tools)), kube-hunter ([Cloud and infrastructure](cloud-and-infrastructure.md#audit-posture-and-runtime-tools)), Falco ([Cloud and infrastructure](cloud-and-infrastructure.md#audit-posture-and-runtime-tools)), Falco rules ([Detection and response](detection-and-response.md#rules-and-analytics)), Tetragon ([Detection and response](detection-and-response.md#detection-platforms)), Tracee ([Detection and response](detection-and-response.md#detection-platforms)), Docker Engine security ([Platform hardening](platform-hardening.md#linux-and-container-hardening)), Docker Bench for Security ([Platform hardening](platform-hardening.md#linux-and-container-hardening)), Kubernetes Security Checklist ([Platform hardening](platform-hardening.md#linux-and-container-hardening)), NIST SP 800-190 ([Platform hardening](platform-hardening.md#baselines-and-benchmarks)), Kubernetes Official CVE Feed ([Vendor advisories and PSIRTs](vendor-advisories.md#open-source-infrastructure-software)), Clair ([Vulnerability management](vulnerability-management.md#scanners)).
 
 ## Cloud attack techniques and practice
 
@@ -39,6 +89,45 @@ How are cloud environments attacked?
 | [CloudFox](https://github.com/BishopFox/cloudfox) | Bishop Fox | Bishop Fox's command-line tool that enumerates an AWS, Azure, or GCP environment for a penetration tester and points to exploitable attack paths. | Tool | Free |
 | [Hacking The Cloud](https://hackingthe.cloud/) | Hacking The Cloud (volunteer contributors) | Volunteer-written reference on attacking cloud services, with the stated aim of helping defenders understand those techniques. | Reference | Free |
 | [flAWS](http://flaws.cloud/) | Scott Piper | Scott Piper's hands-on AWS challenge: each level hides a common misconfiguration to find, with hints if you get stuck. | Training or lab | Free |
+| [Stratus Red Team](https://stratus-red-team.cloud/) | Datadog | Datadog's tool that runs attack techniques to test detections, against a local Kubernetes cluster or an AWS, Azure, or GCP account, which the provider bills. | Tool | Free |
+| [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) | Rhino Security Labs | Rhino Security Labs' builder of deliberately vulnerable capture-the-flag scenarios; free code that deploys into your own AWS or Azure account, which the provider bills. | Training or lab | Paid |
+| [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) | Bishop Fox | Bishop Fox's Terraform playground for AWS IAM privilege escalation; free code that deploys into your own AWS account, which AWS bills for the non-default modules. | Training or lab | Paid |
+| [CloudFoxable](https://github.com/BishopFox/cloudfoxable) | Bishop Fox | Bishop Fox's deliberately vulnerable AWS environment with flags to capture using CloudFox; free code that deploys into your own AWS account, which AWS bills. | Training or lab | Paid |
+| [AWSGoat](https://github.com/ine-labs/AWSGoat) | INE | INE's deliberately vulnerable AWS infrastructure, in modules that are each a web application; free code that deploys into your own AWS account, which AWS bills. | Training or lab | Paid |
+| [ATT&CK Cloud Matrix](https://attack.mitre.org/matrices/enterprise/cloud/) | MITRE | ATT&CK's matrix for cloud platforms: the tactics and techniques recorded against office suites, identity providers, SaaS, and IaaS. | Reference | Free |
+| [ATT&CK Containers Matrix](https://attack.mitre.org/matrices/enterprise/containers/) | MITRE | ATT&CK's matrix for containers: tactics and techniques seen against containers and the systems that orchestrate them, Kubernetes among them. | Reference | Free |
+| [Cloud Threat Landscape](https://threats.wiz.io/) | Wiz (part of Google Cloud) | Wiz Research's catalog of security incidents in the cloud, the actors behind them, and the tools and techniques they used. | Reference | Free |
+| [Open Cloud Vulnerability & Security Issue Database](https://www.cloudvulndb.org/) | Wiz (part of Google Cloud) | Open project that lists known vulnerabilities and security issues in cloud providers' own services, with tags for provider and severity. | Reference | Free |
+| [AWS Customer Security Incidents](https://github.com/ramimac/aws-customer-security-incidents) | Rami McCarthy (ramimac) | Rami McCarthy's index of publicly disclosed security incidents at AWS customers whose root cause is known, leaving out exposed data stores. | Reference | Free |
+| [ROADtools](https://github.com/dirkjanm/ROADtools) | Dirk-jan (dirkjanm) | Framework for Azure AD and Entra: a library, the ROADrecon exploration tool, and the roadtx token exchange tool, for attack and defense. | Tool | Free |
+| [Attack and Defense Playbook for Microsoft Entra](https://github.com/Cloud-Architekt/AzureAD-Attack-Defense) | Thomas Naunheim (Cloud-Architekt) | Chapters on attacks against Entra ID, including password spray, consent grants, token replay, and adversary-in-the-middle, with detection rule templates and a MITRE ATT&CK mapping. | Reference | Free |
+
+Listed here from another domain: Attack and Defense Playbook for Microsoft Entra ([Identity and data protection](identity-and-data-protection.md#active-directory-and-entra-defense)).
+
+## Frameworks and guidance
+
+What does a securely built cloud environment look like?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [AWS Well-Architected Framework: Security Pillar](https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html) | Amazon Web Services | The security pillar of AWS's Well-Architected Framework, in four areas: data protection, identity and access, governance and operations, and the protection of infrastructure and applications. | Reference | Free |
+| [AWS Security Reference Architecture (AWS SRA)](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/introduction.html) | Amazon Web Services | AWS's guidelines for deploying its security services across a multi-account environment, built around a one-page architecture diagram and revised with a change log. | Reference | Free |
+| [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/) | Amazon Web Services | AWS's statement of who secures what: AWS answers for the infrastructure under its services, the customer for what they run and configure on top. | Reference | Free |
+| [Microsoft Cloud Security Benchmark](https://learn.microsoft.com/en-us/security/benchmark/azure/overview) | Microsoft | Microsoft's benchmark of security controls and implementation guidance for Azure, organized by security domain and mapped to Azure Policy. | Standard | Free |
+| [Shared Responsibility in the Cloud](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility) | Microsoft | Microsoft's account of the security work that falls to the provider and the work that stays with the customer, across SaaS, PaaS, IaaS, and on-premises. | Reference | Free |
+| [Enterprise Foundations Blueprint](https://docs.cloud.google.com/architecture/blueprints/security-foundations) | Google Cloud | Google Cloud's blueprint for an organization's foundation: a guide to its design and security controls, with a GitHub repository of Terraform to deploy it. | Reference | Free |
+| [Google Cloud Security Best Practices Center](https://cloud.google.com/security/best-practices) | Google Cloud | Google Cloud's index of its security guides and blueprints for deploying workloads on its platform and meeting compliance objectives. | Reference | Free |
+| [CSA Security Guidance for Cloud Computing](https://cloudsecurityalliance.org/research/guidance) | Cloud Security Alliance | Cloud Security Alliance's body of knowledge for securing cloud computing, in twelve domains summarized on the page; the full document downloads after a sign-in. | Reference | Free with account |
+| [NIST SP 800-144: Guidelines on Security and Privacy in Public Cloud Computing](https://csrc.nist.gov/pubs/sp/800/144/final) | NIST | NIST's 2011 publication on keeping data secure and private in a public cloud: the problems it raises and what to weigh before outsourcing to one. | Standard | Free |
+| [NIST SP 800-210: General Access Control Guidance for Cloud Systems](https://csrc.nist.gov/pubs/sp/800/210/final) | NIST | NIST's 2020 guidance on access control in the cloud, with the characteristics and recommendations for IaaS, PaaS, and SaaS taken in turn. | Standard | Free |
+| [Secure Cloud Business Applications (SCuBA)](https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba) | CISA | CISA's project of secure configuration baselines for Microsoft 365 and Google Workspace, with the ScubaGear and ScubaGoggles tools that assess a tenant against them. | Reference | Free |
+| [Cloud Security Guidance](https://www.ncsc.gov.uk/collection/cloud) | NCSC, a part of GCHQ | The UK NCSC's guidance on choosing, configuring, and using cloud services securely, including its fourteen cloud security principles and a lightweight approach. | Reference | Free |
+| [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Center for Internet Security | Consensus configuration recommendations for many vendor product families, used as hardening baselines. | Standard | Free with account |
+| [Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix) | Cloud Security Alliance | Cloud Security Alliance's catalog of security controls for cloud services: 197 control objectives in 17 domains, issued together with the CAIQ questionnaire for assessing providers. | Standard | Free |
+| [FedRAMP](https://www.fedramp.gov/) | U.S. General Services Administration | US government program that certifies cloud services for federal use; the site carries its rules, notices, requests for comment, and the 20x effort. | Organization | Free |
+| [STAR Registry](https://cloudsecurityalliance.org/star/registry) | Cloud Security Alliance | Cloud Security Alliance's public registry of cloud and AI providers' self-assessments, attestations, and certifications, searchable by organization and filterable by program level. | Online service | Free |
+
+Listed here from another domain: CIS Benchmarks ([GRC and security program](grc-and-security-program.md#frameworks-controls-and-benchmarks)), Cloud Controls Matrix (CCM) ([GRC and security program](grc-and-security-program.md#frameworks-controls-and-benchmarks)), FedRAMP ([GRC and security program](grc-and-security-program.md#audits-and-certification-programs)), STAR Registry ([GRC and security program](grc-and-security-program.md#audits-and-certification-programs)).
 
 ## Provider security pages and research
 
@@ -50,5 +139,17 @@ What does the provider say about security?
 | [Azure security documentation](https://learn.microsoft.com/en-us/azure/security/) | Microsoft | Microsoft Learn's documentation hub for Azure security. | Vendor documentation | Free |
 | [Google Cloud security](https://cloud.google.com/security) | Google Cloud | Google Cloud's security page: its security operations, threat intelligence, and cloud security products. | Vendor documentation | Free |
 | [Wiz Blog](https://www.wiz.io/blog) | Wiz (part of Google Cloud) | Wiz's blog on cloud security, with categories for research, AI, security, data security, and product news. | Research blog | Free |
+| [AWS Security Blog](https://aws.amazon.com/blogs/security/) | Amazon Web Services | AWS's own blog on securing workloads on AWS: announcements of security services and features, how-to posts, and compliance news. | News | Free |
+| [AWS Security Documentation](https://docs.aws.amazon.com/security/) | Amazon Web Services | AWS's index to the security documentation of each of its services, grouped by product category, for configuring them to meet security and compliance objectives. | Vendor documentation | Free |
+| [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/) | Microsoft | Microsoft's security blog: product news, research, and best-practice posts, on topics from cloud security to threat intelligence and Zero Trust. | News | Free |
+| [Google Cloud Blog: Security & Identity](https://cloud.google.com/blog/products/identity-security) | Google Cloud | The security and identity section of Google Cloud's blog, including its Cloud CISO Perspectives posts. | News | Free |
+| [State of Cloud Security](https://www.datadoghq.com/state-of-cloud-security/) | Datadog | Datadog's study of security posture across thousands of organizations, covering Azure, AWS, and Google Cloud, set out as numbered facts with graphs. | Report | Free |
+| [CloudSecDocs](https://cloudsecdocs.com/) | Marco Lancini | Marco Lancini's technical notes on cloud-native technologies and their security, added to each week from the articles picked for his CloudSecList newsletter. | Reference | Free |
+| [CloudSecList](https://cloudseclist.com/) | Marco Lancini | Weekly newsletter of hand-picked cloud security news and research, with past issues readable on the site. | News | Free |
+| [Datadog Security Labs](https://securitylabs.datadoghq.com/) | Datadog | Security research and tooling that Datadog publishes for the community. | Research blog | Free |
+| [AWS Security Bulletins](https://aws.amazon.com/security/security-bulletins/) | Amazon Web Services | AWS security bulletins, with an RSS feed that holds the last 30 days of posts. | Advisory source | Free |
+| [Google Cloud security bulletins](https://docs.cloud.google.com/support/bulletins) | Google Cloud | Security bulletins for Google Cloud products, published in the Cloud Customer Care documentation. | Advisory source | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: Datadog Security Labs ([Threat intelligence and adversaries](threat-intelligence.md#research-blogs)), AWS Security Bulletins ([Vendor advisories and PSIRTs](vendor-advisories.md#microsoft-and-cloud-providers)), Google Cloud security bulletins ([Vendor advisories and PSIRTs](vendor-advisories.md#microsoft-and-cloud-providers)).
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

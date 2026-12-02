@@ -126,12 +126,14 @@ domains:
   - id: cloud-and-infrastructure
     group: security
     title: "Cloud and infrastructure"
-    covers: "Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages."
-    boundary: "Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs."
+    covers: "Assessing and attacking cloud accounts, securing containers and Kubernetes, the frameworks and guidance for building in the cloud, and the providers' own security pages and research."
+    boundary: "Operating a cloud platform (documentation hubs, calculators, status pages) sits in Cloud platform administration; provider security bulletins sit in Vendor advisories and PSIRTs; control catalogs and certification schemes sit in GRC and security program."
     library_hub: cloud-and-infrastructure
     sections:
       - {id: assessment-tools, title: "Audit, posture, and runtime tools", question: "Is this account or cluster configured safely?"}
+      - {id: kubernetes-and-containers, title: "Kubernetes and container security", question: "How do I check and lock down containers and clusters?"}
       - {id: attack-techniques, title: "Cloud attack techniques and practice", question: "How are cloud environments attacked?"}
+      - {id: frameworks-and-guidance, title: "Frameworks and guidance", question: "What does a securely built cloud environment look like?"}
       - {id: provider-security, title: "Provider security pages and research", question: "What does the provider say about security?"}
   - id: platform-hardening
     group: security
@@ -496,6 +498,7 @@ start_here:
   - {want: "Operate, script, or defend against security test hardware", to: "security-hardware-and-gear"}
   - {want: "Find a conference, a local group, or recorded talks", to: "conferences-and-community-events"}
   - {want: "Assess a cloud account or a Kubernetes cluster", to: "cloud-and-infrastructure/assessment-tools"}
+  - {want: "Find a cloud provider's security guidance or a reference architecture", to: "cloud-and-infrastructure/frameworks-and-guidance"}
   - {want: "Find the framework or control catalog an audit asks for", to: "grc-and-security-program"}
   - {want: "Check what a security law or regulation requires", to: "grc-and-security-program/laws-and-regulations"}
   - {want: "Practice in a lab or take a course", to: "labs-and-training"}

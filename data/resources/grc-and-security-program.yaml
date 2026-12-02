@@ -49,7 +49,7 @@
   url: "https://www.cisecurity.org/cis-benchmarks"
   publisher: "Center for Internet Security"
   section: frameworks-and-controls
-  also_in: [platform-hardening/baselines-and-benchmarks]
+  also_in: [platform-hardening/baselines-and-benchmarks, cloud-and-infrastructure/frameworks-and-guidance]
   kind: standard
   cost: free-with-account
   description: "Consensus configuration recommendations for many vendor product families, used as hardening baselines."
@@ -153,6 +153,7 @@
   url: "https://cloudsecurityalliance.org/research/cloud-controls-matrix"
   publisher: "Cloud Security Alliance"
   section: frameworks-and-controls
+  also_in: [cloud-and-infrastructure/frameworks-and-guidance]
   kind: standard
   cost: free
   description: "Cloud Security Alliance's catalog of security controls for cloud services: 197 control objectives in 17 domains, issued together with the CAIQ questionnaire for assessing providers."
@@ -916,6 +917,7 @@
   url: "https://www.fedramp.gov/"
   publisher: "U.S. General Services Administration"
   section: audits-and-certification-programs
+  also_in: [cloud-and-infrastructure/frameworks-and-guidance]
   kind: organization
   cost: free
   description: "US government program that certifies cloud services for federal use; the site carries its rules, notices, requests for comment, and the 20x effort."
@@ -961,6 +963,7 @@
   url: "https://cloudsecurityalliance.org/star/registry"
   publisher: "Cloud Security Alliance"
   section: audits-and-certification-programs
+  also_in: [cloud-and-infrastructure/frameworks-and-guidance]
   kind: service
   cost: free
   description: "Cloud Security Alliance's public registry of cloud and AI providers' self-assessments, attestations, and certifications, searchable by organization and filterable by program level."

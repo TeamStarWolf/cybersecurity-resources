@@ -1052,6 +1052,7 @@
   url: "https://securitylabs.datadoghq.com/"
   publisher: "Datadog"
   section: research-blogs
+  also_in: [cloud-and-infrastructure/provider-security]
   kind: research
   cost: free
   description: "Security research and tooling that Datadog publishes for the community."
