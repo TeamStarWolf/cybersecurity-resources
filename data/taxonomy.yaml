@@ -108,11 +108,15 @@ domains:
   - id: network-security
     group: security
     title: "Network security"
-    covers: "Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols."
-    boundary: "Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security."
+    covers: "Capturing and analyzing network traffic, intrusion detection and honeypots, firewalls and segmentation, hardening network devices, routing and DNS security, and encrypting traffic in transit."
+    boundary: "Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security; certificates and cryptography standards sit in Identity and data protection."
     library_hub: network-security
     sections:
       - {id: traffic-analysis, title: "Traffic capture and analysis", question: "What is on the wire?"}
+      - {id: intrusion-detection-and-honeypots, title: "Intrusion detection and honeypots", question: "What watches the network and raises the alarm?"}
+      - {id: firewalls-and-segmentation, title: "Firewalls and segmentation", question: "How do I filter traffic and split a network into zones?"}
+      - {id: hardening-and-routing-security, title: "Device hardening, routing, and DNS security", question: "How do I harden network devices and keep routing and DNS honest?"}
+      - {id: transport-encryption-and-vpns, title: "Transport encryption and VPNs", question: "How do I encrypt traffic in transit and check that it is set up well?"}
   - id: cloud-and-infrastructure
     group: security
     title: "Cloud and infrastructure"
@@ -464,6 +468,7 @@ start_here:
   - {want: "Check whether an address, domain, URL, or file is known to be bad", to: "threat-intelligence/indicator-lookup"}
   - {want: "Identify a threat group or malware family", to: "threat-intelligence/adversary-tracking"}
   - {want: "Find or write a detection", to: "detection-and-response/rules-and-analytics"}
+  - {want: "Capture traffic, watch a network, or harden its devices", to: "network-security"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
   - {want: "Secure, test, or govern an AI system", to: "ai-and-emerging-tech"}
