@@ -350,3 +350,8 @@ entries:
     only: ci
     reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
     opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/27001"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
