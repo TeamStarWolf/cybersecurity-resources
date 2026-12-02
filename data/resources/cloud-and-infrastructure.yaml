@@ -575,7 +575,7 @@
   section: attack-techniques
   kind: tool
   cost: paid
-  description: "Datadog's tool that runs single attack techniques so detections can be tested; free code that acts in your own cloud account, which the provider bills."
+  description: "Datadog's tool that runs attack techniques to test detections; free code that acts in a Kubernetes cluster or your cloud account, which the provider bills."
   checked:
     date: "2026-12-02"
     status: 200
