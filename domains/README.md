@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1934 resources in 34 domains. A domain is listed without a link until it holds its first resource.
+1981 resources in 34 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -12,7 +12,7 @@ These follow the domain pages of the TeamStarWolf library, in the same order.
 
 | Domain | What it covers | Where its boundary is | Resources |
 |---|---|---|---|
-| [Threat-informed defense and ATT&CK](threat-informed-defense.md) | ATT&CK and the related MITRE knowledge bases, the projects built on them, and the tools that emulate adversary behavior to test defenses. | Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries. | 10 |
+| [Threat-informed defense and ATT&CK](threat-informed-defense.md) | ATT&CK and the related knowledge bases, the tools and data for working with ATT&CK, the projects built on it, adversary emulation and control testing, and places to learn it. | Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries. | 57 |
 | [Detection and response](detection-and-response.md) | Detection rules and the platforms that run them, test data and labs, telemetry and logging, threat hunting, detection engineering practice, and incident response. | Forensic and malware analysis tools sit in DFIR and malware analysis; network sensors and their rules sit in Network security; general logging platforms sit in Monitoring, logging, and observability; adversary emulation sits in Threat-informed defense and ATT&CK. | 81 |
 | [Threat intelligence and adversaries](threat-intelligence.md) | Indicator lookup, internet scan data, adversary and malware tracking, research blogs, annual threat reports, and intelligence platforms. | Vulnerability and exploit data sit in Vulnerability management; malware sandboxes sit in DFIR and malware analysis. | 111 |
 | [Offensive security](offensive-security.md) | Tools and references for authorized penetration testing and red teaming: reconnaissance, web testing, Active Directory, command and control, and payload references. | Cloud attack tooling sits in Cloud and infrastructure; exploit databases sit in Vulnerability management; practice ranges sit in Labs and training. | 39 |

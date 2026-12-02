@@ -62,13 +62,15 @@ domains:
   - id: threat-informed-defense
     group: security
     title: "Threat-informed defense and ATT&CK"
-    covers: "ATT&CK and the related MITRE knowledge bases, the projects built on them, and the tools that emulate adversary behavior to test defenses."
+    covers: "ATT&CK and the related knowledge bases, the tools and data for working with ATT&CK, the projects built on it, adversary emulation and control testing, and places to learn it."
     boundary: "Detection rules sit in Detection and response; reporting on specific adversaries sits in Threat intelligence and adversaries."
     library_hub: threat-informed-defense
     sections:
       - {id: knowledge-bases, title: "Knowledge bases", question: "Where is the shared map of how attacks and defenses work?"}
+      - {id: attack-tools-and-data, title: "ATT&CK tools and data", question: "What do I use to browse, query, or build on ATT&CK?"}
       - {id: ctid-projects, title: "Center for Threat-Informed Defense projects", question: "What has been built on top of ATT&CK?"}
       - {id: adversary-emulation, title: "Adversary emulation and control testing", question: "How do I test whether a defense works?"}
+      - {id: learning-and-guides, title: "Learning ATT&CK", question: "Where do I learn to use ATT&CK well?"}
   - id: detection-and-response
     group: security
     title: "Detection and response"
@@ -484,6 +486,7 @@ start_here:
   - {want: "Read what CISA and other national centers have published", to: "government-and-cert-alerts"}
   - {want: "Check whether an address, domain, URL, or file is known to be bad", to: "threat-intelligence/indicator-lookup"}
   - {want: "Identify a threat group or malware family", to: "threat-intelligence/adversary-tracking"}
+  - {want: "Work with ATT&CK or test a defense against an emulated adversary", to: "threat-informed-defense"}
   - {want: "Find or write a detection", to: "detection-and-response/rules-and-analytics"}
   - {want: "Respond to an incident or write the playbook for one", to: "detection-and-response/incident-response"}
   - {want: "Capture traffic, watch a network, or harden its devices", to: "network-security"}

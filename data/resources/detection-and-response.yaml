@@ -940,6 +940,7 @@
   url: "https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/"
   publisher: "Center for Threat-Informed Defense"
   section: detection-engineering-practice
+  also_in: [threat-informed-defense/ctid-projects]
   kind: reference
   cost: free
   description: "Research project on building and scoring analytics that are harder for an adversary to evade; version 4.0.0 on the day."
@@ -984,6 +985,7 @@
   url: "https://github.com/rabobank-cdc/DeTTECT"
   publisher: "Rabobank"
   section: detection-engineering-practice
+  also_in: [threat-informed-defense/attack-tools-and-data]
   kind: tool
   cost: free
   description: "Rabobank's tool for scoring the quality of your log sources, your visibility, and your detection coverage against ATT&CK."

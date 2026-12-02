@@ -150,3 +150,704 @@
     status: 200
     final: "https://center-for-threat-informed-defense.github.io/attack-flow/"
     how: script
+
+- id: mitre-fight
+  name: "MITRE FiGHT"
+  url: "https://fight.mitre.org/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "MITRE's catalog of how 5G systems can be attacked, modeled on ATT&CK, with each technique marked theoretical, proof of concept, or observed."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://fight.mitre.org/"
+    how: browser
+  notes: "The page is drawn by scripts and gave a plain request no text; read in a browser. FiGHT stands for 5G Hierarchy of Threats. The page speaks of its 3.x versions, in which some techniques rest on real-world observations."
+
+- id: mitre-aadapt
+  name: "MITRE AADAPT"
+  url: "https://aadapt.mitre.org/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "MITRE's catalog of attack tactics and techniques against digital asset and payment systems, modeled on ATT&CK, with a fraud tactic of its own."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aadapt.mitre.org/"
+    how: browser
+  notes: "The page is drawn by scripts and gave a plain request no text; read in a browser. AADAPT stands for Adversarial Actions in Digital Asset Payment Technologies."
+
+- id: sparta
+  name: "SPARTA"
+  url: "https://sparta.aerospace.org/"
+  publisher: "The Aerospace Corporation"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "The Aerospace Corporation's matrix of tactics, techniques, and countermeasures for attacks on space systems, covering spacecraft and ground segments."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://sparta.aerospace.org/"
+    how: browser
+  notes: "A plain request failed on the site's certificate chain; the page opened in a browser. SPARTA stands for Space Attack Research and Tactic Analysis. The page announced version 4.0.1, live since August 24 2026."
+
+- id: attack-mobile-matrix
+  name: "ATT&CK Mobile Matrix"
+  url: "https://attack.mitre.org/matrices/mobile/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "ATT&CK's matrix for mobile devices: tactics and techniques against Android and iOS, including effects achieved over the network without access to the device."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/matrices/mobile/"
+    how: script
+
+- id: attack-mitigations
+  name: "ATT&CK Mitigations (Enterprise)"
+  url: "https://attack.mitre.org/mitigations/enterprise/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "ATT&CK's list of enterprise mitigations, the security measures that can keep a technique from succeeding, each linked to the techniques it addresses."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/mitigations/enterprise/"
+    how: script
+  notes: "44 mitigations on the day."
+
+- id: attack-detection-strategies
+  name: "ATT&CK Detection Strategies"
+  url: "https://attack.mitre.org/detectionstrategies/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "ATT&CK's detection strategies: one approach per technique, each grouping analytics for particular platforms, across the Enterprise, Mobile, and ICS domains."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/detectionstrategies/"
+    how: script
+  notes: "935 detection strategies on the day."
+
+- id: attack-updates
+  name: "ATT&CK Updates"
+  url: "https://attack.mitre.org/resources/updates/"
+  publisher: "MITRE"
+  section: knowledge-bases
+  kind: reference
+  cost: free
+  description: "ATT&CK's release notes: what each version added or changed, with its dates and machine-readable changelogs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/resources/updates/"
+    how: script
+  notes: "On the day the page headed its list with ATT&CK v20, released October 13, 2026."
+
+- id: attack-navigator
+  name: "ATT&CK Navigator"
+  url: "https://mitre-attack.github.io/attack-navigator/"
+  publisher: "MITRE"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "Browser tool for marking up ATT&CK matrices in layers, to show which techniques you cover, plan exercises, or record what was detected."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://mitre-attack.github.io/attack-navigator/"
+    how: browser
+  notes: "The page is drawn by scripts and gave a plain request no text; read in a browser. Version 5.3.2 on the day. Source: github.com/mitre-attack/attack-navigator (Apache-2.0), whose last commit on the default branch was 2026-11-17."
+
+- id: attack-stix-data
+  name: "ATT&CK STIX data"
+  url: "https://github.com/mitre-attack/attack-stix-data"
+  publisher: "MITRE"
+  section: attack-tools-and-data
+  kind: dataset
+  cost: free
+  description: "ATT&CK's full dataset in STIX 2.1, as JSON collections, the form that tools read; the README points to another repository for STIX 2.0."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mitre-attack/attack-stix-data"
+    how: script
+  notes: "GitHub does not classify the license file. Last commit 2026-11-05."
+
+- id: mitreattack-python
+  name: "mitreattack-python"
+  url: "https://github.com/mitre-attack/mitreattack-python"
+  publisher: "MITRE"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "MITRE's Python library for ATT&CK: its main module reads the STIX content and queries objects and their relationships."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mitre-attack/mitreattack-python"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-11-18."
+
+- id: attack-data-and-tools
+  name: "ATT&CK Data and Tools"
+  url: "https://attack.mitre.org/resources/attack-data-and-tools/"
+  publisher: "MITRE"
+  section: attack-tools-and-data
+  kind: reference
+  cost: free
+  description: "ATT&CK's own page of ways to use the knowledge base: the Navigator, Workbench, Python utilities, the data in STIX, and spreadsheets."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/resources/attack-data-and-tools/"
+    how: script
+
+- id: attack-workbench
+  name: "ATT&CK Workbench"
+  url: "https://github.com/mitre-attack/attack-workbench-frontend"
+  publisher: "MITRE"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "Application for exploring, creating, annotating, and sharing your own extensions of ATT&CK, run as a local copy of the knowledge base."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mitre-attack/attack-workbench-frontend"
+    how: script
+  notes: "The lead, under the Center for Threat-Informed Defense's GitHub organization, redirects to this address. This is the front end; the README names the other components. Apache-2.0. Last commit 2026-07-24."
+
+- id: attack-powered-suit
+  name: "ATT&CK Powered Suit"
+  url: "https://github.com/center-for-threat-informed-defense/attack-powered-suit"
+  publisher: "Center for Threat-Informed Defense"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "Browser extension for searching ATT&CK from the address bar or a right-click and jumping straight to a technique, group, or software page."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/center-for-threat-informed-defense/attack-powered-suit"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-11-10."
+
+- id: tram
+  name: "Threat Report ATT&CK Mapper (TRAM)"
+  url: "https://github.com/center-for-threat-informed-defense/tram"
+  publisher: "Center for Threat-Informed Defense"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "Open-source platform from the Center for Threat-Informed Defense for automating the mapping of threat intelligence reports to ATT&CK techniques."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/center-for-threat-informed-defense/tram"
+    how: script
+  notes: "Apache-2.0. Last commit 2025-05-06."
+
+- id: attackcti
+  name: "ATT&CK Python Client (attackcti)"
+  url: "https://github.com/OTRF/ATTACK-Python-Client"
+  publisher: "Open Threat Research"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "Python module for pulling current ATT&CK content in STIX from a public TAXII server, built on MITRE's STIX and TAXII libraries."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/OTRF/ATTACK-Python-Client"
+    how: script
+  notes: "BSD-3-Clause. GitHub names the owner as Open Threat Research Forge. Last commit 2025-12-19."
+
+- id: cisa-decider
+  name: "Decider"
+  url: "https://github.com/cisagov/decider"
+  publisher: "CISA"
+  section: attack-tools-and-data
+  kind: tool
+  cost: free
+  description: "CISA's web application that helps an analyst map observed adversary behavior to the right ATT&CK technique by guided questions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisagov/decider"
+    how: script
+  notes: "The README announces version 3.0.0, which needs no login. The content is under a Creative Commons Attribution 4.0 license. Last commit 2025-04-01."
+
+- id: ctid-projects-list
+  name: "Center for Threat-Informed Defense: published projects"
+  url: "https://ctid.mitre.org/projects/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "The Center's list of published projects, newest first, each with a summary, its resources, and its date."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/"
+    how: script
+  notes: "The catalog's record for the Center is its home page; this is the project list."
+
+- id: ctid-cis-controls-for-threat-mitigations
+  name: "CIS Controls for Threat Mitigations"
+  url: "https://ctid.mitre.org/projects/cis-controls-for-threat-mitigations/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Mappings from the CIS Critical Security Controls to the ATT&CK techniques they mitigate."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/cis-controls-for-threat-mitigations/"
+    how: script
+  notes: "Project page dated October 5, 2026."
+
+- id: ctid-fight-financial-fraud
+  name: "Fight Financial Fraud"
+  url: "https://ctid.mitre.org/projects/fight-financial-fraud/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "The Fight Fraud Framework, a behavioral structure for analyzing financial fraud so that fraud and security teams can describe it the same way."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/fight-financial-fraud/"
+    how: script
+  notes: "Project page dated April 9, 2026."
+
+- id: ctid-ambiguous-techniques
+  name: "Ambiguous Techniques"
+  url: "https://ctid.mitre.org/projects/ambiguous-techniques/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Method for designing detections of ATT&CK techniques that look like normal activity, aimed at fewer false positives and a better choice of log sources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/ambiguous-techniques/"
+    how: script
+  notes: "Project page dated February 17, 2026."
+
+- id: ctid-tid-for-cloud
+  name: "Threat-Informed Defense for Cloud Security"
+  url: "https://ctid.mitre.org/projects/tid-for-cloud/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Mappings that tie cloud platforms' security capabilities to ATT&CK techniques, for choosing cloud defenses on evidence."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/tid-for-cloud/"
+    how: script
+  notes: "Project page dated January 27, 2026."
+
+- id: ctid-inform-your-defense
+  name: "INFORM Your Defense"
+  url: "https://ctid.mitre.org/projects/inform-your-defense/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "MITRE INFORM, a program-level assessment that scores how far an organization's defenses are shaped by threat knowledge and points to the next improvement."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/inform-your-defense/"
+    how: script
+  notes: "Project page dated January 8, 2026."
+
+- id: ctid-tid-financial-sector
+  name: "Threat-Informed Defense for the Financial Sector"
+  url: "https://ctid.mitre.org/projects/tid-financial-sector/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Mappings that connect ATT&CK mitigations to the profile the Cyber Risk Institute publishes for financial institutions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/tid-financial-sector/"
+    how: script
+  notes: "Project page dated June 16, 2025."
+
+- id: ctid-technique-inference-engine
+  name: "Technique Inference Engine"
+  url: "https://ctid.mitre.org/projects/technique-inference-engine/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: tool
+  cost: free
+  description: "Machine learning tool that, given the techniques already seen in an intrusion, infers which others the adversary is likely to have used."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/technique-inference-engine/"
+    how: script
+  notes: "Project page dated September 9, 2024. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/technique-inference-engine, was 2026-11-10."
+
+- id: ctid-defending-ot-with-attack
+  name: "Defending OT with ATT&CK"
+  url: "https://ctid.mitre.org/projects/defending-ot-with-attack/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Selection of ATT&CK techniques that matter to operational technology environments, drawn together for their threat model."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/defending-ot-with-attack/"
+    how: script
+  notes: "Project page dated August 15, 2024."
+
+- id: ctid-top-attack-techniques
+  name: "Top ATT&CK Techniques"
+  url: "https://ctid.mitre.org/projects/top-attack-techniques/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: tool
+  cost: free
+  description: "Method and calculator for ranking ATT&CK techniques by how common, how pivotal, and how actionable they are, to decide where a defender starts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/top-attack-techniques/"
+    how: script
+  notes: "Project page dated August 14, 2024. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/top-attack-techniques, was 2025-05-28."
+
+- id: ctid-threat-modeling-with-attack
+  name: "Threat Modeling with ATT&CK"
+  url: "https://ctid.mitre.org/projects/threat-modeling-with-attack/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Process for bringing ATT&CK into the threat modeling method an organization already uses."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/threat-modeling-with-attack/"
+    how: script
+  notes: "Project page dated July 24, 2024."
+
+- id: ctid-m3tid
+  name: "Measure, Maximize, and Mature Threat-Informed Defense (M3TID)"
+  url: "https://ctid.mitre.org/projects/measure-maximize-and-mature-threat-informed-defense-m3tid/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Sets out what threat-informed defense means and which activities make it up, with a way to measure how far a security program has adopted them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/measure-maximize-and-mature-threat-informed-defense-m3tid/"
+    how: script
+  notes: "Project page dated April 10, 2024."
+
+- id: ctid-sightings-ecosystem
+  name: "Sightings Ecosystem"
+  url: "https://ctid.mitre.org/projects/sightings-ecosystem/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Data and analysis on which ATT&CK techniques are seen in real incidents, gathered from contributing organizations."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/sightings-ecosystem/"
+    how: script
+  notes: "Project page dated March 13, 2024. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/sightings_ecosystem, was 2026-11-20."
+
+- id: ctid-insider-threat-ttp-knowledge-base
+  name: "Insider Threat TTP Knowledge Base"
+  url: "https://ctid.mitre.org/projects/insider-threat-ttp-knowledge-base/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Knowledge base of the technical means insiders have used against their own organizations, built from contributed case data."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/insider-threat-ttp-knowledge-base/"
+    how: script
+  notes: "Project page dated March 6, 2024. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/insider-threat-ttp-kb, was 2026-07-06."
+
+- id: ctid-attack-sync
+  name: "ATT&CK Sync"
+  url: "https://ctid.mitre.org/projects/attack-sync/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: tool
+  cost: free
+  description: "Tools and resources for moving a project that depends on ATT&CK from one version of the knowledge base to the next."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/attack-sync/"
+    how: script
+  notes: "Project page dated May 25, 2023. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/attack-sync, was 2026-11-19."
+
+- id: ctid-sensor-mappings-to-attack
+  name: "Sensor Mappings to ATT&CK"
+  url: "https://ctid.mitre.org/projects/sensor-mappings-to-attack/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: reference
+  cost: free
+  description: "Mappings from sensors and the events they record to ATT&CK, for judging what a given tool or log lets a defender see."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/sensor-mappings-to-attack/"
+    how: script
+  notes: "Project page dated December 10, 2023. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/sensor-mappings-to-attack, was 2025-06-21."
+
+- id: ctid-cti-blueprints
+  name: "CTI Blueprints"
+  url: "https://ctid.mitre.org/projects/cti-blueprints/"
+  publisher: "Center for Threat-Informed Defense"
+  section: ctid-projects
+  kind: tool
+  cost: free
+  description: "Method, with a prototype tool, for writing narrative threat intelligence reports that also carry structured, machine-readable content."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ctid.mitre.org/projects/cti-blueprints/"
+    how: script
+  notes: "Project page dated June 7, 2023. The last commit on the default branch of the project's repository, center-for-threat-informed-defense/cti-blueprints, was 2025-03-20."
+
+- id: adversary-emulation-library
+  name: "Adversary Emulation Library"
+  url: "https://github.com/center-for-threat-informed-defense/adversary_emulation_library"
+  publisher: "Center for Threat-Informed Defense"
+  section: adversary-emulation
+  kind: dataset
+  cost: free
+  description: "The Center's public collection of emulation plans for known adversaries, which organizations use to test their defenses against the threats they face."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/center-for-threat-informed-defense/adversary_emulation_library"
+    how: script
+  notes: "Apache-2.0. Last commit 2025-05-28."
+
+- id: invoke-atomicredteam
+  name: "Invoke-AtomicRedTeam"
+  url: "https://github.com/redcanaryco/invoke-atomicredteam"
+  publisher: "Red Canary, a Zscaler company"
+  section: adversary-emulation
+  kind: tool
+  cost: free
+  description: "Red Canary's PowerShell module for running the tests defined in the Atomic Red Team project, technique by technique."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/redcanaryco/invoke-atomicredteam"
+    how: script
+  notes: "GitHub names the repository's owner as Red Canary, a Zscaler company. MIT license. Last commit 2025-09-08."
+
+- id: atomic-red-team-site
+  name: "Atomic Red Team (atomicredteam.io)"
+  url: "https://www.atomicredteam.io/"
+  publisher: "Red Canary, a Zscaler company"
+  section: adversary-emulation
+  kind: reference
+  cost: free
+  description: "Site that explains Atomic Red Team and its companion tools and gathers the documentation and tests from GitHub in one place."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.atomicredteam.io/"
+    how: script
+  notes: "The catalog's Atomic Red Team record is the repository; this is the project's site. The site's own text names no owner. Its links lead to the project's repositories under redcanaryco on GitHub, whose owner GitHub names as Red Canary, a Zscaler company, and to redcanary.com for the privacy policy."
+
+- id: attack-evaluations
+  name: "ATT&CK Evaluations"
+  url: "https://evals.mitre.org/"
+  publisher: "MITRE"
+  section: adversary-emulation
+  kind: report
+  cost: free
+  description: "MITRE's public evaluations of security products against emulated adversary behavior, with the methodology and results of each round."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://evals.mitre.org/"
+    how: browser
+  notes: "The page is drawn by scripts and gave a plain request no text; read in a browser. On the day the page showed Enterprise 2025 as published (the seventh enterprise round), an overview of Enterprise 2026, and applications open for Enterprise 2027."
+
+- id: vectr
+  name: "VECTR"
+  url: "https://vectr.io/"
+  publisher: "Security Risk Advisors"
+  section: adversary-emulation
+  kind: tool
+  cost: free-with-account
+  description: "Platform for planning purple team exercises, recording each test's outcome, and reporting the trend over time; the community edition is free behind a form."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://vectr.io/"
+    how: script
+  notes: "The community edition's page says it is free and asks for a form to be completed, after which deployment instructions are sent by email; the form was not submitted. The maker also sells purple team services, which the sentence does not name. The last commit on the default branch of github.com/SecurityRiskAdvisors/VECTR was 2025-07-08."
+
+- id: openaev
+  name: "OpenAEV"
+  url: "https://github.com/OpenAEV-Platform/openaev"
+  publisher: "Filigran"
+  section: adversary-emulation
+  kind: tool
+  cost: freemium
+  description: "Filigran's open platform for validating defenses: it builds scenarios from threat intelligence, runs simulations and atomic tests, and shows what was prevented or detected."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/OpenAEV-Platform/openaev"
+    how: script
+  notes: "The README lists a Community Edition under Apache 2.0 and an Enterprise Edition under its own license, which adds generative AI features and multi-tenancy. GitHub does not classify the license file. Last commit 2026-12-02."
+
+- id: infection-monkey
+  name: "Infection Monkey"
+  url: "https://github.com/guardicore/monkey"
+  publisher: "Guardicore"
+  section: adversary-emulation
+  kind: tool
+  cost: free
+  description: "Guardicore's adversary emulation platform, open source, for gathering evidence of how well a network's defenses hold up."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/guardicore/monkey"
+    how: script
+  notes: "GPL-3.0. The README sends readers to akamai.com/infectionmonkey, while its license line and GitHub's owner name say Guardicore Ltd. Last commit 2026-11-03."
+
+- id: purple-team-exercise-framework
+  name: "Purple Team Exercise Framework (PTEF)"
+  url: "https://github.com/scythe-io/purple-team-exercise-framework"
+  publisher: "SCYTHE"
+  section: adversary-emulation
+  kind: reference
+  cost: free
+  description: "SCYTHE's methodology for designing and running purple team exercises that bring threat intelligence, red, and blue teams together."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/scythe-io/purple-team-exercise-framework"
+    how: script
+  notes: "MIT license. Last commit 2026-04-09."
+
+- id: tiber-eu
+  name: "TIBER-EU"
+  url: "https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html"
+  publisher: "European Central Bank"
+  section: adversary-emulation
+  kind: standard
+  cost: free
+  description: "The ECB's framework for red team tests led by threat intelligence, setting out how authorities, testers, and tested entities work together."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html"
+    how: script
+  notes: "The page says the framework can also help financial entities meet the Digital Operational Resilience Act's requirements for threat-led penetration tests."
+
+- id: attack-get-started
+  name: "ATT&CK: Get Started"
+  url: "https://attack.mitre.org/resources/"
+  publisher: "MITRE"
+  section: learning-and-guides
+  kind: reference
+  cost: free
+  description: "ATT&CK's own starting page: what the knowledge base is, how to use it and how not to, and where its community meets."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/resources/"
+    how: script
+
+- id: attack-faq
+  name: "ATT&CK FAQ"
+  url: "https://attack.mitre.org/resources/faq/"
+  publisher: "MITRE"
+  section: learning-and-guides
+  kind: reference
+  cost: free
+  description: "ATT&CK's answers to common questions about its content, its resources, its relation to other models, and its terms of use."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/resources/faq/"
+    how: script
+
+- id: cisa-attack-mapping-best-practices
+  name: "Best Practices for MITRE ATT&CK Mapping"
+  url: "https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping"
+  publisher: "CISA"
+  section: learning-and-guides
+  kind: reference
+  cost: free
+  description: "CISA's guide, developed with HSSEDI and the ATT&CK team's help, to mapping observed adversary behavior to ATT&CK techniques."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping"
+    how: script
+  notes: "The page, released January 17, 2023, says CISA first published the guide in June 2021 and updated it in January 2023 with HSSEDI."
+
+- id: mad20
+  name: "MAD20 (MITRE ATT&CK Defender)"
+  url: "https://mad20.com/"
+  publisher: "MAD20"
+  section: learning-and-guides
+  kind: training
+  cost: paid
+  description: "Paid ATT&CK training and certification program that MITRE originally developed as ATT&CK Defender and MAD20 now runs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://mad20.com/"
+    how: script
+  notes: "The page says the program was originally developed by MITRE. Its subscriptions page lists paid plans only: Lite by the month, Basic and Advanced by the year, and Enterprise for teams."
+
+- id: attackiq-academy
+  name: "AttackIQ Academy"
+  url: "https://www.academy.attackiq.com/"
+  publisher: "AttackIQ"
+  section: learning-and-guides
+  kind: training
+  cost: free-with-account
+  description: "AttackIQ's free courses on threat-informed defense, ATT&CK, purple teaming, and breach and attack simulation; taking one needs registration."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.academy.attackiq.com/"
+    how: browser
+  notes: "The page is drawn by scripts and gave a plain request no text; read in a browser. The page calls the courses free and has Log in and Register in its menu; no account was made. It also lists an Academy Enterprise offering, which the sentence does not name."
