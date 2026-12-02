@@ -2,7 +2,7 @@
 
 # Index, A to Z
 
-> Every resource in the catalog by name: 1767 entries. Each name links to the resource; the domain links to its place in the catalog.
+> Every resource in the catalog by name: 1879 entries. Each name links to the resource; the domain links to its place in the catalog.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -13,6 +13,7 @@
 | [.NET Support Policy](https://dotnet.microsoft.com/en-us/platform/support/policy) | Microsoft | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Reference | Free |
 | [0day "In the Wild"](https://projectzero.google/0day.html) | Google Project Zero | [Vulnerability management](domains/vulnerability-management.md#exploits-and-proof-of-concept) | Dataset or feed | Free |
 | [1.1.1.1 DNS resolver help](https://one.one.one.one/help/) | Cloudflare | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#dns-ip-and-registration-lookups) | Online service | Free |
+| [10 Steps to Cyber Security](https://www.ncsc.gov.uk/collection/10-steps) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [11 Strategies of a World-Class Cybersecurity Operations Center](https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center) | MITRE | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
 | [2600 Meetings](https://www.2600.com/meetings) | 2600 Enterprises, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
 | [389 Directory Server](https://www.port389.org/) | Red Hat | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
@@ -111,6 +112,7 @@
 | [Application Control for Windows](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/) | Microsoft | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Vendor documentation | Free |
 | [APT & CyberCriminal Campaign Collection](https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections) | CyberMonitor | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
 | [APT groups and threat actors (Google Cloud)](https://cloud.google.com/security/resources/insights/apt-groups) | Google Cloud | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
+| [AR-in-a-Box](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-box) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Reference | Free |
 | [Arch Linux Security Tracker](https://security.archlinux.org/) | Arch Linux | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [ArchWiki](https://wiki.archlinux.org/title/Main_page) | Arch Linux | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#linux-servers) | Reference | Free |
 | [Arista Product Documentation Library](https://www.arista.com/en/support/product-documentation) | Arista Networks | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
@@ -254,9 +256,11 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
+| [C5 criteria catalogue](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html) | Federal Office for Information Security (BSI), Germany | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Free |
 | [CAI open source SDK](https://opensource.contentauthenticity.org/docs/introduction/) | Adobe | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Vendor documentation | Free |
 | [Caido](https://www.caido.io/) | Caido | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Freemium |
 | [California Consumer Privacy Act (CCPA)](https://oag.ca.gov/privacy/ccpa) | State of California Department of Justice, Office of the Attorney General | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Reference | Free |
+| [California Privacy Protection Agency (CPPA)](https://cppa.ca.gov/) | California Privacy Protection Agency | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Organization | Free |
 | [Caliptra](https://github.com/chipsalliance/caliptra) | CHIPS Alliance | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#hardware-and-platform-firmware) | Standard | Free |
 | [CAN in Automation (CiA)](https://www.can-cia.org/) | CAN in Automation | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Organization | Free |
 | [Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en) | Communications Security Establishment Canada | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
@@ -300,7 +304,9 @@
 | [CIDR.xyz](https://cidr.xyz/) | Magic Monad LLC | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Free |
 | [CIS Advisories](https://www.cisecurity.org/advisory) | Center for Internet Security | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Advisory source | Free |
 | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free with account |
+| [CIS Controls Navigator](https://www.cisecurity.org/controls/cis-controls-navigator) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Online service | Free |
 | [CIS Critical Security Controls](https://www.cisecurity.org/controls) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
+| [CIS RAM (Risk Assessment Method)](https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method) | Center for Internet Security | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Free with account |
 | [CISA Coordinated Vulnerability Disclosure (CVD) Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) | CISA | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Reference | Free |
 | [CISA Cross-Sector Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) | CISA | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Standard | Free |
 | [CISA Cyber Hygiene Services](https://www.cisa.gov/cyber-hygiene-services) | CISA | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Online service | Free with account |
@@ -312,20 +318,25 @@
 | [CISA Secure by Design](https://www.cisa.gov/securebydesign) | CISA | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Reference | Free |
 | [CISA Stop Ransomware](https://www.cisa.gov/stopransomware) | CISA | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Reference | Free |
 | [CISA Super Intelligence](https://www.cisa.gov/topics/cybersecurity-best-practices/super-intelligence) | CISA | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Organization | Free |
+| [CISA Tabletop Exercise Packages (CTEP)](https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages) | CISA | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Training or lab | Free |
 | [CISA Vulnrichment](https://github.com/cisagov/vulnrichment) | CISA | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Cisco Meraki Documentation](https://documentation.meraki.com/) | Cisco | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
 | [Cisco Security Advisories](https://sec.cloudapps.cisco.com/security/center/publicationListing.x) | Cisco | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
 | [Cisco Support](https://www.cisco.com/c/en/us/support/index.html) | Cisco | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
 | [Cisco Talos Blog](https://blog.talosintelligence.com/) | Cisco Talos | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Cisco Talos Vulnerability Reports](https://talosintelligence.com/vulnerability_reports) | Cisco Talos | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Advisory source | Free |
+| [CISO Assistant (community edition)](https://github.com/intuitem/ciso-assistant-community) | intuitem | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
+| [CISO MindMap 2026](https://rafeeqrehman.com/2026/04/11/ciso-mindmap-2026-what-do-infosec-professionals-really-do/) | Rafeeq Rehman | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [The Citizen Lab](https://citizenlab.ca/) | The Citizen Lab, University of Toronto | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Citrix Support (security bulletins)](https://support.citrix.com/support-home/home) | Citrix | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
+| [CJIS Security Policy Resource Center](https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center) | FBI | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [Clair](https://github.com/quay/clair) | Quay | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
 | [ClearlyDefined](https://clearlydefined.io/) | Open Source Initiative | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Dataset or feed | Free |
 | [Clonezilla](https://clonezilla.org/) | Clonezilla | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
 | [Cloud Adoption Framework for Microsoft](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/) | Microsoft | [Cloud platform administration](domains/cloud-platform-administration.md#microsoft-azure) | Standard | Free |
 | [Cloud Architecture Center](https://docs.cloud.google.com/architecture) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Reference | Free |
 | [Cloud C2 by Hak5](https://documentation.hak5.org/cloud-c2) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#network-implants-and-lan-taps) | Vendor documentation | Free |
+| [Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix) | Cloud Security Alliance | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [Cloud DNS documentation](https://docs.cloud.google.com/dns/docs) | Google Cloud | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
 | [Cloud Identity documentation](https://docs.cloud.google.com/identity/docs) | Google Cloud | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
 | [Cloud SQL documentation](https://docs.cloud.google.com/sql/docs) | Google Cloud | [Databases and data platforms](domains/databases-and-data-platforms.md#cloud-database-services) | Vendor documentation | Free |
@@ -340,13 +351,17 @@
 | [Coalition for Content Provenance and Authenticity (C2PA)](https://c2pa.org/) | Coalition for Content Provenance and Authenticity | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Organization | Free |
 | [Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/) | OASIS Open | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Organization | Free |
 | [Cobalt Strike](https://www.cobaltstrike.com/) | Fortra | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Paid |
+| [COBIT](https://www.isaca.org/resources/cobit) | ISACA | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Freemium |
 | [CODE BLUE](https://codeblue.jp/en/) | CODE BLUE Executive Committee (ZESUROKU Inc.) | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [CodeQL](https://codeql.github.com/) | GitHub | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Freemium |
 | [Common Attack Pattern Enumeration and Classification (CAPEC)](https://capec.mitre.org/) | MITRE | [Vulnerability management](domains/vulnerability-management.md#weakness-and-attack-pattern-taxonomies) | Reference | Free |
+| [Common Criteria Portal](https://www.commoncriteriaportal.org/) | Common Criteria Recognition Arrangement | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Reference | Free |
 | [Common Security Advisory Framework (CSAF)](https://www.csaf.io/) | OASIS | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
 | [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss/) | FIRST | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Standard | Free |
 | [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE | [Vulnerability management](domains/vulnerability-management.md#weakness-and-attack-pattern-taxonomies) | Reference | Free |
+| [Comp AI (Community Edition)](https://github.com/trycompai/comp) | Comp AI | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [Compare AWS and Azure services to Google Cloud](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Reference | Free |
+| [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) | OSCAL Compass | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [ComplianceAsCode content](https://github.com/ComplianceAsCode/content) | ComplianceAsCode | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Dataset or feed | Free |
 | [Computer Crime and Intellectual Property Section (CCIPS)](https://www.justice.gov/criminal/criminal-ccips) | U.S. Department of Justice | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
 | [Concise Guide for Developing More Secure Software](https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software) | OpenSSF Best Practices Working Group | [Application and supply chain security](domains/application-and-supply-chain.md#standards-testing-guides-and-maturity-models) | Reference | Free |
@@ -375,6 +390,8 @@
 | [cryptsetup](https://gitlab.com/cryptsetup/cryptsetup) | cryptsetup | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Tool | Free |
 | [CSA Singapore Alerts & Advisories](https://www.csa.gov.sg/alerts-and-advisories) | Cyber Security Agency of Singapore | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Advisory source | Free |
 | [CSAI Foundation](https://cloudsecurityalliance.org/csai-foundation) | Cloud Security Alliance | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Organization | Free |
+| [CSF 2.0 Quick-Start Guides](https://www.nist.gov/cyberframework/quick-start-guides) | NIST | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
+| [CSF Tools](https://csf.tools/) | CSF Tools, LLC | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Reference | Free |
 | [CSIRTs Network](https://csirtsnetwork.eu/) | CSIRTs Network | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
 | [CSO Online](https://www.csoonline.com/) | Foundry (FoundryCo, Inc.) | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [CSP Evaluator](https://csp-evaluator.withgoogle.com/) | Google | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#web-and-tls-testers) | Online service | Free |
@@ -393,8 +410,14 @@
 | [CWE Most Important Hardware Weaknesses](https://cwe.mitre.org/topHW/index.html) | MITRE | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#hardware-and-platform-firmware) | Reference | Free |
 | [CWE Top 25 Most Dangerous Software Weaknesses](https://cwe.mitre.org/top25/) | MITRE | [Vulnerability management](domains/vulnerability-management.md#weakness-and-attack-pattern-taxonomies) | Reference | Free |
 | [CWE VIEW: Hardware Design (CWE-1194)](https://cwe.mitre.org/data/definitions/1194.html) | MITRE | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#hardware-and-platform-firmware) | Reference | Free |
+| [Cyber Assessment Framework (CAF)](https://www.ncsc.gov.uk/collection/cyber-assessment-framework) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
+| [Cyber Essentials](https://www.ncsc.gov.uk/cyberessentials/overview) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Paid |
+| [Cyber Essentials (CISA)](https://www.cisa.gov/resources-tools/resources/cyber-essentials) | CISA | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
+| [Cyber Guidance for Small Businesses](https://www.cisa.gov/cyber-guidance-small-businesses) | CISA | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
+| [Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia) | CISA | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Cyber Resilience Act (Shaping Europe's digital future)](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) | European Commission | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Reference | Free |
 | [Cyber Security Evaluation Tool (CSET)](https://github.com/cisagov/cset) | CISA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Tool | Free |
+| [Cyber Security Toolkit for Boards](https://www.ncsc.gov.uk/collection/board-toolkit) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [Cyber-Informed Engineering (CIE)](https://inl.gov/national-security/cie/) | Idaho National Laboratory | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Reference | Free |
 | [cyber.gov.au (Australian Cyber Security Centre)](https://www.cyber.gov.au/) | Australian Signals Directorate | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
 | [cyber.gov.au alerts and advisories](https://www.cyber.gov.au/alerts-and-advisories) | Australian Signals Directorate | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Advisory source | Free |
@@ -403,9 +426,14 @@
 | [CyberInsider](https://cyberinsider.com/) | CyberInsider | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [CyberScoop](https://cyberscoop.com/) | Scoop News Group | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Cybersecurity and Privacy Reference Tool (CPRT)](https://csrc.nist.gov/projects/cprt) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Online service | Free |
+| [Cybersecurity Awareness Month (CISA)](https://www.cisa.gov/cybersecurity-awareness-month) | CISA | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Reference | Free |
 | [Cybersecurity Capability Maturity Model (C2M2)](https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2) | U.S. Department of Energy | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Standard | Free |
 | [Cybersecurity Dive](https://www.cybersecuritydive.com/) | Informa TechTarget | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [Cybersecurity for Small Business (FTC)](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity) | Federal Trade Commission | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [Cybersecurity Framework Version 1.1 Manufacturing Profile (NIST IR 8183 Rev. 1)](https://csrc.nist.gov/pubs/ir/8183/r1/final) | NIST | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Standard | Free |
+| [Cybersecurity Maturity Model Certification (CMMC)](https://dodcio.defense.gov/CMMC/) | U.S. Department of War, Office of the Chief Information Officer | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Free |
+| [Cybersecurity Supply Chain Risk Management (C-SCRM)](https://csrc.nist.gov/projects/cyber-supply-chain-risk-management) | NIST | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Reference | Free |
+| [Cybersecurity Topical Requirement (IIA)](https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/) | The Institute of Internal Auditors | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Free |
 | [CycloneDX](https://cyclonedx.org/) | OWASP Foundation | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
 | [CyLab Security Academy](https://cylabacademy.org/) | Carnegie Mellon University | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
 | [Cynthion Documentation](https://cynthion.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
@@ -419,6 +447,7 @@
 | [Damn Vulnerable Model Context Protocol (DVMCP)](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | Harish (harishsg993010) | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Training or lab | Free |
 | [Dark Reading](https://www.darkreading.com/) | Informa TechTarget | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Darknet Diaries](https://darknetdiaries.com/) | Jack Rhysider | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Freemium |
+| [Data Protection Laws of the World](https://www.dlapiperdataprotection.com/) | DLA Piper | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Database Administrators Stack Exchange](https://dba.stackexchange.com/) | Stack Exchange Inc | [Databases and data platforms](domains/databases-and-data-platforms.md#learning-and-community) | Community | Free |
 | [DataBreaches.net](https://databreaches.net/) \* | DataBreaches.net | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Databricks documentation](https://docs.databricks.com/aws/en) | Databricks, Inc. | [Databases and data platforms](domains/databases-and-data-platforms.md#non-relational-streaming-and-data-platforms) | Vendor documentation | Free |
@@ -456,9 +485,11 @@
 | [The DFIR Report](https://thedfirreport.com/) | The DFIR Report | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Freemium |
 | [DFIR-IRIS](https://www.dfir-iris.org/) | DFIR-IRIS | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Free |
 | [DFRWS](https://dfrws.org/) | DFRWS (Digital Forensic Research Workshop, Inc.) | [Conferences and community events](domains/conferences-and-community-events.md#specialist-conferences) | Community | Freemium |
+| [DFS Cybersecurity Resource Center](https://www.dfs.ny.gov/cybersecurity) | New York State Department of Financial Services | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Diffchecker](https://www.diffchecker.com/) | Checker Software Inc. | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Freemium |
 | [Dig web interface](https://www.digwebinterface.com/) | Martin Holk Rasmussen | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#dns-ip-and-registration-lookups) | Online service | Free |
 | [Dioptra](https://pages.nist.gov/dioptra/) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
+| [Directive (EU) 2022/2555 (NIS 2 Directive)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) | Publications Office of the European Union | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Disaster Recovery of Workloads on AWS: Recovery in the Cloud](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) | Amazon Web Services | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
 | [Disaster recovery planning guide (Google Cloud)](https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide) | Google | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
 | [disclose.io](https://disclose.io/) | disclose.io | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Reference | Free |
@@ -517,19 +548,24 @@
 | [ENISA Cyber Threats](https://www.enisa.europa.eu/topics/cyber-threats) | European Union Agency for Cybersecurity (ENISA) | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Reference | Free |
 | [Epoch Converter](https://www.epochconverter.com/) | Misja.com | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
 | [EPSS data](https://www.first.org/epss/data) | FIRST | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Dataset or feed | Free |
+| [eramba](https://www.eramba.org/) | Eramba LTD | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [Eric Zimmerman's Tools](https://ericzimmerman.github.io/) | Eric Zimmerman | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | Just Call Me Koko (justcallmekoko) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [Essential Eight](https://www.cyber.gov.au/essential-eight) | Australian Signals Directorate | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [The Ethernaut](https://ethernaut.openzeppelin.com/) | OpenZeppelin | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Training or lab | Free |
 | [EtherNet/IP](https://www.odva.org/technology-standards/key-technologies/ethernet-ip/) | ODVA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
 | [ETSI Technical Committee on Securing Artificial Intelligence (TC SAI)](https://www.etsi.org/technical-groups/sai/) | ETSI | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Organization | Free |
 | [EU Artificial Intelligence Act (Future of Life Institute site)](https://artificialintelligenceact.eu/) | Future of Life Institute | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Reference | Free |
 | [European Cybercrime Centre (EC3)](https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3) | Europol | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
+| [European Data Protection Board (EDPB)](https://www.edpb.europa.eu/home_en) | European Data Protection Board | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Organization | Free |
+| [European Union Cybersecurity Certification](https://certification.enisa.europa.eu/index_en) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Reference | Free |
 | [European Union Vulnerability Database (EUVD)](https://euvd.enisa.europa.eu/) | ENISA | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Everything curl](https://everything.curl.dev/) | curl | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Reference | Free |
 | [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) | sbousseaden | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Dataset or feed | Free |
 | [Exchange documentation](https://learn.microsoft.com/en-us/exchange/) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#documentation-hubs) | Vendor documentation | Free |
 | [Exchange Server documentation](https://learn.microsoft.com/en-us/exchange/exchange-server) | Microsoft | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Vendor documentation | Free |
 | [Exchange Server supportability matrix](https://learn.microsoft.com/en-us/exchange/plan-and-deploy/supportability-matrix) | Microsoft | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
+| [Exercise in a Box](https://www.ncsc.gov.uk/section/exercise-in-a-box/overview) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Training or lab | Free |
 | [Exim documentation](https://www.exim.org/docs.html) | The Exim Maintainers | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Vendor documentation | Free |
 | [explain.dalibo.com](https://explain.dalibo.com/) | Dalibo | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Online service | Free |
 | [explain.depesz.com](https://explain.depesz.com/) | Hubert Lubaczewski (depesz) and Łukasz Lewandowski (metys) | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Online service | Free |
@@ -548,11 +584,15 @@
 | [Fail2Ban](https://github.com/fail2ban/fail2ban) | Fail2Ban | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Tool | Free |
 | [Failover Clustering in Windows Server and Azure Local](https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
 | [Failure Modes in Machine Learning](https://learn.microsoft.com/en-us/security/engineering/failure-modes-in-machine-learning) | Microsoft | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Reference | Free |
+| [FAIR Institute](https://www.fairinstitute.org/) | FAIR Institute | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Organization | Freemium |
 | [Falco](https://github.com/falcosecurity/falco) | The Falco Project | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [Falco rules](https://github.com/falcosecurity/rules) | The Falco Project | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
 | [FBI Cyber](https://www.fbi.gov/investigate/cyber) | FBI | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
 | [FCC ID Search](https://www.fcc.gov/oet/ea/fccid) | Federal Communications Commission | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#firmware-and-embedded-analysis) | Online service | Free |
 | [Federal Government Cybersecurity Incident and Vulnerability Response Playbooks](https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks) | CISA | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Reference | Free |
+| [Federal Information Security Modernization Act (CISA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) | CISA | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
+| [FedRAMP](https://www.fedramp.gov/) | U.S. General Services Administration | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Organization | Free |
+| [FedRAMP Marketplace](https://www.fedramp.gov/marketplace/products/) | U.S. General Services Administration | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Free |
 | [Feodo Tracker](https://feodotracker.abuse.ch/) | abuse.ch | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free |
 | [ffuf](https://github.com/ffuf/ffuf) | ffuf | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Free |
 | [Fickling](https://github.com/trailofbits/fickling) | Trail of Bits | [AI and emerging tech](domains/ai-and-emerging-tech.md#model-and-supply-chain-security) | Tool | Free |
@@ -592,6 +632,7 @@
 | [FreeBSD Security Information](https://www.freebsd.org/security/) | The FreeBSD Project | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
 | [FreeIPA](https://www.freeipa.org/) | FreeIPA | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
 | [FRRouting User Guide](https://docs.frrouting.org/en/latest/) | FRRouting | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
+| [FTC Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) | Federal Trade Commission | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Full Disclosure mailing list](https://seclists.org/fulldisclosure/) | SecLists.org | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Community | Free |
 | [The Fuzzing Book](https://www.fuzzingbook.org/) | Andreas Zeller's group at CISPA | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Training or lab | Free |
 | [FuzzyAI Fuzzer](https://github.com/cyberark/FuzzyAI) | CyberArk | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
@@ -601,9 +642,12 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
+| [Gapps](https://github.com/bmarsh9/gapps) | bmarsh9 | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [garak](https://github.com/NVIDIA/garak) | NVIDIA | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
+| [GCA Cybersecurity Toolkit](https://gcatoolkit.org/) | Global Cyber Alliance | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [gcloud reference](https://docs.cloud.google.com/sdk/gcloud/reference) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Vendor documentation | Free |
 | [GCVE](https://gcve.eu/) | GCVE initiative | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
+| [GDPR-Info.eu](https://gdpr-info.eu/) | intersoft consulting services AG | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [GenAI Red Teaming Guide](https://genai.owasp.org/resource/genai-red-teaming-guide/) | OWASP Foundation | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Reference | Free |
 | [The General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) | European Commission | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Standard | Free |
 | [Generating provenance statements (npm Docs)](https://docs.npmjs.com/generating-provenance-statements/) | npm | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Vendor documentation | Free |
@@ -652,8 +696,10 @@
 | [Google Workspace Help](https://knowledge.workspace.google.com/) | Google | [Endpoint and device management](domains/endpoint-and-device-management.md#android-chromeos-and-cross-platform) | Vendor documentation | Free |
 | [Google Workspace Status Dashboard](https://www.google.com/appsstatus/dashboard/) | Google | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#collaboration-platforms) | Status page | Free |
 | [Google's Secure AI Framework (SAIF)](https://saif.google/) | Google | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Free |
+| [Gophish](https://getgophish.com/) | Jordan Wright | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Tool | Free |
 | [gosec](https://github.com/securego/gosec) | Secure Go | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
 | [Goss](https://github.com/goss-org/goss) | goss-org | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Tool | Free |
+| [GovRAMP](https://govramp.org/) | GovRAMP | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Organization | Free |
 | [GParted](https://gparted.org/) | GParted | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
 | [Gqrx SDR](https://www.gqrx.dk/) | Alexandru Csete (Gqrx SDR) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
 | [Grafana Labs Security Advisories](https://grafana.com/security/security-advisories/) | Grafana Labs | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
@@ -664,6 +710,7 @@
 | [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#admin-tools-and-references) | Online service | Free with account |
 | [GrapheneOS features overview](https://grapheneos.org/features) | GrapheneOS Foundation | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Vendor documentation | Free |
 | [Graylog Documentation](https://go2docs.graylog.org/current/home.htm) | Graylog | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
+| [GRC Engineering Manifesto](https://grc.engineering/) | GRC Engineering | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Community | Free |
 | [GreatFET Documentation](https://greatfet.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Vendor documentation | Free |
 | [Greenbone Community Edition (OpenVAS)](https://greenbone.github.io/docs/latest/) | Greenbone | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
 | [GreyNoise Blog](https://www.greynoise.io/blog) | GreyNoise | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -709,15 +756,21 @@
 | [Help Net Security](https://www.helpnetsecurity.com/) | Help Net Security | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Hexacon](https://www.hexacon.fr/) | Hexacon (Synacktiv) | [Conferences and community events](domains/conferences-and-community-events.md#specialist-conferences) | Community | Paid |
 | [HHS Threat Intelligence](https://tech.hhs.gov/cyber/threat-intelligence) | U.S. Department of Health and Human Services | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Advisory source | Free |
+| [Higher Education Community Vendor Assessment Toolkit (HECVAT)](https://www.educause.edu/higher-education-community-vendor-assessment-toolkit) | EDUCAUSE | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Standard | Free |
+| [HIPAA Breach Notification Rule (HHS)](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html) | U.S. Department of Health and Human Services | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
+| [HIPAA Security Rule (HHS)](https://www.hhs.gov/hipaa/for-professionals/security/index.html) | U.S. Department of Health and Human Services | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Hitachi Energy Cybersecurity Alerts and Notifications](https://www.hitachienergy.com/us/en/products-and-solutions/cybersecurity/alerts-and-notifications) | Hitachi Energy | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [HITCON (Hacks In Taiwan Conference)](https://hitcon.org/) | Association of Hackers in Taiwan | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Free |
+| [HITRUST CSF](https://hitrustalliance.net/hitrust-framework) | HITRUST | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free with account |
 | [Homebrew](https://brew.sh/) | Homebrew | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
+| [Homeland Security Exercise and Evaluation Program (HSEEP)](https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep) | FEMA | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Standard | Free |
 | [Honggfuzz](https://github.com/google/honggfuzz) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
 | [Hoppscotch](https://hoppscotch.io/) | Hoppscotch Limited | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Online service | Freemium |
 | [hostapd-mana](https://github.com/sensepost/hostapd-mana) | SensePost | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [How DNS Works](https://dnsimple.com/comics/how-dns-works/) | DNSimple | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Reference | Free |
 | [How Microsoft names threat actors](https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming) | Microsoft | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
 | [How OpenID Connect Works](https://openid.net/developers/how-connect-works/) | OpenID Foundation | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
+| [How to Measure Anything in Cybersecurity Risk (book downloads)](https://www.howtomeasureanything.com/cybersecurity/) | Hubbard Decision Research | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Dataset or feed | Free |
 | [How's My SSL?](https://www.howsmyssl.com/) | Darkish Green | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#web-and-tls-testers) | Online service | Free |
 | [HP Security Bulletins](https://support.hp.com/us-en/security-bulletins) | HP | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#hardware-firmware-and-chips) | Advisory source | Free |
 | [HPE Networking Documentation](https://networkingdocs.hpe.com/documentation/) | Hewlett Packard Enterprise | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
@@ -744,6 +797,7 @@
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
 | [IACR Conferences](https://www.iacr.org/meetings/) | IACR | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Free |
+| [IAF CertSearch](https://www.iafcertsearch.org/) | IAF CertSearch | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Freemium |
 | [IANA Domain Name System (DNS) Parameters](https://www.iana.org/assignments/dns-parameters) | IANA (Public Technical Identifiers, an affiliate of ICANN) | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Reference | Free |
 | [IANA Top-Level Domains](https://www.iana.org/domains/root/db) | IANA (Public Technical Identifiers, an affiliate of ICANN) | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Reference | Free |
 | [IBM security vulnerability management (PSIRT)](https://www.ibm.com/trust/security-vulnerability-management) | IBM | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Vendor documentation | Free |
@@ -773,6 +827,9 @@
 | [Industrial Control Systems and Operational Technology Cybersecurity Training](https://www.cisa.gov/resources-tools/programs/industrial-control-systems-and-operational-technology-cybersecurity-training) | CISA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Training or lab | Free with account |
 | [Industrial Cyber](https://industrialcyber.co/) | Industrial Cyber | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | News | Free |
 | [InfoCon](https://infocon.org/) | InfoCon | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
+| [Information and Communications Technology Supply Chain Security (CISA)](https://www.cisa.gov/topics/information-communications-technology-supply-chain-security) | CISA | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Reference | Free |
+| [Information Risk Insights Study (IRIS)](https://www.cyentia.com/iris/) | Cyentia Institute | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Report | Free |
+| [Information security manual (ISM)](https://www.cyber.gov.au/ism) | Australian Signals Directorate | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [InfoSec Conferences](https://infosec-conferences.com/) | Concise AC | [Conferences and community events](domains/conferences-and-community-events.md#calendars-and-calls-for-papers) | Community | Free |
 | [Infosec Exchange](https://infosec.exchange/) | Infosec Exchange | [News and research](domains/news-and-research.md#communities) | Community | Free |
 | [Infosecurity Magazine](https://www.infosecurity-magazine.com/) | Reed Exhibitions | [News and research](domains/news-and-research.md#news-sites) | News | Free |
@@ -799,11 +856,16 @@
 | [ISA/IEC 62443 Series of Standards](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards) | International Society of Automation (ISA) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Standard | Paid |
 | [ISASecure](https://isasecure.org/) | ISASecure | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Organization | Free |
 | [ISO 22301:2019](https://www.iso.org/standard/22301) | ISO | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#planning-and-standards) | Standard | Paid |
+| [ISO 31000:2018](https://www.iso.org/standard/31000) | ISO | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Paid |
 | [ISO/IEC 19770-1:2017](https://www.iso.org/standard/68531.html) | ISO | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Standard | Paid |
 | [ISO/IEC 20000-1:2018](https://www.iso.org/standard/70636.html) | ISO | [IT service management and operations](domains/it-service-management-and-operations.md#frameworks-and-standards) | Standard | Paid |
+| [ISO/IEC 27001:2022](https://www.iso.org/standard/27001) | ISO | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Paid |
+| [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) | ISO | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Paid |
+| [ISO/IEC 27005:2022](https://www.iso.org/standard/80585.html) | ISO | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Paid |
 | [ISO/IEC 42001:2023](https://www.iso.org/standard/42001) | ISO | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Paid |
 | [IT Disaster Recovery Plan (Ready.gov)](https://www.ready.gov/business/emergency-plans/recovery-plan) | U.S. Department of Homeland Security (Ready.gov) | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#planning-and-standards) | Reference | Free |
 | [IT Tools](https://it-tools.tech/) | Corentin Thomasset (CorentinTh) | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
+| [IT-Grundschutz](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) | Federal Office for Information Security (BSI), Germany | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [IT4IT Reference Architecture](https://www.opengroup.org/it4it) | The Open Group | [IT service management and operations](domains/it-service-management-and-operations.md#frameworks-and-standards) | Standard | Freemium |
 | [iTop](https://combodo.com/) | Combodo | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
 | [Ivanti security advisory blog](https://www.ivanti.com/blog/topics/security-advisory) | Ivanti | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
@@ -834,6 +896,7 @@
 | [JSONLint](https://jsonlint.com/) | Todd Garland | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Freemium |
 | [JTAGulator](https://github.com/grandideastudio/jtagulator) | EXPLIoT | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [Juniper Support Portal](https://supportportal.juniper.net/s/) | Juniper Networks | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Vendor documentation | Free with account |
+| [JupiterOne security policy templates](https://github.com/JupiterOne/security-policy-templates) | JupiterOne | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Dataset or feed | Free |
 | [jwt.io](https://www.jwt.io/) | Okta | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
 | [jwt.ms](https://jwt.ms/) | Microsoft | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
 
@@ -914,6 +977,7 @@
 | [LOLDrivers](https://www.loldrivers.io/) | MagicSword | [Offensive security](domains/offensive-security.md#cheat-sheets-payloads-and-utilities) | Dataset or feed | Free |
 | [LOLRMM](https://lolrmm.io/) | LOLRMM | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Reference | Free |
 | [Ludus](https://ludus.cloud/) | Bad Sector Labs | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Tool | Freemium |
+| [Lula](https://github.com/defenseunicorns/lula) | Defense Unicorns | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [Lynis](https://cisofy.com/lynis/) | CISOfy | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Tool | Freemium |
 
 ## M
@@ -1007,6 +1071,7 @@
 | [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/) | Microsoft | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
 | [MIFARE Classic Tool](https://github.com/ikarus23/MifareClassicTool) | Gerhard Klostermeier (ikarus23) | [Security hardware and gear](domains/security-hardware-and-gear.md#rfid-and-nfc-research-tools) | Tool | Free |
 | [mimikatz](https://github.com/gentilkiwi/mimikatz) | Benjamin Delpy (gentilkiwi) | [Offensive security](domains/offensive-security.md#active-directory-and-windows) | Tool | Free |
+| [Minimum Viable Secure Product (MVSP)](https://mvsp.dev/) | Vendor Security Working Group | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Standard | Free |
 | [MISP](https://www.misp-project.org/) | MISP Project | [Threat intelligence and adversaries](domains/threat-intelligence.md#platforms-and-standards) | Tool | Free |
 | [MISP Default Feeds](https://www.misp-project.org/feeds/) | MISP Project | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free |
 | [MISP Galaxy](https://www.misp-galaxy.org/) | MISP Project | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
@@ -1022,6 +1087,7 @@
 | [MITRE D3FEND](https://d3fend.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE EMB3D](https://emb3d.mitre.org/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [MITRE Engage](https://engage.mitre.org/) \* | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
+| [MITRE Security Automation Framework (SAF)](https://saf.mitre.org/) | MITRE | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [Mitsubishi Electric Vulnerability Information](https://www.mitsubishielectric.com/psirt/vulnerability/index.html) | Mitsubishi Electric | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Mobile Security Framework (MobSF)](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | MobSF | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
 | [Modbus Organization](https://www.modbus.org/) | Modbus Organization | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Organization | Free |
@@ -1063,6 +1129,9 @@
 | [National Checklist Program Checklist Repository](https://ncp.nist.gov/repository) | NIST | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Dataset or feed | Free |
 | [National Cyber Security Centre (NCSC)](https://www.ncsc.gov.uk/) | NCSC, a part of GCHQ | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
 | [National Cyber Security Centre (New Zealand)](https://www.ncsc.govt.nz/) | National Cyber Security Centre, New Zealand | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
+| [National Cybersecurity Alliance](https://www.staysafeonline.org/) | National Cybersecurity Alliance | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Organization | Free |
+| [National Cybersecurity Center of Excellence (NCCoE)](https://www.nccoe.nist.gov/) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Organization | Free |
+| [National Online Informative References Program (OLIR)](https://csrc.nist.gov/projects/olir) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Online service | Free |
 | [National Vulnerability Database (NVD)](https://nvd.nist.gov/) | NIST | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Ncat](https://nmap.org/ncat/) | Nmap Project | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Tool | Free |
 | [NCC Group Research](https://www.nccgroup.com/research/) | NCC Group | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1085,35 +1154,50 @@
 | [nfdump](https://github.com/phaag/nfdump) | Peter Haag | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [nftables wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) | Netfilter project | [Network security](domains/network-security.md#firewalls-and-segmentation) | Vendor documentation | Free |
 | [nginx security advisories](https://nginx.org/en/security_advisories.html) | F5 | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
+| [NIAP](https://www.niap-ccevs.org/) | National Information Assurance Partnership | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Organization | Free |
 | [Nikto](https://github.com/sullo/nikto) | sullo | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Free |
+| [NIS2 Directive Transposition Tracker](https://ecs-org.eu/nis2-tracker/) | European Cyber Security Organisation (ECSO) | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/itl/ai-risk-management-framework) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Free |
 | [NIST Computer Security Resource Center (CSRC)](https://csrc.nist.gov/) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Reference | Free |
+| [NIST CSRC Glossary](https://csrc.nist.gov/glossary) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Reference | Free |
 | [NIST CSWP 41: Likely Exploited Vulnerabilities](https://csrc.nist.gov/pubs/cswp/41/likely-exploited-vulnerabilities-a-proposed-metric/final) | NIST | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Reference | Free |
 | [NIST Cybersecurity for IoT Program](https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-iot-program) | NIST | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Organization | Free |
 | [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) | NIST | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
+| [NIST IR 8286 Rev. 1](https://csrc.nist.gov/pubs/ir/8286/r1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST Privacy Framework](https://www.nist.gov/privacy-framework) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Standard | Free |
+| [NIST Risk Management Framework (RMF)](https://csrc.nist.gov/projects/risk-management/about-rmf) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST RPKI Monitor](https://rpki-monitor.antd.nist.gov/) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Online service | Free |
 | [NIST SI Resource Center (AIRC)](https://airc.nist.gov/) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Reference | Free |
 | [NIST SP 800-121 Rev. 2](https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
 | [NIST SP 800-124 Rev. 2](https://csrc.nist.gov/pubs/sp/800/124/r2/final) | NIST | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Standard | Free |
 | [NIST SP 800-153](https://csrc.nist.gov/pubs/sp/800/153/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
 | [NIST SP 800-161 Rev. 1](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final) | NIST | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
+| [NIST SP 800-171 Rev. 3](https://csrc.nist.gov/pubs/sp/800/171/r3/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST SP 800-184](https://csrc.nist.gov/pubs/sp/800/184/final) | NIST | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#planning-and-standards) | Standard | Free |
 | [NIST SP 800-189](https://csrc.nist.gov/pubs/sp/800/189/final) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Standard | Free |
 | [NIST SP 800-190](https://csrc.nist.gov/pubs/sp/800/190/final) | NIST | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Standard | Free |
 | [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#zero-trust-and-privileged-access) | Standard | Free |
 | [NIST SP 800-215](https://csrc.nist.gov/pubs/sp/800/215/final) | NIST | [Network security](domains/network-security.md#firewalls-and-segmentation) | Standard | Free |
 | [NIST SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final) | NIST | [Application and supply chain security](domains/application-and-supply-chain.md#standards-testing-guides-and-maturity-models) | Standard | Free |
+| [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Free |
 | [NIST SP 800-34 Rev. 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) | NIST | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#planning-and-standards) | Standard | Free |
+| [NIST SP 800-37 Rev. 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
+| [NIST SP 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST SP 800-40 Rev. 4](https://csrc.nist.gov/pubs/sp/800/40/r4/final) | NIST | [Vulnerability management](domains/vulnerability-management.md#program-guidance-and-directives) | Standard | Free |
 | [NIST SP 800-41 Rev. 1](https://csrc.nist.gov/pubs/sp/800/41/r1/final) | NIST | [Network security](domains/network-security.md#firewalls-and-segmentation) | Standard | Free |
+| [NIST SP 800-50 Rev. 1](https://csrc.nist.gov/pubs/sp/800/50/r1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Standard | Free |
 | [NIST SP 800-52 Rev. 2](https://csrc.nist.gov/pubs/sp/800/52/r2/final) | NIST | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Standard | Free |
 | [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
+| [NIST SP 800-53A Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
+| [NIST SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
+| [NIST SP 800-55 Vol. 1](https://csrc.nist.gov/pubs/sp/800/55/v1/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Standard | Free |
 | [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | NIST | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Standard | Free |
 | [NIST SP 800-63 Digital Identity Guidelines](https://pages.nist.gov/800-63-4/) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#authentication-standards-and-guidance) | Standard | Free |
+| [NIST SP 800-66 Rev. 2](https://csrc.nist.gov/pubs/sp/800/66/r2/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) | NIST | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Standard | Free |
 | [NIST SP 800-81 Rev. 3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Standard | Free |
+| [NIST SP 800-84](https://csrc.nist.gov/pubs/sp/800/84/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Standard | Free |
 | [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Standard | Free |
 | [NIST SP 800-92](https://csrc.nist.gov/pubs/sp/800/92/final) | NIST | [Detection and response](domains/detection-and-response.md#telemetry-and-logging) | Standard | Free |
 | [NIST SP 800-98](https://csrc.nist.gov/pubs/sp/800/98/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
@@ -1174,6 +1258,7 @@
 | [ONYPHE](https://www.onyphe.com/) | ONYPHE | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Paid |
 | [OPC Unified Architecture (OPC UA)](https://opcfoundation.org/about/opc-technologies/opc-ua/) | OPC Foundation (OPC Federation AISBL) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
 | [Open Cybersecurity Schema Framework (OCSF)](https://ocsf.io/) | OCSF (a Linux Foundation project) | [Detection and response](domains/detection-and-response.md#telemetry-and-logging) | Standard | Free |
+| [Open FAIR Body of Knowledge](https://www.opengroup.org/open-fair) | The Open Group | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Free |
 | [Open On-Chip Debugger](https://openocd.org/) | OpenOCD | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [Open Source Insights (deps.dev)](https://deps.dev/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#dependencies-secrets-and-sbom-tools) | Online service | Free |
 | [Open Source Security Foundation (OpenSSF)](https://openssf.org/) | Linux Foundation | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Organization | Free |
@@ -1183,8 +1268,10 @@
 | [OpenCanary](https://github.com/thinkst/opencanary) | Thinkst Applied Research | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Free |
 | [OpenCTI](https://filigran.io/products/opencti) | Filigran | [Threat intelligence and adversaries](domains/threat-intelligence.md#platforms-and-standards) | Tool | Freemium |
 | [OpenCVE](https://www.opencve.io/) | Amber Security | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Online service | Freemium |
+| [OpenGRC](https://opengrc.com/) | OpenGRC, LLC | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [OpenLDAP](https://www.openldap.org/) | OpenLDAP Foundation | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
 | [OpenPLC](https://autonomylogic.com/) | Autonomy Logic Inc. | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Tool | Freemium |
+| [OpenRMF OSS](https://www.openrmf.io/) | Cingulara and Tutela | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [OpenSCAP](https://www.open-scap.org/) | Red Hat | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
 | [OpenSearch Documentation](https://docs.opensearch.org/latest/index.html) | OpenSearch, a Linux Foundation project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [OpenSearch Security Analytics documentation](https://docs.opensearch.org/latest/security-analytics/) | OpenSearch Project | [Detection and response](domains/detection-and-response.md#detection-platforms) | Vendor documentation | Free |
@@ -1218,6 +1305,7 @@
 | [Oracle Linux Security](https://linux.oracle.com/security/) | Oracle | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Vendor documentation | Free |
 | [ORKL](https://orkl.eu/) | ORKL | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
 | [OSCAL](https://pages.nist.gov/OSCAL/) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
+| [OSCAL content (usnistgov/oscal-content)](https://github.com/usnistgov/oscal-content) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Dataset or feed | Free |
 | [osquery](https://osquery.io/) | osquery, a Linux Foundation project | [Endpoint and device management](domains/endpoint-and-device-management.md#android-chromeos-and-cross-platform) | Tool | Free |
 | [OSS-Fuzz](https://google.github.io/oss-fuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Online service | Free with account |
 | [oss-security mailing list](https://www.openwall.com/lists/oss-security/) | Openwall | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Community | Free |
@@ -1225,6 +1313,7 @@
 | [osTicket](https://osticket.com/) | Enhancesoft | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
 | [OSV](https://osv.dev/) | Google | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [OSV-Scanner](https://github.com/google/osv-scanner) | Google | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
+| [OUCH! newsletter](https://www.sans.org/newsletters/ouch) | SANS Institute | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | News | Free |
 | [Out of Office Hours](https://oofhours.com/) | Michael Niehaus | [Endpoint and device management](domains/endpoint-and-device-management.md#community-and-blogs) | News | Free |
 | [OverTheWire Wargames](https://overthewire.org/wargames/) | OverTheWire community | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free |
 | [Overview of Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview) | Microsoft | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#platform-and-vendor-backup) | Vendor documentation | Free |
@@ -1283,6 +1372,7 @@
 | [Payload Hub](https://payloadhub.com/) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Dataset or feed | Free |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Swissky (swisskyrepo) | [Offensive security](domains/offensive-security.md#cheat-sheets-payloads-and-utilities) | Reference | Free |
 | [PayloadStudio](https://payloadstudio.hak5.org/) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Online service | Freemium |
+| [PCI Data Security Standard (PCI DSS)](https://www.pcisecuritystandards.org/standards/pci-dss/) | PCI Security Standards Council | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [PEAK Threat Hunting Framework (Splunk)](https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html) | Splunk | [Detection and response](domains/detection-and-response.md#threat-hunting) | Reference | Free |
 | [PeeringDB](https://www.peeringdb.com/) | PeeringDB | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Dataset or feed | Free |
 | [PentesterLab](https://pentesterlab.com/) | PentesterLab | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Freemium |
@@ -1295,6 +1385,7 @@
 | [pgBackRest](https://pgbackrest.org/) | PostgreSQL Global Development Group | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Tool | Free |
 | [PgBouncer](https://www.pgbouncer.org/) | PgBouncer Authors | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Tool | Free |
 | [PGTune](https://pgtune.leopard.in.ua/) | Oleksii Vasyliev (le0pard) | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Online service | Free |
+| [Phishing Quiz (Jigsaw)](https://phishingquiz.withgoogle.com/) | Jigsaw (Google) | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Training or lab | Free |
 | [PhishTank](https://phishtank.org/) | Cisco Talos | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [PHP: Supported Versions](https://www.php.net/supported-versions.php) | The PHP Group | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Reference | Free |
 | [Pi-hole documentation](https://docs.pi-hole.net/) | Pi-hole | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
@@ -1340,6 +1431,7 @@
 | [Privacy Guides](https://www.privacyguides.org/en/) | Privacy Guides | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Reference | Free |
 | [Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter) | Data Privacy and Trustworthy Machine Learning Research Lab | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
 | [Pro Git](https://git-scm.com/book/en/v2) | Git, a Software Freedom Conservancy member project | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Reference | Free |
+| [Probo](https://github.com/getprobo/probo) | Probo | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [PROFINET](https://www.profibus.com/profinet-technology) | PROFIBUS Nutzerorganisation e.V. (PNO) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
 | [Prometheus documentation](https://prometheus.io/docs/introduction/overview/) | Prometheus, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [Prompt Airlines](https://promptairlines.com/) | Wiz (part of Google Cloud) | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free |
@@ -1369,6 +1461,7 @@
 | [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony (jayofelony) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Pwned Passwords](https://haveibeenpwned.com/Passwords) | Have I Been Pwned (Superlative Enterprises Pty Ltd) | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Online service | Free |
 | [pwntools](https://github.com/Gallopsled/pwntools) | Gallopsled | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
+| [pyfair](https://github.com/Derive-Risk/pyfair) | Derive | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Tool | Free |
 | [PyModbus](https://github.com/pymodbus-dev/pymodbus) | pymodbus | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Tool | Free |
 | [PyPA Advisory Database](https://github.com/pypa/advisory-database) | Python Packaging Authority | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [PyPI Trusted Publishers](https://docs.pypi.org/trusted-publishers/) | Python Software Foundation | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Vendor documentation | Free |
@@ -1425,6 +1518,7 @@
 | [regex101](https://regex101.com/) | Firas Dib (firasdib) | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Online service | Freemium |
 | [The Register: Security](https://www.theregister.com/security/) | Situation Publishing | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | Publications Office of the European Union | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Reference | Free |
+| [Regulation (EU) 2022/2554 (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) | Publications Office of the European Union | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Regulation (EU) 2024/1689 (Artificial Intelligence Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) | Publications Office of the European Union | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Reference | Free |
 | [Rekt](https://rekt.news/) | RektHQ | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | News | Free |
 | [Reliability (AWS Well-Architected Framework)](https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html) | Amazon Web Services | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
@@ -1468,6 +1562,9 @@
 | [RIPE Labs](https://labs.ripe.net/) | RIPE NCC | [Networking and connectivity](domains/networking-and-connectivity.md#learning-and-community) | News | Free |
 | [RIPE NCC](https://www.ripe.net/) | RIPE NCC | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Organization | Freemium |
 | [RIPEstat](https://stat.ripe.net/) | RIPE NCC | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Online service | Free |
+| [Risk and Cybersecurity (Phil Venables)](https://www.philvenables.com/) | Phil Venables | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | News | Free |
+| [Risk Management (ENISA)](https://www.enisa.europa.eu/topics/risk-management) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
+| [Risk management (NCSC)](https://www.ncsc.gov.uk/collection/risk-management) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risky Business](https://risky.biz/) | Risky Business Media | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
 | [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [RobustBench](https://robustbench.github.io/) | RobustBench | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Dataset or feed | Free |
@@ -1511,6 +1608,8 @@
 | [SANS Industrial Control Systems Security](https://www.sans.org/cybersecurity-focus-areas/industrial-control-systems-security) | SANS Institute | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Training or lab | Paid |
 | [SANS Internet Storm Center](https://isc.sans.edu/) | SANS | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
 | [SANS NewsBites](https://www.sans.org/newsletters/newsbites/) | SANS Institute | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
+| [SANS Security Awareness and Culture Report](https://www.sans.org/for-organizations/workforce/resources/security-awareness-report) | SANS Institute | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Report | Free with account |
+| [SANS security policy templates](https://www.sans.org/information-security-policy) | SANS Institute and the Cybersecurity Risk Foundation | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Dataset or feed | Free |
 | [SAP Security Notes & News](https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html) | SAP | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [SARIF 2.1.0](https://www.oasis-open.org/standard/sarif-v2-1-0/) | OASIS | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Standard | Free |
 | [Scapy](https://scapy.net/) | Scapy community | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
@@ -1522,9 +1621,12 @@
 | [The Screen Crab by Hak5](https://documentation.hak5.org/screen-crab) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#network-implants-and-lan-taps) | Vendor documentation | Free |
 | [SDR++](https://www.sdrpp.org/) | AlexandreRouma (ryzerth) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
 | [SDRangel](https://www.sdrangel.org/) | Edouard Griffiths (f4exb) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
+| [SEC rules on cybersecurity disclosure by public companies (press release 2023-139)](https://www.sec.gov/newsroom/press-releases/2023-139) | U.S. Securities and Exchange Commission | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Secret scanning (GitHub Docs)](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning) | GitHub | [Application and supply chain security](domains/application-and-supply-chain.md#dependencies-secrets-and-sbom-tools) | Vendor documentation | Free |
 | [Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) | OWASP Foundation | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Reference | Free |
 | [SecTalks](https://www.sectalks.org/) | SecTalks | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
+| [Secure by Demand Guide (CISA)](https://www.cisa.gov/resources-tools/resources/secure-demand-guide) | CISA | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Reference | Free |
+| [Secure Controls Framework (SCF)](https://securecontrolsframework.com/) | Secure Controls Framework Council | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
 | [Secure Software Development Practices for Generative AI and Dual-Use Foundation Models (NIST SP 800-218A)](https://csrc.nist.gov/pubs/sp/800/218/a/final) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Free |
 | [Secure Supply Chain Consumption Framework (S2C2F)](https://github.com/ossf/s2c2f) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
 | [Secure use reference (GitHub Actions)](https://docs.github.com/en/actions/reference/security/secure-use) | GitHub | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Vendor documentation | Free |
@@ -1535,6 +1637,7 @@
 | [Security Affairs](https://securityaffairs.com/) | Security Affairs | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Security and Privacy Conference Deadlines](https://sec-deadlines.github.io/) | Clement Fung (clementfung) and Hocheol Nam (hcnam) | [Conferences and community events](domains/conferences-and-community-events.md#calendars-and-calls-for-papers) | Community | Free |
 | [Security Assertion Markup Language (SAML) v2.0](https://www.oasis-open.org/standard/saml/) | OASIS | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
+| [Security at GitLab (handbook)](https://handbook.gitlab.com/handbook/security/) | GitLab | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [Security baselines guide](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines) | Microsoft | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Vendor documentation | Free |
 | [Security BSides](https://bsides.org/) | BSides Global Community | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Free |
 | [Security Content Automation Protocol (SCAP)](https://csrc.nist.gov/projects/security-content-automation-protocol) | NIST | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
@@ -1577,12 +1680,15 @@
 | [Sigstore](https://www.sigstore.dev/) | The Linux Foundation | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Tool | Free with account |
 | [SiLK](https://tools.netsa.cert.org/silk/) | CERT Network Situational Awareness Team (Carnegie Mellon University) | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [Simon Willison's Weblog: prompt-injection](https://simonwillison.net/tags/prompt-injection/) | Simon Willison | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Research blog | Free |
+| [SimpleRisk](https://www.simplerisk.com/) | SimpleRisk | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [Site Reliability Engineering (Google SRE book)](https://sre.google/sre-book/table-of-contents/) | Google | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Reference | Free |
 | [The Site Reliability Workbook (Google SRE workbook)](https://sre.google/workbook/table-of-contents/) | Google | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Reference | Free |
 | [Slither](https://github.com/crytic/slither) | Crytic | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Tool | Free |
 | [Sliver](https://github.com/BishopFox/sliver) | Bishop Fox | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Free |
 | [SlowMist Hacked](https://hacked.slowmist.io/) | SlowMist | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
 | [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
+| [Small Business Cybersecurity Corner](https://www.nist.gov/itl/smallbusinesscyber) | NIST | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
+| [Small organisations guide to cyber security](https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [Smart contract security](https://ethereum.org/developers/docs/smart-contracts/security/) | ethereum.org | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Reference | Free |
 | [SNIA Online Dictionary](https://www.snia.org/resources/online-dictionary) | SNIA | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#storage-and-hardware) | Reference | Free |
 | [Sniffle](https://github.com/nccgroup/Sniffle) | NCC Group | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
@@ -1591,6 +1697,7 @@
 | [Snowflake Documentation](https://docs.snowflake.com/en/) | Snowflake, Inc. | [Databases and data platforms](domains/databases-and-data-platforms.md#non-relational-streaming-and-data-platforms) | Vendor documentation | Free |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Snyk | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Tool | Freemium |
 | [Snyk Security Database](https://security.snyk.io/) | Snyk | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
+| [SOC Suite of Services (AICPA)](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services) | AICPA | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Free |
 | [SOC-CMM](https://www.soc-cmm.com/) | SOC-CMM | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Standard | Free |
 | [Social Engineering Community](https://se.community/) | Social Engineering Community, LLC | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [The Sodium crypto library (libsodium)](https://libsodium.gitbook.io/doc) | Frank Denis (jedisct1) | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Vendor documentation | Free |
@@ -1633,6 +1740,7 @@
 | [SSVC Calculator](https://certcc.github.io/SSVC/ssvc-calc/) | CERT/CC | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Online service | Free |
 | [SSVC documentation](https://certcc.github.io/SSVC/) | CERT/CC | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Standard | Free |
 | [Stakeholder-Specific Vulnerability Categorization (SSVC)](https://www.cisa.gov/resources-tools/resources/stakeholder-specific-vulnerability-categorization-ssvc) | CISA | [Vulnerability management](domains/vulnerability-management.md#prioritization-and-scoring) | Standard | Free |
+| [STAR Registry](https://cloudsecurityalliance.org/star/registry) | Cloud Security Alliance | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Free |
 | [Status of Python versions](https://devguide.python.org/versions/) | Python Software Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Reference | Free |
 | [STIX and TAXII documentation](https://oasis-open.github.io/cti-documentation/) | OASIS Cyber Threat Intelligence Technical Committee | [Threat intelligence and adversaries](domains/threat-intelligence.md#platforms-and-standards) | Standard | Free |
 | [Storage Spaces Direct overview](https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
@@ -1645,6 +1753,7 @@
 | [Summercon](https://summercon.org/) | Summercon Foundation | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
 | [Summiting the Pyramid](https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/) | Center for Threat-Informed Defense | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
 | [Supermicro Security Center](https://www.supermicro.com/en/support/security_center) | Supermicro | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#hardware-firmware-and-chips) | Advisory source | Free |
+| [Supply chain security guidance (NCSC)](https://www.ncsc.gov.uk/collection/supply-chain-security) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Reference | Free |
 | [Supported Kubernetes versions in AKS](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions) | Microsoft | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Vendor documentation | Free |
 | [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Free |
 | [Suricata User Guide](https://docs.suricata.io/en/latest/) | Open Information Security Foundation (OISF) | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Vendor documentation | Free |
@@ -1676,6 +1785,7 @@
 |---|---|---|---|---|
 | [T-Pot](https://github.com/telekom-security/tpotce) | Deutsche Telekom Security GmbH | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Free |
 | [Tailscale Security Bulletins](https://tailscale.com/security-bulletins) | Tailscale | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
+| [Tailscale security policies](https://tailscale.com/security-policies) | Tailscale | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [Talos IP and Domain Intelligence Center](https://talosintelligence.com/reputation_center) | Cisco Talos | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Free |
 | [tcpdump and libpcap](https://www.tcpdump.org/) | The Tcpdump Group | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Tool | Free |
 | [Team Cymru Blog](https://www.team-cymru.com/blog) | Team Cymru | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1779,8 +1889,10 @@
 | [Velero](https://velero.io/) | Velero, a CNCF project | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Free |
 | [Velociraptor](https://github.com/Velocidex/velociraptor) | Rapid7 (Velocidex) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Velociraptor Artifact Exchange](https://docs.velociraptor.app/exchange/) | Velociraptor community | [Detection and response](domains/detection-and-response.md#threat-hunting) | Dataset or feed | Free |
+| [Vendor Security Alliance questionnaires](https://www.vendorsecurityalliance.org/) | Vendor Security Alliance | [GRC and security program](domains/grc-and-security-program.md#third-party-and-vendor-risk) | Standard | Free with account |
 | [Ventoy](https://www.ventoy.net/) | longpanda | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
 | [VeraCrypt](https://veracrypt.io/en/Home.html) | AM Crypto | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Tool | Free |
+| [VERIS](https://verisframework.org/) | Verizon | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Standard | Free |
 | [Verizon Data Breach Investigations Report (DBIR)](https://www.verizon.com/business/resources/reports/dbir/) | Verizon | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
 | [VictoriaMetrics Docs](https://docs.victoriametrics.com/) | VictoriaMetrics | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [ViewDNS.info](https://viewdns.info/) | ViewDNS.info | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Freemium |

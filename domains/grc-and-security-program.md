@@ -2,16 +2,23 @@
 
 # GRC and security program
 
-> Frameworks, control catalogs, benchmarks, and the publications a security program is measured against.
+> Frameworks and control catalogs, NIST publications, risk assessment, laws and regulations, audit and certification programs, policy templates, awareness and exercises, GRC tools, and vendor risk.
 
-Part of the [domain list](README.md). 7 resources in 2 sections. Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management.
+Part of the [domain list](README.md). 119 resources in 9 sections. Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management; AI governance sits in AI and emerging tech; privacy guidance sits in Identity and data protection.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/grc-and-security-program).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Frameworks, controls, and benchmarks](#frameworks-controls-and-benchmarks) | What must the program comply with or measure against? | 4 |
-| [NIST publications and tools](#nist-publications-and-tools) | Where do I find the NIST document or its data? | 3 |
+| [Frameworks, controls, and benchmarks](#frameworks-controls-and-benchmarks) | What must the program comply with or measure against? | 18 |
+| [NIST publications and tools](#nist-publications-and-tools) | Where do I find the NIST document or its data? | 16 |
+| [Risk assessment and quantification](#risk-assessment-and-quantification) | How do I assess a risk and put a number on it? | 12 |
+| [Laws and regulations](#laws-and-regulations) | Which law or regulator's rule applies, and what does it say? | 14 |
+| [Audits and certification programs](#audits-and-certification-programs) | How is compliance shown to a customer or a regulator? | 13 |
+| [Building and running the program](#building-and-running-the-program) | Where do I start, and is there a policy I can adapt? | 15 |
+| [Awareness and exercises](#awareness-and-exercises) | How do I train staff and rehearse an incident? | 12 |
+| [GRC and compliance automation](#grc-and-compliance-automation) | What can track controls, evidence, and risks for me? | 12 |
+| [Third-party and vendor risk](#third-party-and-vendor-risk) | How do I assess a supplier's security? | 7 |
 
 ## Frameworks, controls, and benchmarks
 
@@ -23,9 +30,25 @@ What must the program comply with or measure against?
 | [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST | NIST's control catalog for security and privacy; this page carries the Rev. 5 publication, Release 5.2.0, and analyses of what changed between revisions. | Standard | Free |
 | [CIS Critical Security Controls](https://www.cisecurity.org/controls) | Center for Internet Security | Prioritized safeguards for defending an organization, published by CIS; the page presents version 8.1 and links its mappings to other frameworks. | Standard | Free |
 | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Center for Internet Security | Consensus configuration recommendations for many vendor product families, used as hardening baselines. | Standard | Free with account |
+| [ISO/IEC 27001:2022](https://www.iso.org/standard/27001) | ISO | ISO's page for ISO/IEC 27001:2022, which sets the requirements for managing information security as a system: an explanation, a sample, and the standard for sale. | Standard | Paid |
+| [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) | ISO | ISO's page for ISO/IEC 27002:2022, the catalog of security controls that accompanies ISO/IEC 27001: an explanation, a sample, and the standard for sale. | Standard | Paid |
+| [COBIT](https://www.isaca.org/resources/cobit) | ISACA | ISACA's framework for governing enterprise IT; version 7 comes as a digital platform, free at its basic level, with paid premium and bundle access. | Standard | Freemium |
+| [Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix) | Cloud Security Alliance | Cloud Security Alliance's catalog of security controls for cloud services: 197 control objectives in 17 domains, issued together with the CAIQ questionnaire for assessing providers. | Standard | Free |
+| [PCI Data Security Standard (PCI DSS)](https://www.pcisecuritystandards.org/standards/pci-dss/) | PCI Security Standards Council | PCI Security Standards Council's page for its standard protecting payment account data: its purpose, who must follow it, and how to find qualified assessors. | Standard | Free |
+| [Secure Controls Framework (SCF)](https://securecontrolsframework.com/) | Secure Controls Framework Council | Free catalog of 1,500-plus controls for security and privacy, arranged in 34 domains, with mappings to more than 200 laws and frameworks; updated every quarter. | Standard | Free |
+| [Cyber Assessment Framework (CAF)](https://www.ncsc.gov.uk/collection/cyber-assessment-framework) | NCSC, a part of GCHQ | UK framework for assessing how well an organization that runs essential services manages cyber risk, built around four objectives; version 4.0 is the current download. | Standard | Free |
+| [Essential Eight](https://www.cyber.gov.au/essential-eight) | Australian Signals Directorate | Australian Signals Directorate's eight mitigation strategies for organizations, with a maturity model, an assessment process guide, and a mapping to its Information security manual. | Standard | Free |
+| [Information security manual (ISM)](https://www.cyber.gov.au/ism) | Australian Signals Directorate | Australian Signals Directorate's security framework for an organization's IT and operational technology; the page links the current release, archived releases, and OSCAL versions. | Standard | Free |
+| [IT-Grundschutz](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) | Federal Office for Information Security (BSI), Germany | German federal method for building an information security management system compatible with ISO/IEC 27001: the BSI standards and a compendium of security modules, in English. | Standard | Free |
+| [CIS Controls Navigator](https://www.cisecurity.org/controls/cis-controls-navigator) | Center for Internet Security | CIS's interactive view of its Critical Security Controls: pick a version and an implementation group, then see how each safeguard maps to other frameworks. | Online service | Free |
+| [HITRUST CSF](https://hitrustalliance.net/hitrust-framework) | HITRUST | HITRUST's control framework, which merges many standards and regulations into one control library; the download sits behind a form and a license agreement. | Standard | Free with account |
+| [CJIS Security Policy Resource Center](https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center) | FBI | FBI page for the CJIS Security Policy, the FBI's security requirements for protecting criminal justice information, with a requirements companion document and use cases. | Standard | Free |
+| [CSF Tools](https://csf.tools/) | CSF Tools, LLC | Site that turns NIST's Cybersecurity Framework and Privacy Framework, along with the SP 800-53 controls, into searchable pages, summaries, and visualizations of how they relate. | Reference | Free |
 | [CISA Cross-Sector Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) | CISA | The Cross-Sector Cybersecurity Performance Goals, now version 2.0: CISA's baseline set of practices for critical infrastructure entities of any size. | Standard | Free |
+| [Cybersecurity Capability Maturity Model (C2M2)](https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2) | U.S. Department of Energy | Free self-evaluation model from the US energy sector for rating an organization's cybersecurity practices across IT and OT, usable in any industry. | Standard | Free |
+| [NIST Privacy Framework](https://www.nist.gov/privacy-framework) | NIST | Home of the framework, including the version 1.1 public draft, its mapping from version 1.0, a learning center, quick start guide, and resource repository. | Standard | Free |
 
-Listed here from another domain: CISA Cross-Sector Cybersecurity Performance Goals ([Government and CERT alerts](government-and-cert-alerts.md#united-states)).
+Listed here from another domain: CISA Cross-Sector Cybersecurity Performance Goals ([Government and CERT alerts](government-and-cert-alerts.md#united-states)), Cybersecurity Capability Maturity Model (C2M2) ([ICS, OT, and hardware](ics-ot-and-hardware.md#standards-and-guidance)), NIST Privacy Framework ([Identity and data protection](identity-and-data-protection.md#data-protection-and-privacy)).
 
 ## NIST publications and tools
 
@@ -36,8 +59,176 @@ Where do I find the NIST document or its data?
 | [NIST Computer Security Resource Center (CSRC)](https://csrc.nist.gov/) | NIST | NIST's home for its computer security work: Special Publications, FIPS, drafts open for comment, project pages, and news. | Reference | Free |
 | [OSCAL](https://pages.nist.gov/OSCAL/) | NIST | NIST-led formats for expressing security control information so that software can read it and assessments can be automated. | Standard | Free |
 | [Cybersecurity and Privacy Reference Tool (CPRT)](https://csrc.nist.gov/projects/cprt) | NIST | NIST's tool for reference data from some of its cybersecurity and privacy publications: datasets in one consistent format, downloadable as XLSX or JSON. | Online service | Free |
+| [NIST Risk Management Framework (RMF)](https://csrc.nist.gov/projects/risk-management/about-rmf) | NIST | NIST's project page for the RMF, its process for managing security and privacy risk across a system's life cycle, with resources for each step. | Standard | Free |
+| [NIST SP 800-37 Rev. 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) | NIST | NIST's guide to applying the Risk Management Framework to systems and organizations, from categorization and control selection to authorization and ongoing monitoring; published December 2018. | Standard | Free |
+| [NIST SP 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) | NIST | NIST's 2011 guidance on running one organization-wide program for information security risk, the parent document of its more detailed risk publications. | Standard | Free |
+| [NIST SP 800-53A Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) | NIST | NIST's procedures for assessing the controls of SP 800-53 Revision 5, written so that an organization can tailor them to its own risk management. | Standard | Free |
+| [NIST SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) | NIST | NIST's control baselines for federal systems at low, moderate, and high impact, plus one for privacy, with guidance on tailoring them and building overlays. | Standard | Free |
+| [NIST SP 800-171 Rev. 3](https://csrc.nist.gov/pubs/sp/800/171/r3/final) | NIST | NIST's requirements for keeping Controlled Unclassified Information confidential in systems outside the federal government, for use in federal contracts; Revision 3 dates from May 2024. | Standard | Free |
+| [NIST SP 800-55 Vol. 1](https://csrc.nist.gov/pubs/sp/800/55/v1/final) | NIST | NIST's 2024 guide to security measurement: how to choose, prioritize, and evaluate measures that show whether policies, procedures, and controls are adequate. | Standard | Free |
+| [NIST SP 800-66 Rev. 2](https://csrc.nist.gov/pubs/sp/800/66/r2/final) | NIST | NIST's resource guide for organizations putting the HIPAA Security Rule into practice, with key activities and sample questions; published February 2024. | Standard | Free |
+| [NIST IR 8286 Rev. 1](https://csrc.nist.gov/pubs/ir/8286/r1/final) | NIST | NIST's report on feeding cybersecurity risk into enterprise risk management, including how risk registers are used; Revision 1 was published in December 2025. | Standard | Free |
+| [National Online Informative References Program (OLIR)](https://csrc.nist.gov/projects/olir) | NIST | NIST catalog of mappings between outside documents and NIST ones such as the Cybersecurity Framework and SP 800-53, with a tool that derives further mappings. | Online service | Free |
+| [National Cybersecurity Center of Excellence (NCCoE)](https://www.nccoe.nist.gov/) | NIST | NIST center that works with industry, government, and academia on practical security guidance; its site lists active projects, among them post-quantum migration and CSF profiles. | Organization | Free |
+| [NIST CSRC Glossary](https://csrc.nist.gov/glossary) | NIST | Searchable glossary that gathers the terms NIST defines across its security and privacy publications. | Reference | Free |
+| [OSCAL content (usnistgov/oscal-content)](https://github.com/usnistgov/oscal-content) | NIST | NIST's repository of control catalogs and baselines in OSCAL, among them SP 800-53, Cybersecurity Framework 2.0, and the AI RMF, as XML, JSON, and YAML. | Dataset or feed | Free |
+| [NIST SP 800-34 Rev. 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) | NIST | NIST's guide to writing contingency plans for federal information systems: the planning process, plan formats, and how such plans relate to other emergency plans. | Standard | Free |
 | [National Vulnerability Database (NVD)](https://nvd.nist.gov/) | NIST | NIST's national database of vulnerability records, with impact metrics, product names, and security checklist references; search it on the web or query its 2.0 APIs. | Dataset or feed | Free |
 
-Listed here from another domain: National Vulnerability Database (NVD) ([Vulnerability management](vulnerability-management.md#vulnerability-databases)).
+Listed here from another domain: NIST SP 800-34 Rev. 1 ([Backup, recovery, and resilience](backup-recovery-and-resilience.md#planning-and-standards)), National Vulnerability Database (NVD) ([Vulnerability management](vulnerability-management.md#vulnerability-databases)).
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+## Risk assessment and quantification
+
+How do I assess a risk and put a number on it?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) | NIST | NIST's guide to carrying out a risk assessment for a system or an organization, a companion to SP 800-39; published September 2012. | Standard | Free |
+| [FAIR Institute](https://www.fairinstitute.org/) | FAIR Institute | Member organization behind FAIR, a model for expressing cyber and technology risk in financial terms; general membership is free and a contributing tier is paid. | Organization | Freemium |
+| [Open FAIR Body of Knowledge](https://www.opengroup.org/open-fair) | The Open Group | The Open Group's overview of its two Open FAIR standards, one defining a taxonomy of risk and one describing how to analyze it. | Standard | Free |
+| [ISO 31000:2018](https://www.iso.org/standard/31000) | ISO | ISO's page for ISO 31000:2018, its guidelines for managing risk of any kind in any organization: an explanation, a sample, and the standard for sale. | Standard | Paid |
+| [ISO/IEC 27005:2022](https://www.iso.org/standard/80585.html) | ISO | ISO's page for ISO/IEC 27005:2022, on the risk management side of an ISO/IEC 27001 system: an explanation, a sample, and the standard for sale. | Standard | Paid |
+| [CIS RAM (Risk Assessment Method)](https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method) | Center for Internet Security | CIS's risk assessment method built on the CIS Controls, with workbooks by implementation group; the download needs a form. | Standard | Free with account |
+| [How to Measure Anything in Cybersecurity Risk (book downloads)](https://www.howtomeasureanything.com/cybersecurity/) | Hubbard Decision Research | Companion site to the book's second edition: spreadsheets of its calculations and extra calibration exercises to download, from Hubbard Decision Research. | Dataset or feed | Free |
+| [Information Risk Insights Study (IRIS)](https://www.cyentia.com/iris/) | Cyentia Institute | Cyentia Institute's recurring study of the frequency and financial cost of security incidents, drawn from recorded incidents and sponsored by CISA since 2022. | Report | Free |
+| [Risk management (NCSC)](https://www.ncsc.gov.uk/collection/risk-management) | NCSC, a part of GCHQ | UK guidance for practitioners on understanding and managing cyber risk: the basics, a management framework, governance, a simple assessment method, and an introduction to quantification. | Reference | Free |
+| [pyfair](https://github.com/Derive-Risk/pyfair) | Derive | Python package for building FAIR risk models and running Monte Carlo simulations of loss, following the Open FAIR taxonomy and analysis standards. | Tool | Free |
+| [VERIS](https://verisframework.org/) | Verizon | Shared vocabulary for describing a security incident as structured data, so incidents can be compared and pooled; its community database holds publicly reported incidents. | Standard | Free |
+| [Risk Management (ENISA)](https://www.enisa.europa.eu/topics/risk-management) | European Union Agency for Cybersecurity (ENISA) | ENISA's topic page on risk management: its 2022 framework for making EU risk management methods interoperable, the 2023 toolbox, and related publications. | Reference | Free |
+| [Verizon Data Breach Investigations Report (DBIR)](https://www.verizon.com/business/resources/reports/dbir/) | Verizon | Verizon's annual Data Breach Investigations Report, with the current edition, industry snapshots, and an archive of past reports. | Report | Free |
+
+Listed here from another domain: Verizon Data Breach Investigations Report (DBIR) ([Threat intelligence and adversaries](threat-intelligence.md#recurring-threat-reports)).
+
+## Laws and regulations
+
+Which law or regulator's rule applies, and what does it say?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Directive (EU) 2022/2555 (NIS 2 Directive)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) | Publications Office of the European Union | The NIS 2 Directive's legal text on EUR-Lex as first published, with links to consolidated versions, national transposition measures, and a summary. | Reference | Free |
+| [Regulation (EU) 2022/2554 (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) | Publications Office of the European Union | EUR-Lex text of DORA, the EU regulation on the financial sector's resilience to ICT disruption, as first published, with consolidated versions and a summary. | Reference | Free |
+| [HIPAA Security Rule (HHS)](https://www.hhs.gov/hipaa/for-professionals/security/index.html) | U.S. Department of Health and Human Services | HHS's page on the rule that sets national standards for safeguarding electronic health information: its history, a summary, guidance, and a risk assessment tool. | Reference | Free |
+| [HIPAA Breach Notification Rule (HHS)](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html) | U.S. Department of Health and Human Services | HHS's page on the rule that makes covered entities and business associates give notice after unsecured health information is breached, with reporting instructions and guidance. | Reference | Free |
+| [FTC Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) | Federal Trade Commission | FTC's compliance guide to the Safeguards Rule: who it covers, what a security program must contain, and the breach reporting duty in force since 2024. | Reference | Free |
+| [SEC rules on cybersecurity disclosure by public companies (press release 2023-139)](https://www.sec.gov/newsroom/press-releases/2023-139) | U.S. Securities and Exchange Commission | SEC's July 2023 announcement of rules making public companies report material cybersecurity incidents on Form 8-K and describe their risk management and governance each year. | Reference | Free |
+| [DFS Cybersecurity Resource Center](https://www.dfs.ny.gov/cybersecurity) | New York State Department of Financial Services | New York regulator's resource center for 23 NYCRR Part 500, its cybersecurity regulation for financial firms: who must comply, exemptions, required filings, and FAQs. | Reference | Free |
+| [Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia) | CISA | CISA's page on the 2022 law directing it to write rules that make critical infrastructure entities report cyber incidents and any ransom paid. | Reference | Free |
+| [Federal Information Security Modernization Act (CISA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) | CISA | CISA's summary of FISMA 2014, the law governing federal agencies' information security, and of the roles it gives DHS and OMB. | Reference | Free |
+| [California Privacy Protection Agency (CPPA)](https://cppa.ca.gov/) | California Privacy Protection Agency | California's privacy regulator: laws and regulations, rulemaking, announcements, a data broker registry, and a platform for delete and opt-out requests. | Organization | Free |
+| [European Data Protection Board (EDPB)](https://www.edpb.europa.eu/home_en) | European Data Protection Board | EU board that works for consistent data protection rights through guidance and enforcement; the site carries its documents, national authorities' news, and a small-business guide. | Organization | Free |
+| [Data Protection Laws of the World](https://www.dlapiperdataprotection.com/) | DLA Piper | Law firm DLA Piper's handbook of privacy and data protection law in more than 160 jurisdictions, browsable by country and comparable side by side. | Reference | Free |
+| [NIS2 Directive Transposition Tracker](https://ecs-org.eu/nis2-tracker/) | European Cyber Security Organisation (ECSO) | ECSO's country-by-country tracker of how the NIS2 Directive is being written into national law: status, scope, standards, registration, penalties, authorities, and deadlines. | Reference | Free |
+| [GDPR-Info.eu](https://gdpr-info.eu/) | intersoft consulting services AG | Unofficial copy of the GDPR arranged as a website, each article linked to its recitals, run by a data protection consultancy in Hamburg. | Reference | Free |
+| [Regulation (EU) 2024/1689 (Artificial Intelligence Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) | Publications Office of the European Union | The AI Act's legal text on EUR-Lex as first published, with links to the consolidated version, the document's history, and a summary. | Reference | Free |
+| [Cyber Resilience Act (Shaping Europe's digital future)](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) | European Commission | European Commission's page on the EU rulebook that requires connected hardware and software to be secure by design and kept updated: the Cyber Resilience Act. | Reference | Free |
+| [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | Publications Office of the European Union | Official Journal text of the EU's data protection regulation in the Union's languages as HTML and PDF, with links including consolidated versions and a summary. | Reference | Free |
+| [California Consumer Privacy Act (CCPA)](https://oag.ca.gov/privacy/ccpa) | State of California Department of Justice, Office of the Attorney General | Questions and answers by topic, including the opt-out from sale or sharing, requests to know, delete, and correct, required notices, and data brokers. | Reference | Free |
+| [UK GDPR guidance and resources](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/) | ICO | ICO guidance on UK data protection by topic, including subject access requests, lawful basis, controllers and processors, international transfers, security, data sharing, and children's information. | Reference | Free |
+
+Listed here from another domain: Regulation (EU) 2024/1689 (Artificial Intelligence Act) ([AI and emerging tech](ai-and-emerging-tech.md#government-guidance-and-regulation)), Cyber Resilience Act (Shaping Europe's digital future) ([ICS, OT, and hardware](ics-ot-and-hardware.md#iot-and-connected-products)), Regulation (EU) 2016/679 (GDPR) ([Identity and data protection](identity-and-data-protection.md#data-protection-and-privacy)), California Consumer Privacy Act (CCPA) ([Identity and data protection](identity-and-data-protection.md#data-protection-and-privacy)), UK GDPR guidance and resources ([Identity and data protection](identity-and-data-protection.md#data-protection-and-privacy)).
+
+## Audits and certification programs
+
+How is compliance shown to a customer or a regulator?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [SOC Suite of Services (AICPA)](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services) | AICPA | AICPA's hub for System and Organization Controls reporting, the examinations CPAs perform on service organizations: news, exposure drafts, and resources for firms and report users. | Standard | Free |
+| [FedRAMP](https://www.fedramp.gov/) | U.S. General Services Administration | US government program that certifies cloud services for federal use; the site carries its rules, notices, requests for comment, and the 20x effort. | Organization | Free |
+| [FedRAMP Marketplace](https://www.fedramp.gov/marketplace/products/) | U.S. General Services Administration | Searchable list of cloud services that hold a FedRAMP certification or are working toward one, filterable by status and business category. | Online service | Free |
+| [Cybersecurity Maturity Model Certification (CMMC)](https://dodcio.defense.gov/CMMC/) | U.S. Department of War, Office of the Chief Information Officer | Defense department page for the Cybersecurity Maturity Model Certification program: sections about the program, resources, and FAQs, plus current notices on its requirements. | Standard | Free |
+| [STAR Registry](https://cloudsecurityalliance.org/star/registry) | Cloud Security Alliance | Cloud Security Alliance's public registry of cloud and AI providers' self-assessments, attestations, and certifications, searchable by organization and filterable by program level. | Online service | Free |
+| [Common Criteria Portal](https://www.commoncriteriaportal.org/) | Common Criteria Recognition Arrangement | Portal of the international arrangement under which security certificates for evaluated IT products are mutually recognized: the criteria, certified products, schemes, and licensed laboratories. | Reference | Free |
+| [NIAP](https://www.niap-ccevs.org/) | National Information Assurance Partnership | US program that evaluates commercial IT products against the Common Criteria: its list of evaluated products, approved protection profiles, and accredited testing labs. | Organization | Free |
+| [GovRAMP](https://govramp.org/) | GovRAMP | Nonprofit community that standardizes how governments verify the security of the cloud products they buy and how providers demonstrate it. | Organization | Free |
+| [C5 criteria catalogue](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html) | Federal Office for Information Security (BSI), Germany | BSI's minimum security requirements for cloud services, used by cloud providers, auditors, and customers; an auditor's report shows how a provider meets them. | Standard | Free |
+| [IAF CertSearch](https://www.iafcertsearch.org/) | IAF CertSearch | Global database for checking whether an accredited management system certificate, such as an ISO certificate, is valid, searchable by company name or certificate details. | Online service | Freemium |
+| [Cyber Essentials](https://www.ncsc.gov.uk/cyberessentials/overview) | NCSC, a part of GCHQ | UK government-backed certification scheme built on five technical controls; the page explains the self-led and supported routes, both paid for through delivery partner IASME. | Standard | Paid |
+| [European Union Cybersecurity Certification](https://certification.enisa.europa.eu/index_en) | European Union Agency for Cybersecurity (ENISA) | ENISA's site for the EU's cybersecurity certification schemes, starting with EUCC for ICT products, with a magazine, conference recordings, and market reports. | Reference | Free |
+| [Cybersecurity Topical Requirement (IIA)](https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/) | The Institute of Internal Auditors | Internal audit profession's baseline for auditing an organization's cybersecurity: its governance, its handling of risk, and its controls; issued February 2025, effective a year later. | Standard | Free |
+| [Cryptographic Module Validation Program](https://csrc.nist.gov/projects/cryptographic-module-validation-program) | NIST and the Canadian Centre for Cyber Security | Home of the joint US and Canadian program that validates cryptographic modules against FIPS 140, with the rules on using FIPS 140-2 and 140-3 modules. | Reference | Free |
+
+Listed here from another domain: Cryptographic Module Validation Program ([Identity and data protection](identity-and-data-protection.md#cryptography-and-pki)).
+
+## Building and running the program
+
+Where do I start, and is there a policy I can adapt?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [SANS security policy templates](https://www.sans.org/information-security-policy) | SANS Institute and the Cybersecurity Risk Foundation | Free policy templates from SANS and the Cybersecurity Risk Foundation, grouped by area such as governance and identity, each offered as PDF and DOCX. | Dataset or feed | Free |
+| [CSF 2.0 Quick-Start Guides](https://www.nist.gov/cyberframework/quick-start-guides) | NIST | NIST's short guides to putting CSF 2.0 to use: profiles, tiers, small business, supply chain risk, enterprise risk management, and workforce management. | Reference | Free |
+| [Small Business Cybersecurity Corner](https://www.nist.gov/itl/smallbusinesscyber) | NIST | NIST's collection of security guidance for small businesses, arranged by topic and sector, with basics, events, and a finder for support programs. | Reference | Free |
+| [Cyber Essentials (CISA)](https://www.cisa.gov/resources-tools/resources/cyber-essentials) | CISA | CISA's starting guide to security practices for people who run a small business or a local government agency, with a starter kit and toolkits. | Reference | Free |
+| [Cyber Guidance for Small Businesses](https://www.cisa.gov/cyber-guidance-small-businesses) | CISA | CISA's action plan for small businesses, based on how attacks happen in practice, with separate task lists for the chief executive and other roles. | Reference | Free |
+| [10 Steps to Cyber Security](https://www.ncsc.gov.uk/collection/10-steps) | NCSC, a part of GCHQ | NCSC's ten-part summary of its security advice for medium and large organizations, each step linking to more detailed guidance. | Reference | Free |
+| [Cyber Security Toolkit for Boards](https://www.ncsc.gov.uk/collection/board-toolkit) | NCSC, a part of GCHQ | NCSC's resources for board members on governing cyber risk, organized around the UK government's code of practice for cyber governance. | Reference | Free |
+| [Small organisations guide to cyber security](https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security) | NCSC, a part of GCHQ | NCSC's short guide for organizations of under 50 people, covering backups, device and account protection, and how to recognize scams. | Reference | Free |
+| [Cybersecurity for Small Business (FTC)](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity) | Federal Trade Commission | FTC's plain-language security lessons for small businesses: basics, the NIST framework, email authentication, remote access, vendor security, cyber insurance, and common attacks. | Reference | Free |
+| [GCA Cybersecurity Toolkit](https://gcatoolkit.org/) | Global Cyber Alliance | Global Cyber Alliance's free toolkits of selected tools and instructions for basic security hygiene, with versions for small businesses, individuals, journalists, and other groups. | Reference | Free |
+| [CISO MindMap 2026](https://rafeeqrehman.com/2026/04/11/ciso-mindmap-2026-what-do-infosec-professionals-really-do/) | Rafeeq Rehman | Rafeeq Rehman's yearly map of everything a security chief is responsible for, with a summary of what changed and recommendations for the year. | Reference | Free |
+| [Security at GitLab (handbook)](https://handbook.gitlab.com/handbook/security/) | GitLab | GitLab's public handbook for its security organization, from mission and operating principles down to day-to-day procedures. | Reference | Free |
+| [Tailscale security policies](https://tailscale.com/security-policies) | Tailscale | Tailscale's internal security policies, published so that others can see its practice and adapt them; the full set sits in a public repository. | Reference | Free |
+| [JupiterOne security policy templates](https://github.com/JupiterOne/security-policy-templates) | JupiterOne | JupiterOne's policy, standard, and procedure templates for cloud-based technology companies, written to cover common compliance frameworks and assembled with its command-line policy builder. | Dataset or feed | Free |
+| [Risk and Cybersecurity (Phil Venables)](https://www.philvenables.com/) | Phil Venables | Phil Venables's blog on running security programs and managing risk, written from a long career as a chief information security officer. | News | Free |
+| [CISA No-Cost Cybersecurity Services and Tools](https://www.cisa.gov/resources-tools/resources/no-cost-cybersecurity-services-and-tools) | CISA | CISA's list of its own no-cost cybersecurity services and of free tools from other organizations. | Reference | Free |
+
+Listed here from another domain: CISA No-Cost Cybersecurity Services and Tools ([Government and CERT alerts](government-and-cert-alerts.md#united-states)).
+
+## Awareness and exercises
+
+How do I train staff and rehearse an incident?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [CISA Tabletop Exercise Packages (CTEP)](https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages) | CISA | CISA's ready-made packages for running a discussion exercise: editable objectives, scenarios, and questions covering many kinds of threat. | Training or lab | Free |
+| [Cybersecurity Awareness Month (CISA)](https://www.cisa.gov/cybersecurity-awareness-month) | CISA | CISA's page for October's awareness month: four basic steps for everyone, further steps for organizations, and material to share. | Reference | Free |
+| [NIST SP 800-50 Rev. 1](https://csrc.nist.gov/pubs/sp/800/50/r1/final) | NIST | NIST's 2024 guide to building and running an awareness and training program for a whole workforce, replacing its 2003 guide and SP 800-16. | Standard | Free |
+| [NIST SP 800-84](https://csrc.nist.gov/pubs/sp/800/84/final) | NIST | NIST's 2006 guide to designing, running, and evaluating the tests, training, and exercises that prepare staff for IT emergencies. | Standard | Free |
+| [OUCH! newsletter](https://www.sans.org/newsletters/ouch) | SANS Institute | SANS's free monthly security awareness newsletter for general readers, published in several languages. | News | Free |
+| [SANS Security Awareness and Culture Report](https://www.sans.org/for-organizations/workforce/resources/security-awareness-report) | SANS Institute | SANS's yearly survey report on awareness programs: where they stand by maturity and which human risks are rising; the download needs a form. | Report | Free with account |
+| [Gophish](https://getgophish.com/) | Jordan Wright | Open-source framework for running phishing simulations against your own organization: build templates, send campaigns, and track results in a web interface. *Last updated in September 2024.* | Tool | Free |
+| [Homeland Security Exercise and Evaluation Program (HSEEP)](https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep) | FEMA | FEMA's doctrine for exercise programs: shared principles and one method for designing, running, evaluating, and learning from exercises of any kind. | Standard | Free |
+| [Exercise in a Box](https://www.ncsc.gov.uk/section/exercise-in-a-box/overview) | NCSC, a part of GCHQ | NCSC's free online exercises for rehearsing how an organization would handle a cyber attack, as short single-topic sessions or longer tabletop discussions. | Training or lab | Free |
+| [Phishing Quiz (Jigsaw)](https://phishingquiz.withgoogle.com/) | Jigsaw (Google) | Jigsaw's online quiz that tests whether you can tell a phishing message from a real one. | Training or lab | Free |
+| [National Cybersecurity Alliance](https://www.staysafeonline.org/) | National Cybersecurity Alliance | Organization that publishes security awareness articles, videos, and toolkits for the public, students, and educators. | Organization | Free |
+| [AR-in-a-Box](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-box) | European Union Agency for Cybersecurity (ENISA) | ENISA's do-it-yourself kit for awareness raising: guidelines for building an internal awareness program and outside campaigns, with advice on tools and channels. | Reference | Free |
+
+## GRC and compliance automation
+
+What can track controls, evidence, and risks for me?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [CISO Assistant (community edition)](https://github.com/intuitem/ciso-assistant-community) | intuitem | Open-source GRC platform for risk assessments, compliance audits, and control tracking, with many frameworks built in; the maker also sells a hosted service. | Tool | Freemium |
+| [eramba](https://www.eramba.org/) | Eramba LTD | GRC software for risks, controls, policies, compliance, and audits, with a free community edition to run yourself and paid enterprise editions. | Tool | Freemium |
+| [SimpleRisk](https://www.simplerisk.com/) | SimpleRisk | GRC platform for policies, controls, and risk tracking with a free core you install yourself; paid extras and a hosted service add more. | Tool | Freemium |
+| [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) | OSCAL Compass | Command-line tools for keeping compliance documents as OSCAL data in a Git repository, with checks and authoring workflows run from a pipeline. | Tool | Free |
+| [Lula](https://github.com/defenseunicorns/lula) | Defense Unicorns | Defense Unicorns' tool for managing security controls as code in a Git repository through pull requests, with a web interface; the README calls it early-stage. | Tool | Free |
+| [OpenRMF OSS](https://www.openrmf.io/) | Cingulara and Tutela | Open-source web application for managing DISA security checklists and scan results across systems and generating compliance reports for the Risk Management Framework. | Tool | Free |
+| [Comp AI (Community Edition)](https://github.com/trycompai/comp) | Comp AI | Open-source compliance platform that collects evidence and manages policies for frameworks like SOC 2 and ISO 27001; self-host it or pay for the managed cloud. | Tool | Freemium |
+| [Probo](https://github.com/getprobo/probo) | Probo | Open-source GRC platform to host yourself, built for engineering teams: risks, controls, vendors, access reviews, and audits, reachable through a console, a CLI, and APIs. | Tool | Free |
+| [Gapps](https://github.com/bmarsh9/gapps) | bmarsh9 | Self-hosted platform for tracking progress against security frameworks such as SOC 2, NIST CSF, and ISO 27001, with a risk register and auditor collaboration. | Tool | Free |
+| [MITRE Security Automation Framework (SAF)](https://saf.mitre.org/) | MITRE | MITRE's collection of open tools and content for automating security baselines: writing guidance, hardening systems, running validation tests, and reviewing results. | Tool | Free |
+| [OpenGRC](https://opengrc.com/) | OpenGRC, LLC | Web application for audits, risk tracking, and compliance management, with a community version to host yourself and paid enterprise packages. | Tool | Freemium |
+| [GRC Engineering Manifesto](https://grc.engineering/) | GRC Engineering | Community manifesto for treating governance, risk, and compliance as engineering work, with automation, measurement, and user-centered design, plus a list of related projects. | Community | Free |
+| [Cyber Security Evaluation Tool (CSET)](https://github.com/cisagov/cset) | CISA | CISA and Idaho National Laboratory's tool for asset owners to evaluate the security of their control systems and IT; installs locally or runs in Docker. | Tool | Free |
+| [ComplianceAsCode content](https://github.com/ComplianceAsCode/content) | ComplianceAsCode | Security policy content, with README sections including installation from packages, release ZIPs, or source, and usage with oscap, SCAP Workbench, oscap-ssh, Ansible, and Bash. | Dataset or feed | Free |
+
+Listed here from another domain: Cyber Security Evaluation Tool (CSET) ([ICS, OT, and hardware](ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools)), ComplianceAsCode content ([Platform hardening](platform-hardening.md#audit-and-assessment-tools)).
+
+## Third-party and vendor risk
+
+How do I assess a supplier's security?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Minimum Viable Secure Product (MVSP)](https://mvsp.dev/) | Vendor Security Working Group | Short checklist of the application security controls a business software product should have at minimum, released into the public domain. *Last updated in December 2024.* | Standard | Free |
+| [Vendor Security Alliance questionnaires](https://www.vendorsecurityalliance.org/) | Vendor Security Alliance | Coalition's standard questionnaires for assessing a vendor's security, in a core and a full edition; free to use, with registration required to get them. | Standard | Free with account |
+| [Higher Education Community Vendor Assessment Toolkit (HECVAT)](https://www.educause.edu/higher-education-community-vendor-assessment-toolkit) | EDUCAUSE | Questionnaire that vendors fill in so colleges and universities can judge their security, privacy, and accessibility; free for institutions and their vendors. | Standard | Free |
+| [Supply chain security guidance (NCSC)](https://www.ncsc.gov.uk/collection/supply-chain-security) | NCSC, a part of GCHQ | NCSC's twelve principles for gaining control and oversight of the security of your suppliers. | Reference | Free |
+| [Information and Communications Technology Supply Chain Security (CISA)](https://www.cisa.gov/topics/information-communications-technology-supply-chain-security) | CISA | CISA's topic page on risk in the technology supply chain and on the public-private task force it co-chairs to manage that risk. | Reference | Free |
+| [Cybersecurity Supply Chain Risk Management (C-SCRM)](https://csrc.nist.gov/projects/cyber-supply-chain-risk-management) | NIST | NIST's project page for managing security risk that comes from suppliers: its publications, news, events, and resources. | Reference | Free |
+| [Secure by Demand Guide (CISA)](https://www.cisa.gov/resources-tools/resources/secure-demand-guide) | CISA | CISA's guide for organizations buying software: questions to put to a supplier before, during, and after a purchase to check how it builds security in. | Reference | Free |
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

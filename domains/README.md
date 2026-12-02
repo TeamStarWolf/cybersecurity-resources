@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-1767 resources in 34 domains. A domain is listed without a link until it holds its first resource.
+1879 resources in 34 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -23,7 +23,7 @@ These follow the domain pages of the TeamStarWolf library, in the same order.
 | [Identity and data protection](identity-and-data-protection.md) | Identity and access security, Active Directory defense, passwords, zero trust, cryptography, and protecting data. | Administering a directory or identity provider sits in Identity and directory services administration; Active Directory attack tools sit in Offensive security. | 55 |
 | [AI and emerging tech](ai-and-emerging-tech.md) | Securing AI and machine learning systems and testing them, AI agents and the Model Context Protocol, synthetic media and content provenance, and blockchain and smart contract security. | General application security standards sit in Application and supply chain security; cryptography sits in Identity and data protection. | 122 |
 | [ICS, OT, and hardware](ics-ot-and-hardware.md) | Industrial control systems and operational technology, their protocols and assessment tools, firmware and embedded analysis, IoT and connected products, and the security of hardware and platform firmware. | ICS vendor advisories sit in Vendor advisories and PSIRTs; government ICS advisories sit in Government and CERT alerts; test hardware and how to operate it sit in Security hardware and gear. | 78 |
-| [GRC and security program](grc-and-security-program.md) | Frameworks, control catalogs, benchmarks, and the publications a security program is measured against. | Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management. | 7 |
+| [GRC and security program](grc-and-security-program.md) | Frameworks and control catalogs, NIST publications, risk assessment, laws and regulations, audit and certification programs, policy templates, awareness and exercises, GRC tools, and vendor risk. | Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management; AI governance sits in AI and emerging tech; privacy guidance sits in Identity and data protection. | 119 |
 
 ## Vulnerability, advisory, and practice domains
 

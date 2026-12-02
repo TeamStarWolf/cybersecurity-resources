@@ -521,6 +521,7 @@
   url: "https://www.verizon.com/business/resources/reports/dbir/"
   publisher: "Verizon"
   section: annual-reports
+  also_in: [grc-and-security-program/risk-assessment-and-quantification]
   kind: report
   cost: free
   description: "Verizon's annual Data Breach Investigations Report, with the current edition, industry snapshots, and an archive of past reports."
