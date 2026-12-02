@@ -610,14 +610,14 @@
   publisher: "Splunk"
   section: lab-data
   kind: tool
-  cost: free-with-account
-  description: "Splunk tool that builds an instrumented lab in AWS, Azure, or GCP, simulates attacks in it, and sends the data to Splunk for detection work."
+  cost: paid
+  description: "Free Splunk tool that builds an instrumented attack lab in AWS, Azure, or GCP for detection work; the cloud provider bills for the lab."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/splunk/attack_range"
     how: script
-  notes: "The software is free; the lab it builds runs in a cloud account of your own, hence the cost. Version 5 on the day. Apache-2.0. Last commit 2026-11-03."
+  notes: "The software is free and its control application runs locally in Docker, but the version 5 README describes ranges built in a cloud account only, which the provider bills, hence the cost. GitHub's one-line description of the repository still speaks of local or cloud environments. Version 5 on the day. Apache-2.0. Last commit 2026-11-03."
 
 - id: ludus
   name: "Ludus"
@@ -909,12 +909,13 @@
   section: threat-hunting
   kind: dataset
   cost: free
-  description: "Searchable collection of community-contributed Velociraptor artifacts; the page warns that the Velociraptor team does not review or endorse them."
+  description: "Community-contributed Velociraptor artifacts, searchable; the page says the exchange has no official support and the artifacts' quality and security are not guaranteed."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://docs.velociraptor.app/exchange/"
     how: script
+  notes: "The page adds that some artifacts fetch external binaries, which the Velociraptor team and Rapid7 have not reviewed or endorsed, and says to review an artifact before deploying it."
 
 - id: msticpy
   name: "MSTICPy"
@@ -1154,7 +1155,7 @@
     status: 200
     final: "https://strangebee.com/thehive/"
     how: script
-  notes: "GitHub marks the project's earlier open-source repository, TheHive-Project/TheHive, as archived since 2025-07-25."
+  notes: "GitHub marks the project's earlier open-source repository, TheHive-Project/TheHive, as archived; its last commit was 2025-07-25. The date it was archived was not read."
 
 - id: dfir-iris
   name: "DFIR-IRIS"
@@ -1184,7 +1185,7 @@
     status: 200
     final: "https://shuffler.io/"
     how: browser
-  notes: "A script received only a cookie notice; read in a browser, with the pricing page. Paid plans are named Scale, Business and Enterprise. The last commit on the default branch of github.com/Shuffle/Shuffle (AGPL-3.0) was 2026-11-18."
+  notes: "A script received only a cookie notice; read in a browser. The pricing page, https://shuffler.io/pricing, read in a browser on 2026-12-02, shows a Free plan at 2k app runs a month with a hard limit. Paid plans are named Scale, Business and Enterprise. The last commit on the default branch of github.com/Shuffle/Shuffle (AGPL-3.0) was 2026-11-18."
 
 - id: tracecat
   name: "Tracecat"

@@ -1719,7 +1719,7 @@
 | [Spiceworks Cloud Help Desk](https://www.spiceworks.com/free-cloud-help-desk-software/) | Spiceworks (owned by Ziff Davis Inc) | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Online service | Freemium |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Steve Micallef (smicallef) | [Offensive security](domains/offensive-security.md#reconnaissance-and-osint) | Tool | Free |
 | [Sploitus](https://sploitus.com/) | Sploitus | [Vulnerability management](domains/vulnerability-management.md#exploits-and-proof-of-concept) | Online service | Free |
-| [Splunk Attack Range](https://github.com/splunk/attack_range) | Splunk | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Tool | Free with account |
+| [Splunk Attack Range](https://github.com/splunk/attack_range) | Splunk | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Tool | Paid |
 | [Splunk attack_data](https://github.com/splunk/attack_data) | Splunk | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Dataset or feed | Free |
 | [Splunk Security Advisories](https://advisory.splunk.com/) | Splunk | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [Splunk Security Content](https://research.splunk.com/) | Splunk Threat Research Team | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
