@@ -574,14 +574,14 @@
   publisher: "Datadog"
   section: attack-techniques
   kind: tool
-  cost: paid
-  description: "Datadog's tool that runs attack techniques to test detections; free code that acts in a Kubernetes cluster or your cloud account, which the provider bills."
+  cost: free
+  description: "Datadog's tool that runs attack techniques to test detections, against a local Kubernetes cluster or an AWS, Azure, or GCP account, which the provider bills."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://stratus-red-team.cloud/"
     how: script
-  notes: "Apache-2.0 per GitHub for DataDog/stratus-red-team, whose last commit was 2026-11-24. The guide says to use a sandbox account with no production workloads and has sections for AWS, EKS, Azure, GCP, and Kubernetes. Its Kubernetes techniques run against whichever test cluster kubectl points to, and the guide says they were tested with Minikube and EKS; the record is paid because the other techniques act in a cloud account the provider bills."
+  notes: "Apache-2.0 per GitHub for DataDog/stratus-red-team, whose last commit was 2026-11-24. The guide says to use a sandbox account with no production workloads and has sections for AWS, EKS, Azure, GCP, and Kubernetes. Its Kubernetes techniques run against whichever test cluster kubectl points to, and the guide says they were tested with Minikube and EKS, so the record takes the cost of that local use. Its AWS, Azure, and GCP techniques need an account that the provider bills."
 
 - id: cloudgoat
   name: "CloudGoat"

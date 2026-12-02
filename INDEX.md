@@ -1838,7 +1838,7 @@
 | [Storage Spaces Direct overview](https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
 | [strace](https://strace.io/) | strace | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
 | [Stratosphere Laboratory datasets](https://www.stratosphereips.org/datasets-overview) | Stratosphere Laboratory | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Dataset or feed | Free |
-| [Stratus Red Team](https://stratus-red-team.cloud/) | Datadog | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Paid |
+| [Stratus Red Team](https://stratus-red-team.cloud/) | Datadog | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
 | [strongSwan](https://strongswan.org/) | The strongSwan Team | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Tool | Free |
 | [subfinder](https://github.com/projectdiscovery/subfinder) | ProjectDiscovery | [Offensive security](domains/offensive-security.md#reconnaissance-and-osint) | Tool | Free |
 | [Sublime Rules](https://github.com/sublime-security/sublime-rules) | Sublime Security | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
