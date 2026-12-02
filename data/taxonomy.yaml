@@ -181,10 +181,18 @@ domains:
   - id: ics-ot-and-hardware
     group: security
     title: "ICS, OT, and hardware"
-    covers: "Industrial control systems, operational technology, embedded and IoT devices, and hardware security."
-    boundary: "ICS vendor advisories sit in Vendor advisories and PSIRTs; government ICS advisories sit in Government and CERT alerts."
+    covers: "Industrial control systems and operational technology, their protocols and assessment tools, firmware and embedded analysis, IoT and connected products, and the security of hardware and platform firmware."
+    boundary: "ICS vendor advisories sit in Vendor advisories and PSIRTs; government ICS advisories sit in Government and CERT alerts; test hardware and how to operate it sit in Security hardware and gear."
     library_hub: ics-ot-and-hardware
-    sections: []
+    sections:
+      - {id: standards-and-guidance, title: "Standards and guidance", question: "Which standards and guides apply to control systems?"}
+      - {id: threats-and-research, title: "Threats and research", question: "What is being attacked, and who publishes the research?"}
+      - {id: protocols-and-references, title: "Protocols and references", question: "How does this industrial protocol work, and who maintains it?"}
+      - {id: assessment-and-monitoring-tools, title: "Assessment, monitoring, and lab tools", question: "What do I run to assess, monitor, or practice on an OT network?"}
+      - {id: firmware-and-embedded-analysis, title: "Firmware and embedded analysis", question: "How do I take a device's firmware apart and test it?"}
+      - {id: iot-and-connected-products, title: "IoT and connected products", question: "What must a connected product meet, and who sets the rules?"}
+      - {id: hardware-and-platform-firmware, title: "Hardware and platform firmware", question: "What secures the chips and the firmware a system boots from?"}
+      - {id: training-and-communities, title: "Training and communities", question: "Where do I learn OT security and meet the sector?"}
   - id: grc-and-security-program
     group: security
     title: "GRC and security program"
@@ -464,6 +472,7 @@ start_here:
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
   - {want: "Secure, test, or govern an AI system", to: "ai-and-emerging-tech"}
+  - {want: "Secure or assess a control system, a device, or its firmware", to: "ics-ot-and-hardware"}
   - {want: "Operate, script, or defend against security test hardware", to: "security-hardware-and-gear"}
   - {want: "Find a conference, a local group, or recorded talks", to: "conferences-and-community-events"}
   - {want: "Assess a cloud account or a Kubernetes cluster", to: "cloud-and-infrastructure/assessment-tools"}

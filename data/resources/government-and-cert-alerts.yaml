@@ -48,7 +48,7 @@
   url: "https://www.cisa.gov/topics/industrial-control-systems"
   publisher: "CISA"
   section: united-states
-  also_in: [vendor-advisories/ics-and-ot-vendors]
+  also_in: [vendor-advisories/ics-and-ot-vendors, ics-ot-and-hardware/threats-and-research]
   kind: reference
   cost: free
   description: "CISA's ICS and OT topic page, with tools, guidance, and current information for asset owners and defenders."
