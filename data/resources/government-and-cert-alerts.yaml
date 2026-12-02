@@ -193,6 +193,7 @@
   url: "https://www.cisa.gov/resources-tools/resources/no-cost-cybersecurity-services-and-tools"
   publisher: "CISA"
   section: united-states
+  also_in: [grc-and-security-program/program-building-and-policy]
   kind: reference
   cost: free
   description: "CISA's list of its own no-cost cybersecurity services and of free tools from other organizations."

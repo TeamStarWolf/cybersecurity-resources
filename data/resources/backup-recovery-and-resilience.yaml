@@ -6,6 +6,7 @@
   url: "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
   publisher: "NIST"
   section: planning-and-standards
+  also_in: [grc-and-security-program/nist-publications-and-tools]
   kind: standard
   cost: free
   description: "NIST's guide to writing contingency plans for federal information systems: the planning process, plan formats, and how such plans relate to other emergency plans."

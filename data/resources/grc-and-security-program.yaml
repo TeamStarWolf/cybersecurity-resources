@@ -102,3 +102,1673 @@
     final: "https://csrc.nist.gov/projects/cprt"
     how: script
   notes: "Scope and shape from the project's Learn page (https://csrc.nist.gov/projects/cprt/learn): reference data from certain NIST publications, held as reference datasets."
+
+- id: iso-iec-27001
+  name: "ISO/IEC 27001:2022"
+  url: "https://www.iso.org/standard/27001"
+  publisher: "ISO"
+  section: frameworks-and-controls
+  kind: standard
+  cost: paid
+  description: "ISO's page for ISO/IEC 27001:2022, which sets the requirements for managing information security as a system: an explanation, a sample, and the standard for sale."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iso.org/standard/27001"
+    how: browser
+  notes: "The site answers scripts with status 403 and a challenge page; read in a browser. Cost from the purchase box on the page, which priced the standard at CHF 155 on the day; the explanation and the sample are free to read. The page gives Edition 3, 2022-10, and says the standard has one amendment."
+
+- id: iso-iec-27002
+  name: "ISO/IEC 27002:2022"
+  url: "https://www.iso.org/standard/75652.html"
+  publisher: "ISO"
+  section: frameworks-and-controls
+  kind: standard
+  cost: paid
+  description: "ISO's page for ISO/IEC 27002:2022, the catalog of security controls that accompanies ISO/IEC 27001: an explanation, a sample, and the standard for sale."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iso.org/standard/75652.html"
+    how: browser
+  notes: "The site answers scripts with status 403 and a challenge page; read in a browser. Cost from the purchase box on the page, which priced the standard at CHF 227 on the day; the explanation and the sample are free to read. The page gives Edition 3, 2022-02, with a corrected version of 2022-03."
+
+- id: cobit
+  name: "COBIT"
+  url: "https://www.isaca.org/resources/cobit"
+  publisher: "ISACA"
+  section: frameworks-and-controls
+  kind: standard
+  cost: freemium
+  description: "ISACA's framework for governing enterprise IT; version 7 comes as a digital platform, free at its basic level, with paid premium and bundle access."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.isaca.org/resources/cobit"
+    how: script
+  notes: "The page's comparison of access levels gives Basic Access as free for members and non-members; Premium and Bundle access are sold through ISACA's store, whose prices were not read. Whether Basic Access needs an ISACA account was not checked."
+
+- id: csa-cloud-controls-matrix
+  name: "Cloud Controls Matrix (CCM)"
+  url: "https://cloudsecurityalliance.org/research/cloud-controls-matrix"
+  publisher: "Cloud Security Alliance"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "Cloud Security Alliance's catalog of security controls for cloud services: 197 control objectives in 17 domains, issued together with the CAIQ questionnaire for assessing providers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudsecurityalliance.org/research/cloud-controls-matrix"
+    how: script
+  notes: "Version 4.1 of the CCM and the CAIQ, released 2026-01-27, come as one download; its page offers the file with or without an account. The file was not opened. A lead for the CAIQ alone redirects to a working group's page, so the questionnaire is recorded here."
+
+- id: pci-dss
+  name: "PCI Data Security Standard (PCI DSS)"
+  url: "https://www.pcisecuritystandards.org/standards/pci-dss/"
+  publisher: "PCI Security Standards Council"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "PCI Security Standards Council's page for its standard protecting payment account data: its purpose, who must follow it, and how to find qualified assessors."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.pcisecuritystandards.org/standards/pci-dss/"
+    how: script
+  notes: "The council's document library, read in a browser the same day, listed PCI DSS v4.0.1 among its featured documents. Opening a document there was not tried; the site's menu has a page for requesting a material license agreement. The page also advertises paid training, which the sentence does not name."
+
+- id: secure-controls-framework
+  name: "Secure Controls Framework (SCF)"
+  url: "https://securecontrolsframework.com/"
+  publisher: "Secure Controls Framework Council"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "Free catalog of 1,500-plus controls for security and privacy, arranged in 34 domains, with mappings to more than 200 laws and frameworks; updated every quarter."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://securecontrolsframework.com/"
+    how: script
+  notes: "Footer: Secure Controls Framework Council, LLC. The download page offers the framework as Excel and as NIST OSCAL JSON under a Creative Commons license; no file was opened. The site also lists premium content and licensed providers, which the sentence does not cover."
+
+- id: ncsc-cyber-assessment-framework
+  name: "Cyber Assessment Framework (CAF)"
+  url: "https://www.ncsc.gov.uk/collection/cyber-assessment-framework"
+  publisher: "NCSC, a part of GCHQ"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "UK framework for assessing how well an organization that runs essential services manages cyber risk, built around four objectives; version 4.0 is the current download."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/cyber-assessment-framework"
+    how: script
+  notes: "The collection's download is named Cyber Assessment Framework version 4.0; the collection also describes a Core Profile. The page was published 18 April 2024."
+
+- id: asd-essential-eight
+  name: "Essential Eight"
+  url: "https://www.cyber.gov.au/essential-eight"
+  publisher: "Australian Signals Directorate"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "Australian Signals Directorate's eight mitigation strategies for organizations, with a maturity model, an assessment process guide, and a mapping to its Information security manual."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cyber.gov.au/essential-eight"
+    how: browser
+  notes: "The lead, cyber.gov.au/business-government/asds-cyber-security-frameworks/essential-eight, redirects to this address. The site resets or times out a script's connection; read in a browser. The page also describes an assessment course, whose terms were not read and which the sentence does not name."
+
+- id: asd-information-security-manual
+  name: "Information security manual (ISM)"
+  url: "https://www.cyber.gov.au/ism"
+  publisher: "Australian Signals Directorate"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "Australian Signals Directorate's security framework for an organization's IT and operational technology; the page links the current release, archived releases, and OSCAL versions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cyber.gov.au/ism"
+    how: browser
+  notes: "The lead, cyber.gov.au/business-government/asds-cyber-security-frameworks/ism, redirects to this address. The site resets or times out a script's connection; read in a browser. The current release on the day was dated September 2026."
+
+- id: bsi-it-grundschutz
+  name: "IT-Grundschutz"
+  url: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html"
+  publisher: "Federal Office for Information Security (BSI), Germany"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "German federal method for building an information security management system compatible with ISO/IEC 27001: the BSI standards and a compendium of security modules, in English."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The page lists BSI Standards 200-1, 200-2, 200-3 and 100-4 and says organizations can be certified to ISO 27001 on the basis of IT-Grundschutz."
+
+- id: cis-controls-navigator
+  name: "CIS Controls Navigator"
+  url: "https://www.cisecurity.org/controls/cis-controls-navigator"
+  publisher: "Center for Internet Security"
+  section: frameworks-and-controls
+  kind: service
+  cost: free
+  description: "CIS's interactive view of its Critical Security Controls: pick a version and an implementation group, then see how each safeguard maps to other frameworks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisecurity.org/controls/cis-controls-navigator"
+    how: script
+  notes: "Versions 8.1, 8 and 7.1 could be selected on the day; the page sends older versions to CIS WorkBench, which has a sign-in."
+
+- id: hitrust-framework
+  name: "HITRUST CSF"
+  url: "https://hitrustalliance.net/hitrust-framework"
+  publisher: "HITRUST"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free-with-account
+  description: "HITRUST's control framework, which merges many standards and regulations into one control library; the download sits behind a form and a license agreement."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://hitrustalliance.net/hitrust-framework"
+    how: script
+  notes: "The download form, read in a browser, asks for name, email, phone, company and country and for acceptance of the HITRUST CSF License Agreement; it was not submitted. HITRUST's assessments and certifications built on the framework are paid services, which the sentence does not name. Footer: HITRUST Services LLC."
+
+- id: cjis-security-policy
+  name: "CJIS Security Policy Resource Center"
+  url: "https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center"
+  publisher: "FBI"
+  section: frameworks-and-controls
+  kind: standard
+  cost: free
+  description: "FBI page for the CJIS Security Policy, the FBI's security requirements for protecting criminal justice information, with a requirements companion document and use cases."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center"
+    how: script
+  notes: "The page offered version 6.1 of the policy on the day, in a file whose name carries the date 2026-06-25. No file was downloaded."
+
+- id: csf-tools
+  name: "CSF Tools"
+  url: "https://csf.tools/"
+  publisher: "CSF Tools, LLC"
+  section: frameworks-and-controls
+  kind: reference
+  cost: free
+  description: "Site that turns NIST's Cybersecurity Framework and Privacy Framework, along with the SP 800-53 controls, into searchable pages, summaries, and visualizations of how they relate."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csf.tools/"
+    how: script
+  notes: "Publisher from the site's disclaimer, which is dated July 17, 2020. On the day the site listed Cybersecurity Framework v2.0 and SP 800-53 Revision 5.2.0 among its sources."
+
+- id: nist-risk-management-framework
+  name: "NIST Risk Management Framework (RMF)"
+  url: "https://csrc.nist.gov/projects/risk-management/about-rmf"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's project page for the RMF, its process for managing security and privacy risk across a system's life cycle, with resources for each step."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/projects/risk-management/about-rmf"
+    how: script
+  notes: "The steps the page lists start with Prepare, Categorize and Select; each opens resources for implementers and the supporting publications."
+
+- id: nist-sp-800-37
+  name: "NIST SP 800-37 Rev. 2"
+  url: "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's guide to applying the Risk Management Framework to systems and organizations, from categorization and control selection to authorization and ongoing monitoring; published December 2018."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    how: script
+  notes: "Title: Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy. It supersedes Rev. 1 of 2014."
+
+- id: nist-sp-800-39
+  name: "NIST SP 800-39"
+  url: "https://csrc.nist.gov/pubs/sp/800/39/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's 2011 guidance on running one organization-wide program for information security risk, the parent document of its more detailed risk publications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/39/final"
+    how: script
+  notes: "Title: Managing Information Security Risk: Organization, Mission, and Information System View. Published March 2011; the page shows no later revision and no withdrawal."
+
+- id: nist-sp-800-53a
+  name: "NIST SP 800-53A Rev. 5"
+  url: "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's procedures for assessing the controls of SP 800-53 Revision 5, written so that an organization can tailor them to its own risk management."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+    how: script
+  notes: "Title: Assessing Security and Privacy Controls in Information Systems and Organizations. Published January 2022. A planning note says Release 5.2.0 of 27 August 2025 added assessment procedures for three controls."
+
+- id: nist-sp-800-53b
+  name: "NIST SP 800-53B"
+  url: "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's control baselines for federal systems at low, moderate, and high impact, plus one for privacy, with guidance on tailoring them and building overlays."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+    how: script
+  notes: "Title: Control Baselines for Information Systems and Organizations. Published September 2020 with later updates. A planning note says Release 5.2.0 of 27 August 2025 changed no baseline."
+
+- id: nist-sp-800-171
+  name: "NIST SP 800-171 Rev. 3"
+  url: "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's requirements for keeping Controlled Unclassified Information confidential in systems outside the federal government, for use in federal contracts; Revision 3 dates from May 2024."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
+    how: script
+  notes: "Title: Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations. It supersedes Rev. 2 of 2021; a planning note of 25 June 2024 announces an HTML version."
+
+- id: nist-sp-800-55
+  name: "NIST SP 800-55 Vol. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/55/v1/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's 2024 guide to security measurement: how to choose, prioritize, and evaluate measures that show whether policies, procedures, and controls are adequate."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/55/v1/final"
+    how: script
+  notes: "Title: Measurement Guide for Information Security: Volume 1, Identifying and Selecting Measures. Published December 2024; it supersedes SP 800-55 Rev. 1 of 2008."
+
+- id: nist-sp-800-66
+  name: "NIST SP 800-66 Rev. 2"
+  url: "https://csrc.nist.gov/pubs/sp/800/66/r2/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's resource guide for organizations putting the HIPAA Security Rule into practice, with key activities and sample questions; published February 2024."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/66/r2/final"
+    how: script
+  notes: "Title: Implementing the Health Insurance Portability and Accountability Act (HIPAA) Security Rule: A Cybersecurity Resource Guide. A planning note points to the Cybersecurity and Privacy Reference Tool for the guide's tables and mappings."
+
+- id: nist-ir-8286
+  name: "NIST IR 8286 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/ir/8286/r1/final"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: standard
+  cost: free
+  description: "NIST's report on feeding cybersecurity risk into enterprise risk management, including how risk registers are used; Revision 1 was published in December 2025."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/ir/8286/r1/final"
+    how: script
+  notes: "Title: Integrating Cybersecurity and Enterprise Risk Management (ERM). It supersedes the 2020 edition; a planning note describes the wider IR 8286 series."
+
+- id: nist-olir
+  name: "National Online Informative References Program (OLIR)"
+  url: "https://csrc.nist.gov/projects/olir"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: service
+  cost: free
+  description: "NIST catalog of mappings between outside documents and NIST ones such as the Cybersecurity Framework and SP 800-53, with a tool that derives further mappings."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/projects/olir"
+    how: script
+  notes: "The page names an Informative Reference Catalog and a Derived Relationship Mapping Analysis Tool."
+
+- id: nist-nccoe
+  name: "National Cybersecurity Center of Excellence (NCCoE)"
+  url: "https://www.nccoe.nist.gov/"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: organization
+  cost: free
+  description: "NIST center that works with industry, government, and academia on practical security guidance; its site lists active projects, among them post-quantum migration and CSF profiles."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nccoe.nist.gov/"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The newest item on the home page was dated November 19, 2026."
+
+- id: nist-glossary
+  name: "NIST CSRC Glossary"
+  url: "https://csrc.nist.gov/glossary"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: reference
+  cost: free
+  description: "Searchable glossary that gathers the terms NIST defines across its security and privacy publications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/glossary"
+    how: script
+  notes: "The page said its terms and definitions were last updated November 3, 2026."
+
+- id: oscal-content
+  name: "OSCAL content (usnistgov/oscal-content)"
+  url: "https://github.com/usnistgov/oscal-content"
+  publisher: "NIST"
+  section: nist-publications-and-tools
+  kind: dataset
+  cost: free
+  description: "NIST's repository of control catalogs and baselines in OSCAL, among them SP 800-53, Cybersecurity Framework 2.0, and the AI RMF, as XML, JSON, and YAML."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/usnistgov/oscal-content"
+    how: script
+  notes: "The README says the files are generated from sources in the repository and should not be edited by hand. Last commit 2026-10-22."
+
+- id: nist-sp-800-30
+  name: "NIST SP 800-30 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  publisher: "NIST"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: free
+  description: "NIST's guide to carrying out a risk assessment for a system or an organization, a companion to SP 800-39; published September 2012."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+    how: script
+  notes: "Title: Guide for Conducting Risk Assessments. It supersedes the 2002 edition; the page shows no later revision and no withdrawal."
+
+- id: fair-institute
+  name: "FAIR Institute"
+  url: "https://www.fairinstitute.org/"
+  publisher: "FAIR Institute"
+  section: risk-assessment-and-quantification
+  kind: organization
+  cost: freemium
+  description: "Member organization behind FAIR, a model for expressing cyber and technology risk in financial terms; general membership is free and a contributing tier is paid."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fairinstitute.org/"
+    how: script
+  notes: "The membership page lists General Membership at $0 and Contributing Membership at $150 a year. The home page calls the institute an independent, member-governed standards body."
+
+- id: open-fair
+  name: "Open FAIR Body of Knowledge"
+  url: "https://www.opengroup.org/open-fair"
+  publisher: "The Open Group"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: free
+  description: "The Open Group's overview of its two Open FAIR standards, one defining a taxonomy of risk and one describing how to analyze it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.opengroup.org/open-fair"
+    how: script
+  notes: "The page names Risk Analysis (O-RA) version 2.0.1 and Risk Taxonomy (O-RT) version 3.0.1. The standards themselves are obtained from The Open Group's publications site, which has a cart and a sign-in; that and the certification the page links were not tried, and the sentence describes the overview."
+
+- id: iso-31000
+  name: "ISO 31000:2018"
+  url: "https://www.iso.org/standard/31000"
+  publisher: "ISO"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: paid
+  description: "ISO's page for ISO 31000:2018, its guidelines for managing risk of any kind in any organization: an explanation, a sample, and the standard for sale."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iso.org/standard/31000"
+    how: browser
+  notes: "The site answers scripts with status 403 and a challenge page; read in a browser. The lead, https://www.iso.org/standard/65694.html, redirects to this address. Cost from the purchase box on the page, which priced the standard at CHF 135 on the day; the explanation and the sample are free to read. The page says the edition was last reviewed and confirmed in 2023."
+
+- id: iso-iec-27005
+  name: "ISO/IEC 27005:2022"
+  url: "https://www.iso.org/standard/80585.html"
+  publisher: "ISO"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: paid
+  description: "ISO's page for ISO/IEC 27005:2022, on the risk management side of an ISO/IEC 27001 system: an explanation, a sample, and the standard for sale."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iso.org/standard/80585.html"
+    how: browser
+  notes: "The site answers scripts with status 403 and a challenge page; read in a browser. Cost from the purchase box on the page, which priced the standard at CHF 225 on the day; the explanation and the sample are free to read. The page gives Edition 4, 2022-10."
+
+- id: cis-ram
+  name: "CIS RAM (Risk Assessment Method)"
+  url: "https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method"
+  publisher: "Center for Internet Security"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: free-with-account
+  description: "CIS and HALOCK Security Labs' risk assessment method built on the CIS Controls, with workbooks by implementation group; the download needs a form."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method"
+    how: script
+  notes: "The page, published December 5, 2025, gives the current family of documents as CIS RAM v2.2 for Controls v8.1. Its download page says to complete a form; the form was not submitted."
+
+- id: how-to-measure-anything-in-cybersecurity-risk
+  name: "How to Measure Anything in Cybersecurity Risk (book downloads)"
+  url: "https://www.howtomeasureanything.com/cybersecurity/"
+  publisher: "Hubbard Decision Research"
+  section: risk-assessment-and-quantification
+  kind: dataset
+  cost: free
+  description: "Companion site to the book's second edition: spreadsheets of its calculations and extra calibration exercises to download, from Hubbard Decision Research."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.howtomeasureanything.com/cybersecurity/"
+    how: script
+  notes: "The page also advertises the firm's training and a webinar, which the sentence does not name. No file was downloaded."
+
+- id: cyentia-iris
+  name: "Information Risk Insights Study (IRIS)"
+  url: "https://www.cyentia.com/iris/"
+  publisher: "Cyentia Institute"
+  section: risk-assessment-and-quantification
+  kind: report
+  cost: free
+  description: "Cyentia Institute's recurring study of the frequency and financial cost of security incidents, drawn from recorded incidents and sponsored by CISA since 2022."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cyentia.com/iris/"
+    how: script
+  notes: "The newest edition on the day was IRIS 2025, whose page links the report as a file without a form; the file was not opened. The site also has a free membership and a paid intelligence service, which the sentence does not name."
+
+- id: ncsc-risk-management
+  name: "Risk management (NCSC)"
+  url: "https://www.ncsc.gov.uk/collection/risk-management"
+  publisher: "NCSC, a part of GCHQ"
+  section: risk-assessment-and-quantification
+  kind: reference
+  cost: free
+  description: "UK guidance for practitioners on understanding and managing cyber risk: the basics, a management framework, governance, a simple assessment method, and an introduction to quantification."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/risk-management"
+    how: script
+  notes: "Version 2.0, published 23 June 2023."
+
+- id: pyfair
+  name: "pyfair"
+  url: "https://github.com/Derive-Risk/pyfair"
+  publisher: "Derive"
+  section: risk-assessment-and-quantification
+  kind: tool
+  cost: free
+  description: "Python package for building FAIR risk models and running Monte Carlo simulations of loss, following the Open FAIR taxonomy and analysis standards."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Derive-Risk/pyfair"
+    how: script
+  notes: "The lead, github.com/Hive-Systems/pyfair, redirects to this address. MIT license. Publisher is the repository owner's display name. Last commit 2026-05-22."
+
+- id: veris
+  name: "VERIS"
+  url: "https://verisframework.org/"
+  publisher: "Verizon"
+  section: risk-assessment-and-quantification
+  kind: standard
+  cost: free
+  description: "Shared vocabulary for describing a security incident as structured data, so incidents can be compared and pooled; its community database holds publicly reported incidents."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://verisframework.org/"
+    how: script
+  notes: "VERIS stands for Vocabulary for Event Recording and Incident Sharing. The site gives the schema as version 1.3.1. GitHub names the owner of the project's repository, github.com/vz-risk/veris, as Verizon Cyber Security Consulting Research (DBIR); its last commit was 2026-10-14."
+
+- id: enisa-risk-management
+  name: "Risk Management (ENISA)"
+  url: "https://www.enisa.europa.eu/topics/risk-management"
+  publisher: "European Union Agency for Cybersecurity (ENISA)"
+  section: risk-assessment-and-quantification
+  kind: reference
+  cost: free
+  description: "ENISA's topic page on risk management: its 2022 framework for making EU risk management methods interoperable, the 2023 toolbox, and related publications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.enisa.europa.eu/topics/risk-management"
+    how: script
+
+- id: nis2-directive
+  name: "Directive (EU) 2022/2555 (NIS 2 Directive)"
+  url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  publisher: "Publications Office of the European Union"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "The NIS 2 Directive's legal text on EUR-Lex as first published, with links to consolidated versions, national transposition measures, and a summary."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    how: browser
+  notes: "A script received status 202 and a page asking for JavaScript; the page was read in a browser, where a cookie banner was left unanswered. It gives the title as Directive (EU) 2022/2555 of the European Parliament and of the Council of 14 December 2022 on measures for a high common level of cybersecurity across the Union."
+
+- id: dora
+  name: "Regulation (EU) 2022/2554 (DORA)"
+  url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  publisher: "Publications Office of the European Union"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "EUR-Lex text of DORA, the EU regulation on the financial sector's resilience to ICT disruption, as first published, with consolidated versions and a summary."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    how: browser
+  notes: "A script received status 202 and a page asking for JavaScript; the page was read in a browser, where a cookie banner was left unanswered. It gives the title as Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector."
+
+- id: hipaa-security-rule
+  name: "HIPAA Security Rule (HHS)"
+  url: "https://www.hhs.gov/hipaa/for-professionals/security/index.html"
+  publisher: "U.S. Department of Health and Human Services"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "HHS's page on the rule that sets national standards for safeguarding electronic health information: its history, a summary, guidance, and a risk assessment tool."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.hhs.gov/hipaa/for-professionals/security/index.html"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The page places the rule at 45 CFR Part 160 and Subparts A and C of Part 164, and its history lists a proposed rule of January 6, 2025."
+
+- id: hipaa-breach-notification-rule
+  name: "HIPAA Breach Notification Rule (HHS)"
+  url: "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+  publisher: "U.S. Department of Health and Human Services"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "HHS's page on the rule that makes covered entities and business associates give notice after unsecured health information is breached, with reporting instructions and guidance."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The page cites the rule as 45 CFR 164.400 to 164.414."
+
+- id: ftc-safeguards-rule
+  name: "FTC Safeguards Rule: What Your Business Needs to Know"
+  url: "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know"
+  publisher: "Federal Trade Commission"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "FTC's compliance guide to the Safeguards Rule: who it covers, what a security program must contain, and the breach reporting duty in force since 2024."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know"
+    how: browser
+  notes: "A script received status 404 from the site; the page was read in a browser. It says the rule took effect in 2003 and was amended in 2021 and 2023, and that it serves as the small entity compliance guide."
+
+- id: sec-cybersecurity-disclosure-rule
+  name: "SEC rules on cybersecurity disclosure by public companies (press release 2023-139)"
+  url: "https://www.sec.gov/newsroom/press-releases/2023-139"
+  publisher: "U.S. Securities and Exchange Commission"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "SEC's July 2023 announcement of rules making public companies report material cybersecurity incidents on Form 8-K and describe their risk management and governance each year."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sec.gov/newsroom/press-releases/2023-139"
+    how: browser
+  notes: "The site answers scripts with status 403 and a notice about automated access; read in a browser. The release is dated July 26, 2023 and says an incident report is generally due four business days after the company finds the incident material."
+
+- id: nydfs-cybersecurity-regulation
+  name: "DFS Cybersecurity Resource Center"
+  url: "https://www.dfs.ny.gov/cybersecurity"
+  publisher: "New York State Department of Financial Services"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "New York regulator's resource center for 23 NYCRR Part 500, its cybersecurity regulation for financial firms: who must comply, exemptions, required filings, and FAQs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.dfs.ny.gov/cybersecurity"
+    how: browser
+  notes: "The lead, dfs.ny.gov/industry_guidance/cybersecurity, redirects to this address. The site answers scripts with status 403 and a challenge page; read in a browser. The page dates the regulation to March 1, 2017."
+
+- id: circia
+  name: "Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA)"
+  url: "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia"
+  publisher: "CISA"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "CISA's page on the 2022 law directing it to write rules that make critical infrastructure entities report cyber incidents and any ransom paid."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia"
+    how: script
+
+- id: fisma
+  name: "Federal Information Security Modernization Act (CISA)"
+  url: "https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act"
+  publisher: "CISA"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "CISA's summary of FISMA 2014, the law governing federal agencies' information security, and of the roles it gives DHS and OMB."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act"
+    how: script
+
+- id: california-privacy-protection-agency
+  name: "California Privacy Protection Agency (CPPA)"
+  url: "https://cppa.ca.gov/"
+  publisher: "California Privacy Protection Agency"
+  section: laws-and-regulations
+  kind: organization
+  cost: free
+  description: "California's privacy regulator: laws and regulations, rulemaking, announcements, a data broker registry, and a platform for delete and opt-out requests."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cppa.ca.gov/"
+    how: browser
+  notes: "A script received only the page's footer; read in a browser. The menu on the day: Announcements, Meetings and Events, Laws and Regulations, FAQ, Resources, File a Complaint, Data Broker Registry. A banner said the Delete Request and Opt-out Platform was live."
+
+- id: edpb
+  name: "European Data Protection Board (EDPB)"
+  url: "https://www.edpb.europa.eu/home_en"
+  publisher: "European Data Protection Board"
+  section: laws-and-regulations
+  kind: organization
+  cost: free
+  description: "EU board that works for consistent data protection rights through guidance and enforcement; the site carries its documents, national authorities' news, and a small-business guide."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.edpb.europa.eu/home_en"
+    how: script
+  notes: "The lead, edpb.europa.eu/edpb_en, redirects to this address. The newest news item on the day was dated 25 November 2026."
+
+- id: dla-piper-data-protection-laws-of-the-world
+  name: "Data Protection Laws of the World"
+  url: "https://www.dlapiperdataprotection.com/"
+  publisher: "DLA Piper"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "Law firm DLA Piper's handbook of privacy and data protection law in more than 160 jurisdictions, browsable by country and comparable side by side."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.dlapiperdataprotection.com/"
+    how: script
+  notes: "The page calls itself the 15th update of the handbook."
+
+- id: ecso-nis2-transposition-tracker
+  name: "NIS2 Directive Transposition Tracker"
+  url: "https://ecs-org.eu/nis2-tracker/"
+  publisher: "European Cyber Security Organisation (ECSO)"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "ECSO's country-by-country tracker of how the NIS2 Directive is being written into national law: status, scope, standards, registration, penalties, authorities, and deadlines."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ecs-org.eu/nis2-tracker/"
+    how: script
+  notes: "Entries on the day carried transposition dates into late 2025 and laws entering into force in 2026. The page says the tracker also follows Eastern Partnership and Western Balkan countries."
+
+- id: gdpr-info
+  name: "GDPR-Info.eu"
+  url: "https://gdpr-info.eu/"
+  publisher: "intersoft consulting services AG"
+  section: laws-and-regulations
+  kind: reference
+  cost: free
+  description: "Unofficial copy of the GDPR arranged as a website, each article linked to its recitals, run by a data protection consultancy in Hamburg."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://gdpr-info.eu/"
+    how: script
+  notes: "Publisher from the site's imprint. The page says it presents the regulation as published in the Official Journal in 2016 with the 2018 corrigendum."
+
+- id: aicpa-soc-suite
+  name: "SOC Suite of Services (AICPA)"
+  url: "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+  publisher: "AICPA"
+  section: audits-and-certification-programs
+  kind: standard
+  cost: free
+  description: "AICPA's hub for System and Organization Controls reporting, the examinations CPAs perform on service organizations: news, exposure drafts, and resources for firms and report users."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+    how: script
+  notes: "On the day the page announced exposure drafts of proposed 2027 SOC 2 Trust Services Criteria and Description Criteria, dated Nov 16, 2026. AICPA's guides and criteria documents were not opened, and the sentence does not name them."
+
+- id: fedramp
+  name: "FedRAMP"
+  url: "https://www.fedramp.gov/"
+  publisher: "U.S. General Services Administration"
+  section: audits-and-certification-programs
+  kind: organization
+  cost: free
+  description: "US government program that certifies cloud services for federal use; the site carries its rules, notices, requests for comment, and the 20x effort."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fedramp.gov/"
+    how: script
+  notes: "Publisher from the footer, which links GSA's policies. The newest changelog entry on the day was dated December 1st, 2026."
+
+- id: fedramp-marketplace
+  name: "FedRAMP Marketplace"
+  url: "https://www.fedramp.gov/marketplace/products/"
+  publisher: "U.S. General Services Administration"
+  section: audits-and-certification-programs
+  kind: service
+  cost: free
+  description: "Searchable list of cloud services that hold a FedRAMP certification or are working toward one, filterable by status and business category."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fedramp.gov/marketplace/products/?view=cards"
+    how: browser
+  notes: "The lead, marketplace.fedramp.gov, redirects to this address, which then adds a view parameter. A script received an empty page; read in a browser. Counts on the day: 565 FedRAMP Certified, 144 Initial Implementation, 51 Legacy FedRAMP Ready."
+
+- id: cmmc
+  name: "Cybersecurity Maturity Model Certification (CMMC)"
+  url: "https://dodcio.defense.gov/CMMC/"
+  publisher: "U.S. Department of War, Office of the Chief Information Officer"
+  section: audits-and-certification-programs
+  kind: standard
+  cost: free
+  description: "Defense department page for the Cybersecurity Maturity Model Certification program: sections about the program, resources, and FAQs, plus current notices on its requirements."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://dodcio.defense.gov/CMMC/"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The department's name is as the page gives it. On the day the page led with a notice dated July 13, 2026: Phase II requirements, due November 10, 2026, were suspended pending a review, and Phase I self-assessment requirements remain in place."
+
+- id: csa-star-registry
+  name: "STAR Registry"
+  url: "https://cloudsecurityalliance.org/star/registry"
+  publisher: "Cloud Security Alliance"
+  section: audits-and-certification-programs
+  kind: service
+  cost: free
+  description: "Cloud Security Alliance's public registry of cloud and AI providers' self-assessments, attestations, and certifications, searchable by organization and filterable by program level."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudsecurityalliance.org/star/registry"
+    how: script
+  notes: "Counts on the day included 2,908 STAR Level 1 entries and 421 at Level 2."
+
+- id: common-criteria-portal
+  name: "Common Criteria Portal"
+  url: "https://www.commoncriteriaportal.org/"
+  publisher: "Common Criteria Recognition Arrangement"
+  section: audits-and-certification-programs
+  kind: reference
+  cost: free
+  description: "Portal of the international arrangement under which security certificates for evaluated IT products are mutually recognized: the criteria, certified products, schemes, and licensed laboratories."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.commoncriteriaportal.org/index.cfm"
+    how: browser
+  notes: "A script received an empty page; read in a browser, where the home address leads to index.cfm."
+
+- id: niap
+  name: "NIAP"
+  url: "https://www.niap-ccevs.org/"
+  publisher: "National Information Assurance Partnership"
+  section: audits-and-certification-programs
+  kind: organization
+  cost: free
+  description: "US program that evaluates commercial IT products against the Common Criteria: its list of evaluated products, approved protection profiles, and accredited testing labs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.niap-ccevs.org/"
+    how: browser
+  notes: "A script received an empty page; read in a browser. The page says NIAP works through the Cybersecurity Collaboration Center. Counts on the day: 258 products on the list and 57 approved protection profiles; newest announcement dated November 10, 2026."
+
+- id: govramp
+  name: "GovRAMP"
+  url: "https://govramp.org/"
+  publisher: "GovRAMP"
+  section: audits-and-certification-programs
+  kind: organization
+  cost: free
+  description: "Nonprofit community that standardizes how governments verify the security of the cloud products they buy and how providers demonstrate it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://govramp.org/"
+    how: script
+  notes: "The page offers public and private sector memberships and a 12-month assessment called Security Snapshot; their terms were not read, and the sentence does not name them."
+
+- id: bsi-c5
+  name: "C5 criteria catalogue"
+  url: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html"
+  publisher: "Federal Office for Information Security (BSI), Germany"
+  section: audits-and-certification-programs
+  kind: standard
+  cost: free
+  description: "BSI's minimum security requirements for cloud services, used by cloud providers, auditors, and customers; an auditor's report shows how a provider meets them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The page says C5 was first published in 2016 and completely revised in 2025/26."
+
+- id: iaf-certsearch
+  name: "IAF CertSearch"
+  url: "https://www.iafcertsearch.org/"
+  publisher: "IAF CertSearch"
+  section: audits-and-certification-programs
+  kind: service
+  cost: freemium
+  description: "Global database for checking whether an accredited management system certificate, such as an ISO certificate, is valid, searchable by company name or certificate details."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iafcertsearch.org/"
+    how: browser
+  notes: "A script received an empty page; read in a browser. The page offers a certificate search without a sign-in and also has a Plans page, a login, and a Contact Sales button; no search was run and the plans were not read. It gave 3,843,691 certifications on the day."
+
+- id: ncsc-cyber-essentials
+  name: "Cyber Essentials"
+  url: "https://www.ncsc.gov.uk/cyberessentials/overview"
+  publisher: "NCSC, a part of GCHQ"
+  section: audits-and-certification-programs
+  kind: standard
+  cost: paid
+  description: "UK government-backed certification scheme built on five technical controls; the page explains the self-led and supported routes, both paid for through delivery partner IASME."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/cyberessentials/overview"
+    how: script
+  notes: "The page describes the self-led route as registering with IASME, making the payment, and completing a verified self-assessment; prices were not read. Reading the page and its guidance is free."
+
+- id: eu-cybersecurity-certification
+  name: "European Union Cybersecurity Certification"
+  url: "https://certification.enisa.europa.eu/index_en"
+  publisher: "European Union Agency for Cybersecurity (ENISA)"
+  section: audits-and-certification-programs
+  kind: reference
+  cost: free
+  description: "ENISA's site for the EU's cybersecurity certification schemes, starting with EUCC for ICT products, with a magazine, conference recordings, and market reports."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://certification.enisa.europa.eu/index_en"
+    how: script
+  notes: "The site's root address leads to a language selection page; this is the English home page."
+
+- id: iia-cybersecurity-topical-requirement
+  name: "Cybersecurity Topical Requirement (IIA)"
+  url: "https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/"
+  publisher: "The Institute of Internal Auditors"
+  section: audits-and-certification-programs
+  kind: standard
+  cost: free
+  description: "Internal audit profession's baseline for auditing an organization's cybersecurity: its governance, its handling of risk, and its controls; issued February 2025, effective a year later."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/"
+    how: script
+  notes: "The page links the requirement and its user guide, in many languages, as files; none was opened. It also says an eBook version is sold in the IIA Bookstore."
+
+- id: sans-security-policy-templates
+  name: "SANS security policy templates"
+  url: "https://www.sans.org/information-security-policy"
+  publisher: "SANS Institute and the Cybersecurity Risk Foundation"
+  section: program-building-and-policy
+  kind: dataset
+  cost: free
+  description: "Free policy templates from SANS and the Cybersecurity Risk Foundation, grouped by area such as governance and identity, each offered as PDF and DOCX."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sans.org/information-security-policy"
+    how: script
+  notes: "36 templates on the day, the newest dated 11 Feb 2026. A template's page offered both files through links to a file-sharing host, with no sign-in prompt on the page; no file was downloaded."
+
+- id: nist-csf-quick-start-guides
+  name: "CSF 2.0 Quick-Start Guides"
+  url: "https://www.nist.gov/cyberframework/quick-start-guides"
+  publisher: "NIST"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "NIST's short guides to putting CSF 2.0 to use: profiles, tiers, small business, supply chain risk, enterprise risk management, and workforce management."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/cyberframework/quick-start-guides"
+    how: script
+
+- id: nist-small-business-cybersecurity-corner
+  name: "Small Business Cybersecurity Corner"
+  url: "https://www.nist.gov/itl/smallbusinesscyber"
+  publisher: "NIST"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "NIST's collection of security guidance for small businesses, arranged by topic and sector, with basics, events, and a finder for support programs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/itl/smallbusinesscyber"
+    how: script
+  notes: "The newest item on the day, the support programs finder, was dated October 5, 2026."
+
+- id: cisa-cyber-essentials
+  name: "Cyber Essentials (CISA)"
+  url: "https://www.cisa.gov/resources-tools/resources/cyber-essentials"
+  publisher: "CISA"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "CISA's starting guide to security practices for people who run a small business or a local government agency, with a starter kit and toolkits."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/cyber-essentials"
+    how: script
+
+- id: cisa-cyber-guidance-for-small-businesses
+  name: "Cyber Guidance for Small Businesses"
+  url: "https://www.cisa.gov/cyber-guidance-small-businesses"
+  publisher: "CISA"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "CISA's action plan for small businesses, based on how attacks happen in practice, with separate task lists for the chief executive and other roles."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/cyber-guidance-small-businesses"
+    how: script
+
+- id: ncsc-10-steps
+  name: "10 Steps to Cyber Security"
+  url: "https://www.ncsc.gov.uk/collection/10-steps"
+  publisher: "NCSC, a part of GCHQ"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "NCSC's ten-part summary of its security advice for medium and large organizations, each step linking to more detailed guidance."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/10-steps"
+    how: script
+
+- id: ncsc-board-toolkit
+  name: "Cyber Security Toolkit for Boards"
+  url: "https://www.ncsc.gov.uk/collection/board-toolkit"
+  publisher: "NCSC, a part of GCHQ"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "NCSC's resources for board members on governing cyber risk, organized around the UK government's code of practice for cyber governance."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/board-toolkit"
+    how: script
+
+- id: ncsc-small-business-guide
+  name: "Small organisations guide to cyber security"
+  url: "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security"
+  publisher: "NCSC, a part of GCHQ"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "NCSC's short guide for organizations of under 50 people, covering backups, device and account protection, and how to recognize scams."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security"
+    how: script
+  notes: "The lead, ncsc.gov.uk/collection/small-business-guide, redirects to this address."
+
+- id: ftc-cybersecurity-for-small-business
+  name: "Cybersecurity for Small Business (FTC)"
+  url: "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+  publisher: "Federal Trade Commission"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "FTC's plain-language security lessons for small businesses: basics, the NIST framework, email authentication, remote access, vendor security, cyber insurance, and common attacks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    how: browser
+  notes: "A script received status 404 from the site; the page was read in a browser."
+
+- id: gca-cybersecurity-toolkit
+  name: "GCA Cybersecurity Toolkit"
+  url: "https://gcatoolkit.org/"
+  publisher: "Global Cyber Alliance"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "Global Cyber Alliance's free toolkits of selected tools and instructions for basic security hygiene, with versions for small businesses, individuals, journalists, and other groups."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://gcatoolkit.org/"
+    how: script
+
+- id: ciso-mindmap
+  name: "CISO MindMap 2026"
+  url: "https://rafeeqrehman.com/2026/04/11/ciso-mindmap-2026-what-do-infosec-professionals-really-do/"
+  publisher: "Rafeeq Rehman"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "Rafeeq Rehman's yearly map of everything a security chief is responsible for, with a summary of what changed and recommendations for the year."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rafeeqrehman.com/2026/04/11/ciso-mindmap-2026-what-do-infosec-professionals-really-do/"
+    how: script
+  notes: "Each year's map is a new post; this is the 2026 edition, posted 2026-04-11, and the page says the map began in 2012. The site's CISO MindMap menu page still showed the 2024 edition on the day. The page links the map as an image and as a file; neither was opened."
+
+- id: gitlab-security-handbook
+  name: "Security at GitLab (handbook)"
+  url: "https://handbook.gitlab.com/handbook/security/"
+  publisher: "GitLab"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "GitLab's public handbook for its security organization, from mission and operating principles down to day-to-day procedures."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://handbook.gitlab.com/handbook/security/"
+    how: script
+
+- id: tailscale-security-policies
+  name: "Tailscale security policies"
+  url: "https://tailscale.com/security-policies"
+  publisher: "Tailscale"
+  section: program-building-and-policy
+  kind: reference
+  cost: free
+  description: "Tailscale's internal security policies, published so that others can see its practice and adapt them; the full set sits in a public repository."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://tailscale.com/security-policies"
+    how: script
+  notes: "The page links github.com/tailscale/policies, which GitHub redirects to tailscale/security-policies; GitHub reports the CC0-1.0 license and a last commit on 2026-11-02."
+
+- id: jupiterone-security-policy-templates
+  name: "JupiterOne security policy templates"
+  url: "https://github.com/JupiterOne/security-policy-templates"
+  publisher: "JupiterOne"
+  section: program-building-and-policy
+  kind: dataset
+  cost: free
+  description: "JupiterOne's policy, standard, and procedure templates for cloud-based technology companies, written to cover common compliance frameworks and assembled with its command-line policy builder."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/JupiterOne/security-policy-templates"
+    how: script
+  notes: "CC-BY-SA-4.0. The README says the templates are used inside JupiterOne. Last commit 2025-12-09."
+
+- id: phil-venables-blog
+  name: "Risk and Cybersecurity (Phil Venables)"
+  url: "https://www.philvenables.com/"
+  publisher: "Phil Venables"
+  section: program-building-and-policy
+  kind: news
+  cost: free
+  description: "Phil Venables's blog on running security programs and managing risk, written from a long career as a chief information security officer."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.philvenables.com/"
+    how: script
+  notes: "The newest post on the day was hours old. The footer's copyright line reads 2020 Philip Venables."
+
+- id: cisa-tabletop-exercise-packages
+  name: "CISA Tabletop Exercise Packages (CTEP)"
+  url: "https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages"
+  publisher: "CISA"
+  section: awareness-and-exercises
+  kind: training
+  cost: free
+  description: "CISA's ready-made packages for running a discussion exercise: editable objectives, scenarios, and questions covering many kinds of threat."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages"
+    how: script
+
+- id: cisa-cybersecurity-awareness-month
+  name: "Cybersecurity Awareness Month (CISA)"
+  url: "https://www.cisa.gov/cybersecurity-awareness-month"
+  publisher: "CISA"
+  section: awareness-and-exercises
+  kind: reference
+  cost: free
+  description: "CISA's page for October's awareness month: four basic steps for everyone, further steps for organizations, and material to share."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/cybersecurity-awareness-month"
+    how: script
+  notes: "The lead, cisa.gov/secure-our-world, redirects to this address."
+
+- id: nist-sp-800-50
+  name: "NIST SP 800-50 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/50/r1/final"
+  publisher: "NIST"
+  section: awareness-and-exercises
+  kind: standard
+  cost: free
+  description: "NIST's 2024 guide to building and running an awareness and training program for a whole workforce, replacing its 2003 guide and SP 800-16."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/50/r1/final"
+    how: script
+  notes: "Title: Building a Cybersecurity and Privacy Learning Program. Published September 2024."
+
+- id: nist-sp-800-84
+  name: "NIST SP 800-84"
+  url: "https://csrc.nist.gov/pubs/sp/800/84/final"
+  publisher: "NIST"
+  section: awareness-and-exercises
+  kind: standard
+  cost: free
+  description: "NIST's 2006 guide to designing, running, and evaluating the tests, training, and exercises that prepare staff for IT emergencies."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/84/final"
+    how: script
+  notes: "Title: Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities. Published September 2006; the page shows no later revision and no withdrawal."
+
+- id: sans-ouch-newsletter
+  name: "OUCH! newsletter"
+  url: "https://www.sans.org/newsletters/ouch"
+  publisher: "SANS Institute"
+  section: awareness-and-exercises
+  kind: news
+  cost: free
+  description: "SANS's free monthly security awareness newsletter for general readers, published in several languages."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sans.org/newsletters/ouch"
+    how: script
+  notes: "Newest issue on the day: 01 Dec 2026."
+
+- id: sans-security-awareness-report
+  name: "SANS Security Awareness and Culture Report"
+  url: "https://www.sans.org/for-organizations/workforce/resources/security-awareness-report"
+  publisher: "SANS Institute"
+  section: awareness-and-exercises
+  kind: report
+  cost: free-with-account
+  description: "SANS's yearly survey report on awareness programs: where they stand by maturity and which human risks are rising; the download needs a form."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sans.org/for-organizations/workforce/resources/security-awareness-report"
+    how: script
+  notes: "The 2026 edition, the eleventh, draws on more than 1,700 practitioners. Its download page asks for name, email and phone; the form was not submitted. The page also links the three previous years' reports."
+
+- id: gophish
+  name: "Gophish"
+  url: "https://getgophish.com/"
+  publisher: "Jordan Wright"
+  section: awareness-and-exercises
+  kind: tool
+  cost: free
+  maintenance:
+    state: dormant
+    since: "2024-09"
+  description: "Open-source framework for running phishing simulations against your own organization: build templates, send campaigns, and track results in a web interface."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://getgophish.com/"
+    how: script
+  notes: "The site's footer reads 2012 to 2017 Jordan Wright. The last commit on the default branch of github.com/gophish/gophish was 2024-09-23 (GitHub's API on the day); the repository is not archived, and neither the site nor the README says anything about maintenance."
+
+- id: fema-hseep
+  name: "Homeland Security Exercise and Evaluation Program (HSEEP)"
+  url: "https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep"
+  publisher: "FEMA"
+  section: awareness-and-exercises
+  kind: standard
+  cost: free
+  description: "FEMA's doctrine for exercise programs: shared principles and one method for designing, running, evaluating, and learning from exercises of any kind."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser."
+
+- id: ncsc-exercise-in-a-box
+  name: "Exercise in a Box"
+  url: "https://www.ncsc.gov.uk/section/exercise-in-a-box/overview"
+  publisher: "NCSC, a part of GCHQ"
+  section: awareness-and-exercises
+  kind: training
+  cost: free
+  description: "NCSC's free online exercises for rehearsing how an organization would handle a cyber attack, as short single-topic sessions or longer tabletop discussions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/section/exercise-in-a-box/overview"
+    how: script
+  notes: "The overview and getting started pages mention no account or registration."
+
+- id: google-phishing-quiz
+  name: "Phishing Quiz (Jigsaw)"
+  url: "https://phishingquiz.withgoogle.com/"
+  publisher: "Jigsaw (Google)"
+  section: awareness-and-exercises
+  kind: training
+  cost: free
+  description: "Jigsaw's online quiz that tests whether you can tell a phishing message from a real one."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://phishingquiz.withgoogle.com/"
+    how: browser
+  notes: "A script received only a loading message; read in a browser. Only the opening page was read; the quiz was not taken."
+
+- id: national-cybersecurity-alliance
+  name: "National Cybersecurity Alliance"
+  url: "https://www.staysafeonline.org/"
+  publisher: "National Cybersecurity Alliance"
+  section: awareness-and-exercises
+  kind: organization
+  cost: free
+  description: "Organization that publishes security awareness articles, videos, and toolkits for the public, students, and educators."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.staysafeonline.org/"
+    how: script
+  notes: "The site's address is staysafeonline.org. It also advertises events, whose terms were not read."
+
+- id: enisa-ar-in-a-box
+  name: "AR-in-a-Box"
+  url: "https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-box"
+  publisher: "European Union Agency for Cybersecurity (ENISA)"
+  section: awareness-and-exercises
+  kind: reference
+  cost: free
+  description: "ENISA's do-it-yourself kit for awareness raising: guidelines for building an internal awareness program and outside campaigns, with advice on tools and channels."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-box"
+    how: script
+
+- id: ciso-assistant
+  name: "CISO Assistant (community edition)"
+  url: "https://github.com/intuitem/ciso-assistant-community"
+  publisher: "intuitem"
+  section: compliance-automation-tools
+  kind: tool
+  cost: freemium
+  description: "Open-source GRC platform for risk assessments, compliance audits, and control tracking, with many frameworks built in; the maker also sells a hosted service."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/intuitem/ciso-assistant-community"
+    how: script
+  notes: "The README links intuitem's hosted service with a free trial. GitHub does not classify the license file; the README shows AGPL-3.0. Last commit 2026-12-02."
+
+- id: eramba
+  name: "eramba"
+  url: "https://www.eramba.org/"
+  publisher: "Eramba LTD"
+  section: compliance-automation-tools
+  kind: tool
+  cost: freemium
+  description: "GRC software for risks, controls, policies, compliance, and audits, with a free community edition to run yourself and paid enterprise editions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.eramba.org/"
+    how: script
+  notes: "The page prices the enterprise edition at a flat 5,000 euros a year. Current version on the day: 3.32.2, updated six days earlier."
+
+- id: simplerisk
+  name: "SimpleRisk"
+  url: "https://www.simplerisk.com/"
+  publisher: "SimpleRisk"
+  section: compliance-automation-tools
+  kind: tool
+  cost: freemium
+  description: "GRC platform for policies, controls, and risk tracking with a free core you install yourself; paid extras and a hosted service add more."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.simplerisk.com/"
+    how: script
+  notes: "The pricing page says the core is free and open source with unlimited users and that extras carry flat prices."
+
+- id: compliance-trestle
+  name: "Compliance Trestle"
+  url: "https://github.com/oscal-compass/compliance-trestle"
+  publisher: "OSCAL Compass"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "Command-line tools for keeping compliance documents as OSCAL data in a Git repository, with checks and authoring workflows run from a pipeline."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/oscal-compass/compliance-trestle"
+    how: script
+  notes: "Apache-2.0. Publisher is the community the README names. The README's version table marks version 4 as stable in maintenance mode, with limited support until December 31, 2026, and versions 3 and 2 as deprecated; the current line is developed. Last commit 2026-12-01."
+
+- id: lula
+  name: "Lula"
+  url: "https://github.com/defenseunicorns/lula"
+  publisher: "Defense Unicorns"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "Defense Unicorns' tool for managing security controls as code in a Git repository through pull requests, with a web interface; the README calls it early-stage."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/defenseunicorns/lula"
+    how: script
+  notes: "The README says to expect breaking changes and that the original Lula OSCAL validator, now in maintenance mode, lives in another repository. Apache-2.0. Last commit 2026-09-24."
+
+- id: openrmf
+  name: "OpenRMF OSS"
+  url: "https://www.openrmf.io/"
+  publisher: "Cingulara and Tutela"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "Open-source web application for managing DISA security checklists and scan results across systems and generating compliance reports for the Risk Management Framework."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.openrmf.io/"
+    how: script
+  notes: "The footer links OpenRMF Professional, a separate product whose terms were not read. The footer's copyright lines read 2020 to 2025; the last commit on the default branch of the project's documentation repository, Cingulara/openrmf-docs, was 2026-05-11."
+
+- id: comp-ai
+  name: "Comp AI (Community Edition)"
+  url: "https://github.com/trycompai/comp"
+  publisher: "Comp AI"
+  section: compliance-automation-tools
+  kind: tool
+  cost: freemium
+  description: "Open-source compliance platform that collects evidence and manages policies for frameworks like SOC 2 and ISO 27001; self-host it or pay for the managed cloud."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/trycompai/comp"
+    how: script
+  notes: "AGPL-3.0. The README distinguishes the Community Edition from Comp AI Cloud, the maker's managed platform. Last commit 2026-12-01."
+
+- id: probo
+  name: "Probo"
+  url: "https://github.com/getprobo/probo"
+  publisher: "Probo"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "Open-source GRC platform to host yourself, built for engineering teams: risks, controls, vendors, access reviews, and audits, reachable through a console, a CLI, and APIs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/getprobo/probo"
+    how: script
+  notes: "MIT license. Last commit 2026-12-02."
+
+- id: gapps
+  name: "Gapps"
+  url: "https://github.com/bmarsh9/gapps"
+  publisher: "bmarsh9"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "Self-hosted platform for tracking progress against security frameworks such as SOC 2, NIST CSF, and ISO 27001, with a risk register and auditor collaboration."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/bmarsh9/gapps"
+    how: script
+  notes: "A personal project: the repository belongs to one GitHub user, named here by handle. GitHub does not classify the license file. Last commit 2026-02-26."
+
+- id: mitre-saf
+  name: "MITRE Security Automation Framework (SAF)"
+  url: "https://saf.mitre.org/"
+  publisher: "MITRE"
+  section: compliance-automation-tools
+  kind: tool
+  cost: free
+  description: "MITRE's collection of open tools and content for automating security baselines: writing guidance, hardening systems, running validation tests, and reviewing results."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://saf.mitre.org/"
+    how: script
+  notes: "The footer says the framework is released under the Apache 2.0 license."
+
+- id: opengrc
+  name: "OpenGRC"
+  url: "https://opengrc.com/"
+  publisher: "OpenGRC, LLC"
+  section: compliance-automation-tools
+  kind: tool
+  cost: freemium
+  description: "Web application for audits, risk tracking, and compliance management, with a community version to host yourself and paid enterprise packages."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://opengrc.com/"
+    how: script
+  notes: "The page prices its basic enterprise package at $4,500 a year."
+
+- id: grc-engineering
+  name: "GRC Engineering Manifesto"
+  url: "https://grc.engineering/"
+  publisher: "GRC Engineering"
+  section: compliance-automation-tools
+  kind: community
+  cost: free
+  description: "Community manifesto for treating governance, risk, and compliance as engineering work, with automation, measurement, and user-centered design, plus a list of related projects."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://grc.engineering/"
+    how: script
+  notes: "The page names nine authors. The last commit on the default branch of the site's repository, grcengineering/grcengineering.github.io, was 2026-09-30."
+
+- id: mvsp
+  name: "Minimum Viable Secure Product (MVSP)"
+  url: "https://mvsp.dev/"
+  publisher: "Vendor Security Working Group"
+  section: third-party-risk
+  kind: standard
+  cost: free
+  maintenance:
+    state: dormant
+    since: "2024-12"
+  description: "Short checklist of the application security controls a business software product should have at minimum, released into the public domain."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://mvsp.dev/"
+    how: script
+  notes: "The page says the checklist is updated annually, but its newest news item is dated 2024-06-24 and the last commit on the default branch of github.com/vendorsec/mvsp was 2024-12-17 (GitHub's API on the day). The page says nothing about maintenance. Publisher is the name GitHub gives the repository's owner; the page speaks only of the Working Group."
+
+- id: vendor-security-alliance
+  name: "Vendor Security Alliance questionnaires"
+  url: "https://www.vendorsecurityalliance.org/"
+  publisher: "Vendor Security Alliance"
+  section: third-party-risk
+  kind: standard
+  cost: free-with-account
+  description: "Coalition's standard questionnaires for assessing a vendor's security, in a core and a full edition; free to use, with registration required to get them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.vendorsecurityalliance.org/"
+    how: script
+  notes: "The page announced the 2027 editions on the day: at most 122 questions in CORE and 278 in FULL, as an Excel workbook and a web questionnaire. No registration was made."
+
+- id: hecvat
+  name: "Higher Education Community Vendor Assessment Toolkit (HECVAT)"
+  url: "https://www.educause.edu/higher-education-community-vendor-assessment-toolkit"
+  publisher: "EDUCAUSE"
+  section: third-party-risk
+  kind: standard
+  cost: free
+  description: "Questionnaire that vendors fill in so colleges and universities can judge their security, privacy, and accessibility; free for institutions and their vendors."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.educause.edu/higher-education-community-vendor-assessment-toolkit"
+    how: browser
+  notes: "The site answers scripts with status 403 and a challenge page; read in a browser. Current version on the day: 4.1.6. The page links the questionnaire as a spreadsheet file, which was not downloaded. It says other parties, such as risk management platforms, need a license from EDUCAUSE."
+
+- id: ncsc-supply-chain-security
+  name: "Supply chain security guidance (NCSC)"
+  url: "https://www.ncsc.gov.uk/collection/supply-chain-security"
+  publisher: "NCSC, a part of GCHQ"
+  section: third-party-risk
+  kind: reference
+  cost: free
+  description: "NCSC's twelve principles for gaining control and oversight of the security of your suppliers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/supply-chain-security"
+    how: script
+
+- id: cisa-ict-supply-chain-security
+  name: "Information and Communications Technology Supply Chain Security (CISA)"
+  url: "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security"
+  publisher: "CISA"
+  section: third-party-risk
+  kind: reference
+  cost: free
+  description: "CISA's topic page on risk in the technology supply chain and on the public-private task force it co-chairs to manage that risk."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security"
+    how: script
+
+- id: nist-c-scrm
+  name: "Cybersecurity Supply Chain Risk Management (C-SCRM)"
+  url: "https://csrc.nist.gov/projects/cyber-supply-chain-risk-management"
+  publisher: "NIST"
+  section: third-party-risk
+  kind: reference
+  cost: free
+  description: "NIST's project page for managing security risk that comes from suppliers: its publications, news, events, and resources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/projects/cyber-supply-chain-risk-management"
+    how: script
+
+- id: cisa-secure-by-demand
+  name: "Secure by Demand Guide (CISA)"
+  url: "https://www.cisa.gov/resources-tools/resources/secure-demand-guide"
+  publisher: "CISA"
+  section: third-party-risk
+  kind: reference
+  cost: free
+  description: "CISA's guide for organizations buying software: questions to put to a supplier before, during, and after a purchase to check how it builds security in."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/secure-demand-guide"
+    how: script

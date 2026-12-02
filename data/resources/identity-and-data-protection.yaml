@@ -469,6 +469,7 @@
   url: "https://csrc.nist.gov/projects/cryptographic-module-validation-program"
   publisher: "NIST and the Canadian Centre for Cyber Security"
   section: cryptography-and-pki
+  also_in: [grc-and-security-program/audits-and-certification-programs]
   kind: reference
   cost: free
   description: "Home of the joint US and Canadian program that validates cryptographic modules against FIPS 140, with the rules on using FIPS 140-2 and 140-3 modules."
@@ -640,6 +641,7 @@
   url: "https://www.nist.gov/privacy-framework"
   publisher: "NIST"
   section: data-protection-and-privacy
+  also_in: [grc-and-security-program/frameworks-and-controls]
   kind: standard
   cost: free
   description: "Home of the framework, including the version 1.1 public draft, its mapping from version 1.0, a learning center, quick start guide, and resource repository."
@@ -654,6 +656,7 @@
   url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
   publisher: "Publications Office of the European Union"
   section: data-protection-and-privacy
+  also_in: [grc-and-security-program/laws-and-regulations]
   kind: reference
   cost: free
   description: "Official Journal text of the EU's data protection regulation in the Union's languages as HTML and PDF, with links including consolidated versions and a summary."
@@ -669,6 +672,7 @@
   url: "https://oag.ca.gov/privacy/ccpa"
   publisher: "State of California Department of Justice, Office of the Attorney General"
   section: data-protection-and-privacy
+  also_in: [grc-and-security-program/laws-and-regulations]
   kind: reference
   cost: free
   description: "Questions and answers by topic, including the opt-out from sale or sharing, requests to know, delete, and correct, required notices, and data brokers."
@@ -820,6 +824,7 @@
   url: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"
   publisher: "ICO"
   section: data-protection-and-privacy
+  also_in: [grc-and-security-program/laws-and-regulations]
   kind: reference
   cost: free
   description: "ICO guidance on UK data protection by topic, including subject access requests, lawful basis, controllers and processors, international transfers, security, data sharing, and children's information."

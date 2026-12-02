@@ -66,6 +66,7 @@
   url: "https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2"
   publisher: "U.S. Department of Energy"
   section: standards-and-guidance
+  also_in: [grc-and-security-program/frameworks-and-controls]
   kind: standard
   cost: free
   description: "Free self-evaluation model from the US energy sector for rating an organization's cybersecurity practices across IT and OT, usable in any industry."
@@ -501,6 +502,7 @@
   url: "https://github.com/cisagov/cset"
   publisher: "CISA"
   section: assessment-and-monitoring-tools
+  also_in: [grc-and-security-program/compliance-automation-tools]
   kind: tool
   cost: free
   description: "CISA and Idaho National Laboratory's tool for asset owners to evaluate the security of their control systems and IT; installs locally or runs in Docker."
@@ -921,6 +923,7 @@
   url: "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
   publisher: "European Commission"
   section: iot-and-connected-products
+  also_in: [grc-and-security-program/laws-and-regulations]
   kind: reference
   cost: free
   description: "European Commission's page on the EU rulebook that requires connected hardware and software to be secure by design and kept updated: the Cyber Resilience Act."

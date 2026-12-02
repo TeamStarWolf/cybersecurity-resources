@@ -262,6 +262,7 @@
   url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
   publisher: "Publications Office of the European Union"
   section: government-guidance-and-regulation
+  also_in: [grc-and-security-program/laws-and-regulations]
   kind: reference
   cost: free
   description: "The AI Act's legal text on EUR-Lex as first published, with links to the consolidated version, the document's history, and a summary."
