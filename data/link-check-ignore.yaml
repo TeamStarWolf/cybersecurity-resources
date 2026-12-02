@@ -247,3 +247,13 @@ entries:
     match: exact
     reason: "Returns 403 to a plain HTTP client; loads in a browser."
     opened: "2026-12-02"
+  - url: "https://www.deeplearning.ai/courses/red-teaming-llm-applications"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on three runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/42001"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
