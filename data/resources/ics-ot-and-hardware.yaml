@@ -224,7 +224,7 @@
     status: 200
     final: "https://inl.gov/national-security/cie/"
     how: browser
-  notes: "A script received status 403 and a page titled Just a moment; the page opened in a browser without any step on my part. Publisher from the footer copyright. The page links a fact sheet."
+  notes: "The site answers scripts with status 403 and a challenge page titled Just a moment; read in a browser, where the page loaded with no verification step. Publisher from the footer copyright. The page links a fact sheet."
 
 - id: attack-for-ics
   name: "MITRE ATT&CK Matrix for ICS"
@@ -389,7 +389,7 @@
     status: 200
     final: "https://www.binarly.io/advisories"
     how: browser
-  notes: "The page needs JavaScript and was read in a browser. The newest advisory on the day was disclosed 2026-11-02. The company's blog is a record of its own."
+  notes: "The page needs JavaScript and was read in a browser. The newest advisory on the day has the publish date 2026-11-03 (UTC, from the page's data); the page displays dates in the reader's local time, so it can show a day earlier. The company's blog is a record of its own."
 
 - id: modbus-organization
   name: "Modbus Organization"
@@ -409,7 +409,7 @@
 - id: opc-ua
   name: "OPC Unified Architecture (OPC UA)"
   url: "https://opcfoundation.org/about/opc-technologies/opc-ua/"
-  publisher: "OPC Foundation"
+  publisher: "OPC Foundation (OPC Federation AISBL)"
   section: protocols-and-references
   kind: standard
   cost: free
@@ -419,7 +419,7 @@
     status: 200
     final: "https://opcfoundation.org/about/opc-technologies/opc-ua/"
     how: script
-  notes: "The page heading is Unified Architecture, Landingpage. It says OPC UA was released in 2008. Publisher: the site is the OPC Foundation's; its footer copyright line gives no name."
+  notes: "The page heading is Unified Architecture, Landingpage. It says OPC UA was released in 2008. Publisher: the footer reads \"OPC Federation AISBL, All Rights Reserved.\" beside a 2026 copyright mark, and the site's imprint, read the same day, says OPC Foundation is the trade name of OPC Federation AISBL, a Belgian international not-for-profit organisation."
 
 - id: profinet
   name: "PROFINET"
@@ -494,7 +494,7 @@
     status: 200
     final: "https://www.odva.org/technology-standards/key-technologies/ethernet-ip/"
     how: browser
-  notes: "A script received status 403 and a page titled Checking your browser; in a browser the same check ran by itself and the page then loaded, with no step on my part. The page title is EtherNet/IP, ODVA Technologies, Industrial Automation."
+  notes: "The site answers scripts with status 403 and a challenge page titled Checking your browser; read in a browser, where the check ran by itself and the page then loaded. The page title is EtherNet/IP, ODVA Technologies, Industrial Automation."
 
 - id: cisa-cset
   name: "Cyber Security Evaluation Tool (CSET)"

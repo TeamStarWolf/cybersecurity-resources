@@ -2,16 +2,20 @@
 
 # Application and supply chain security
 
-> Standards, testing guides, and tools for building and verifying secure software and its supply chain.
+> Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing.
 
-Part of the [domain list](README.md). 7 resources in 2 sections. Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management.
+Part of the [domain list](README.md). 68 resources in 6 sections. Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management; securing AI models and their supply chain sits in AI and emerging tech.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/application-and-supply-chain).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Standards, testing guides, and maturity models](#standards-testing-guides-and-maturity-models) | What should the application be built and tested against? | 6 |
-| [Design and review tools](#design-and-review-tools) | What do I use to model threats? | 1 |
+| [Standards, testing guides, and maturity models](#standards-testing-guides-and-maturity-models) | What should the application be built and tested against? | 16 |
+| [Design and review tools](#design-and-review-tools) | What do I use to model threats? | 8 |
+| [Code scanning and application testing](#code-scanning-and-application-testing) | What do I run against the code and the running application? | 10 |
+| [Dependencies, secrets, and SBOM tools](#dependencies-secrets-and-sbom-tools) | What is in my software, and does it carry known flaws or leaked secrets? | 7 |
+| [Supply chain frameworks and specifications](#supply-chain-frameworks-and-specifications) | How do I show where software came from and that nobody tampered with it? | 15 |
+| [Fuzzing](#fuzzing) | How do I fuzz my code, and where do I learn to? | 12 |
 
 ## Standards, testing guides, and maturity models
 
@@ -25,6 +29,20 @@ What should the application be built and tested against?
 | [OWASP Mobile Application Security](https://mas.owasp.org/) | OWASP Foundation | OWASP's mobile security project: the MASVS standard, the MASWE weakness list, and the MASTG testing guide. | Standard | Free |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | OWASP Foundation | Short, practical write-ups from OWASP, one per topic, each summarizing how to handle a particular application security problem. | Reference | Free |
 | [OWASP SAMM](https://owaspsamm.org/) | OWASP Foundation | OWASP's maturity model for software security programs, with an assessment to score your organization and a benchmark to compare it with others. | Standard | Free |
+| [OWASP API Security Top 10](https://api-security.owasp.org/) | OWASP Foundation | OWASP's ranking of the ten biggest risks to APIs, led by broken object level authorization; the 2023 edition is current and 2019 remains available. | Standard | Free |
+| [OWASP Top 10 Proactive Controls](https://top10proactive.owasp.org/) | OWASP Foundation | Ten security techniques OWASP wants built into every software project, written for developers; the 2024 list starts with access control and cryptography. | Standard | Free |
+| [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline) | OWASP Foundation | OWASP's guide to adding security checks to a DevOps pipeline while keeping delivery fast, with a vendor-neutral selection of tools for each control. | Reference | Free |
+| [OWASP Top 10 CI/CD Security Risks](https://owasp.org/projects/top-10-cicd-security-risks) | OWASP Foundation | OWASP's ten main risks to build and deployment pipelines, among them insufficient flow control, dependency chain abuse, and poisoned pipeline execution. | Standard | Free |
+| [OWASP Secure Headers Project](https://owasp.org/projects/secure-headers-project) | OWASP Foundation | OWASP project on the HTTP response headers that harden a site in the browser: what each header does, with technical references and tools. | Reference | Free |
+| [NIST SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final) | NIST | NIST's Secure Software Development Framework, version 1.1 of 2022: a core set of secure development practices to fold into any software life cycle model. | Standard | Free |
+| [Microsoft Security Development Lifecycle (SDL)](https://www.microsoft.com/en-us/securityengineering/sdl) | Microsoft | Microsoft's account of how it builds security into development and operations, with its SDL practices and guidance for adopting them in another organization. | Reference | Free |
+| [Security on the web (MDN)](https://developer.mozilla.org/en-US/docs/Web/Security) | Mozilla | Mozilla's developer documentation on web security: how websites and their users are attacked, with guides to the defenses a website should have. | Vendor documentation | Free |
+| [Concise Guide for Developing More Secure Software](https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software) | OpenSSF Best Practices Working Group | Short checklist from OpenSSF's best practices group for any developer: steps for securing development, builds, and distribution, with links to further reading. | Reference | Free |
+| [The Case for Memory Safe Roadmaps](https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps) | CISA | CISA guidance of December 2023 urging software makers to move to memory-safe languages and to publish a roadmap showing customers how they will. | Reference | Free |
+| [CISA Secure by Design](https://www.cisa.gov/securebydesign) | CISA | CISA's Secure by Design pages: what the idea means, a pledge for software manufacturers, guidance on implementing the principles, and resources on memory safety. | Reference | Free |
+| [CWE Top 25 Most Dangerous Software Weaknesses](https://cwe.mitre.org/top25/) | MITRE | The CWE program's ranked list of the 25 most dangerous software weaknesses. | Reference | Free |
+
+Listed here from another domain: CISA Secure by Design ([Government and CERT alerts](government-and-cert-alerts.md#united-states)), CWE Top 25 Most Dangerous Software Weaknesses ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)).
 
 ## Design and review tools
 
@@ -33,5 +51,113 @@ What do I use to model threats?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [OWASP Threat Dragon](https://owasp.org/projects/threat-dragon) | OWASP Foundation | Free, open source threat modeling application for drawing diagrams and listing the threats to each element. | Tool | Free |
+| [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | Threat Modeling Manifesto authors | Short statement of what threat modeling is, the four questions it asks, and the values, principles, patterns, and anti-patterns its authors agree on. | Reference | Free |
+| [pytm](https://github.com/OWASP/pytm) | OWASP Foundation | Python framework in which a system is described in code and pytm generates data flow diagrams, sequence diagrams, and a list of threats to it. | Tool | Free |
+| [Microsoft threat modeling tools](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool) | Microsoft | Microsoft's page comparing its two threat modeling tools: the browser-based, open-source SecureDesignStudio and the Windows Threat Modeling Tool with STRIDE-based threat generation. | Tool | Free |
+| [Threagile](https://threagile.io/) | Christian Schneider | Open-source toolkit that reads an architecture described in YAML, runs risk rules against it, and writes a report with data flow diagrams and mitigation advice. | Tool | Free |
+| [OWASP Cornucopia](https://owasp.org/projects/cornucopia) | OWASP Foundation | Card game from OWASP that helps development teams draw out application security requirements and turn them into user stories. | Tool | Free |
+| [LINDDUN](https://linddun.org/) | DistriNet Research Unit, KU Leuven | Privacy threat modeling framework from KU Leuven: its seven threat types, support for analyzing a system early in development, and the LINDDUN GO threat cards. | Reference | Free |
+| [Elevation of Privilege card game](https://shostack.org/games/elevation-of-privilege) | Shostack + Associates | Adam Shostack's card game for getting started with threat modeling; its files can be downloaded under a Creative Commons license. | Tool | Free |
+| [Common Attack Pattern Enumeration and Classification (CAPEC)](https://capec.mitre.org/) | MITRE | Community catalog of attack patterns, for identifying and understanding how attacks are carried out. *Last updated in January 2023.* | Reference | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: Common Attack Pattern Enumeration and Classification (CAPEC) ([Vulnerability management](vulnerability-management.md#weakness-and-attack-pattern-taxonomies)).
+
+## Code scanning and application testing
+
+What do I run against the code and the running application?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Semgrep Community Edition](https://github.com/semgrep/semgrep) | Semgrep | Open-source code scanner that matches code against patterns written like source code, in 30+ languages; the maker's commercial platform adds cross-file analysis and proprietary rules. | Tool | Freemium |
+| [CodeQL](https://codeql.github.com/) | GitHub | GitHub's code analysis engine, which treats code as data to query for vulnerability patterns; no charge for open-source projects and research, licensed for other use. | Tool | Freemium |
+| [Bandit](https://github.com/PyCQA/bandit) | PyCQA (Python Code Quality Authority) | Scanner that builds a syntax tree from each Python file and runs plugins against it to flag common security problems. | Tool | Free |
+| [gosec](https://github.com/securego/gosec) | Secure Go | Security checker for Go that scans the code's syntax tree and SSA form with pattern rules and taint analysis. | Tool | Free |
+| [Brakeman](https://brakemanscanner.org/) | Justin Collins | Finds security flaws in Ruby on Rails code; free for your own software, but offering it as a service or product needs a commercial license. | Tool | Freemium |
+| [Find Security Bugs](https://find-sec-bugs.github.io/) | Find Security Bugs project | SpotBugs plugin that audits Java web applications for 144 vulnerability types, with IDE plugins and Maven, Ant, Jenkins, and SonarQube integration. | Tool | Free |
+| [SonarQube Community Build](https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/) | SonarSource | Free, open-source edition of SonarQube that reviews code for quality and security problems in CI; paid editions add deeper security analysis, languages, and reporting. | Tool | Freemium |
+| [Mobile Security Framework (MobSF)](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | MobSF | Tests mobile apps on Android, iOS, and Windows with static and dynamic analysis; used for malware analysis, privacy review, and penetration testing. | Tool | Free |
+| [Checkov](https://www.checkov.io/) | Palo Alto Networks (Prisma Cloud) | Open-source scanner that checks infrastructure as code, including Terraform, CloudFormation, Kubernetes, and Helm, for cloud misconfigurations before deployment. | Tool | Free |
+| [SARIF 2.1.0](https://www.oasis-open.org/standard/sarif-v2-1-0/) | OASIS | OASIS standard, approved in 2019, that gives static analysis tools one shared format for their results; the page links the specification. | Standard | Free |
+| [ZAP (Zed Attack Proxy)](https://www.zaproxy.org/) | ZAP Dev Team (ZAP by Checkmarx) | Free and open source web application scanner. | Tool | Free |
+| [Security Headers](https://securityheaders.com/) | Snyk | Scans a site's HTTP response headers and grades them from A+ to F, with boards of recent scans and of the best and worst results. | Online service | Free |
+| [HTTP Observatory](https://developer.mozilla.org/en-US/observatory) | Mozilla | Mozilla's free scanner on MDN: enter a site to have its HTTP headers and related security settings graded; the FAQ covers its limits. | Online service | Free |
+| [CSP Evaluator](https://csp-evaluator.withgoogle.com/) | Google | Google's checker for how well a Content Security Policy blocks cross-site scripting, by CSP version, with sample policies; also a Chrome extension. | Online service | Free |
+| [DefectDojo](https://defectdojo.com/) | DefectDojo | Open source vulnerability management platform that imports findings from security tools, removes duplicates, and tracks remediation. | Tool | Freemium |
+
+Listed here from another domain: ZAP (Zed Attack Proxy) ([Offensive security](offensive-security.md#web-application-testing)), Security Headers ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), HTTP Observatory ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), CSP Evaluator ([The troubleshooting toolbox](troubleshooting-toolbox.md#web-and-tls-testers)), DefectDojo ([Vulnerability management](vulnerability-management.md#triage-and-remediation-tracking)).
+
+## Dependencies, secrets, and SBOM tools
+
+What is in my software, and does it carry known flaws or leaked secrets?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Open Source Insights (deps.dev)](https://deps.dev/) | Google | Google's service for exploring a package's dependency graph, with advisories, licenses, and releases, across npm, Go, Maven, PyPI, NuGet, Cargo, and RubyGems. | Online service | Free |
+| [pip-audit](https://github.com/pypa/pip-audit) | Python Packaging Authority (PyPA) | Checks the packages in a Python environment or requirements file against PyPA's advisory database and can upgrade the vulnerable ones. | Tool | Free |
+| [Go Vulnerability Management](https://go.dev/doc/security/vuln/) | Go team | How Go handles known vulnerabilities: the curated Go vulnerability database, the govulncheck command, and the same data on the package discovery site. | Vendor documentation | Free |
+| [Securing your supply chain (GitHub Docs)](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain) | GitHub | GitHub's how-to guides for its supply chain features: the dependency graph, dependency review, Dependabot alerts and updates, and releases and artifacts that can be audited. | Vendor documentation | Free |
+| [Renovate](https://docs.renovatebot.com/) | Mend | Opens pull requests to update dependencies and lock files across many languages and code hosts, on a schedule you set; documentation for the open-source CLI. | Tool | Free |
+| [detect-secrets](https://github.com/Yelp/detect-secrets) | Yelp | Finds secrets in a code base and records them in a baseline file, so later scans flag only newly added ones. | Tool | Free |
+| [Secret scanning (GitHub Docs)](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning) | GitHub | GitHub's explanation of secret scanning: how committed credentials are detected and reported, and which repository types and plans can use the feature. | Vendor documentation | Free |
+| [Gitleaks](https://github.com/gitleaks/gitleaks) | Gitleaks | Command-line scanner for secrets in git repositories, directories and files, or standard input, with features including a pre-commit hook, baselines, and configurable rules. *In maintenance mode.* | Tool | Free |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | Truffle Security Co. | Scans places including Git, logs, object stores, and filesystems for credentials, classifies them, and can report only verified ones; the enterprise edition is paid. | Tool | Freemium |
+| [OSV](https://osv.dev/) | Google | Vulnerability records for open source packages, grouped by ecosystem such as Alpine or Android; search the site, query the API, or run its scanner. | Dataset or feed | Free |
+| [GitHub Advisory Database](https://github.com/advisories) | GitHub | Security advisories for open source packages, covering CVEs and GitHub-originated advisories, filterable by ecosystem such as npm, pip, Maven, and Go. | Dataset or feed | Free |
+| [OSV-Scanner](https://github.com/google/osv-scanner) | Google | Scanner written in Go that checks a project's dependencies against the OSV.dev vulnerability database. | Tool | Free |
+| [Trivy](https://github.com/aquasecurity/trivy) | Aqua Security | Scanner that finds vulnerabilities, misconfigurations, secrets, and SBOM contents in container images, filesystems, Git repositories, virtual machine images, and Kubernetes. | Tool | Free |
+| [Grype](https://github.com/anchore/grype) | Anchore | Anchore's scanner that checks a container image, a filesystem, or an SBOM for known vulnerabilities. | Tool | Free |
+| [RustSec Advisory Database](https://rustsec.org/) | Rust Secure Code Working Group | Advisories for vulnerable Rust crates on crates.io, with tools such as cargo-audit and cargo-deny that check a Cargo.lock file against them. | Dataset or feed | Free |
+| [Syft](https://github.com/anchore/syft) | Anchore | Anchore's command-line tool and library that lists the software in a container image or filesystem as an SBOM. | Tool | Free |
+| [OWASP Dependency-Check](https://owasp.org/projects/dependency-check) | OWASP Foundation | Software composition analysis tool that identifies a project's dependencies and checks them for publicly disclosed vulnerabilities. | Tool | Free |
+| [Dependency-Track](https://dependencytrack.org/) | OWASP Foundation | OWASP's open source platform that ingests SBOMs to keep an inventory of components, flag the vulnerable ones, and check them against policy. | Tool | Free |
+
+Listed here from another domain: Gitleaks ([Identity and data protection](identity-and-data-protection.md#passwords-and-secrets)), TruffleHog ([Identity and data protection](identity-and-data-protection.md#passwords-and-secrets)), OSV ([Vulnerability management](vulnerability-management.md#vulnerability-databases)), GitHub Advisory Database ([Vulnerability management](vulnerability-management.md#vulnerability-databases)), OSV-Scanner ([Vulnerability management](vulnerability-management.md#scanners)), Trivy ([Vulnerability management](vulnerability-management.md#scanners)), Grype ([Vulnerability management](vulnerability-management.md#scanners)), RustSec Advisory Database ([Vulnerability management](vulnerability-management.md#vulnerability-databases)), Syft ([Vulnerability management](vulnerability-management.md#scanners)), OWASP Dependency-Check ([Vulnerability management](vulnerability-management.md#scanners)), Dependency-Track ([Vulnerability management](vulnerability-management.md#triage-and-remediation-tracking)).
+
+## Supply chain frameworks and specifications
+
+How do I show where software came from and that nobody tampered with it?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/) | OpenSSF | Security framework that sets graded levels of assurance for how software is built and its integrity protected, as a common language for supply chain security. | Standard | Free |
+| [in-toto](https://in-toto.io/) | in-toto Authors | Open metadata standard and tools that record which supply chain steps ran, who ran them, and in what order, so a consumer can verify them. | Standard | Free |
+| [Sigstore](https://www.sigstore.dev/) | The Linux Foundation | Open-source tools for signing and verifying software artifacts with short-lived certificates and a transparent public ledger, so signers need not guard long-lived keys. | Tool | Free with account |
+| [The Update Framework (TUF)](https://theupdateframework.io/) | TUF Authors | Specification and reference framework that protects software update systems, keeping them safe even when a repository or signing key is compromised. | Standard | Free |
+| [Open Source Security Foundation (OpenSSF)](https://openssf.org/) | Linux Foundation | Linux Foundation body where companies and maintainers collaborate to make open source software more secure: working groups, projects, and guides. | Organization | Free |
+| [OpenSSF Scorecard](https://scorecard.dev/) | OpenSSF | Automated checks that rate an open-source repository for risky practices, run as a GitHub Action on your code or from the command line on anyone's. | Tool | Free with account |
+| [OpenSSF Best Practices Badge](https://www.bestpractices.dev/en) | OpenSSF | Program in which open-source projects self-certify against published criteria to earn a badge; the site shows the criteria and the projects taking part. | Online service | Free with account |
+| [Secure Supply Chain Consumption Framework (S2C2F)](https://github.com/ossf/s2c2f) | OpenSSF | Framework for taking open-source dependencies into a developer workflow safely: practices that apply whatever the tooling, and an implementation guide organized as a maturity model. | Standard | Free |
+| [Software Bill of Materials (SBOM)](https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom) | CISA | CISA's SBOM hub: what a software bill of materials is, the community work CISA convenes on it, and its published guidance and resources. | Reference | Free |
+| [NIST SP 800-161 Rev. 1](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final) | NIST | NIST's guidance on identifying, assessing, and reducing cybersecurity risk in the supply chain at every level of an organization; first published 2022, updated November 2024. | Standard | Free |
+| [Secure use reference (GitHub Actions)](https://docs.github.com/en/actions/reference/security/secure-use) | GitHub | GitHub's security practices for writing Actions workflows: handling secrets, avoiding script injection, vetting third-party actions, limiting token permissions, and securing self-hosted runners. | Vendor documentation | Free |
+| [Generating provenance statements (npm Docs)](https://docs.npmjs.com/generating-provenance-statements/) | npm | npm's guide to publishing packages with provenance statements, public records of a package's build origin and publisher. | Vendor documentation | Free |
+| [PyPI Trusted Publishers](https://docs.pypi.org/trusted-publishers/) | Python Software Foundation | PyPI's documentation for Trusted Publishing: uploading from automation with short-lived OpenID Connect tokens instead of stored API tokens, and how to set it up. | Vendor documentation | Free |
+| [Reproducible Builds](https://reproducible-builds.org/) | Reproducible Builds project | Project promoting build practices that let anyone verify a binary really comes from its source, with a getting-started guide for delivering such software. | Organization | Free |
+| [GUAC (Graph for Understanding Artifact Composition)](https://guac.sh/) | GUAC (LF Projects) | Open-source tool that builds a graph from SBOMs and other security metadata about software, so the relationships between pieces of software can be queried. | Tool | Free |
+| [Common Security Advisory Framework (CSAF)](https://www.csaf.io/) | OASIS | Home of CSAF, the OASIS language for exchanging security advisories, with open source tools and services. | Standard | Free |
+| [OpenVEX Specification](https://github.com/openvex/spec) | OpenVEX | Specification for OpenVEX, an implementation of Vulnerability Exploitability Exchange designed to be minimal, interoperable, and embeddable; currently a draft. | Standard | Free |
+| [CycloneDX](https://cyclonedx.org/) | OWASP Foundation | Bill of materials standard, published as ECMA-424, that covers software, SaaS, hardware, and operations bills of materials. | Standard | Free |
+| [SPDX](https://spdx.dev/) | Linux Foundation | Open standard for describing what a system's software is made of, as an SBOM; the specification is free and is also published as ISO/IEC 5962:2021. | Standard | Free |
+
+Listed here from another domain: Common Security Advisory Framework (CSAF) ([Vulnerability management](vulnerability-management.md#formats-and-exchange-standards)), OpenVEX Specification ([Vulnerability management](vulnerability-management.md#formats-and-exchange-standards)), CycloneDX ([Vulnerability management](vulnerability-management.md#formats-and-exchange-standards)), SPDX ([Vulnerability management](vulnerability-management.md#formats-and-exchange-standards)).
+
+## Fuzzing
+
+How do I fuzz my code, and where do I learn to?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [AFL++](https://aflplus.plus/) | AFLplusplus | Community-maintained successor to the AFL fuzzer: afl-fuzz with many mutators, source and binary instrumentation modes, and corpus minimization tools. | Tool | Free |
+| [libFuzzer](https://llvm.org/docs/LibFuzzer.html) | LLVM Project | LLVM's documentation for libFuzzer, a coverage-guided fuzzing engine that runs inside the process of the code being tested: writing a target, options, and corpus handling. *In maintenance mode.* | Vendor documentation | Free |
+| [OSS-Fuzz](https://google.github.io/oss-fuzz/) | Google | Google's continuous fuzzing service for open-source projects it accepts as widely used or critical; the documentation covers integrating a project in each supported language. | Online service | Free with account |
+| [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | Google's open-source fuzzing infrastructure, the backend of OSS-Fuzz; production use runs in your own Google Cloud project, while a local instance works for testing. | Tool | Free with account |
+| [Honggfuzz](https://github.com/google/honggfuzz) | Google | General-purpose fuzzer guided by software and hardware code coverage; it uses multiple processes and threads and has a persistent fuzzing mode. | Tool | Free |
+| [The Fuzzing Book](https://www.fuzzingbook.org/) | Andreas Zeller's group at CISPA | Textbook, readable in the browser, on generating software tests automatically; each chapter comes with executable code. | Training or lab | Free |
+| [Rust Fuzz Book](https://rust-fuzz.github.io/book/) | Rust Fuzzing Authority | Guide to fuzz testing Rust code with the two tools it documents, cargo-fuzz and afl.rs. | Vendor documentation | Free |
+| [Go Fuzzing](https://go.dev/doc/security/fuzz/) | Go team | Go's documentation for the fuzzing built into its toolchain since Go 1.18: writing fuzz tests, running them, and reading the output. | Vendor documentation | Free |
+| [Jazzer](https://github.com/CodeIntelligenceTesting/jazzer) | Code Intelligence | Fuzzer for Java and other JVM languages that runs inside the process with coverage feedback; based on libFuzzer, from Code Intelligence. | Tool | Free |
+| [Atheris](https://github.com/google/atheris) | Google | Python fuzzing engine with coverage feedback, based on libFuzzer, that can also fuzz extension modules compiled for CPython. | Tool | Free |
+| [RESTler](https://github.com/microsoft/restler-fuzzer) | Microsoft | Stateful fuzzer for REST APIs: it reads an OpenAPI specification, infers dependencies between requests, and sends sequences of calls to find security and reliability bugs. | Tool | Free |
+| [boofuzz](https://github.com/jtpereyda/boofuzz) | Joshua Pereyda | Network protocol fuzzing framework, a fork of and successor to Sulley, written in Python and built to be extended. | Tool | Free |
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

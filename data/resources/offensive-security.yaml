@@ -108,6 +108,7 @@
   url: "https://www.zaproxy.org/"
   publisher: "ZAP Dev Team (ZAP by Checkmarx)"
   section: web-application-testing
+  also_in: [application-and-supply-chain/code-and-application-testing]
   kind: tool
   cost: free
   description: "Free and open source web application scanner."

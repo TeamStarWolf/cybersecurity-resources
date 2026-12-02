@@ -142,12 +142,16 @@ domains:
   - id: application-and-supply-chain
     group: security
     title: "Application and supply chain security"
-    covers: "Standards, testing guides, and tools for building and verifying secure software and its supply chain."
-    boundary: "Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management."
+    covers: "Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing."
+    boundary: "Web testing tools used in penetration tests sit in Offensive security; dependency vulnerability databases sit in Vulnerability management; securing AI models and their supply chain sits in AI and emerging tech."
     library_hub: application-and-supply-chain
     sections:
       - {id: standards-and-guides, title: "Standards, testing guides, and maturity models", question: "What should the application be built and tested against?"}
       - {id: design-tools, title: "Design and review tools", question: "What do I use to model threats?"}
+      - {id: code-and-application-testing, title: "Code scanning and application testing", question: "What do I run against the code and the running application?"}
+      - {id: dependencies-secrets-and-sboms, title: "Dependencies, secrets, and SBOM tools", question: "What is in my software, and does it carry known flaws or leaked secrets?"}
+      - {id: supply-chain-frameworks, title: "Supply chain frameworks and specifications", question: "How do I show where software came from and that nobody tampered with it?"}
+      - {id: fuzzing, title: "Fuzzing", question: "How do I fuzz my code, and where do I learn to?"}
   - id: identity-and-data-protection
     group: security
     title: "Identity and data protection"
@@ -471,6 +475,7 @@ start_here:
   - {want: "Capture traffic, watch a network, or harden its devices", to: "network-security"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
+  - {want: "Build, scan, or sign software and check its supply chain", to: "application-and-supply-chain"}
   - {want: "Secure, test, or govern an AI system", to: "ai-and-emerging-tech"}
   - {want: "Secure or assess a control system, a device, or its firmware", to: "ics-ot-and-hardware"}
   - {want: "Operate, script, or defend against security test hardware", to: "security-hardware-and-gear"}
