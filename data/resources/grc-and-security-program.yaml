@@ -590,13 +590,13 @@
   section: risk-assessment-and-quantification
   kind: standard
   cost: free-with-account
-  description: "CIS and HALOCK Security Labs' risk assessment method built on the CIS Controls, with workbooks by implementation group; the download needs a form."
+  description: "CIS's risk assessment method built on the CIS Controls, with workbooks by implementation group; the download needs a form."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.cisecurity.org/insights/white-papers/cis-ram-risk-assessment-method"
     how: script
-  notes: "The page, published December 5, 2025, gives the current family of documents as CIS RAM v2.2 for Controls v8.1. Its download page says to complete a form; the form was not submitted."
+  notes: "The page, published December 5, 2025, gives the current family of documents as CIS RAM v2.2 for Controls v8.1. The download page that this page links, learn.cisecurity.org/cis-ram, says to complete a form, which was not submitted, and says the method was developed by HALOCK Security Labs in partnership with CIS; the record's own page names only CIS."
 
 - id: how-to-measure-anything-in-cybersecurity-risk
   name: "How to Measure Anything in Cybersecurity Risk (book downloads)"
@@ -1044,7 +1044,7 @@
     status: 200
     final: "https://www.iafcertsearch.org/"
     how: browser
-  notes: "A script received an empty page; read in a browser. The page offers a certificate search without a sign-in and also has a Plans page, a login, and a Contact Sales button; no search was run and the plans were not read. It gave 3,843,691 certifications on the day."
+  notes: "A script received an empty page; read in a browser, as was the Plans page. The Plans page offers a free account with 30 company profiles a year, unlimited searching and a 7-day verification period, and a paid business plan, scoped for each organization, with bulk verification, monitoring and an API for companies checking their suppliers. No account was made and no search was run. As a browser showed the home page on the day, the database held about 3.84 million certifications from 2,594 certification bodies."
 
 - id: ncsc-cyber-essentials
   name: "Cyber Essentials"
@@ -1518,7 +1518,7 @@
     status: 200
     final: "https://www.eramba.org/"
     how: script
-  notes: "The page prices the enterprise edition at a flat 5,000 euros a year. Current version on the day: 3.32.2, updated six days earlier."
+  notes: "The page lists Community on premises as free, Enterprise on premises at 2,500 euros a year and Enterprise SaaS, hosted in the EU or the US, at 5,000 euros a year. Current version on the day: 3.32.2, updated six days earlier."
 
 - id: simplerisk
   name: "SimpleRisk"
