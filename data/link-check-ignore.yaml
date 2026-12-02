@@ -335,3 +335,18 @@ entries:
     match: exact
     reason: "Answers a plain HTTP client with 403 and a browser check page; in a browser the check runs by itself and the page loads."
     opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/31000"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/75652.html"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/80585.html"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
