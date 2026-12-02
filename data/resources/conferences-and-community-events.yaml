@@ -254,7 +254,7 @@
     status: 200
     final: "https://grrcon.com/"
     how: script
-  notes: "Publisher: the page says GrrCON is a registered service mark owned and operated by Midwest InfoSec LLC. The page gives the coming edition's dates at DeVos Place in Grand Rapids; the archive pages list presentations by year without the events' dates, so no usual month is given. Cost: the page has a section on free ticket options beside its ticket sales. The archive page offers presentations and videos of past sessions by year, on YouTube, and says: In 2021 we decided to stop recording sessions for all future GrrCONs."
+  notes: "Publisher: the page says GrrCON is a registered service mark owned and operated by Midwest InfoSec LLC. The page gives the coming edition's dates at DeVos Place in Grand Rapids; the archive pages list presentations by year without the events' dates, so no usual month is given. Cost: the page has a section on free ticket options beside its ticket sales. The archive page offers presentations and videos of past sessions by year, on YouTube, and says the organizers decided in 2021 to stop recording sessions for all future GrrCONs."
 
 - id: northsec
   name: "NorthSec"

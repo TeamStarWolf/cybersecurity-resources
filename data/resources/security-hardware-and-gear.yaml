@@ -917,7 +917,7 @@
     status: 200
     final: "https://www.rtl-sdr.com/"
     how: script
-  notes: "Publisher is the site's own name; its About page speaks of our RTL-SDR Blog V3 and V4 dongles, and the site has a store. The front page carried new posts on 2026-11-30 that were not there on 2026-11-26."
+  notes: "Publisher is the site's own name; its About page presents the RTL-SDR Blog V3 and V4 dongles as its own, and the site has a store. The front page carried new posts on 2026-11-30 that were not there on 2026-11-26."
 
 - id: rtl-sdr-quick-start-guide
   name: "RTL-SDR Quick Start Guide"

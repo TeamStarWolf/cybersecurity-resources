@@ -1078,7 +1078,7 @@
 | [Okta Status](https://status.okta.com/) | Okta | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Status page | Free |
 | [OneLogin SAML online tools](https://developers.onelogin.com/docs/saml/online-tools/) | OneLogin | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
 | [ONYPHE](https://www.onyphe.com/) | ONYPHE | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Paid |
-| [OPC Unified Architecture (OPC UA)](https://opcfoundation.org/about/opc-technologies/opc-ua/) | OPC Foundation | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
+| [OPC Unified Architecture (OPC UA)](https://opcfoundation.org/about/opc-technologies/opc-ua/) | OPC Foundation (OPC Federation AISBL) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
 | [Open On-Chip Debugger](https://openocd.org/) | OpenOCD | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [OpenAPI Specification](https://spec.openapis.org/oas/latest.html) | OpenAPI Initiative, a Linux Foundation project | [Automation and scripting](domains/automation-and-scripting.md#apis-and-workflow-automation) | Standard | Free |
 | [OpenBSD Errata and Patches](https://www.openbsd.org/errata.html) | OpenBSD | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
