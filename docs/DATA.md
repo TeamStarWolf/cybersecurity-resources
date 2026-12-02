@@ -179,6 +179,19 @@ Some sites refuse automated clients. When an address cannot be opened by the scr
 
 Either way, the address goes on the ignore list with the reason.
 
+## An address that stops answering
+
+An address that answered when its record was written can later stop answering: a timeout, a connection error, or a server error, to the script and in a browser. That is not a site refusing automated clients, and the address does not go on the ignore list. The ignore list is for addresses that answer a person; a failing link check is the truth about this one.
+
+Do not change a record for a short failure: a site can be down for an hour. Act when the address has not answered on any check for at least a day, or sooner when the publisher's own pages say what has happened. Find out which case it is first. The project's repository, issue tracker, or status page often says.
+
+- **An outage.** The record stays listed. `notes` gains a dated sentence that begins "Not answering since", with the date of the first failed check in UTC, what each client received, and what the publisher's own pages say. `checked` keeps the day the address was last opened. When a later check opens the address again, the sentence is removed, or rewritten as a past outage with its dates.
+- **Ended.** The publisher says the resource has ended: `status: retired`, with the publisher's own words in `notes`, and `replaced_by` when another record took its place.
+
+A record comes off its page for an outage only on the owner's decision. Taking a curated entry out of view is a removal, however temporary, and the same holds for an address that has stopped answering for good without a word from its publisher. An address that now serves something else is a different case: see Pages held out for safety below.
+
+Neither case changes a link in the compact set, and the link check keeps failing on the address until it answers again. That is the check telling the truth; it is not a reason to hide the record or to list the address as ignored.
+
 ## Pages held out for safety
 
 An entry has to be safe to link. When a check finds a sign that a page may have been tampered with, such as a hidden link to an unrelated site in its HTML, the record gets `status: unverified` and `notes` that say what was seen, where, and on what date. It keeps its other fields, stays in the data, and stays off the domain pages until a later check finds the sign gone. Do not open whatever the sign points to.
