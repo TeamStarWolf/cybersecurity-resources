@@ -257,7 +257,7 @@
     status: 200
     final: "https://regex101.com/"
     how: browser
-  notes: "A plain HTTP client gets only a script shell; opened in a browser. Cost from https://docs.regex101.com/application/regex101-pro/, read on 2026-11-25, which calls regex101 Pro the paid plan for regex101.com; I found no page that states its price. The page names no operator and links a sponsor page under the GitHub account firasdib, whose profile name is Firas Dib."
+  notes: "A plain HTTP client gets only a script shell; opened in a browser. Cost from https://docs.regex101.com/application/regex101-pro/, read on 2026-11-25, which calls regex101 Pro the paid plan for regex101.com; no page that was read states its price. The page names no operator and links a sponsor page under the GitHub account firasdib, whose profile name is Firas Dib."
 
 - id: crontab-guru
   name: "crontab guru"
