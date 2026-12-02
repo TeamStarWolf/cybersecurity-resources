@@ -721,7 +721,7 @@
     status: 200
     final: "https://github.com/Giskard-AI/giskard-oss"
     how: script
-  notes: "Publisher: the repository is under the Giskard organization. Last commit on the default branch: 2026-11-30. The README says version 3 is a rewrite for multi-turn testing of agents, and that version 2, which keeps the scan for tabular models, is no longer actively maintained. The README heading reads Evals, Red Teaming and Test Generation for Agentic Systems. Cost: the library is free to install; the README says the scan generators need an LLM provider extra and an API key, as the judges of its checks do."
+  notes: "Publisher: the repository is under the Giskard organization. Last commit on the default branch: 2026-11-30. The README says version 3 is a rewrite for multi-turn testing of agents, and that version 2, which keeps the scan for tabular models, is no longer actively maintained. The README heading reads Evals, Red Teaming and Test Generation for Agentic Systems. Cost: the library is free to install; the README says the scan generators need an LLM provider extra and an API key, as the judges of its checks do. The package's metadata lists provider extras for OpenAI, Google, Anthropic and Azure, and one for LiteLLM; whether any of them can be used without a charge was not read, so the record says a key is needed and no more."
 
 - id: inspect-ai
   name: "Inspect"
@@ -1344,14 +1344,14 @@
   publisher: "Microsoft"
   section: practice-and-training
   kind: training
-  cost: free-with-account
-  description: "Challenges from a red teaming course Microsoft gave at Black Hat in 2024, hosted yourself in Docker; they need an OpenAI or Azure OpenAI key."
+  cost: paid
+  description: "Challenges from a Microsoft red teaming course at Black Hat 2024, self-hosted in Docker; they need an OpenAI or Azure OpenAI model, which is billed."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs"
     how: script
-  notes: "Publisher: the repository is under the Microsoft organization. Last commit on the default branch: 2025-10-07. The README names the course AI Red Teaming in Practice and says the challenges are available for anyone to use. GitHub's API gives the license as MIT. Cost: the code is free to download; the README's prerequisites require an Azure OpenAI endpoint with a key or an OpenAI API key. What either provider charges for use of its API was not read here."
+  notes: "Publisher: the repository is under the Microsoft organization. Last commit on the default branch: 2025-10-07. The README names the course AI Red Teaming in Practice and says the challenges are available for anyone to use. GitHub's API gives the license as MIT. Cost: the code is free to download; the README's prerequisites require an Azure OpenAI endpoint with a key or an OpenAI API key, and name no local alternative. OpenAI's pricing page, requested the same day, lists prices per million tokens; Azure's own pricing page was not read. The lab cannot run without one of the two, so the record is marked paid."
 
 - id: damn-vulnerable-llm-agent
   name: "Damn Vulnerable LLM Agent"
