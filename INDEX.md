@@ -127,7 +127,7 @@
 | [Atlassian Incident Management Handbook](https://www.atlassian.com/incident-management/handbook) | Atlassian | [IT service management and operations](domains/it-service-management-and-operations.md#incident-and-change-practice) | Reference | Free |
 | [Atlassian Security Advisories & Bulletins](https://www.atlassian.com/trust/security/advisories) | Atlassian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Dataset or feed | Free |
-| [Atomic Red Team (atomicredteam.io)](https://www.atomicredteam.io/) | Red Canary | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Reference | Free |
+| [Atomic Red Team (atomicredteam.io)](https://www.atomicredteam.io/) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Reference | Free |
 | [ATT&CK Campaigns](https://attack.mitre.org/campaigns/) | MITRE | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
 | [ATT&CK Data and Tools](https://attack.mitre.org/resources/attack-data-and-tools/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Reference | Free |
 | [ATT&CK Detection Strategies](https://attack.mitre.org/detectionstrategies/) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
@@ -870,7 +870,7 @@
 | [Internet Crime Complaint Center (IC3)](https://www.ic3.gov/) | FBI | [Government and CERT alerts](domains/government-and-cert-alerts.md#united-states) | Organization | Free |
 | [Internet Organised Crime Threat Assessment (IOCTA)](https://www.europol.europa.eu/publications-events/main-reports/iocta-report) | Europol | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
 | [Internet.nl](https://internet.nl/) | Dutch Internet Standards Platform | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Free |
-| [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) | Red Canary | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Free |
+| [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) | Red Canary, a Zscaler company | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#adversary-emulation-and-control-testing) | Tool | Free |
 | [IoT Security Foundation (IoTSF)](https://www.iotsecurityfoundation.org/) | IoT Security Foundation | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Organization | Free |
 | [IoTGoat](https://github.com/OWASP/IoTGoat) | OWASP | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#firmware-and-embedded-analysis) | Training or lab | Free |
 | [ipcalc (IP Calculator)](https://jodies.de/ipcalc) | Krischan Jodies | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Free |

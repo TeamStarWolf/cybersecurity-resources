@@ -372,7 +372,7 @@
     status: 200
     final: "https://github.com/OTRF/ATTACK-Python-Client"
     how: script
-  notes: "BSD-3-Clause. Last commit 2025-12-19."
+  notes: "BSD-3-Clause. GitHub names the owner as Open Threat Research Forge. Last commit 2025-12-19."
 
 - id: cisa-decider
   name: "Decider"
@@ -662,7 +662,7 @@
 - id: invoke-atomicredteam
   name: "Invoke-AtomicRedTeam"
   url: "https://github.com/redcanaryco/invoke-atomicredteam"
-  publisher: "Red Canary"
+  publisher: "Red Canary, a Zscaler company"
   section: adversary-emulation
   kind: tool
   cost: free
@@ -677,7 +677,7 @@
 - id: atomic-red-team-site
   name: "Atomic Red Team (atomicredteam.io)"
   url: "https://www.atomicredteam.io/"
-  publisher: "Red Canary"
+  publisher: "Red Canary, a Zscaler company"
   section: adversary-emulation
   kind: reference
   cost: free
@@ -687,7 +687,7 @@
     status: 200
     final: "https://www.atomicredteam.io/"
     how: script
-  notes: "The catalog's Atomic Red Team record is the repository; this is the project's site."
+  notes: "The catalog's Atomic Red Team record is the repository; this is the project's site. The site's own text names no owner. Its links lead to the project's repositories under redcanaryco on GitHub, whose owner GitHub names as Red Canary, a Zscaler company, and to redcanary.com for the privacy policy."
 
 - id: attack-evaluations
   name: "ATT&CK Evaluations"
@@ -747,7 +747,7 @@
     status: 200
     final: "https://github.com/guardicore/monkey"
     how: script
-  notes: "GPL-3.0. Last commit 2026-11-03."
+  notes: "GPL-3.0. The README sends readers to akamai.com/infectionmonkey, while its license line and GitHub's owner name say Guardicore Ltd. Last commit 2026-11-03."
 
 - id: purple-team-exercise-framework
   name: "Purple Team Exercise Framework (PTEF)"
@@ -835,7 +835,7 @@
     status: 200
     final: "https://mad20.com/"
     how: script
-  notes: "The page says the program was originally developed by MITRE. Its subscriptions page lists paid plans only: Lite by the month, Advanced by the year, and Enterprise for teams."
+  notes: "The page says the program was originally developed by MITRE. Its subscriptions page lists paid plans only: Lite by the month, Basic and Advanced by the year, and Enterprise for teams."
 
 - id: attackiq-academy
   name: "AttackIQ Academy"
