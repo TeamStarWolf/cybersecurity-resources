@@ -605,7 +605,7 @@
   section: dependencies-secrets-and-sboms
   kind: documentation
   cost: free
-  description: "GitHub's explanation of secret scanning: how committed credentials are detected and reported; free on public repositories, and part of a paid product on private ones."
+  description: "GitHub's explanation of secret scanning: how committed credentials are detected and reported, and which repository types and plans can use the feature."
   checked:
     date: "2026-12-02"
     status: 200
@@ -649,14 +649,14 @@
   publisher: "The Linux Foundation"
   section: supply-chain-frameworks
   kind: tool
-  cost: free
+  cost: free-with-account
   description: "Open-source tools for signing and verifying software artifacts with short-lived certificates and a transparent public ledger, so signers need not guard long-lived keys."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.sigstore.dev/"
     how: browser
-  notes: "The page needs JavaScript and was read in a browser. Publisher from the footer copyright. The page names Cosign as the signing tool."
+  notes: "The page needs JavaScript and was read in a browser. Publisher from the footer copyright. The page names Cosign as the signing tool. Signing this way needs an identity: the documentation's overview, read the same day, says the certificate request carries an OpenID Connect token holding the signer's email address or service account, hence the cost. Verifying needs none."
 
 - id: tuf
   name: "The Update Framework (TUF)"
