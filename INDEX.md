@@ -849,7 +849,7 @@
 |---|---|---|---|---|
 | [IACR Conferences](https://www.iacr.org/meetings/) | IACR | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Free |
 | [IAF CertSearch](https://www.iafcertsearch.org/) | IAF CertSearch | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Freemium |
-| [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) | Bishop Fox | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Training or lab | Free with account |
+| [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) | Bishop Fox | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Training or lab | Paid |
 | [IANA Domain Name System (DNS) Parameters](https://www.iana.org/assignments/dns-parameters) | IANA (Public Technical Identifiers, an affiliate of ICANN) | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Reference | Free |
 | [IANA Top-Level Domains](https://www.iana.org/domains/root/db) | IANA (Public Technical Identifiers, an affiliate of ICANN) | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Reference | Free |
 | [IBM security vulnerability management (PSIRT)](https://www.ibm.com/trust/security-vulnerability-management) | IBM | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Vendor documentation | Free |
@@ -988,7 +988,7 @@
 | [kube-bench](https://github.com/aquasecurity/kube-bench) | Aqua Security | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [kube-hunter](https://github.com/aquasecurity/kube-hunter) | Aqua Security | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [kube-score](https://github.com/zegl/kube-score) | Gustav Westling | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Tool | Free |
-| [KubeLinter](https://github.com/stackrox/kube-linter) | StackRox | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Tool | Free |
+| [KubeLinter](https://github.com/stackrox/kube-linter) | StackRox (now powered by Red Hat) | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Tool | Free |
 | [Kubernetes Documentation](https://kubernetes.io/docs/home/) | Kubernetes, a CNCF project | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
 | [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | Madhu Akula | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Training or lab | Free |
 | [Kubernetes Official CVE Feed](https://kubernetes.io/docs/reference/issues-security/official-cve-feed/) | Kubernetes | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Dataset or feed | Free |

@@ -88,7 +88,7 @@ If a description says a service can be searched in a browser and queried through
 
 A paid tier makes an entry `freemium` when it adds content or features to what the entry describes: bonus episodes, subscriber-only articles, a larger quota. A paid tier that only removes advertising, or a donation, does not; the entry stays `free` and `notes` says what is sold.
 
-A lab or tool that cannot be used without deploying into a cloud account that the provider bills is `paid`, even when its code is free: the description says the code is free and names who bills. When the same lab or tool also runs entirely on the reader's own machine, it takes the cost of that local use, and `notes` says what the cloud option needs. A tool that only examines an account the reader already has is not such a lab. Where the project's own page says that what it deploys by default costs nothing, the entry is `free-with-account`: the description attributes that statement to the page, and `notes` says which parts are billed.
+A lab or tool that cannot be used without deploying into a cloud account that the provider bills is `paid`, even when its code is free: the description says the code is free and names who bills. When the same lab or tool also runs entirely on the reader's own machine, it takes the cost of that local use, and `notes` says what the cloud option needs. A tool that only examines an account the reader already has is not such a lab.
 
 ### Events
 

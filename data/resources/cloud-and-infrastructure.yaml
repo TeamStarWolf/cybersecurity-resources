@@ -363,7 +363,7 @@
 - id: kube-linter
   name: "KubeLinter"
   url: "https://github.com/stackrox/kube-linter"
-  publisher: "StackRox"
+  publisher: "StackRox (now powered by Red Hat)"
   section: kubernetes-and-containers
   kind: tool
   cost: free
@@ -373,7 +373,7 @@
     status: 200
     final: "https://github.com/stackrox/kube-linter"
     how: script
-  notes: "Apache-2.0. Last commit 2026-11-25."
+  notes: "The README says KubeLinter was created by StackRox and is now powered by Red Hat; GitHub names the owner as StackRox. Apache-2.0. Last commit 2026-11-25."
 
 - id: kube-score
   name: "kube-score"
@@ -604,14 +604,14 @@
   publisher: "Bishop Fox"
   section: attack-techniques
   kind: training
-  cost: free-with-account
-  description: "Bishop Fox's Terraform playground for practicing privilege escalation in AWS IAM, built in your own AWS account; the README says its default modules cost nothing."
+  cost: paid
+  description: "Bishop Fox's Terraform playground for AWS IAM privilege escalation; free code that deploys into your own AWS account, which AWS bills for the non-default modules."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/BishopFox/iam-vulnerable"
     how: script
-  notes: "MIT license. The README lists two default modules with an estimated cost of none and optional modules that AWS bills, the first at 4.50 US dollars a month for an EC2 instance; it also points to CloudFoxable as the newer playground. Last commit 2025-09-11."
+  notes: "MIT license. The README says there is no cost to anything in its two default modules and lists non-default modules that AWS bills, the first at 4.50 US dollars a month for an EC2 instance; it also points to CloudFoxable as the newer playground. Last commit 2025-09-11."
 
 - id: cloudfoxable
   name: "CloudFoxable"
