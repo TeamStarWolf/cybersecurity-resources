@@ -164,7 +164,7 @@
     status: 200
     final: "https://plc-security.com/"
     how: script
-  notes: "Publisher from the footer, which gives admeritia GmbH the copyright and credits it for the site's hosting and design; the page calls the list a community project written for engineers by engineers."
+  notes: "Publisher from the footer, which gives admeritia GmbH the copyright and credits it for the site's hosting and design; the page calls the list a community project written for engineers by engineers. The page gives the current version of the document as 1.0, dated 06.15.2021, and its newest news item is from August 2022; the record treats it as a finished document, like the other guidance documents in this section, and carries no maintenance state."
 
 - id: ics4ics
   name: "Incident Command System for Industrial Control Systems (ICS4ICS)"
