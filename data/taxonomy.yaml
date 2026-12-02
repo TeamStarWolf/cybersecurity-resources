@@ -200,12 +200,19 @@ domains:
   - id: grc-and-security-program
     group: security
     title: "GRC and security program"
-    covers: "Frameworks, control catalogs, benchmarks, and the publications a security program is measured against."
-    boundary: "Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management."
+    covers: "Frameworks and control catalogs, NIST publications, risk assessment, laws and regulations, audit and certification programs, policy templates, awareness and exercises, GRC tools, and vendor risk."
+    boundary: "Application security standards sit in Application and supply chain security; vulnerability scoring systems sit in Vulnerability management; AI governance sits in AI and emerging tech; privacy guidance sits in Identity and data protection."
     library_hub: grc-and-security-program
     sections:
       - {id: frameworks-and-controls, title: "Frameworks, controls, and benchmarks", question: "What must the program comply with or measure against?"}
       - {id: nist-publications-and-tools, title: "NIST publications and tools", question: "Where do I find the NIST document or its data?"}
+      - {id: risk-assessment-and-quantification, title: "Risk assessment and quantification", question: "How do I assess a risk and put a number on it?"}
+      - {id: laws-and-regulations, title: "Laws and regulations", question: "Which law or regulator's rule applies, and what does it say?"}
+      - {id: audits-and-certification-programs, title: "Audits and certification programs", question: "How is compliance shown to a customer or a regulator?"}
+      - {id: program-building-and-policy, title: "Building and running the program", question: "Where do I start, and is there a policy I can adapt?"}
+      - {id: awareness-and-exercises, title: "Awareness and exercises", question: "How do I train staff and rehearse an incident?"}
+      - {id: compliance-automation-tools, title: "GRC and compliance automation", question: "What can track controls, evidence, and risks for me?"}
+      - {id: third-party-risk, title: "Third-party and vendor risk", question: "How do I assess a supplier's security?"}
 
   # ---- own: this collection's starting strengths
   - id: vulnerability-management
@@ -482,6 +489,7 @@ start_here:
   - {want: "Find a conference, a local group, or recorded talks", to: "conferences-and-community-events"}
   - {want: "Assess a cloud account or a Kubernetes cluster", to: "cloud-and-infrastructure/assessment-tools"}
   - {want: "Find the framework or control catalog an audit asks for", to: "grc-and-security-program"}
+  - {want: "Check what a security law or regulation requires", to: "grc-and-security-program/laws-and-regulations"}
   - {want: "Practice in a lab or take a course", to: "labs-and-training"}
   - {want: "Keep up with security news", to: "news-and-research"}
   - {want: "Administer Microsoft 365 or Windows", to: "microsoft-365-and-windows-administration"}

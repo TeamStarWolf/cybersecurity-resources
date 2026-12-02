@@ -539,6 +539,7 @@
   url: "https://github.com/ComplianceAsCode/content"
   publisher: "ComplianceAsCode"
   section: audit-and-assessment-tools
+  also_in: [grc-and-security-program/compliance-automation-tools]
   kind: dataset
   cost: free
   description: "Security policy content, with README sections including installation from packages, release ZIPs, or source, and usage with oscap, SCAP Workbench, oscap-ssh, Ansible, and Bash."

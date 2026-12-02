@@ -295,3 +295,63 @@ entries:
     match: exact
     reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
     opened: "2026-12-02"
+  - url: "https://www.nccoe.nist.gov/"
+    match: exact
+    reason: "Returns 403 to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.hhs.gov/hipaa/for-professionals/security/index.html"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know"
+    match: exact
+    reason: "Returns 404 to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity"
+    match: exact
+    reason: "Returns 404 to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.sec.gov/newsroom/press-releases/2023-139"
+    match: exact
+    reason: "Returns 403 with a notice about automated access to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.dfs.ny.gov/cybersecurity"
+    match: exact
+    reason: "Answers a plain HTTP client with 403 and a browser check page; in a browser the check runs by itself and the page loads."
+    opened: "2026-12-02"
+  - url: "https://dodcio.defense.gov/CMMC/"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep"
+    match: exact
+    reason: "Returns 403 with an access-denied page to a plain HTTP client; opens in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.educause.edu/higher-education-community-vendor-assessment-toolkit"
+    match: exact
+    reason: "Answers a plain HTTP client with 403 and a browser check page; in a browser the check runs by itself and the page loads."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/31000"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/75652.html"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/80585.html"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
+  - url: "https://www.iso.org/standard/27001"
+    match: exact
+    only: ci
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    opened: "2026-12-02"
