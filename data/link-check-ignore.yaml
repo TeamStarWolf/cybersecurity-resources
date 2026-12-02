@@ -52,7 +52,7 @@ entries:
     opened: "2026-11-25"
   - url: "https://www.cyber.gov.au/"
     match: prefix
-    reason: "Resets the connection of a plain HTTP client or times out; loads in a browser. Covers the home page and the alerts and advisories page."
+    reason: "Resets the connection of a plain HTTP client or times out; loads in a browser. Covers the home page, the alerts and advisories page, and a publication page."
     opened: "2026-11-25"
   - url: "https://crt.sh/"
     match: exact
@@ -255,5 +255,25 @@ entries:
   - url: "https://www.iso.org/standard/42001"
     match: exact
     only: ci
-    reason: "Returns 403 to GitHub-hosted runners on two runs in a row; answers 200 from a desktop network."
+    reason: "Returns 403 to GitHub-hosted runners on two runs in a row. From a desktop network it answers some script requests with 200 and others with a 403 challenge page; scripts/check_links.py received 200 on each of its runs on 2026-12-02, and the page loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://inl.gov/national-security/cie/"
+    match: exact
+    reason: "Answers a plain HTTP client with 403 and a browser check page; in a browser the check runs by itself and the page loads."
+    opened: "2026-12-02"
+  - url: "https://www.forescout.com/research-labs/"
+    match: exact
+    reason: "Returns 403 to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.odva.org/technology-standards/key-technologies/ethernet-ip/"
+    match: exact
+    reason: "Answers a plain HTTP client with 403 and a browser check page; in a browser the check runs by itself and the page loads."
+    opened: "2026-12-02"
+  - url: "https://www.fcc.gov/oet/ea/fccid"
+    match: exact
+    reason: "Returns 403 to a plain HTTP client; loads in a browser."
+    opened: "2026-12-02"
+  - url: "https://www.fcc.gov/CyberTrustMark"
+    match: exact
+    reason: "Returns 403 to a plain HTTP client; loads in a browser."
     opened: "2026-12-02"

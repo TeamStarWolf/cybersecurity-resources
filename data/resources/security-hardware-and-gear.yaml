@@ -1407,6 +1407,7 @@
   url: "https://www.flashrom.org/"
   publisher: "flashrom project"
   section: hardware-debug-and-bus-tools
+  also_in: [ics-ot-and-hardware/firmware-and-embedded-analysis]
   kind: tool
   cost: free
   description: "Firmware flashing utility for mainboards, controller cards, and programmer devices, working over SPI, LPC, FWH, and parallel interfaces; the site lists supported hardware."

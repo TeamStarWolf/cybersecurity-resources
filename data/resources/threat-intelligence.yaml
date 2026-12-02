@@ -1455,6 +1455,7 @@
   url: "https://www.dragos.com/threat-groups/"
   publisher: "Dragos"
   section: adversary-tracking
+  also_in: [ics-ot-and-hardware/threats-and-research]
   kind: reference
   cost: free
   description: "The threat groups Dragos tracks for activity against industrial infrastructure."

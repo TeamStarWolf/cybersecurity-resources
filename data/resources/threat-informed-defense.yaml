@@ -65,6 +65,7 @@
   url: "https://emb3d.mitre.org/"
   publisher: "MITRE"
   section: knowledge-bases
+  also_in: [ics-ot-and-hardware/threats-and-research]
   kind: reference
   cost: free
   description: "MITRE's catalog of threats to embedded devices, organized by device properties and paired with mitigations, for vendors, asset owners, and security testers."
