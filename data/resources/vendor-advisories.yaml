@@ -34,6 +34,7 @@
   url: "https://aws.amazon.com/security/security-bulletins/"
   publisher: "Amazon Web Services"
   section: microsoft-and-cloud
+  also_in: [cloud-and-infrastructure/provider-security]
   kind: advisories
   cost: free
   description: "AWS security bulletins, with an RSS feed that holds the last 30 days of posts."
@@ -48,6 +49,7 @@
   url: "https://docs.cloud.google.com/support/bulletins"
   publisher: "Google Cloud"
   section: microsoft-and-cloud
+  also_in: [cloud-and-infrastructure/provider-security]
   kind: advisories
   cost: free
   description: "Security bulletins for Google Cloud products, published in the Cloud Customer Care documentation."
@@ -1050,6 +1052,7 @@
   url: "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/"
   publisher: "Kubernetes"
   section: open-source-infrastructure
+  also_in: [cloud-and-infrastructure/kubernetes-and-containers]
   kind: dataset
   cost: free
   description: "Kubernetes's list of the CVEs its Security Response Committee has announced, kept by the community and also offered as JSON and RSS feeds."
