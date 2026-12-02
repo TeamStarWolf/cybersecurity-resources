@@ -339,7 +339,7 @@
 | [Creative Commons License Chooser](https://creativecommons.org/chooser/) | Creative Commons | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Online service | Free |
 | [Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/) | Microsoft | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Vendor documentation | Free |
 | [crontab guru](https://crontab.guru/) | Cronitor | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Online service | Free |
-| [CrowdSec Security Engine](https://github.com/crowdsecurity/crowdsec) | CrowdSec | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Freemium |
+| [CrowdSec](https://github.com/crowdsecurity/crowdsec) | CrowdSec | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Freemium |
 | [CrowdStrike adversary profiles](https://www.crowdstrike.com/en-us/adversaries/) | CrowdStrike | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
 | [CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/) | CrowdStrike | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [CrowdStrike Global Threat Report](https://www.crowdstrike.com/en-us/global-threat-report/) | CrowdStrike | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |

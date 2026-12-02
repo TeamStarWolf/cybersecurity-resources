@@ -332,7 +332,7 @@
   notes: "MIT license. Publisher is the repository's owner. The README describes a sensor and a server component. Last commit 2026-12-01."
 
 - id: crowdsec
-  name: "CrowdSec Security Engine"
+  name: "CrowdSec"
   url: "https://github.com/crowdsecurity/crowdsec"
   publisher: "CrowdSec"
   section: intrusion-detection-and-honeypots
@@ -344,7 +344,7 @@
     status: 200
     final: "https://github.com/crowdsecurity/crowdsec"
     how: script
-  notes: "MIT license. The lead was the company's site; this record is the engine's repository. The maker also sells premium blocklists, an IP reputation API, and a paid tier of its hosted console (its pricing page, read the same day); the README presents the engine and the community blocklist without them. Last commit 2026-12-01."
+  notes: "MIT license. The README calls the component the CrowdSec Security Engine. The lead was the company's site; this record is the engine's repository. The maker also sells premium blocklists, an IP reputation API, and a paid tier of its hosted console (its pricing page, read the same day); the README presents the engine and the community blocklist without them. Last commit 2026-12-01."
 
 - id: opencanary
   name: "OpenCanary"
