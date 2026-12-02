@@ -626,7 +626,7 @@
     status: 200
     final: "https://www.cyentia.com/iris/"
     how: script
-  notes: "The newest edition on the day was IRIS 2025, whose page links the report as a file without a form; the file was not opened. The site also has a free membership and a paid intelligence service, which the sentence does not name."
+  notes: "The page's list of the suite starts with an Xtreme Edition dated 2026, on the costliest five percent of incidents, followed by IRIS 2025 and a Ransomware Edition of 2024. The page features IRIS 2025, whose own page links the report as a file without a form; no file was opened. The site also has a free membership and a paid intelligence service, which the sentence does not name."
 
 - id: ncsc-risk-management
   name: "Risk management (NCSC)"
@@ -805,6 +805,7 @@
     status: 200
     final: "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia"
     how: script
+  notes: "The page says CISA published a notice of proposed rulemaking on April 4, 2024, took comments until July 3, and is reviewing them; it says the reporting requirements take effect only once the rulemaking is complete."
 
 - id: fisma
   name: "Federal Information Security Modernization Act (CISA)"
@@ -923,7 +924,7 @@
     status: 200
     final: "https://www.fedramp.gov/"
     how: script
-  notes: "Publisher from the footer, which links GSA's policies. The newest changelog entry on the day was dated December 1st, 2026."
+  notes: "Publisher from the footer, which links GSA's policies. The newest changelog entry on the day was dated December 1st, 2026; it lists a notice announcing the closeout of the Rev5 program (NTC-0020) and a request for comment on ending the tailored Li-SaaS certification (RFC-0037). The site's menu files the Rev5 documents under Legacy."
 
 - id: fedramp-marketplace
   name: "FedRAMP Marketplace"
