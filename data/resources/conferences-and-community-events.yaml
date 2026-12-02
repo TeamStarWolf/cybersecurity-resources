@@ -696,6 +696,7 @@
   url: "https://aivillage.org/"
   publisher: "AI Village"
   section: villages-and-hands-on-communities
+  also_in: [ai-and-emerging-tech/practice-and-training]
   kind: community
   cost: freemium
   description: "Community teaching how AI is used and abused in security, through workshops and open resources; sessions at events including DEF CON need the event's badge."

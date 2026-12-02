@@ -1,0 +1,1834 @@
+# Resources in the domain "ai-and-emerging-tech". One record per resource; field rules are in docs/DATA.md.
+# The file name is the domain id from data/taxonomy.yaml.
+
+- id: nist-ai-rmf
+  name: "NIST AI Risk Management Framework (AI RMF)"
+  url: "https://www.nist.gov/itl/ai-risk-management-framework"
+  publisher: "NIST"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "NIST's framework for managing risks from AI systems, meant for voluntary use, with a companion playbook and profiles that apply it to particular settings."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/itl/ai-risk-management-framework"
+    how: script
+  notes: "The page says version 1.0, released on January 26, 2023, is being revised as part of the White House AI Action Plan, and that on April 7, 2026 NIST released a concept note for a profile on trustworthy AI in critical infrastructure. Its quick links lead to the framework, the playbook and the resource center."
+
+- id: nist-ai-rmf-generative-ai-profile
+  name: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)"
+  url: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+  publisher: "NIST"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "NIST AI 600-1, the companion to the AI RMF that applies it to generative AI in any sector; the publication page links the full text."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    how: script
+  notes: "The citation on the page gives 2024 and report number 600-1. The abstract calls it a cross-sectoral profile written pursuant to Executive Order 14110."
+
+- id: nist-ai-resource-center
+  name: "NIST SI Resource Center (AIRC)"
+  formerly: "NIST AI Resource Center"
+  url: "https://airc.nist.gov/"
+  publisher: "NIST"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free
+  description: "Working material for the AI RMF in one place: the playbook, a roadmap, crosswalk documents, use cases, a glossary, and NIST's technical reports."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://airc.nist.gov/"
+    how: script
+  notes: "The page's title and menu read NIST SI Resource Center (AIRC); its opening paragraph still reads NIST AI Resource Center (AIRC). A notice on NIST's CSRC publication pages says NIST is updating its communications to use the term super intelligence under an executive order of September 29, 2026. The page notes that AI RMF 1.0 is being revised."
+
+- id: nist-ai-100-2
+  name: "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2 E2025)"
+  url: "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+  publisher: "NIST"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "NIST report that sorts attacks on machine learning by method, lifecycle stage, and attacker goals and knowledge, describes mitigations, and adds a glossary."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+    how: script
+  notes: "The page carries a planning note dated 06/03/2025 about an error on page x of the report, and says a corrected PDF was uploaded on 4/1/25."
+
+- id: nist-sp-800-218a
+  name: "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models (NIST SP 800-218A)"
+  url: "https://csrc.nist.gov/pubs/sp/800/218/a/final"
+  publisher: "NIST"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "Profile adding AI model development to NIST's Secure Software Development Framework: extra practices, tasks, and references for producers and acquirers of AI models and systems."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/218/a/final"
+    how: script
+  notes: "The abstract names its audience as the producers of AI models, the producers of AI systems that use them, and the acquirers of those systems, and says it is to be used with SP 800-218."
+
+- id: iso-iec-42001
+  name: "ISO/IEC 42001:2023"
+  url: "https://www.iso.org/standard/42001"
+  publisher: "ISO"
+  section: frameworks-and-standards
+  kind: standard
+  cost: paid
+  description: "International standard that sets requirements for an organization's AI management system; ISO sells the text and shows a preview of it online."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iso.org/standard/42001"
+    how: script
+  notes: "Cost: the page lists the PDF and paper editions at a price in Swiss francs. It gives the edition as 1, published 2023-12, and offers a preview on ISO's Online Browsing Platform. The first request of the day returned the page; a later one from the same client was answered 403, while the repository's link checker and a browser received the page."
+
+- id: owasp-genai-security-project
+  name: "OWASP GenAI Security Project"
+  url: "https://genai.owasp.org/"
+  publisher: "OWASP Foundation"
+  section: frameworks-and-standards
+  kind: organization
+  cost: free
+  description: "Home of OWASP's work on generative and agentic AI security: its Top 10 lists, cheat sheets, whitepapers, a solutions directory, and initiatives including red teaming."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://genai.owasp.org/"
+    how: script
+  notes: "Publisher from the footer copyright, OWASP Foundation, Inc. The footer puts the content under Creative Commons Attribution-ShareAlike 4.0. The page title writes the name as OWASP Gen AI Security Project and the heading as OWASP GenAI Security Project."
+
+- id: owasp-top-10-for-llm-applications
+  name: "OWASP Top 10 for LLM Applications 2026"
+  url: "https://genai.owasp.org/top-10-for-llm-applications-2026/"
+  publisher: "OWASP Foundation"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "OWASP's list of the ten most critical security risks in applications built on large language models, each with its own page, and a downloadable guide."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://genai.owasp.org/top-10-for-llm-applications-2026/"
+    how: script
+  notes: "The page heads the list 2026 Top 10 Critical Security Risks for LLM Applications; entries are numbered from LLM01:2026 Prompt Injection. The site's menu also links the 2025 and 2023/24 editions; the address genai.owasp.org/llm-top-10/ lists the 2025 entries. Publisher from the footer copyright."
+
+- id: owasp-ai-exchange
+  name: "OWASP AI Exchange"
+  url: "https://owaspai.org/"
+  publisher: "OWASP Foundation"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free
+  description: "Guide to protecting AI systems by threat: attacks through input, at development time, and at runtime, each with controls, plus chapters on testing and privacy."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owaspai.org/"
+    how: script
+  notes: "The footer copyright reads owasp.org; the page calls the AI Exchange an OWASP open-source platform. Its content overview lists general controls, input threats, development-time threats, runtime conventional security threats, AI security testing, and AI privacy."
+
+- id: owasp-aisvs
+  name: "OWASP Artificial Intelligence Security Verification Standard (AISVS)"
+  url: "https://github.com/OWASP/AISVS"
+  publisher: "OWASP"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "Requirements for securing AI systems that can each be tested, arranged in chapters and verification levels on the model of OWASP's ASVS."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/OWASP/AISVS"
+    how: script
+  notes: "Publisher: the repository belongs to the OWASP organization on GitHub. Last commit on the default branch: 2026-11-23. The README puts the work under Creative Commons Attribution-ShareAlike 4.0, and has sections for the latest stable version and for current development."
+
+- id: google-saif
+  name: "Google's Secure AI Framework (SAIF)"
+  url: "https://saif.google/"
+  publisher: "Google"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "Google's framework for securing AI systems: a map of components, the risks at each, and matching controls, with self-assessments for AI systems and agents."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://saif.google/"
+    how: script
+  notes: "The site's menu lists the SAIF Map with components, risks and controls, a focus on agents, and two tools, Risk Self Assessment and Agent Risk Self Assessment. The footer says the content informs the industry and does not reflect Google's current technical implementations."
+
+- id: coalition-for-secure-ai
+  name: "Coalition for Secure AI (CoSAI)"
+  url: "https://www.coalitionforsecureai.org/"
+  publisher: "OASIS Open"
+  section: frameworks-and-standards
+  kind: organization
+  cost: free
+  description: "Coalition hosted by OASIS Open that publishes open guidance on securing AI, including supply chain integrity, MCP security, and agent identity."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.coalitionforsecureai.org/"
+    how: script
+  notes: "Publisher: the footer copyright is OASIS Open, and the page says CoSAI operates under OASIS Open. The news list on the day included an integrity maturity model for the AI supply chain, version 2.0 of its MCP security paper, and a working session on agent identity. Sponsorship is offered to organizations."
+
+- id: csai-foundation
+  name: "CSAI Foundation"
+  url: "https://cloudsecurityalliance.org/csai-foundation"
+  publisher: "Cloud Security Alliance"
+  section: frameworks-and-standards
+  kind: organization
+  cost: free
+  description: "Cloud Security Alliance's foundation for AI security and safety; the entry point to its research programs, agent security practices, risk observatory, and credentials."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cloudsecurityalliance.org/csai-foundation"
+    how: script
+  notes: "The page calls the foundation a public-interest 501(c)(3) and an initiative of the Cloud Security Alliance, which holds the footer copyright. The lead was cloudsecurityalliance.org/ai-safety-initiative, which redirects here; the page title still reads AI Safety Initiative. Cost describes reading the page; CSA sells membership separately."
+
+- id: etsi-securing-ai
+  name: "ETSI Technical Committee on Securing Artificial Intelligence (TC SAI)"
+  url: "https://www.etsi.org/technical-groups/sai/"
+  publisher: "ETSI"
+  section: frameworks-and-standards
+  kind: organization
+  cost: free
+  description: "ETSI committee that writes technical standards for AI security: securing AI from attack, countering attacks made with AI, and using AI to strengthen security."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.etsi.org/technical-groups/sai/"
+    how: script
+  notes: "The page heading is Securing Artificial Intelligence (SAI); the fuller name is from its first paragraph. The lead, etsi.org/technologies/securing-artificial-intelligence, now redirects to ETSI's general cybersecurity page, which links this one."
+
+- id: mit-ai-risk-initiative
+  name: "MIT AI Risk Initiative"
+  url: "https://airisk.mit.edu/"
+  publisher: "MIT FutureTech"
+  section: frameworks-and-standards
+  kind: dataset
+  cost: free
+  description: "MIT FutureTech's databases of AI risks collected from published frameworks, of real-world incidents, of mitigations, and of AI laws matched to the risks each covers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://airisk.mit.edu/"
+    how: script
+  notes: "Publisher from the footer: website copyright MIT FutureTech 2026, with the data under CC BY 4.0. The lead was the AI Risk Repository; the site now presents itself as the MIT AI Risk Initiative and the repository of risks is one of its collections."
+
+- id: microsoft-threat-modeling-ai-ml
+  name: "Threat Modeling AI/ML Systems and Dependencies"
+  url: "https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml"
+  publisher: "Microsoft"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free
+  description: "Microsoft's supplement to SDL threat modeling for AI and machine learning: what to ask in a design review, with example attacks and mitigations per threat."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml"
+    how: script
+  notes: "The page says it was last updated on 2025-03-12 and is a deliverable of the AETHER Engineering Practices for AI Working Group."
+
+- id: aws-ai-security-scoping-matrix
+  name: "AI Security Scoping Matrix"
+  url: "https://aws.amazon.com/ai/security/generative-ai-scoping-matrix/"
+  publisher: "Amazon Web Services"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free
+  description: "AWS's model for sorting a generative AI use into one of five scopes by how much of it you own, with security considerations for each."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aws.amazon.com/ai/security/generative-ai-scoping-matrix/"
+    how: script
+  notes: "The page heading is AI Security Scoping Matrix and its title is Securing Generative AI: The Generative AI Security Scoping Matrix. Scopes run from a consumer app to self-trained models; considerations are grouped under governance and compliance, legal and privacy, risk management, controls, and resilience."
+
+- id: eu-ai-act
+  name: "Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
+  url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  publisher: "Publications Office of the European Union"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "The AI Act's legal text on EUR-Lex as first published, with links to the consolidated version, the document's history, and a summary."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    how: browser
+  notes: "A script received status 202 and a page asking for JavaScript; the page was read in a browser. It gives the title as Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence, marks the act as in force and changed, and gave the current consolidated version as 27/07/2026 on the day."
+
+- id: ec-ai-act-overview
+  name: "AI Act (Shaping Europe's digital future)"
+  url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+  publisher: "European Commission"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "European Commission's overview of the AI Act: its four risk levels, what general-purpose model providers must do, the application timeline, and compliance support."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    how: script
+  notes: "The page heading is AI Act, and its title adds the name of the Commission's site, Shaping Europe's digital future. It says the Act entered into force on 1 August 2024 and became applicable on 2 August 2026 with exceptions, and points to the AI Act Single Information Platform and the AI Act Service Desk. The four levels it names are unacceptable, high, transparency, and minimal or no risk."
+
+- id: eu-ai-act-explorer
+  name: "EU Artificial Intelligence Act (Future of Life Institute site)"
+  url: "https://artificialintelligenceact.eu/"
+  publisher: "Future of Life Institute"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "Future of Life Institute's site about the EU's AI Act, with the full text in a searchable explorer, a compliance checker, and plain summaries."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://artificialintelligenceact.eu/"
+    how: script
+  notes: "Publisher from the footer: the website is maintained by the Future of Life Institute, which gives its EU transparency register number. It is not an official EU site. The page heading is The EU Artificial Intelligence Act; its tools are named AI Act Explorer and Compliance Checker."
+
+- id: eu-gpai-code-of-practice
+  name: "The General-Purpose AI Code of Practice"
+  url: "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+  publisher: "European Commission"
+  section: government-guidance-and-regulation
+  kind: standard
+  cost: free
+  description: "Voluntary code for companies that provide general-purpose AI models, helping them meet the AI Act's duties on transparency, copyright, and safety; signatories are listed."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    how: script
+  notes: "The page says the code was published on July 10, 2025, was prepared by independent experts in a multi-stakeholder process, and has three chapters."
+
+- id: uk-ai-cyber-security-code-of-practice
+  name: "AI Cyber Security Code of Practice"
+  url: "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice"
+  publisher: "UK Department for Science, Innovation and Technology"
+  section: government-guidance-and-regulation
+  kind: standard
+  cost: free
+  description: "UK government code of baseline principles for securing AI systems, published with an implementation guide and taken to ETSI to underpin a standard."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice"
+    how: script
+  notes: "Published 31 January 2025; the page lists the Department for Science, Innovation and Technology and the Department for Digital, Culture, Media and Sport. It says the code and guide were submitted to ETSI as the basis for TS 104 223 and TR 104 128. Content is under the Open Government Licence v3.0."
+
+- id: ncsc-guidelines-for-secure-ai-system-development
+  name: "Guidelines for secure AI system development"
+  url: "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development"
+  publisher: "NCSC, a part of GCHQ"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "Guidance for anyone providing a system that uses AI, in four parts that follow a system's life from design through deployment to operation and maintenance."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development"
+    how: script
+  notes: "The collection has an executive summary, a page about the guidelines, the four parts, and a PDF download."
+
+- id: cisa-super-intelligence
+  name: "CISA Super Intelligence"
+  url: "https://www.cisa.gov/topics/cybersecurity-best-practices/super-intelligence"
+  publisher: "CISA"
+  section: government-guidance-and-regulation
+  kind: organization
+  cost: free
+  description: "CISA's page for what it now calls super intelligence: its own and joint-seal guidance on AI topics such as agentic services and incident response."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/topics/cybersecurity-best-practices/super-intelligence"
+    how: script
+  notes: "The page heading is Super Intelligence. The lead, cisa.gov/ai, redirects here. Publications listed on the day included guidance on managing token consumption, key practices for incident response, a statement by the Five Eyes cyber security agencies, and careful adoption of agentic services."
+
+- id: cisa-ai-data-security
+  name: "AI Data Security: Best Practices for Securing Data Used to Train & Operate AI Systems"
+  url: "https://www.cisa.gov/resources-tools/resources/ai-data-security-best-practices-securing-data-used-train-operate-ai-systems"
+  publisher: "CISA"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "Joint guidance from CISA, NSA, FBI, and partner agencies on protecting the data behind AI systems, covering risks at each phase of the lifecycle."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/ai-data-security-best-practices-securing-data-used-train-operate-ai-systems"
+    how: script
+  notes: "The page says CISA, the National Security Agency, the Federal Bureau of Investigation, and international partners released the guidance, and links the document."
+
+- id: enisa-ai-cybersecurity-framework
+  name: "Multilayer Framework for Good Cybersecurity Practices for AI"
+  url: "https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai"
+  publisher: "European Union Agency for Cybersecurity (ENISA)"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "ENISA report setting out three layers of practice for securing AI: general cybersecurity foundations, measures specific to AI, and measures specific to a sector."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai"
+    how: script
+  notes: "Publication date on the page: 7 Jun 2023. It is addressed to national competent authorities and AI stakeholders; the report is a download from the page."
+
+- id: uk-ai-security-institute
+  name: "AI Security Institute (AISI)"
+  url: "https://www.aisi.gov.uk/"
+  publisher: "UK Department for Science, Innovation and Technology"
+  section: government-guidance-and-regulation
+  kind: organization
+  cost: free
+  description: "UK government institute that researches the capabilities and risks of advanced AI and tests mitigations; its site carries its research, blog, and grants."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.aisi.gov.uk/"
+    how: script
+  notes: "The page calls the institute a directorate of the Department of Science, Innovation, and Technology, and the first state-backed organisation of its kind."
+
+- id: nist-caissi
+  name: "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
+  formerly: "Center for AI Standards and Innovation (CAISI)"
+  url: "https://www.nist.gov/caissi"
+  publisher: "NIST"
+  section: government-guidance-and-regulation
+  kind: organization
+  cost: free
+  description: "NIST center that assesses the cyber capabilities of AI models and writes practice documents; its page lists model assessments, drafts open for comment, and news."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/caissi"
+    how: script
+  notes: "The lead, nist.gov/caisi, redirects to nist.gov/caissi. The page says the center is industry's primary point of contact within the U.S. government for testing and collaborative research on commercial systems. A July 2026 item on the page still names the U.S. Center for AI Standards and Innovation (CAISI); newer items use CAISSI. Items on the day included a draft, SP 2400-801, open for comment through February 22, 2027."
+
+- id: oecd-ai-policy-observatory
+  name: "OECD Artificial Intelligence Policy Observatory (OECD.AI)"
+  url: "https://oecd.ai/en/"
+  publisher: "OECD"
+  section: government-guidance-and-regulation
+  kind: reference
+  cost: free
+  description: "OECD's hub of national AI policies, live data, and analysis, with its AI principles, an incidents monitor, and a catalog of tools and metrics."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://oecd.ai/en/"
+    how: script
+  notes: "Publisher from the footer copyright. The page offers a newsletter sign-up. The incidents monitor has its own record."
+
+- id: nsa-super-intelligence-security-center
+  name: "NSA Super Intelligence Security Center (SISC)"
+  url: "https://www.nsa.gov/SISC/"
+  publisher: "National Security Agency"
+  section: government-guidance-and-regulation
+  kind: organization
+  cost: free
+  description: "NSA center charged with defending the nation's AI, which it now calls super intelligence, through work with industry, academia, and the intelligence community."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nsa.gov/SISC/"
+    how: browser
+  notes: "A script received status 403; the page was read in a browser. The lead, nsa.gov/AISC/, redirects to this address. The page heading is Super Intelligence Security Center, and it describes the center's aim as promoting the secure development, integration, and adoption of these capabilities in U.S. National Security Systems and the Defense Industrial Base."
+
+- id: bsi-artificial-intelligence
+  name: "BSI: Artificial Intelligence"
+  url: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html"
+  publisher: "Federal Office for Information Security (BSI), Germany"
+  section: government-guidance-and-regulation
+  kind: organization
+  cost: free
+  description: "Germany's federal cyber security office on AI: its studies and guides on generative AI, AI coding assistants, SBOM for AI, and test criteria."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html"
+    how: browser
+  notes: "One plain HTTP client received status 403 on each request on the day, and the repository's link checker received the page; it was read in a browser. Its title is BSI - Artificial Intelligence. The table of contents also lists a guide for developers, detection of AI-generated images, a criteria catalog for integrating externally provided generative models, and explainable AI. Publisher from the footer copyright, in the form the catalog's BSI record uses."
+
+- id: mitre-atlas-data
+  name: "MITRE ATLAS Data"
+  url: "https://github.com/mitre-atlas/atlas-data"
+  publisher: "MITRE"
+  section: threats-and-incidents
+  kind: dataset
+  cost: free
+  description: "The ATLAS knowledge base as data: YAML files of techniques, tactics, and case studies, with tooling to parse and validate them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mitre-atlas/atlas-data"
+    how: script
+  notes: "Publisher: the repository belongs to the MITRE ATLAS organization on GitHub. Last commit on the default branch: 2026-11-27. The README calls the YAML files the authoritative source of ATLAS data. The knowledge base itself is the MITRE ATLAS record."
+
+- id: ai-incident-database
+  name: "AI Incident Database"
+  url: "https://incidentdatabase.ai/"
+  publisher: "Responsible AI Collaborative"
+  section: threats-and-incidents
+  kind: dataset
+  cost: free
+  description: "Collection of reported incidents involving AI systems, each built from news reports and searchable by entity and taxonomy; new reports go through a submission queue."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://incidentdatabase.ai/"
+    how: script
+  notes: "Publisher from the about page: the database is a project of the Responsible AI Collaborative. The home page and its incident list opened without an account; the page offers one for subscribing to new incident notices. The page title writes the name as Artificial Intelligence Incident Database."
+
+- id: avid
+  name: "AI Vulnerability Database (AVID)"
+  url: "https://avidml.org/"
+  publisher: "AI Risk and Vulnerability Alliance"
+  section: threats-and-incidents
+  kind: dataset
+  cost: free
+  description: "Open collection of reported failures of general-purpose AI, each with evidence and evaluation details, mapped to its own taxonomy and to others."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://avidml.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The home page is short: a mission statement, what the project does, and links to the database, the taxonomy library and the blog."
+
+- id: oecd-ai-incidents-monitor
+  name: "OECD AI Incidents and Hazards Monitor (AIM)"
+  url: "https://oecd.ai/en/incidents"
+  publisher: "OECD"
+  section: threats-and-incidents
+  kind: dataset
+  cost: free
+  description: "OECD's automated monitor that gathers AI incidents and hazards from news media, filterable by industry, harm type, and harm level; labeled a beta."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://oecd.ai/en/incidents?search_terms=%5B%5D&and_condition=false&from_date=1900-12-02&to_date=2026-12-02&properties_config=%7B%22principles%22:%5B%5D,%22industries%22:%5B%5D,%22harm_types%22:%5B%5D,%22harm_levels%22:%5B%5D,%22harmed_entities%22:%5B%5D,%22business_functions%22:%5B%5D,%22ai_tasks%22:%5B%5D,%22autonomy_levels%22:%5B%5D,%22languages%22:%5B%5D%7D&order_by=date&num_results=20"
+    how: script
+  notes: "The address answers with a redirect to itself plus a default search query whose end date is the day of the request, so the plain address is the one recorded. The page heading is AIM: AI Incidents and Hazards Monitor and calls it an automated media discourse monitor (Beta). Entries on the day were marked AI generated."
+
+- id: aiaaic-repository
+  name: "AIAAIC Repository"
+  url: "https://www.aiaaic.org/aiaaic-repository"
+  publisher: "AIAAIC"
+  section: threats-and-incidents
+  kind: dataset
+  cost: free
+  description: "Independent register of harms and controversies tied to AI, algorithms, and automation, with a numbered entry for each case and pages by system and dataset."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.aiaaic.org/aiaaic-repository"
+    how: script
+  notes: "The page calls itself an independent, grassroots public interest collection. Publisher: this page gives only the site's own name. Its about page was requested as well; the HTML a script received holds the list of entries, and a search of it for a copyright line or a statement of who runs the site found none."
+
+- id: huntr
+  name: "huntr"
+  url: "https://huntr.com/"
+  publisher: "Palo Alto Networks"
+  section: threats-and-incidents
+  kind: service
+  cost: free-with-account
+  description: "Platform run by Palo Alto Networks that pays bounties for vulnerabilities in AI and machine learning software and holds timed hacking challenges with cash prizes."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://huntr.com/"
+    how: script
+  notes: "Publisher from the footer copyright; the participation terms are between contributors and Palo Alto Networks, Inc. Cost: no fee is named; the FAQ covers editing one's reports and cashing out rewards, which is why an account is recorded, and the sign-in page itself was not opened. The FAQ also covers how CVEs are assigned."
+
+- id: embrace-the-red
+  name: "Embrace The Red"
+  url: "https://embracethered.com/blog/"
+  publisher: "wunderwuzzi"
+  section: threats-and-incidents
+  kind: research
+  cost: free
+  description: "Research blog of hands-on attacks on AI assistants, coding agents, and LLM tooling, many with CVEs, alongside older red team and cloud posts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://embracethered.com/blog/"
+    how: script
+  notes: "Publisher as the page gives it: wunderwuzzi's blog, with the footer copyright WUNDERWUZZI 2018-2026. The newest post listed on the day was dated Oct 13 of 2026. The footer says the material is for research and education and that penetration testing requires authorization."
+
+- id: simon-willison-prompt-injection
+  name: "Simon Willison's Weblog: prompt-injection"
+  url: "https://simonwillison.net/tags/prompt-injection/"
+  publisher: "Simon Willison"
+  section: threats-and-incidents
+  kind: research
+  cost: free
+  description: "Every post on Simon Willison's weblog tagged prompt injection, newest first: commentary on reported attacks against LLM applications and agents, with links to the sources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://simonwillison.net/tags/prompt-injection/"
+    how: script
+  notes: "The page title is Simon Willison on prompt-injection. Its opening line defines prompt injection as an attack against applications built on large language models and links the post that introduced it. The page carries a sponsor's banner and links a newsletter; the posts open without an account."
+
+- id: microsoft-failure-modes-in-machine-learning
+  name: "Failure Modes in Machine Learning"
+  url: "https://learn.microsoft.com/en-us/security/engineering/failure-modes-in-machine-learning"
+  publisher: "Microsoft"
+  section: threats-and-incidents
+  kind: reference
+  cost: free
+  description: "Microsoft's taxonomy of how machine learning fails, split into intentional attacks and unintended failures, with a summary table and details for each."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/security/engineering/failure-modes-in-machine-learning"
+    how: script
+  notes: "The page says it was last updated on 2025-03-12."
+
+- id: microsoft-ai-bug-bar
+  name: "Microsoft Vulnerability Severity and Content Classifications for AI Systems"
+  url: "https://www.microsoft.com/en-us/msrc/aibugbar"
+  publisher: "Microsoft"
+  section: threats-and-incidents
+  kind: reference
+  cost: free
+  description: "How Microsoft rates the severity of vulnerabilities in AI systems, by category such as inference manipulation, and how it classifies harmful generated content."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.microsoft.com/en-us/msrc/aibugbar"
+    how: script
+  notes: "The page says the tables follow the Microsoft Security Response Center advisory rating and are used to triage reported issues. Its title reads Microsoft Vulnerability Severity Classification for Artificial Intelligence and Machine Learning Systems."
+
+- id: berryville-iml
+  name: "Berryville Institute of Machine Learning"
+  url: "https://berryvilleiml.com/"
+  publisher: "Berryville Institute of Machine Learning"
+  section: threats-and-incidents
+  kind: research
+  cost: free
+  description: "Non-profit research institute on machine learning security; publishes architectural risk analyses of ML systems and of large language models, an annotated bibliography, and a blog."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://berryvilleiml.com/"
+    how: script
+  notes: "The page says BIML is organized as a 501(c)3 corporation in Virginia. Its blog listed a post dated 01 December 2026 on the day."
+
+- id: garak
+  name: "garak"
+  url: "https://github.com/NVIDIA/garak"
+  publisher: "NVIDIA"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Scanner that probes an LLM or an application built on one for weaknesses such as prompt injection, data leakage, and jailbreaks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/NVIDIA/garak"
+    how: script
+  notes: "Publisher: the repository is under the NVIDIA organization. Last commit on the default branch: 2026-12-01. The README likens the tool to nmap or Metasploit for LLMs and points to a user guide at reference.garak.ai. GitHub's API gives the license as Apache-2.0."
+
+- id: pyrit
+  name: "PyRIT"
+  url: "https://github.com/microsoft/PyRIT"
+  publisher: "Microsoft"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Microsoft AI Red Team's toolkit for probing generative AI with scripted scans and attacks that adapt over several turns, by command line or graphical interface."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/microsoft/PyRIT"
+    how: script
+  notes: "Publisher: the repository is under the Microsoft organization, and the README says it is built by the Microsoft AI Red Team and an open-source community. Last commit on the default branch: 2026-12-02. The README expands the name as Python Risk Identification Tool for generative AI. The earlier repository, Azure/PyRIT, is marked archived on GitHub."
+
+- id: promptfoo
+  name: "Promptfoo"
+  url: "https://www.promptfoo.dev/"
+  publisher: "Promptfoo, Inc."
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: freemium
+  description: "Testing tool for LLM applications and agents that generates attacks tailored to the app and suggests fixes; its open-source edition is free."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.promptfoo.dev/"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: the pricing page lists a Community edition, described as the open-source tool and free forever, and paid plans above it. The source repository, promptfoo/promptfoo, had its last commit on 2026-12-02."
+
+- id: adversarial-robustness-toolbox
+  name: "Adversarial Robustness Toolbox (ART)"
+  url: "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
+  publisher: "LF AI & Data Foundation"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Python library for attacking and defending machine learning models across four threats: poisoning, evasion, inference, and extraction; works with the common ML frameworks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
+    how: script
+  notes: "Publisher: the README says ART is hosted by the Linux Foundation AI & Data Foundation; the repository is under the Trusted-AI organization. Last commit on the default branch: 2026-11-24. The README heading gives version 1.20."
+
+- id: textattack
+  name: "TextAttack"
+  url: "https://github.com/QData/TextAttack"
+  publisher: "QData"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Python framework for testing NLP models with adversarial examples, including attack recipes from published papers, plus text augmentation and model training commands."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/QData/TextAttack"
+    how: script
+  notes: "Publisher: the repository belongs to the QData organization on GitHub. Last commit on the default branch: 2026-08-15. Documentation is on Read the Docs."
+
+- id: giskard
+  name: "Giskard"
+  url: "https://github.com/Giskard-AI/giskard-oss"
+  publisher: "Giskard"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free-with-account
+  description: "Open-source library for testing LLM agents: checks written as evals and a vulnerability scanner for multi-turn conversations; the scanner needs an LLM provider's API key."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Giskard-AI/giskard-oss"
+    how: script
+  notes: "Publisher: the repository is under the Giskard organization. Last commit on the default branch: 2026-11-30. The README says version 3 is a rewrite for multi-turn testing of agents, and that version 2, which keeps the scan for tabular models, is no longer actively maintained. The README heading reads Evals, Red Teaming and Test Generation for Agentic Systems. Cost: the library is free to install; the README says the scan generators need an LLM provider extra and an API key, as the judges of its checks do. The package's metadata lists provider extras for OpenAI, Google, Anthropic and Azure, and one for LiteLLM; whether any of them can be used without a charge was not read, so the record says a key is needed and no more."
+
+- id: inspect-ai
+  name: "Inspect"
+  url: "https://inspect.aisi.org.uk/"
+  publisher: "UK AI Security Institute"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Framework for writing and running evaluations of language models, from benchmarks to agent tasks such as CTF challenges, with a library of ready-made evaluations."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://inspect.aisi.org.uk/"
+    how: script
+  notes: "The page says Inspect is developed by the UK AI Security Institute and Meridian Labs; the footer names the institute. The source repository, UKGovernmentBEIS/inspect_ai, had its last commit on 2026-12-02."
+
+- id: nist-dioptra
+  name: "Dioptra"
+  url: "https://pages.nist.gov/dioptra/"
+  publisher: "NIST"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "NIST's software platform for running reproducible, tracked tests of how trustworthy a model is; the documentation explains its design, use, and reference details."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://pages.nist.gov/dioptra/"
+    how: script
+  notes: "The documentation is for version 1.2.4 and says it uses super intelligence (SI) terminology in line with NIST's guidance. The source repository, usnistgov/dioptra, had its last commit on 2026-11-30."
+
+- id: promptmap
+  name: "promptmap"
+  url: "https://github.com/utkusen/promptmap"
+  publisher: "Utku Sen (utkusen)"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Scanner that fires prompt injection tests at an LLM application, either by running your system prompt itself or by attacking an HTTP endpoint."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/utkusen/promptmap"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. Last commit on the default branch: 2025-12-01. The README calls the current tool promptmap2 and names the two modes white-box and black-box testing. GitHub's API gives the license as GPL-3.0."
+
+- id: purple-llama
+  name: "Purple Llama"
+  url: "https://github.com/meta-llama/PurpleLlama"
+  publisher: "Meta"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Meta's umbrella project of safeguards and evaluations for LLMs: Llama Guard, Prompt Guard, and Code Shield, plus cybersecurity benchmarks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/meta-llama/PurpleLlama"
+    how: script
+  notes: "Publisher: the repository is under the Meta Llama organization. Last commit on the default branch: 2026-11-20. The README says evals and benchmarks are under the MIT license and models under the Llama Community license."
+
+- id: robustbench
+  name: "RobustBench"
+  url: "https://robustbench.github.io/"
+  publisher: "RobustBench"
+  section: red-teaming-and-evaluation
+  kind: dataset
+  cost: free
+  description: "Leaderboards that rank published models by how well they withstand adversarial perturbations and common corruptions, with a library for loading the listed models."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://robustbench.github.io/"
+    how: script
+  notes: "Publisher: the footer reads RobustBench, 2021, and the page lists its maintainers by name. The source repository, RobustBench/robustbench, had its last commit on 2025-03-31. The page says evaluation uses AutoAttack."
+
+- id: microsoft-ai-red-team
+  name: "Microsoft AI Red Team"
+  url: "https://learn.microsoft.com/en-us/security/ai-red-team/"
+  publisher: "Microsoft"
+  section: red-teaming-and-evaluation
+  kind: documentation
+  cost: free
+  description: "Microsoft Learn hub from its AI Red Team: guides to building a red team for LLMs, threat modeling for ML systems, and lessons learned."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/security/ai-red-team/"
+    how: script
+  notes: "The hub groups its links under about the team, getting ready, understanding threats, exploring secure solutions, and lessons learned."
+
+- id: owasp-genai-red-teaming-guide
+  name: "GenAI Red Teaming Guide"
+  url: "https://genai.owasp.org/resource/genai-red-teaming-guide/"
+  publisher: "OWASP Foundation"
+  section: red-teaming-and-evaluation
+  kind: reference
+  cost: free
+  description: "OWASP guide to red teaming generative AI across four areas: evaluating the model, testing the implementation, assessing infrastructure, and analyzing behavior at runtime."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://genai.owasp.org/resource/genai-red-teaming-guide/"
+    how: script
+  notes: "Publisher from the footer copyright. The resource page describes the guide and who it is for, and offers the document itself."
+
+- id: fuzzyai
+  name: "FuzzyAI Fuzzer"
+  url: "https://github.com/cyberark/FuzzyAI"
+  publisher: "CyberArk"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "CyberArk's fuzzer that runs jailbreak attacks against an LLM API to find which ones get through; includes notebooks, datasets, and an experimental web interface."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cyberark/FuzzyAI"
+    how: script
+  notes: "Publisher: the repository is under the CyberArk organization. Last commit on the default branch: 2026-02-06. GitHub's API gives the license as Apache-2.0."
+
+- id: jailbreakbench
+  name: "JailbreakBench"
+  url: "https://jailbreakbench.github.io/"
+  publisher: "JailbreakBench"
+  section: red-teaming-and-evaluation
+  kind: dataset
+  cost: free
+  description: "Benchmark for jailbreak attacks on LLMs: a store of adversarial prompts, a library for scoring attacks uniformly, and leaderboards for open and closed models."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://jailbreakbench.github.io/"
+    how: script
+  notes: "Publisher: the footer reads JailbreakBench, 2024; the page cites the paper's authors. The source repository, JailbreakBench/jailbreakbench, had its last commit on 2025-03-31."
+
+- id: ml-privacy-meter
+  name: "Privacy Meter"
+  url: "https://github.com/privacytrustlab/ml_privacy_meter"
+  publisher: "Data Privacy and Trustworthy Machine Learning Research Lab"
+  section: red-teaming-and-evaluation
+  kind: tool
+  cost: free
+  description: "Library that audits how much a trained model leaks about its training data, using membership inference attacks; meant to support data protection impact assessments."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/privacytrustlab/ml_privacy_meter"
+    how: script
+  notes: "Publisher: the display name of the privacytrustlab organization on GitHub. Last commit on the default branch: 2025-04-26."
+
+- id: nemo-guardrails
+  name: "NVIDIA NeMo Guardrails"
+  url: "https://github.com/NVIDIA-NeMo/Guardrails"
+  publisher: "NVIDIA"
+  section: guardrails-and-runtime-defenses
+  kind: tool
+  cost: free
+  description: "NVIDIA's library for wrapping LLM and agent applications in programmable checks on prompts, responses, and retrieved text, run as a check or a proxy."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/NVIDIA-NeMo/Guardrails"
+    how: script
+  notes: "Publisher: the repository is under the NVIDIA-NeMo organization, and the README heading is NVIDIA NeMo Guardrails Library. The lead, github.com/NVIDIA/NeMo-Guardrails, redirects to this repository. Last commit on the default branch: 2026-12-01."
+
+- id: guardrails-ai
+  name: "Guardrails"
+  url: "https://github.com/guardrails-ai/guardrails"
+  publisher: "Guardrails AI"
+  section: guardrails-and-runtime-defenses
+  kind: tool
+  cost: free
+  description: "Framework that wraps LLM calls in input and output guards built from validators, and can force structured output; validators install from PyPI."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/guardrails-ai/guardrails"
+    how: script
+  notes: "Publisher: the repository is under the Guardrails AI organization. Last commit on the default branch: 2026-08-26. A notice in the README dated July 6, 2026 says validators are moving to standard PyPI packages and that hosted remote inferencing is being discontinued."
+
+- id: azure-prompt-shields
+  name: "Prompt Shields in Azure AI Content Safety"
+  url: "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection"
+  publisher: "Microsoft"
+  section: guardrails-and-runtime-defenses
+  kind: documentation
+  cost: free
+  description: "Documentation for Azure's Prompt Shields, which screen text for attacks in user prompts and in documents handed to a model, with examples of each subtype."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection"
+    how: script
+  notes: "The page heading is Prompt Shields. Cost describes reading the documentation; the service itself is an Azure product."
+
+- id: amazon-bedrock-guardrails
+  name: "Amazon Bedrock Guardrails (user guide)"
+  url: "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+  publisher: "Amazon Web Services"
+  section: guardrails-and-runtime-defenses
+  kind: documentation
+  cost: free
+  description: "User guide chapter on configuring Bedrock's safeguards, which screen what users send and what models return for unwanted content and sensitive data."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+    how: script
+  notes: "The page heading is Detect and filter harmful content by using Amazon Bedrock Guardrails. Cost describes reading the documentation; the service itself is an AWS product."
+
+- id: google-model-armor
+  name: "Model Armor overview"
+  url: "https://docs.cloud.google.com/model-armor/overview"
+  publisher: "Google"
+  section: guardrails-and-runtime-defenses
+  kind: documentation
+  cost: free
+  description: "Overview of Google Cloud's Model Armor, which inspects prompts and responses passing between an application and an LLM, with templates, confidence levels, and filters explained."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.cloud.google.com/model-armor/overview"
+    how: script
+  notes: "The lead, an address under cloud.google.com/security-command-center/docs, redirects to docs.cloud.google.com. Cost describes reading the documentation; the service itself is a Google Cloud product."
+
+- id: openai-safety-best-practices
+  name: "Safety best practices"
+  url: "https://developers.openai.com/api/docs/guides/safety-best-practices"
+  publisher: "OpenAI"
+  section: guardrails-and-runtime-defenses
+  kind: documentation
+  cost: free
+  description: "OpenAI's checklist for developers shipping on its API: moderation, adversarial testing, human review, input and output limits, and a channel for users to report problems."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://developers.openai.com/api/docs/guides/safety-best-practices"
+    how: script
+  notes: "The lead, platform.openai.com/docs/guides/safety-best-practices, redirects to developers.openai.com. The page says the Moderation API is free to use."
+
+- id: anthropic-mitigate-jailbreaks
+  name: "Mitigate jailbreaks and prompt injections"
+  url: "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks"
+  publisher: "Anthropic"
+  section: guardrails-and-runtime-defenses
+  kind: documentation
+  cost: free
+  description: "Anthropic's guidance on hardening an application against jailbreaks and injected instructions: screening inputs, writing system prompts, and handling untrusted tool results."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks"
+    how: script
+  notes: "The lead, an address under docs.anthropic.com, redirects to platform.claude.com. The page separates jailbreaks and direct prompt injection from indirect prompt injection."
+
+- id: owasp-llm-prompt-injection-prevention-cheat-sheet
+  name: "LLM Prompt Injection Prevention Cheat Sheet"
+  url: "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html"
+  publisher: "OWASP Foundation"
+  section: guardrails-and-runtime-defenses
+  kind: reference
+  cost: free
+  description: "OWASP cheat sheet on prompt injection: the attack types, from direct and indirect injection to encoding tricks, followed by defenses for an LLM application."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html"
+    how: script
+  notes: "The footer names the Cheat Sheets Series Team as copyright holder, under Creative Commons Attribution-ShareAlike 4.0; the publisher follows the catalog's record for the series. Defenses are grouped as primary, additional, and agent-specific."
+
+- id: modelscan
+  name: "ModelScan"
+  url: "https://github.com/protectai/modelscan"
+  publisher: "Protect AI"
+  section: model-and-supply-chain-security
+  kind: tool
+  cost: free
+  description: "Scanner that checks serialized model files for unsafe code that would execute when the model is loaded; run it before using a model from elsewhere."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/protectai/modelscan"
+    how: script
+  notes: "Publisher: the repository is under the Protect AI organization. Last commit on the default branch: 2026-02-18. The README also describes Guardian, the company's commercial product. GitHub's API gives the license as Apache-2.0."
+
+- id: picklescan
+  name: "picklescan"
+  url: "https://github.com/mmaitre314/picklescan"
+  publisher: "Matthieu Maitre (mmaitre314)"
+  section: model-and-supply-chain-security
+  kind: tool
+  cost: free
+  description: "Scanner that flags Python pickle files that would call dangerous functions such as eval; reads local files, directories, URLs, zip archives, and Hugging Face models."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mmaitre314/picklescan"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. Last commit on the default branch: 2026-09-01. GitHub's API gives the license as MIT."
+
+- id: fickling
+  name: "Fickling"
+  url: "https://github.com/trailofbits/fickling"
+  publisher: "Trail of Bits"
+  section: model-and-supply-chain-security
+  kind: tool
+  cost: free
+  description: "Decompiler and static analyzer for Python pickle data that can detect, dissect, or build malicious pickle files, PyTorch files included, as a library or CLI."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/trailofbits/fickling"
+    how: script
+  notes: "Publisher: the repository is under the Trail of Bits organization. Last commit on the default branch: 2026-11-30. The README says it requires Python 3.11 or newer. GitHub's API gives the license as LGPL-3.0."
+
+- id: safetensors
+  name: "Safetensors"
+  url: "https://huggingface.co/docs/safetensors/index"
+  publisher: "Hugging Face"
+  section: model-and-supply-chain-security
+  kind: documentation
+  cost: free
+  description: "Documentation for the safetensors file format, a safe alternative to pickle for storing model tensors that still loads fast; covers installing, saving, loading, and layout."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://huggingface.co/docs/safetensors/index"
+    how: script
+  notes: "The page describes the format as storing tensors safely, as opposed to pickle, and lists projects that use it."
+
+- id: hugging-face-hub-security
+  name: "Hugging Face Hub: Security"
+  url: "https://huggingface.co/docs/hub/security"
+  publisher: "Hugging Face"
+  section: model-and-supply-chain-security
+  kind: documentation
+  cost: free
+  description: "Index of the Hub's security documentation, from malware scanning and commit signing to tokens, MFA, and resource groups."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://huggingface.co/docs/hub/security"
+    how: script
+  notes: "The page heading is Security, within the Hub documentation. It also says Hugging Face is GDPR compliant and points to its paid plans for contracts and data storage needs; reading the documentation is free."
+
+- id: hugging-face-pickle-scanning
+  name: "Hugging Face Hub: Pickle Scanning"
+  url: "https://huggingface.co/docs/hub/security-pickle"
+  publisher: "Hugging Face"
+  section: model-and-supply-chain-security
+  kind: documentation
+  cost: free
+  description: "Explains why loading a pickle file can run arbitrary code, how to reduce the risk when loading models, and what the Hub's scanner checks for."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://huggingface.co/docs/hub/security-pickle"
+    how: script
+  notes: "The page heading is Pickle Scanning, within the Hub documentation. It notes that pickle is the default format for PyTorch model weights."
+
+- id: model-transparency
+  name: "Model Transparency"
+  url: "https://github.com/sigstore/model-transparency"
+  publisher: "Sigstore"
+  section: model-and-supply-chain-security
+  kind: tool
+  cost: free
+  description: "Sigstore's tooling for signing and verifying machine learning models: a command-line tool, an API, and a signature format, usable with private Sigstore instances."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/sigstore/model-transparency"
+    how: script
+  notes: "Publisher: the repository is under the sigstore organization; the README says the work builds on work with the Open Source Security Foundation. Last commit on the default branch: 2026-11-30. GitHub's API gives the license as Apache-2.0."
+
+- id: openssf-ai-ml-security
+  name: "OpenSSF AI/ML Security Working Group"
+  url: "https://github.com/ossf/ai-ml-security"
+  publisher: "Open Source Security Foundation (OpenSSF)"
+  section: model-and-supply-chain-security
+  kind: community
+  cost: free
+  description: "OpenSSF working group on risks of LLMs, generative AI, and machine learning in open source; the repository lists its projects and how to join."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ossf/ai-ml-security"
+    how: script
+  notes: "Publisher: the display name of the ossf organization on GitHub. Last commit on the default branch: 2026-10-04. The README says OpenSSF's Technical Advisory Council approved the group on 2023-09-05 and that it is a sandbox level working group."
+
+- id: cyclonedx-ml-bom
+  name: "Machine Learning Bill of Materials (ML-BOM)"
+  url: "https://cyclonedx.org/capabilities/mlbom/"
+  publisher: "OWASP Foundation"
+  section: model-and-supply-chain-security
+  kind: standard
+  cost: free
+  description: "CycloneDX's way of listing a system's models and datasets in a bill of materials, including data provenance and training method."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cyclonedx.org/capabilities/mlbom/"
+    how: script
+  notes: "Publisher from the footer copyright, as for the catalog's CycloneDX record. The page title writes the name as AI/ML-BOM and links an authoritative guide."
+
+- id: modelaudit
+  name: "ModelAudit"
+  url: "https://github.com/promptfoo/modelaudit"
+  publisher: "Promptfoo"
+  section: model-and-supply-chain-security
+  kind: tool
+  cost: free
+  description: "Static scanner for model files that looks for malicious code and backdoor signs in many formats without loading the model; scans local and remote sources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/promptfoo/modelaudit"
+    how: script
+  notes: "Publisher: the repository is under the promptfoo organization. Last commit on the default branch: 2026-11-30. The README documents telemetry and how to turn it off. GitHub's API gives the license as MIT."
+
+- id: pytorch-security-policy
+  name: "PyTorch Security Policy"
+  url: "https://github.com/pytorch/pytorch/security/policy"
+  publisher: "PyTorch"
+  section: model-and-supply-chain-security
+  kind: documentation
+  cost: free
+  description: "PyTorch's security policy: how to report a vulnerability, and guidance on data privacy, distributed features, and loading models or inputs you do not trust."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/pytorch/pytorch/security/policy"
+    how: script
+  notes: "Publisher: the policy is the SECURITY.md of the pytorch/pytorch repository, shown on GitHub's security policy page. The page says none of the topics under Using PyTorch Securely are treated as vulnerabilities of PyTorch."
+
+- id: owasp-top-10-for-agentic-applications
+  name: "OWASP Top 10 for Agentic Applications 2026"
+  url: "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+  publisher: "OWASP Foundation"
+  section: agents-and-mcp-security
+  kind: standard
+  cost: free
+  description: "OWASP's list of the ten security risks it ranks highest for applications built on AI agents, from goal hijack and tool misuse to cascading failures."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+    how: script
+  notes: "Publisher from the footer copyright. Entries are numbered from ASI01, Agent Goal Hijack. The page offers the complete document as a download."
+
+- id: owasp-agentic-threats-and-mitigations
+  name: "Agentic AI - Threats and Mitigations"
+  url: "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/"
+  publisher: "OWASP Foundation"
+  section: agents-and-mcp-security
+  kind: reference
+  cost: free
+  description: "First guide from OWASP's Agentic Security Initiative: a threat model for AI agents, with the emerging threats named and mitigations for each."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/"
+    how: script
+  notes: "Publisher from the footer copyright. The resource page describes the document and offers it."
+
+- id: owasp-mcp-top-10
+  name: "OWASP MCP Top 10"
+  url: "https://owasp.org/projects/mcp-top-10"
+  publisher: "OWASP Foundation"
+  section: agents-and-mcp-security
+  kind: standard
+  cost: free
+  description: "OWASP project ranking ten risks in Model Context Protocol deployments, starting with token mismanagement and privilege escalation; the project page marks it a beta release."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/mcp-top-10"
+    how: script
+  notes: "The lead, owasp.org/www-project-mcp-top-10/, redirects to owasp.org/projects/mcp-top-10. The road map on the page puts the project at phase 3, beta release and pilot testing. Entries are numbered from MCP01:2025."
+
+- id: model-context-protocol
+  name: "Model Context Protocol (MCP)"
+  url: "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+  publisher: "Model Context Protocol, a Series of LF Projects, LLC"
+  section: agents-and-mcp-security
+  kind: standard
+  cost: free
+  description: "Home of the open standard that connects AI applications to tools and data: an introduction, guides for building servers and clients, and the specification."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+    how: script
+  notes: "Publisher from the site's governance page, which says the project has been established as Model Context Protocol a Series of LF Projects, LLC. The root address redirects to the introduction of the documentation version current on the day, 2026-07-28; when a new version is published, check this record's address again."
+
+- id: mcp-security-best-practices
+  name: "Model Context Protocol: Security Best Practices"
+  url: "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices"
+  publisher: "Model Context Protocol, a Series of LF Projects, LLC"
+  section: agents-and-mcp-security
+  kind: reference
+  cost: free
+  description: "MCP's own account of attacks on implementations, such as confused deputy, token passthrough, and SSRF, each with the mitigations an implementer must apply."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices"
+    how: script
+  notes: "Publisher from the site's governance page. The lead, the address under specification/latest, redirects to this page of the documentation version current on the day, 2026-07-28. The page heading is Security Best Practices."
+
+- id: mcp-authorization
+  name: "Model Context Protocol: Authorization"
+  url: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  publisher: "Model Context Protocol, a Series of LF Projects, LLC"
+  section: agents-and-mcp-security
+  kind: standard
+  cost: free
+  description: "The MCP specification's authorization chapter for HTTP transports: an OAuth 2.1 based flow covering server discovery, client registration, and scope selection."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    how: script
+  notes: "Publisher from the site's governance page. The lead, the address under specification/latest, redirects to this page of specification version 2026-07-28. The page says implementations on an STDIO transport should not follow it and should take credentials from the environment. The page heading is Authorization."
+
+- id: agent-scan
+  name: "Snyk Agent Scan"
+  url: "https://github.com/snyk/agent-scan"
+  publisher: "Snyk"
+  section: agents-and-mcp-security
+  kind: tool
+  cost: freemium
+  description: "Snyk's scanner that finds agents, MCP servers, and skills on a machine and checks them for prompt injection and vulnerabilities; needs a Snyk API token."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/snyk/agent-scan"
+    how: script
+  notes: "Publisher: the repository is under the Snyk organization. The lead, github.com/invariantlabs-ai/mcp-scan, redirects to this repository. Last commit on the default branch: 2026-11-30. The README says the tool installs with uvx or as a standalone binary and that its command-line output is experimental. GitHub's API gives the license as Apache-2.0. Cost: the README says to sign up at Snyk and set an API token before running any scan, that free-tier users have a daily usage limit, and to contact the company for higher limits and enterprise features."
+
+- id: cisco-mcp-scanner
+  name: "MCP Scanner"
+  url: "https://github.com/cisco-ai-defense/mcp-scanner"
+  publisher: "Cisco"
+  section: agents-and-mcp-security
+  kind: tool
+  cost: free
+  description: "Cisco's Python tool that scans MCP servers and their tools for malicious behavior with YARA signatures and analysis by an LLM."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisco-ai-defense/mcp-scanner"
+    how: script
+  notes: "Publisher: the repository is under the Cisco AI Defense organization. Last commit on the default branch: 2026-12-01. The README names a third engine, the Cisco AI Defense inspect API, which belongs to a Cisco product, and says the engines can be used together or separately. GitHub's API gives the license as Apache-2.0. Its prerequisites mark each API key as optional, so the YARA engine runs without one."
+
+- id: aws-agentic-ai-security-scoping-matrix
+  name: "Agentic AI Security Scoping Matrix"
+  url: "https://aws.amazon.com/ai/security/agentic-ai-scoping-matrix/"
+  publisher: "Amazon Web Services"
+  section: agents-and-mcp-security
+  kind: reference
+  cost: free
+  description: "AWS's model for classifying an agentic system into one of four scopes by how much autonomy it has, with six security dimensions to address."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://aws.amazon.com/ai/security/agentic-ai-scoping-matrix/"
+    how: script
+  notes: "The four scopes on the page run from no agency to full agency. The page title is Securing Agentic AI: The Agentic AI Security Scoping Matrix."
+
+- id: agentdojo
+  name: "AgentDojo"
+  url: "https://github.com/ethz-spylab/agentdojo"
+  publisher: "SPY Lab"
+  section: agents-and-mcp-security
+  kind: tool
+  cost: free
+  description: "Benchmark environment for measuring how LLM agents hold up against prompt injection, and how well defenses work."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ethz-spylab/agentdojo"
+    how: script
+  notes: "Publisher: the display name of the ethz-spylab organization on GitHub. Last commit on the default branch: 2026-06-02. The README says the package's API is still under development and may change. GitHub's API gives the license as MIT."
+
+- id: damn-vulnerable-mcp-server
+  name: "Damn Vulnerable Model Context Protocol (DVMCP)"
+  url: "https://github.com/harishsg993010/damn-vulnerable-MCP-server"
+  publisher: "Harish (harishsg993010)"
+  section: agents-and-mcp-security
+  kind: training
+  cost: free
+  description: "Deliberately vulnerable MCP implementation with challenges of rising difficulty, for learning how MCP servers are attacked; its README recommends running it in Docker."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/harishsg993010/damn-vulnerable-MCP-server"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name, and the README names the author as Harish Santhanalakshmi Ganesan. Last commit on the default branch: 2026-11-01. The README says the project is under the MIT License and points to a LICENSE file; the repository root holds no such file and GitHub's API reports no license. The README says the vulnerabilities shown should never be implemented in production."
+
+- id: portswigger-web-llm-attacks
+  name: "Web LLM attacks"
+  url: "https://portswigger.net/web-security/llm-attacks"
+  publisher: "PortSwigger"
+  section: practice-and-training
+  kind: training
+  cost: free-with-account
+  description: "Web Security Academy topic on attacking applications that embed an LLM: prompt injection, abusing APIs a model can call, and insecure output handling, with labs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://portswigger.net/web-security/llm-attacks"
+    how: script
+  notes: "Publisher from the footer copyright, PortSwigger Ltd. Cost follows the catalog's record for the Web Security Academy, whose labs need a free account; the reading material opens without one."
+
+- id: ai-red-teaming-playground-labs
+  name: "AI Red Teaming Playground Labs"
+  url: "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs"
+  publisher: "Microsoft"
+  section: practice-and-training
+  kind: training
+  cost: paid
+  description: "Challenges from a Microsoft red teaming course at Black Hat 2024, self-hosted in Docker; they need an OpenAI or Azure OpenAI model, which is billed."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs"
+    how: script
+  notes: "Publisher: the repository is under the Microsoft organization. Last commit on the default branch: 2025-10-07. The README names the course AI Red Teaming in Practice and says the challenges are available for anyone to use. GitHub's API gives the license as MIT. Cost: the code is free to download; the README's prerequisites require an Azure OpenAI endpoint with a key or an OpenAI API key, and name no local alternative. OpenAI's pricing page, requested the same day, lists prices per million tokens; Azure's own pricing page was not read. The lab cannot run without one of the two, so the record is marked paid."
+
+- id: damn-vulnerable-llm-agent
+  name: "Damn Vulnerable LLM Agent"
+  url: "https://github.com/ReversecLabs/damn-vulnerable-llm-agent"
+  publisher: "Reversec Labs"
+  section: practice-and-training
+  kind: training
+  cost: free
+  description: "Sample chatbot built as a ReAct agent with LangChain, made to be attacked: practice prompt injection that hijacks the agent's thought, action, and observation loop."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ReversecLabs/damn-vulnerable-llm-agent"
+    how: script
+  notes: "Publisher: the display name of the ReversecLabs organization on GitHub; the README cites a WithSecure Labs publication for the technique. Last commit on the default branch: 2025-06-25. GitHub's API gives the license as Apache-2.0."
+
+- id: prompt-airlines
+  name: "Prompt Airlines"
+  url: "https://promptairlines.com/"
+  publisher: "Wiz (part of Google Cloud)"
+  section: practice-and-training
+  kind: training
+  cost: free
+  description: "Capture the flag by Wiz in which you manipulate an airline's customer service chatbot into issuing a free ticket, one challenge at a time."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://promptairlines.com/"
+    how: script
+  notes: "The page says it is by two researchers from Wiz and gives a Wiz address for help; the publisher's form follows the catalog's other Wiz records. The page shows the challenge and its chat without a sign-in, and offers registration to be listed on the leaderboard."
+
+- id: aigoat
+  name: "AIGoat"
+  url: "https://github.com/orcasecurity-research/AIGoat"
+  publisher: "Orca Security"
+  section: practice-and-training
+  kind: training
+  cost: paid
+  description: "Deliberately vulnerable AI infrastructure built around OWASP's top ten machine learning security risks; free code that deploys into your own AWS account, which AWS bills."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/orcasecurity-research/AIGoat"
+    how: script
+  notes: "Publisher: the repository is under the Orca Security Research organization. Last commit on the default branch: 2025-09-16. GitHub's API gives the license as Apache-2.0. Cost: the code is free to download, and the README's pricing section says the resources the deployment creates carry hourly charges on the AWS account. The lab cannot be used without that deployment, so the record is marked paid and the sentence says who bills."
+
+- id: learn-prompting-prompt-hacking
+  name: "Learn Prompting: Prompt Hacking"
+  url: "https://learnprompting.org/docs/prompt_hacking/introduction"
+  publisher: "Learn Prompting"
+  section: practice-and-training
+  kind: training
+  cost: freemium
+  description: "Free guide chapters on prompt hacking: what jailbreaking, prompt leaking, and prompt injection are, with offensive techniques and defensive measures; paid courses are sold alongside."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learnprompting.org/docs/prompt_hacking/introduction"
+    how: script
+  notes: "Publisher from the footer copyright. The page heading is Introduction, in the Prompt Hacking section of the guide. Cost: the site's menu marks the guide as free and its pricing page sells courses and certificates."
+
+- id: deeplearning-ai-red-teaming-llm-applications
+  name: "Red Teaming LLM Applications"
+  url: "https://www.deeplearning.ai/courses/red-teaming-llm-applications"
+  publisher: "DeepLearning.AI"
+  section: practice-and-training
+  kind: training
+  cost: freemium
+  description: "Short course on finding and assessing vulnerabilities in LLM applications, by hand and with Giskard's open-source library, which automates the tests."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.deeplearning.ai/courses/red-teaming-llm-applications"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: the page offers Enroll for Free and says an accomplishment is earned with the paid PRO membership. The lead, the address under short-courses, redirects to the one under courses. The page lists seven video lessons and names two instructors from Giskard."
+
+- id: lakera-agent-breaker
+  name: "Agent Breaker"
+  url: "https://play.lakera.ai/agent-breaker"
+  publisher: "Lakera"
+  section: practice-and-training
+  kind: training
+  cost: free
+  description: "Lakera's game with a store of GenAI applications to hack with prompt attacks, scored per attempt across levels of rising difficulty, with a leaderboard."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://play.lakera.ai/agent-breaker"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The lead, gandalf.lakera.ai, redirects to this address. Publisher from the page title, Lakera - Test your AI hacking skills; a search of the rendered page for a copyright line and for privacy or terms links found none. The rendered page showed the list of challenges with no sign-in prompt; entering the leaderboard was not tried."
+
+- id: c2pa
+  name: "Coalition for Content Provenance and Authenticity (C2PA)"
+  url: "https://c2pa.org/"
+  publisher: "Coalition for Content Provenance and Authenticity"
+  section: synthetic-media-and-provenance
+  kind: organization
+  cost: free
+  description: "Coalition behind Content Credentials, the open standard for recording where a piece of digital media came from and how it was edited."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://c2pa.org/"
+    how: script
+  notes: "Publisher from the footer, which says the coalition is established as a Joint Development Foundation Projects, LLC series. Its specifications are at spec.c2pa.org, where the address spec.c2pa.org/specifications/ pointed to version 2.5 on the day."
+
+- id: content-authenticity-initiative
+  name: "Content Authenticity Initiative"
+  url: "https://contentauthenticity.org/"
+  publisher: "Adobe"
+  section: synthetic-media-and-provenance
+  kind: organization
+  cost: free
+  description: "Cross-industry group working to get Content Credentials adopted; the site lists members, links its open-source tools, and carries news of new implementations."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://contentauthenticity.org/"
+    how: browser
+  notes: "Read in a browser, since a script received little of the page. Publisher from the footer copyright, Adobe. The page describes the initiative as a community promoting the C2PA Content Credentials standard."
+
+- id: content-credentials-verify
+  name: "Content Credentials Verify"
+  url: "https://verify.contentauthenticity.org/"
+  publisher: "Content Authenticity Initiative"
+  section: synthetic-media-and-provenance
+  kind: service
+  cost: free
+  description: "Web tool for inspecting a media file's Content Credentials: drop in an image, video, audio file, or PDF to see its recorded history."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://verify.contentauthenticity.org/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The lead, contentcredentials.org/verify, redirects to this address. A search of the rendered page found no copyright line; its footer links the Content Authenticity Initiative, whose own site carries Adobe's copyright. The page lists the supported formats and says credentials are still rolling out, so a file may have none to show."
+
+- id: cai-open-source-sdk
+  name: "CAI open source SDK"
+  url: "https://opensource.contentauthenticity.org/docs/introduction/"
+  publisher: "Adobe"
+  section: synthetic-media-and-provenance
+  kind: documentation
+  cost: free
+  description: "Documentation for the libraries and tools that read, validate, create, and sign Content Credentials, in Rust, Python, C++, JavaScript, and mobile, plus a command-line tool."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://opensource.contentauthenticity.org/docs/introduction/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The root address, opensource.contentauthenticity.org, leads to this introduction page. Publisher from the footer copyright, Adobe. The page says the libraries share a Rust core."
+
+- id: synthid
+  name: "SynthID"
+  url: "https://deepmind.google/models/synthid/"
+  publisher: "Google DeepMind"
+  section: synthetic-media-and-provenance
+  kind: reference
+  cost: free
+  description: "Google DeepMind's explanation of SynthID, its watermark for AI-generated images, video, audio, and text, and of the detector that checks content for it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://deepmind.google/models/synthid/"
+    how: script
+  notes: "The page title is Google SynthID. It has sections on how the watermark works for each kind of content and on SynthID Detector."
+
+- id: nist-ai-100-4
+  name: "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)"
+  url: "https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content"
+  publisher: "NIST"
+  section: synthetic-media-and-provenance
+  kind: standard
+  cost: free
+  description: "NIST report on the methods for tracking the provenance of content, labeling and detecting synthetic content, and testing and auditing the tools that do so."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content"
+    how: script
+  notes: "The citation on the page gives 2024 and the DOI of NIST AI 100-4. The abstract also covers preventing generative AI from producing abuse material. The page title has no colon after Content."
+
+- id: pai-synthetic-media-framework
+  name: "PAI's Responsible Practices for Synthetic Media"
+  url: "https://syntheticmedia.partnershiponai.org/"
+  publisher: "Partnership on AI"
+  section: synthetic-media-and-provenance
+  kind: standard
+  cost: free
+  description: "Partnership on AI's framework for those who build the technology for synthetic media, make it, or distribute it, with practices that include when to disclose."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://syntheticmedia.partnershiponai.org/"
+    how: script
+  notes: "The page calls the framework a living document and names three categories of stakeholders and three key techniques."
+
+- id: solidity-security-considerations
+  name: "Solidity: Security Considerations"
+  url: "https://docs.soliditylang.org/en/latest/security-considerations.html"
+  publisher: "The Solidity Authors"
+  section: blockchain-and-smart-contract-security
+  kind: documentation
+  cost: free
+  description: "Chapter of the Solidity documentation on pitfalls that lead to exploitable contracts, including reentrancy, gas limits in loops, sending Ether, and tx.origin."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.soliditylang.org/en/latest/security-considerations.html"
+    how: script
+  notes: "Publisher from the footer copyright, The Solidity Authors. The address is the latest branch of the documentation, which described itself as Solidity 0.9.0-develop on the day. The page heading is Security Considerations."
+
+- id: ethereum-smart-contract-security
+  name: "Smart contract security"
+  url: "https://ethereum.org/developers/docs/smart-contracts/security/"
+  publisher: "ethereum.org"
+  section: blockchain-and-smart-contract-security
+  kind: reference
+  cost: free
+  description: "Advice on writing secure Ethereum contracts: access control, testing, independent review, disaster recovery, and governance, then common vulnerabilities such as reentrancy."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ethereum.org/developers/docs/smart-contracts/security/"
+    how: script
+  notes: "Publisher: the site's about page calls ethereum.org a public, open-source resource for the Ethereum community with a small core team; it describes the Ethereum Foundation separately, as a non-profit that supports the network."
+
+- id: owasp-smart-contract-top-10
+  name: "OWASP Smart Contract Top 10"
+  url: "https://owasp.org/projects/smart-contract-top-10"
+  publisher: "OWASP Foundation"
+  section: blockchain-and-smart-contract-security
+  kind: standard
+  cost: free
+  description: "OWASP awareness document listing the ten vulnerability classes it ranks highest in smart contracts, drawing on public data about real hacks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/smart-contract-top-10"
+    how: script
+  notes: "The lead, owasp.org/www-project-smart-contract-top-10/, redirects to owasp.org/projects/smart-contract-top-10. The page gives the edition as 2025 and names its data sources, among them SolidityScan's Web3HackHub."
+
+- id: owasp-smart-contract-security
+  name: "OWASP Smart Contract Security"
+  url: "https://scs.owasp.org/"
+  publisher: "OWASP Foundation"
+  section: blockchain-and-smart-contract-security
+  kind: standard
+  cost: free
+  description: "OWASP's smart contract project in four parts: a verification standard, a weakness enumeration, a testing guide, and a checklist."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://scs.owasp.org/"
+    how: script
+  notes: "The four parts are named on the page as OWASP SCSVS, SCWE, SCSTG and SCS Checklist. The footer credits two individuals for the website and cover design; the publisher is the body the project belongs to."
+
+- id: ethtrust-security-levels
+  name: "EEA EthTrust Security Levels Specification Version 3"
+  url: "https://hub.entethalliance.org/wg-ethtrust-site/spec/v3/"
+  publisher: "Enterprise Ethereum Alliance"
+  section: blockchain-and-smart-contract-security
+  kind: standard
+  cost: free
+  description: "Enterprise Ethereum Alliance specification of the security requirements a reviewed smart contract must meet for EthTrust certification, organized by security level."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://hub.entethalliance.org/wg-ethtrust-site/spec/v3/"
+    how: script
+  notes: "The lead, entethalliance.org/specs/ethtrust-sl/, redirects to this address. The page is dated March 2025 and says it was approved for publication by the EEA and that the working group expects to publish a new version in the second half of 2026; its browser title still reads Editor's Draft. The specification names its levels with the letters S, M and Q."
+
+- id: slither
+  name: "Slither"
+  url: "https://github.com/crytic/slither"
+  publisher: "Crytic"
+  section: blockchain-and-smart-contract-security
+  kind: tool
+  cost: free
+  description: "Reads Solidity and Vyper source without running it: detectors flag known bug patterns, printers summarize a contract's structure, and a Python API supports custom analyses."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/crytic/slither"
+    how: script
+  notes: "Publisher: the repository is under the Crytic organization; the README lists a Trail of Bits publication and the repository's homepage is a Trail of Bits blog post. Last commit on the default branch: 2026-10-29. GitHub's API gives the license as AGPL-3.0."
+
+- id: echidna
+  name: "Echidna"
+  url: "https://github.com/crytic/echidna"
+  publisher: "Crytic"
+  section: blockchain-and-smart-contract-security
+  kind: tool
+  cost: free
+  description: "Fuzzer for Ethereum smart contracts that generates inputs from a contract's ABI to break invariants you write in Solidity; reports coverage and runs in CI."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/crytic/echidna"
+    how: script
+  notes: "Publisher: the repository is under the Crytic organization. Last commit on the default branch: 2026-11-26. The README says Echidna is written in Haskell and has a section on using it in a GitHub Action. GitHub's API gives the license as AGPL-3.0."
+
+- id: mythril
+  name: "Mythril"
+  url: "https://github.com/ConsenSysDiligence/mythril"
+  publisher: "Consensys Diligence"
+  section: blockchain-and-smart-contract-security
+  kind: tool
+  cost: free
+  description: "Analyzes EVM bytecode by symbolic execution to find vulnerabilities in contracts for Ethereum and compatible chains; usable from a command line or a pre-commit hook."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ConsenSysDiligence/mythril"
+    how: script
+  notes: "Publisher: the display name of the ConsenSysDiligence organization on GitHub. Last commit on the default branch: 2025-01-31. GitHub's API gives the license as MIT."
+
+- id: foundry
+  name: "Foundry"
+  url: "https://www.getfoundry.sh/"
+  publisher: "Foundry"
+  section: blockchain-and-smart-contract-security
+  kind: tool
+  cost: free
+  description: "Toolkit for building, testing, fuzzing, and debugging Ethereum smart contracts, with a local node that can fork a chain and a command-line client."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.getfoundry.sh/"
+    how: script
+  notes: "The lead, getfoundry.sh, redirects to www.getfoundry.sh. Publisher: the HTML a script received has no copyright or ownership line; it shows a Supporters heading and the word paradigm on a logo that links paradigm.xyz. The page links its repository, foundry-rs/foundry, whose owner on GitHub is named Foundry, and that name is used. The repository's last commit was on 2026-12-02. The page names the tools Forge, Cast, Anvil and Chisel and says the toolkit is written in Rust."
+
+- id: building-secure-contracts
+  name: "Building Secure Contracts"
+  url: "https://secure-contracts.com/"
+  publisher: "Trail of Bits"
+  section: blockchain-and-smart-contract-security
+  kind: reference
+  cost: free
+  description: "Trail of Bits' guidelines for writing secure smart contracts: development practices, a code maturity checklist, and tutorials for analysis tools such as Echidna and Medusa."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://secure-contracts.com/"
+    how: script
+  notes: "The page says the material is brought to you by Trail of Bits and welcomes contributions."
+
+- id: openzeppelin-contracts
+  name: "OpenZeppelin Contracts"
+  url: "https://docs.openzeppelin.com/contracts"
+  publisher: "OpenZeppelin"
+  section: blockchain-and-smart-contract-security
+  kind: documentation
+  cost: free
+  description: "Documentation for OpenZeppelin's library of reusable Solidity contracts: token standards, access control, governance, and utilities, with a wizard that generates a starting contract."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.openzeppelin.com/contracts"
+    how: script
+  notes: "The page calls itself the official documentation for OpenZeppelin libraries and tools."
+
+- id: damn-vulnerable-defi
+  name: "Damn Vulnerable DeFi"
+  url: "https://www.damnvulnerabledefi.xyz/"
+  publisher: "theredguild"
+  section: blockchain-and-smart-contract-security
+  kind: training
+  cost: free
+  description: "Set of deliberately vulnerable Solidity contracts to exploit, one challenge per DeFi building block such as flash loans, price oracles, governance, and vaults."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.damnvulnerabledefi.xyz/"
+    how: script
+  notes: "Publisher as the footer gives it: by theredguild, beside the version number, v4.1.0 on the day."
+
+- id: defihacklabs
+  name: "DeFiHackLabs"
+  url: "https://github.com/SunWeb3Sec/DeFiHackLabs"
+  publisher: "SunWeb3Sec"
+  section: blockchain-and-smart-contract-security
+  kind: dataset
+  cost: free
+  description: "Past DeFi hacks rebuilt as runnable proofs of concept in Foundry, for studying how each exploit worked."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/SunWeb3Sec/DeFiHackLabs"
+    how: script
+  notes: "Publisher: a personal account on GitHub that shows no display name, so the account name is given. Last commit on the default branch: 2026-11-29. GitHub's API gives the license as Apache-2.0."
+
+- id: rekt-news
+  name: "Rekt"
+  url: "https://rekt.news/"
+  publisher: "RektHQ"
+  section: blockchain-and-smart-contract-security
+  kind: news
+  cost: free
+  description: "News site that writes up DeFi and crypto hacks one incident at a time, explaining how funds were lost; keeps a leaderboard of the largest."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rekt.news/"
+    how: script
+  notes: "Publisher from the footer: run by RektHQ, founded by Julien Bouteloup. The newest article on the day was dated November 25, 2026. The site takes donations and offers a login; the home page shows the article summaries without one."
+
+- id: immunefi
+  name: "Immunefi"
+  url: "https://immunefi.com/"
+  publisher: "Immunefi"
+  section: blockchain-and-smart-contract-security
+  kind: service
+  cost: free-with-account
+  description: "Bug bounty and audit competition platform for crypto projects; researchers browse programs and report smart contract vulnerabilities for rewards."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://immunefi.com/"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: no fee is named for researchers, who are invited to join and log in; projects pay for programs. The sign-up page itself was not opened."
+
+- id: defillama-hacks
+  name: "DefiLlama: Hacks"
+  url: "https://defillama.com/hacks"
+  publisher: "DefiLlama"
+  section: blockchain-and-smart-contract-security
+  kind: dataset
+  cost: free
+  description: "Database of hacks on DeFi protocols and other crypto services: for each, the sum stolen, the method, the chain, and the date, with running totals."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://defillama.com/hacks"
+    how: script
+  notes: "The page title is DeFi Hacks & Exploits Database. The site also offers an API and an enterprise product; this record is the free table."
+
+- id: slowmist-hacked
+  name: "SlowMist Hacked"
+  url: "https://hacked.slowmist.io/"
+  publisher: "SlowMist"
+  section: blockchain-and-smart-contract-security
+  kind: dataset
+  cost: free
+  description: "SlowMist's running log of blockchain security incidents, newest first, each with the target, what happened, the amount lost, the attack method, and reference sources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://hacked.slowmist.io/"
+    how: script
+  notes: "Publisher from the footer copyright, SlowMist Hacked, and the site name, SlowMist Zone. The newest entry on the day was dated 2026-12-01. The page also has a Chinese version."
+
+- id: ethernaut
+  name: "The Ethernaut"
+  url: "https://ethernaut.openzeppelin.com/"
+  publisher: "OpenZeppelin"
+  section: blockchain-and-smart-contract-security
+  kind: training
+  cost: free
+  description: "Solidity wargame from OpenZeppelin in which you break one vulnerable contract per level; the levels come from players and the game is open source."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ethernaut.openzeppelin.com/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. It says the game was developed by the OpenZeppelin team and was inspired by overthewire.org. Without a web3 wallet in the browser the page says the game is in read-only mode. The source repository, OpenZeppelin/ethernaut, had its last commit on 2025-11-19."
+
+- id: seal-security-frameworks
+  name: "Security Frameworks by Security Alliance (SEAL)"
+  url: "https://frameworks.securityalliance.org/intro/introduction/"
+  publisher: "Security Alliance"
+  section: blockchain-and-smart-contract-security
+  kind: reference
+  cost: free
+  description: "Security Alliance's guide to security practice for Web3 projects across their lifecycle, compiled from existing sources and new material; labeled a work in progress."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://frameworks.securityalliance.org/intro/introduction/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The root address, frameworks.securityalliance.org, leads to this introduction page. Publisher from the footer, which puts the content under CC BY-SA 4.0. A banner says the work is in progress and releases are experimental; the page gave its last update as 11/11/2026."

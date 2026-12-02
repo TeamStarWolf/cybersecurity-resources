@@ -160,10 +160,20 @@ domains:
   - id: ai-and-emerging-tech
     group: security
     title: "AI and emerging tech"
-    covers: "Securing AI and machine learning systems, and attacks on and with AI."
-    boundary: "General application security standards sit in Application and supply chain security."
+    covers: "Securing AI and machine learning systems and testing them, AI agents and the Model Context Protocol, synthetic media and content provenance, and blockchain and smart contract security."
+    boundary: "General application security standards sit in Application and supply chain security; cryptography sits in Identity and data protection."
     library_hub: ai-and-emerging-tech
-    sections: []
+    sections:
+      - {id: frameworks-and-standards, title: "Frameworks and standards", question: "Which frameworks say how to manage AI risk and secure an AI system?"}
+      - {id: government-guidance-and-regulation, title: "Government guidance and regulation", question: "What do governments require or recommend?"}
+      - {id: threats-and-incidents, title: "Threats and incidents", question: "How are AI systems attacked, and what has gone wrong?"}
+      - {id: red-teaming-and-evaluation, title: "Red teaming and evaluation tools", question: "How do I test a model or an AI application?"}
+      - {id: guardrails-and-runtime-defenses, title: "Guardrails and runtime defenses", question: "What do I put between users and a model?"}
+      - {id: model-and-supply-chain-security, title: "Model and supply chain security", question: "Is this model file safe to load, and where did it come from?"}
+      - {id: agents-and-mcp-security, title: "Agents and MCP security", question: "How do I secure agents and the tools they call?"}
+      - {id: practice-and-training, title: "Practice and training", question: "Where do I learn to attack and defend AI systems?"}
+      - {id: synthetic-media-and-provenance, title: "Synthetic media and provenance", question: "How do I tell whether media is authentic?"}
+      - {id: blockchain-and-smart-contract-security, title: "Blockchain and smart contract security", question: "How do I review a smart contract and learn from past hacks?"}
   - id: ics-ot-and-hardware
     group: security
     title: "ICS, OT, and hardware"
@@ -448,6 +458,7 @@ start_here:
   - {want: "Find or write a detection", to: "detection-and-response/rules-and-analytics"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
+  - {want: "Secure, test, or govern an AI system", to: "ai-and-emerging-tech"}
   - {want: "Operate, script, or defend against security test hardware", to: "security-hardware-and-gear"}
   - {want: "Find a conference, a local group, or recorded talks", to: "conferences-and-community-events"}
   - {want: "Assess a cloud account or a Kubernetes cluster", to: "cloud-and-infrastructure/assessment-tools"}
