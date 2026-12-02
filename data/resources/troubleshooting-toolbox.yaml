@@ -219,6 +219,7 @@
   url: "https://www.ssllabs.com/ssltest/"
   publisher: "Qualys"
   section: web-and-tls-testers
+  also_in: [network-security/transport-encryption-and-vpns]
   kind: service
   cost: free
   description: "Qualys test of a public server's SSL/TLS setup, by hostname; an option keeps the result off its boards of recent, best, and worst hosts."
@@ -234,6 +235,7 @@
   url: "https://testssl.sh/"
   publisher: "Dr. Wetter IT-Consulting"
   section: web-and-tls-testers
+  also_in: [network-security/transport-encryption-and-vpns]
   kind: tool
   cost: free
   description: "Command-line TLS tester for any service, STARTTLS included, not just web servers; runs with nothing to install on systems including Linux and macOS; GPLv2."
@@ -249,6 +251,7 @@
   url: "https://badssl.com/"
   publisher: "The Chromium Project"
   section: web-and-tls-testers
+  also_in: [network-security/transport-encryption-and-vpns]
   kind: service
   cost: free
   description: "Test hosts with broken or unusual TLS setups, grouped by kind, including expired and self-signed certificates, RC4 and 3DES cipher suites, and mixed content."
@@ -357,6 +360,7 @@
   url: "https://www.ssh-audit.com/"
   publisher: "Positron Security"
   section: web-and-tls-testers
+  also_in: [network-security/transport-encryption-and-vpns]
   kind: service
   cost: free
   description: "Web form for auditing an SSH server by hostname or address, as a scored standard audit or a pass-or-fail policy audit; also audits clients."
@@ -537,6 +541,7 @@
   url: "https://wiki.wireshark.org/SampleCaptures"
   publisher: "Wireshark Foundation"
   section: packet-capture-and-http-debugging
+  also_in: [network-security/traffic-analysis]
   kind: dataset
   cost: free
   description: "Wireshark wiki page of capture files to download, grouped by protocol, with notes on adding a capture and pointers to capture collections elsewhere."
@@ -552,6 +557,7 @@
   url: "https://www.wireshark.org/docs/wsug_html_chunked/"
   publisher: "Wireshark Foundation"
   section: packet-capture-and-http-debugging
+  also_in: [network-security/traffic-analysis]
   kind: documentation
   cost: free
   description: "Contents page of the Wireshark manual, with chapters including building and installing, the user interface, capturing live network data, and working with captured packets."

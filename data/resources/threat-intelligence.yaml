@@ -1280,6 +1280,7 @@
   url: "https://radar.cloudflare.com/"
   publisher: "Cloudflare"
   section: internet-scan-data
+  also_in: [network-security/hardening-and-routing-security]
   kind: service
   cost: free
   description: "Internet trends as seen by Cloudflare's network: traffic, outages, bots, and domain popularity."
@@ -1368,6 +1369,7 @@
   url: "https://bgp.he.net/"
   publisher: "Hurricane Electric"
   section: internet-scan-data
+  also_in: [network-security/hardening-and-routing-security]
   kind: service
   cost: free
   description: "Lookups for BGP prefixes, peers, and autonomous systems, with looking glass and traceroute tools."

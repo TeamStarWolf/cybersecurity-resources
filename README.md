@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1645 resources in 34 domains. 1639 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 1695 resources in 34 domains. 1689 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -22,6 +22,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Check whether an address, domain, URL, or file is known to be bad | [Threat intelligence and adversaries: Indicator lookup and sharing](domains/threat-intelligence.md#indicator-lookup-and-sharing) |
 | Identify a threat group or malware family | [Threat intelligence and adversaries: Adversary and malware tracking](domains/threat-intelligence.md#adversary-and-malware-tracking) |
 | Find or write a detection | [Detection and response: Rules and analytics](domains/detection-and-response.md#rules-and-analytics) |
+| Capture traffic, watch a network, or harden its devices | [Network security](domains/network-security.md) |
 | Analyze a suspicious file or investigate a host | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) |
 | Run an authorized penetration test | [Offensive security](domains/offensive-security.md) |
 | Build, scan, or sign software and check its supply chain | [Application and supply chain security](domains/application-and-supply-chain.md) |
@@ -50,7 +51,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Detection and response](domains/detection-and-response.md) | Detection rules and analytics, the platforms that run them, and the data and labs used to build and test detections. | 9 |
 | [Threat intelligence and adversaries](domains/threat-intelligence.md) | Indicator lookup, internet scan data, adversary and malware tracking, research blogs, annual threat reports, and intelligence platforms. | 111 |
 | [Offensive security](domains/offensive-security.md) | Tools and references for authorized penetration testing and red teaming: reconnaissance, web testing, Active Directory, command and control, and payload references. | 39 |
-| [Network security](domains/network-security.md) | Capturing, inspecting, and monitoring network traffic, and the references for securing networks and their protocols. | 2 |
+| [Network security](domains/network-security.md) | Capturing and analyzing network traffic, intrusion detection and honeypots, firewalls and segmentation, hardening network devices, routing and DNS security, and encrypting traffic in transit. | 52 |
 | [Cloud and infrastructure](domains/cloud-and-infrastructure.md) | Assessing and attacking cloud accounts, containers, and Kubernetes, and the providers' own security pages. | 13 |
 | [Platform hardening](domains/platform-hardening.md) | Security baselines and hardening guidance for Windows, Linux, macOS, and mobile devices. | 44 |
 | [Application and supply chain security](domains/application-and-supply-chain.md) | Standards and guides for building secure software, threat modeling, code scanning and application testing, dependency, secret, and SBOM tools, supply chain frameworks, and fuzzing. | 68 |
@@ -202,7 +203,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 63 entries, 21 of which apply to the CI check alone. Together they cover 66 of the 1649 addresses the catalog publishes (4.0%). The validator fails if that share passes 10%.
+The ignore list holds 65 entries, 21 of which apply to the CI check alone. Together they cover 68 of the 1699 addresses the catalog publishes (4.0%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.

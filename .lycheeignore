@@ -63,3 +63,5 @@
 ^https://www\.fcc\.gov/CyberTrustMark$
 ^https://www\.shodan\.io/explore/category/industrial\-control\-systems$
 ^https://www\.fda\.gov/medical\-devices/medical\-device\-cybersecurity$
+^https://www\.nsa\.gov/Press\-Room/Press\-Releases\-Statements/Press\-Release\-View/Article/2949885/nsa\-details\-network\-infrastructure\-best\-practices/$
+^https://www\.cisco\.com/c/en/us/support/docs/ip/access\-lists/13608\-21\.html$

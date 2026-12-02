@@ -30,3 +30,753 @@
     status: 200
     final: "https://zeek.org/"
     how: script
+
+- id: arkime
+  name: "Arkime"
+  url: "https://arkime.com/"
+  publisher: "Arkime"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "Open-source tool that indexes sessions for search and can keep the full packets, so an analyst can go from a session to its raw bytes."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://arkime.com/"
+    how: script
+  notes: "The page calls Arkime an open-source, large-scale network analysis and session search tool that sits beside an IDS and a SIEM; session fields are indexed in OpenSearch or Elasticsearch and packets are kept in PCAP format. Arkime 6 was current on the day and Arkime 7 was at its first release candidate. Publisher: the project's own site; the code is under Apache-2.0 in its repository."
+
+- id: networkminer
+  name: "NetworkMiner"
+  url: "https://www.netresec.com/?page=NetworkMiner"
+  publisher: "Netresec"
+  section: traffic-analysis
+  kind: tool
+  cost: freemium
+  description: "Forensics tool that pulls passwords, emails, images, and files out of packet captures and inventories the hosts seen; free edition, paid Professional edition."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.netresec.com/?page=NetworkMiner"
+    how: script
+  notes: "The page says the tool is open source, first released in 2007, built for Windows and usable on Linux, and can also capture live traffic. The Professional edition is priced on the same page."
+
+- id: ntopng
+  name: "ntopng"
+  url: "https://www.ntop.org/products/traffic-analysis/ntopng/"
+  publisher: "ntop"
+  section: traffic-analysis
+  kind: tool
+  cost: freemium
+  description: "Web-based traffic monitor from ntop that shows hosts, flows, and applications live and historically; a free Community edition, with licensed editions that add features."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ntop.org/products/traffic-analysis/ntopng/"
+    how: script
+  notes: "Editions and prices are on the maker's pricing page, read the same day."
+
+- id: nfdump
+  name: "nfdump"
+  url: "https://github.com/phaag/nfdump"
+  publisher: "Peter Haag"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "Command-line tools that collect NetFlow, IPFIX, and sFlow records from routers and switches, store them, and filter, aggregate, and enrich them for analysis."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/phaag/nfdump"
+    how: script
+  notes: "Publisher is the repository's owner. The README says enrichment covers geolocation, AS numbers and Tor exits, and that version 1.8 was near release on the day. The repository carries a license file GitHub does not classify. Last commit 2026-11-30."
+
+- id: silk
+  name: "SiLK"
+  url: "https://tools.netsa.cert.org/silk/"
+  publisher: "CERT Network Situational Awareness Team (Carnegie Mellon University)"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "CERT's suite of flow analysis tools: it collects flow records, stores them efficiently, and lets analysts question long histories of traffic on big networks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://tools.netsa.cert.org/silk/"
+    how: script
+  notes: "SiLK stands for System for Internet-Level Knowledge. Publisher from the page's text and its copyright line, Carnegie Mellon University. The site's menu has documentation, downloads, release notes, and a license page."
+
+- id: rita
+  name: "RITA (Real Intelligence Threat Analytics)"
+  url: "https://github.com/activecm/rita"
+  publisher: "Active Countermeasures"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/activecm/rita"
+    how: script
+  notes: "GPL-3.0. The README names Zeek logs in TSV or JSON as input and points readers who want more to the maker's commercial product, AC-Hunter, which this record does not describe. The README names BHIS as sponsor. Last commit 2026-11-17."
+
+- id: ja4
+  name: "JA4+ network fingerprinting"
+  url: "https://github.com/FoxIO-LLC/ja4"
+  publisher: "FoxIO"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "FoxIO's JA4+ fingerprinting methods with reference code, for TLS, HTTP, SSH, and more; the TLS client method is BSD-licensed, the others may not be monetized."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/FoxIO-LLC/ja4"
+    how: script
+  notes: "Licensing as the README states it: JA4 (TLS client fingerprinting) is BSD 3-Clause; the other methods are patent pending and under the FoxIO License 1.1, which permits academic and internal business use but not monetization without a separate license. Cost is free for reading and for the uses the license allows. Last commit 2026-11-25."
+
+- id: scapy
+  name: "Scapy"
+  url: "https://scapy.net/"
+  publisher: "Scapy community"
+  section: traffic-analysis
+  kind: tool
+  cost: free
+  description: "Python library and interactive shell that builds, sends, captures, and decodes packets for many protocols and pairs each reply with its request."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://scapy.net/"
+    how: browser
+  notes: "The page returns no text to a script and was read in a browser. It says Scapy is published under GPLv2, runs on Linux, macOS, most Unixes, and Windows with Npcap, and was at version 2.8.0 on the day. Publisher from the footer, Scapy community, 2008 to 2026."
+
+- id: tshark-manual
+  name: "tshark(1) manual page"
+  url: "https://www.wireshark.org/docs/man-pages/tshark.html"
+  publisher: "Wireshark Foundation"
+  section: traffic-analysis
+  kind: documentation
+  cost: free
+  description: "Manual page for TShark, Wireshark's command-line analyzer: capture and read options, filters, output formats, field extraction, and statistics."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.wireshark.org/docs/man-pages/tshark.html"
+    how: script
+  notes: "The page's own summary of the tool is that it dumps and analyzes network traffic. Publisher as on the catalog's other Wireshark records."
+
+- id: zeek-documentation
+  name: "Zeek documentation"
+  url: "https://docs.zeek.org/en/master/"
+  publisher: "The Zeek Project"
+  section: traffic-analysis
+  kind: documentation
+  cost: free
+  description: "The Zeek manual: installing and running Zeek, cluster setup, what its logs record, the scripting language, and reference for its frameworks and scripts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.zeek.org/en/master/"
+    how: script
+  notes: "The address is the manual for the development version (9.1.0-dev on the day); the page asks readers to pick the documentation that matches their version."
+
+- id: malware-traffic-analysis
+  name: "Malware-Traffic-Analysis.net"
+  url: "https://www.malware-traffic-analysis.net/"
+  publisher: "Malware-Traffic-Analysis.net"
+  section: traffic-analysis
+  kind: dataset
+  cost: free
+  description: "Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.malware-traffic-analysis.net/"
+    how: script
+  notes: "The page describes itself as a site for sharing pcap files and malware samples and links an archive for each year from 2013 to 2026. The files include live malware samples; none was downloaded. Publisher: the footer copyright names only the site; the author's name was not on the page read."
+
+- id: netresec-pcap-files
+  name: "Publicly available PCAP files"
+  url: "https://www.netresec.com/?page=PcapFiles"
+  publisher: "Netresec"
+  section: traffic-analysis
+  kind: dataset
+  cost: free
+  description: "Netresec's directory of public packet capture collections, grouped by kind: forensics training and contests, defence exercises, capture-the-flag events, malware traffic, and SCADA networks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.netresec.com/?page=PcapFiles"
+    how: script
+  notes: "The headings also include packet injection attacks, uncategorized repositories, and single capture files. Netresec mirrors some of the files; none was downloaded."
+
+- id: stratosphere-datasets
+  name: "Stratosphere Laboratory datasets"
+  url: "https://www.stratosphereips.org/datasets-overview"
+  publisher: "Stratosphere Laboratory"
+  section: traffic-analysis
+  kind: dataset
+  cost: free
+  description: "Research lab's labeled traffic datasets: malware, normal, and mixed captures, the CTU-13 botnet scenarios, IoT-23 device traffic, and an Android set."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.stratosphereips.org/datasets-overview"
+    how: script
+  notes: "The page describes CTU-13 as labeled flow by flow into botnet, normal, and background traffic. The page gives a contact address in Prague. The captures include live malware traffic; none was downloaded."
+
+- id: suricata
+  name: "Suricata"
+  url: "https://suricata.io/"
+  publisher: "Open Information Security Foundation (OISF)"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: free
+  description: "Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://suricata.io/"
+    how: script
+  notes: "The page calls Suricata open source network analysis and threat detection software. Publisher from the footer copyright; the page describes OISF as a 501(c)3 foundation. The engine is GPL-2.0 in its repository. The page also advertises training courses, whose terms were not read and which the sentence does not name."
+
+- id: suricata-documentation
+  name: "Suricata User Guide"
+  url: "https://docs.suricata.io/en/latest/"
+  publisher: "Open Information Security Foundation (OISF)"
+  section: intrusion-detection-and-honeypots
+  kind: documentation
+  cost: free
+  description: "Suricata's manual: installation, rule syntax and rule management, reading alerts, configuration, performance tuning, output formats, and Lua scripting."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.suricata.io/en/latest/"
+    how: script
+  notes: "The address is the guide for the development version (9.0.0-dev on the day)."
+
+- id: snort
+  name: "Snort"
+  url: "https://www.snort.org/"
+  publisher: "Cisco"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: freemium
+  description: "Cisco's intrusion prevention engine, released as open source; it and a community ruleset are free, while the ruleset Talos writes for subscribers is sold."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.snort.org/"
+    how: script
+  notes: "The page says rules come in two sets, the Community Ruleset and the Snort Subscriber Ruleset developed by Cisco Talos, and lists rule subscriptions as a product. Publisher from the footer copyright. The page promotes Snort 3 as the version to upgrade to."
+
+- id: security-onion
+  name: "Security Onion"
+  url: "https://securityonionsolutions.com/software/"
+  publisher: "Security Onion Solutions, LLC"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: freemium
+  description: "Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://securityonionsolutions.com/software/"
+    how: script
+  notes: "Version 3.4.0 on the day. The page lists downloads and cloud images; host visibility uses the Elastic Agent, and honeypots based on OpenCanary can be added. What Pro adds is on the maker's Pro page, read the same day: notifications and other features for larger organizations, with support."
+
+- id: emerging-threats-open
+  name: "Proofpoint Emerging Threats Rules"
+  url: "https://rules.emergingthreats.net/"
+  publisher: "Proofpoint"
+  section: intrusion-detection-and-honeypots
+  kind: dataset
+  cost: freemium
+  description: "Download server for the Emerging Threats rulesets for Suricata and Snort: the Open set, block rules, and changelogs; the Pro set needs a purchased code."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rules.emergingthreats.net/"
+    how: script
+  notes: "The page is a file listing with two instruction pages. The Open instructions give a download address by engine version and ask for no code; the Pro instructions need a code supplied after purchase. Cost is freemium on that reading. The open folder was updated on 2026-12-01. No ruleset was downloaded."
+
+- id: zeek-packages
+  name: "Zeek Package Browser"
+  url: "https://packages.zeek.org/"
+  publisher: "The Zeek Project"
+  section: intrusion-detection-and-honeypots
+  kind: dataset
+  cost: free
+  description: "Browsable index of third-party Zeek scripts and plugins, by name or tag; each installs with the zkg command-line tool."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://packages.zeek.org/"
+    how: script
+  notes: "The page listed 298 packages on the day and says the list is refreshed daily from the Zeek package repository on GitHub."
+
+- id: maltrail
+  name: "Maltrail"
+  url: "https://github.com/stamparm/maltrail"
+  publisher: "Miroslav Stampar"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: free
+  description: "Traffic detection system that checks observed domains, URLs, addresses, and User-Agent strings against lists of known malicious indicators, called trails, and flags some anomalies."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/stamparm/maltrail"
+    how: script
+  notes: "MIT license. Publisher is the repository's owner. The README describes a sensor and a server component. Last commit 2026-12-01."
+
+- id: crowdsec
+  name: "CrowdSec"
+  url: "https://github.com/crowdsecurity/crowdsec"
+  publisher: "CrowdSec"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: freemium
+  description: "Open-source engine that spots attacks in logs and HTTP requests and blocks the sources at a firewall, proxy, or CDN; reports feed a shared blocklist."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/crowdsecurity/crowdsec"
+    how: script
+  notes: "MIT license. The README calls the component the CrowdSec Security Engine. The lead was the company's site; this record is the engine's repository. The maker also sells premium blocklists, an IP reputation API, and a paid tier of its hosted console (its pricing page, read the same day); the README presents the engine and the community blocklist without them. Last commit 2026-12-01."
+
+- id: opencanary
+  name: "OpenCanary"
+  url: "https://github.com/thinkst/opencanary"
+  publisher: "Thinkst Applied Research"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: free
+  description: "Honeypot daemon that imitates common network services on an internal host and alerts when someone connects, to catch intruders already inside a network."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/thinkst/opencanary"
+    how: script
+  notes: "BSD-3-Clause. The README calls it a multi-protocol network honeypot with low resource needs. The maker's commercial product, Thinkst Canary, is separate and is not described here. Last commit 2026-11-23."
+
+- id: tpot
+  name: "T-Pot"
+  url: "https://github.com/telekom-security/tpotce"
+  publisher: "Deutsche Telekom Security GmbH"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: free
+  description: "Platform that runs more than twenty honeypots together and shows what they catch with the Elastic Stack and live attack maps."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/telekom-security/tpotce"
+    how: script
+  notes: "GPL-3.0. The README says it runs on amd64 and arm64, alone or distributed, and has sections on system requirements, where to place the system, and a disclaimer. Last commit 2026-11-19."
+
+- id: cowrie
+  name: "Cowrie"
+  url: "https://github.com/cowrie/cowrie"
+  publisher: "Cowrie"
+  section: intrusion-detection-and-honeypots
+  kind: tool
+  cost: free
+  description: "SSH and Telnet honeypot that records brute-force logins and attacker shell sessions, in an emulated UNIX system or as a proxy to a real one."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cowrie/cowrie"
+    how: script
+  notes: "The README names Michel Oosterhof as maintainer and also describes a mode that uses a language model to answer commands. The repository carries a license file GitHub does not classify. Last commit 2026-11-30."
+
+- id: pfsense
+  name: "pfSense"
+  url: "https://www.pfsense.org/"
+  publisher: "Netgate"
+  section: firewalls-and-segmentation
+  kind: tool
+  cost: freemium
+  description: "Firewall and routing distribution with an open-source Community Edition that is free; Netgate sells pfSense Plus, cloud images, appliances, and support."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.pfsense.org/"
+    how: script
+  notes: "The download page, read the same day, says both editions install through the Netgate Installer, obtained from Netgate's online store; the store's steps were not followed, so whether an account is needed was not read. The download page showed version 2.9.0 on the day. The footer copyright names Electric Sheep Fencing, LLC, which holds the pfSense trademark."
+
+- id: opnsense
+  name: "OPNsense"
+  url: "https://opnsense.org/"
+  publisher: "Deciso B.V."
+  section: firewalls-and-segmentation
+  kind: tool
+  cost: freemium
+  description: "Open-source firewall and routing platform under a BSD license, with VPN, intrusion prevention, and reporting; free to download, with a paid Business Edition and appliances."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://opnsense.org/"
+    how: script
+  notes: "Version 26.7 on the day. Publisher from the copyright line on the project's legal guidelines page, read the same day; the home page gives a contact address in the Netherlands and links the shop that sells the Business Edition."
+
+- id: vyos
+  name: "VyOS"
+  url: "https://vyos.io/"
+  publisher: "VyOS Networks"
+  section: firewalls-and-segmentation
+  kind: tool
+  cost: freemium
+  description: "Open-source network operating system providing routing, firewall, and VPN for hardware, cloud, and edge deployments; rolling builds are free, long-term-support images need a subscription."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://vyos.io/"
+    how: script
+  notes: "Release channels were read the same day on the project's community site, vyos.net/get: rolling release, VyOS Stream, and LTS. Prebuilt LTS images come with a subscription, which is sold and is also granted on application to contributors and educational institutions. Publisher from the site's privacy policy, read the same day, which names VyOS Networks; the footer copyright reads vyos.io."
+
+- id: nftables-wiki
+  name: "nftables wiki"
+  url: "https://wiki.nftables.org/wiki-nftables/index.php/Main_Page"
+  publisher: "Netfilter project"
+  section: firewalls-and-segmentation
+  kind: documentation
+  cost: free
+  description: "How-to documentation for nftables, the packet filtering system in Linux: installing it, moving from iptables, tables and chains, matching packets, sets and maps, and examples."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://wiki.nftables.org/wiki-nftables/index.php/Main_Page"
+    how: script
+  notes: "The page calls itself the nftables HOWTO documentation page and sends suggestions to the Netfilter users mailing list. Content is under the GNU Free Documentation License 1.3 or later."
+
+- id: firewalld
+  name: "firewalld"
+  url: "https://firewalld.org/"
+  publisher: "firewalld project"
+  section: firewalls-and-segmentation
+  kind: tool
+  cost: free
+  description: "Linux firewall daemon that assigns interfaces to zones of trust and changes rules at runtime without a restart; the default on RHEL, Fedora, and SUSE."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://firewalld.org/"
+    how: script
+  notes: "The page lists the distributions that use it as the default firewall management tool: RHEL 7 and newer, CentOS 7 and newer, Fedora 18 and newer, SUSE 15 and openSUSE 15 and newer. It has a D-Bus interface and command-line and graphical clients. Site content is under the Unlicense."
+
+- id: openbsd-pf
+  name: "OpenBSD PF: User's Guide"
+  url: "https://www.openbsd.org/faq/pf/"
+  publisher: "OpenBSD"
+  section: firewalls-and-segmentation
+  kind: documentation
+  cost: free
+  description: "OpenBSD's guide to PF, its packet filter: rules, tables, address translation, redirection, anchors, logging, redundancy with CARP, and example rulesets including building a router."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.openbsd.org/faq/pf/"
+    how: script
+  notes: "Part of the OpenBSD FAQ. The page says PF was first written by Daniel Hartmeier and is now maintained by the OpenBSD team."
+
+- id: nist-sp-800-41
+  name: "NIST SP 800-41 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  publisher: "NIST"
+  section: firewalls-and-segmentation
+  kind: standard
+  cost: free
+  description: "NIST's 2009 guideline on firewalls: the kinds of firewall technology and their trade-offs, plus recommendations on policy and on choosing, configuring, testing, and managing firewalls."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+    how: script
+  notes: "Title: Guidelines on Firewalls and Firewall Policy. Published September 2009; it superseded the 2002 edition."
+
+- id: nist-sp-800-215
+  name: "NIST SP 800-215"
+  url: "https://csrc.nist.gov/pubs/sp/800/215/final"
+  publisher: "NIST"
+  section: firewalls-and-segmentation
+  kind: standard
+  cost: free
+  description: "NIST's 2022 guide to securing enterprise networks spread across clouds and data centers: limits of current access solutions, then approaches like ZTNA and SASE."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/215/final"
+    how: script
+  notes: "Title: Guide to a Secure Enterprise Network Landscape. Published November 2022."
+
+- id: ncsc-network-security-fundamentals
+  name: "Network security fundamentals"
+  url: "https://www.ncsc.gov.uk/guidance/network-security-fundamentals"
+  publisher: "NCSC, a part of GCHQ"
+  section: firewalls-and-segmentation
+  kind: reference
+  cost: free
+  description: "UK NCSC's introduction to secure networks: identifying assets and threats, restricting access, protecting data in transit, architecture, perimeters, updating systems, and monitoring."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/guidance/network-security-fundamentals"
+    how: script
+  notes: "Version 1.0, published and reviewed 6 February 2025. Each section links further NCSC guidance."
+
+- id: cisa-enhanced-visibility-and-hardening
+  name: "Enhanced Visibility and Hardening Guidance for Communications Infrastructure"
+  url: "https://www.cisa.gov/resources-tools/resources/enhanced-visibility-and-hardening-guidance-communications-infrastructure"
+  publisher: "CISA"
+  section: hardening-and-routing-security
+  kind: reference
+  cost: free
+  description: "Joint guidance of December 2024 for defenders of telecom networks: what to monitor and log, and how to harden devices against state-backed intruders."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/enhanced-visibility-and-hardening-guidance-communications-infrastructure"
+    how: script
+  notes: "Published December 4, 2024 by CISA with the NSA, the FBI, and the national cyber centers of Australia, Canada, and New Zealand, after intrusions into telecommunications providers that the agencies attribute to actors affiliated with the People's Republic of China. The page says the guidance may also apply to organizations with their own enterprise equipment."
+
+- id: nsa-network-infrastructure-security-guide
+  name: "NSA Network Infrastructure Security Guide"
+  url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/2949885/nsa-details-network-infrastructure-best-practices/"
+  publisher: "National Security Agency"
+  section: hardening-and-routing-security
+  kind: reference
+  cost: free
+  description: "NSA's release page for its Network Infrastructure Security Guide, a technical report on network design and device configuration for administrators; it links the PDF."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/2949885/nsa-details-network-infrastructure-best-practices/"
+    how: browser
+  notes: "The page refuses script clients and was read in a browser. The release is dated March 1, 2022; the PDF it links carries the date June 15, 2022 in its address and was not downloaded."
+
+- id: cisco-ios-hardening-guide
+  name: "Harden IOS Devices"
+  url: "https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+  publisher: "Cisco"
+  section: hardening-and-routing-security
+  kind: documentation
+  cost: free
+  description: "Cisco's guide to securing IOS devices by management, control, and data plane: passwords, AAA, SNMP, logging, access lists, and a hardening checklist."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+    how: browser
+  notes: "The page refuses script clients and was read in a browser. Document ID 13608, updated September 12, 2024. Its sections are Secure Operations, Management Plane, Control Plane, Data Plane, and an appendix checklist."
+
+- id: nist-sp-800-189
+  name: "NIST SP 800-189"
+  url: "https://csrc.nist.gov/pubs/sp/800/189/final"
+  publisher: "NIST"
+  section: hardening-and-routing-security
+  kind: standard
+  cost: free
+  description: "NIST's 2019 recommendations for securing BGP between networks: RPKI and route origin validation, prefix filtering, and source address validation against spoofed denial-of-service traffic."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/189/final"
+    how: script
+  notes: "Title: Resilient Interdomain Traffic Exchange: BGP Security and DDoS Mitigation. Published December 2019; it superseded SP 800-54. A planning note on the page points to the NIST RPKI Monitor."
+
+- id: nist-sp-800-81
+  name: "NIST SP 800-81 Rev. 3"
+  url: "https://csrc.nist.gov/pubs/sp/800/81/r3/final"
+  publisher: "NIST"
+  section: hardening-and-routing-security
+  kind: standard
+  cost: free
+  description: "NIST's 2026 guide to securing an organization's DNS: protective DNS, encrypted DNS, DNSSEC, logging, and the separate roles of authoritative and recursive servers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/81/r3/final"
+    how: script
+  notes: "Title: Secure Domain Name System (DNS) Deployment Guide. Published March 2026 with authors from NIST and Infoblox; it supersedes SP 800-81-2 of 2013, which NIST withdrew on March 19, 2026. The lead was the withdrawn edition. A planning note of July 10, 2026 points to potential errata."
+
+- id: manrs
+  name: "MANRS (Mutually Agreed Norms for Routing Security)"
+  url: "https://manrs.org/"
+  publisher: "MANRS"
+  section: hardening-and-routing-security
+  kind: organization
+  cost: free
+  description: "Routing security initiative backed by Global Cyber Alliance: actions for operators, exchange points, content and cloud networks, and equipment makers, plus an Observatory measuring progress."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://manrs.org/"
+    how: script
+  notes: "The site lists four programs, each with its own actions and participant list. Joining a program is for networks and vendors; what participation involves was not read. The Observatory's dashboard opened in a browser without an account on the day."
+
+- id: is-bgp-safe-yet
+  name: "Is BGP safe yet?"
+  url: "https://isbgpsafeyet.com/"
+  publisher: "Cloudflare"
+  section: hardening-and-routing-security
+  kind: service
+  cost: free
+  description: "Cloudflare's page that tests whether your provider rejects routes RPKI marks invalid, explains the problem in plain terms, and logs which networks have started filtering."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://isbgpsafeyet.com/"
+    how: script
+  notes: "The latest entry in the page's update log on the day was dated February 3, 2026. The page's test button was not pressed."
+
+- id: nist-rpki-monitor
+  name: "NIST RPKI Monitor"
+  url: "https://rpki-monitor.antd.nist.gov/"
+  publisher: "NIST"
+  section: hardening-and-routing-security
+  kind: service
+  cost: free
+  description: "NIST's measurement of RPKI deployment: how many announced routes validate, fail, or have no record, by registry and over time; lookups by prefix or ASN."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rpki-monitor.antd.nist.gov/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. Version 2.0; its data was last updated 2026-12-01 18:00 on the day. It also has a methodology and user's guide."
+
+- id: ripe-rpki
+  name: "Resource Public Key Infrastructure (RPKI)"
+  url: "https://www.ripe.net/manage-ips-and-asns/resource-management/rpki/"
+  publisher: "RIPE NCC"
+  section: hardening-and-routing-security
+  kind: documentation
+  cost: free
+  description: "RIPE NCC's pages on RPKI: what resource certification proves, how origin validation uses it to protect routing, and where its documentation and tools are."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ripe.net/manage-ips-and-asns/resource-management/rpki/"
+    how: script
+  notes: "The page says the RIPE NCC launched its certification system at the start of 2011. Certificates are requested by members, the Local Internet Registries, through their accounts; the explanatory pages open without one."
+
+- id: team-cymru-bogons
+  name: "Bogon Networks"
+  url: "https://www.team-cymru.com/bogon-networks"
+  publisher: "Team Cymru"
+  section: hardening-and-routing-security
+  kind: dataset
+  cost: free-with-account
+  description: "Team Cymru's lists of address space that should never be routed, IPv4 and IPv6 blocks that are unallocated or reserved, over HTTP, DNS, and BGP."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.team-cymru.com/bogon-networks"
+    how: script
+  notes: "The page says the lists are offered at no cost in six access formats and have been maintained since 2002. The BGP feed is by application, hence the cost; the page presents the HTTP and DNS lists without one. No list was downloaded and no application was made."
+
+- id: quad9
+  name: "Quad9"
+  url: "https://quad9.net/"
+  publisher: "Quad9"
+  section: hardening-and-routing-security
+  kind: service
+  cost: free
+  description: "Free public DNS resolver, based in Switzerland, that blocks lookups of hostnames on threat lists gathered from many intelligence providers."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://quad9.net/"
+    how: script
+  notes: "The page says no sign-up is required and calls Quad9 a not-for-profit organization. The about page, read the same day, gives the count of threat intelligence providers as more than 25 and a postal address in Zurich. The site has setup guides, a transparency report, and a page for checking whether a domain is blocked."
+
+- id: sslyze
+  name: "SSLyze"
+  url: "https://github.com/nabla-c0d3/sslyze"
+  publisher: "Alban Diquet"
+  section: transport-encryption-and-vpns
+  kind: tool
+  cost: free
+  description: "Python tool and library that scans a server's TLS configuration: certificates, cipher suites, and known attacks such as Heartbleed and ROBOT; can run in CI."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/nabla-c0d3/sslyze"
+    how: script
+  notes: "AGPL-3.0. Publisher is the repository's owner. The README also lists checks for post-quantum key exchange. Last commit 2026-11-28."
+
+- id: nist-sp-800-52
+  name: "NIST SP 800-52 Rev. 2"
+  url: "https://csrc.nist.gov/pubs/sp/800/52/r2/final"
+  publisher: "NIST"
+  section: transport-encryption-and-vpns
+  kind: standard
+  cost: free
+  description: "NIST's 2019 guidelines for TLS on US government servers and clients: required versions, cipher suites, certificates, and extensions; a revision was announced in November 2026."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/52/r2/final"
+    how: script
+  notes: "Title: Guidelines for the Selection, Configuration, and Use of Transport Layer Security (TLS) Implementations. Published August 2019. A planning note dated November 19, 2026 says the publication will be revised."
+
+- id: nist-sp-800-77
+  name: "NIST SP 800-77 Rev. 1"
+  url: "https://csrc.nist.gov/pubs/sp/800/77/r1/final"
+  publisher: "NIST"
+  section: transport-encryption-and-vpns
+  kind: standard
+  cost: free
+  description: "NIST's 2020 guide to IPsec VPNs: how IPsec and IKE protect traffic at the network layer, how to implement them, and when an alternative fits."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/77/r1/final"
+    how: script
+  notes: "Title: Guide to IPsec VPNs. Published June 2020; it superseded the 2005 edition."
+
+- id: wireguard
+  name: "WireGuard"
+  url: "https://www.wireguard.com/"
+  publisher: "Jason A. Donenfeld"
+  section: transport-encryption-and-vpns
+  kind: tool
+  cost: free
+  description: "Project site of the WireGuard VPN: conceptual overview, quick start, installation for each platform, the protocol and its cryptography, formal verification work, and the whitepaper."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.wireguard.com/"
+    how: script
+  notes: "Publisher from the footer copyright, 2015 to 2022, which also says WireGuard is his registered trademark. The page says it began in the Linux kernel and now runs on Windows, macOS, BSD, iOS, and Android."
+
+- id: openvpn-community
+  name: "OpenVPN Community Edition"
+  url: "https://openvpn.net/community/"
+  publisher: "OpenVPN Inc."
+  section: transport-encryption-and-vpns
+  kind: tool
+  cost: free
+  description: "Downloads, source code, and documentation for the open-source OpenVPN software, plus the community's forum, meetings, and mailing lists; the company's commercial products are separate."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://openvpn.net/community/"
+    how: script
+  notes: "The page names the company's commercial products, Access Server and CloudConnexa, which this record does not describe. No installer was downloaded."
+
+- id: strongswan
+  name: "strongSwan"
+  url: "https://strongswan.org/"
+  publisher: "The strongSwan Team"
+  section: transport-encryption-and-vpns
+  kind: tool
+  cost: free
+  description: "Open-source IPsec VPN implementing IKEv2 and IKEv1 for Linux, FreeBSD, macOS, Windows, and Android, under GPLv2; the site has documentation, downloads, and security advisories."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://strongswan.org/"
+    how: script
+  notes: "The license page, read the same day, says the project is distributed under GPLv2 and that a commercial, non-GPL license for most components is available from secunet Security Networks AG. Publisher from the footer copyright."
