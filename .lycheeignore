@@ -61,3 +61,5 @@
 ^https://www\.odva\.org/technology\-standards/key\-technologies/ethernet\-ip/$
 ^https://www\.fcc\.gov/oet/ea/fccid$
 ^https://www\.fcc\.gov/CyberTrustMark$
+^https://www\.shodan\.io/explore/category/industrial\-control\-systems$
+^https://www\.fda\.gov/medical\-devices/medical\-device\-cybersecurity$

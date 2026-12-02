@@ -173,13 +173,13 @@
   section: standards-and-guidance
   kind: organization
   cost: free
-  description: "ISAGCA program that applies the Incident Command System used by emergency responders to cyber incidents in industry, with training and exercises."
+  description: "ISAGCA program that applies the Incident Command System used by emergency responders to cyber incidents in industry; the site explains the approach, training, and exercises."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.ics4ics.org/"
     how: script
-  notes: "Publisher from the footer copyright; the page says the program was established by ISA as part of its ISA Global Cybersecurity Alliance and that it builds on NIMS."
+  notes: "Publisher from the footer copyright; the page says the program was established by ISA as part of its ISA Global Cybersecurity Alliance and that it builds on NIMS. Cost describes reading the site; what its group training costs was not read."
 
 - id: nerc-cip
   name: "NERC CIP - Critical Infrastructure Protection"
@@ -368,13 +368,13 @@
   section: threats-and-research
   kind: research
   cost: free
-  description: "Forescout's research arm: vulnerability research on IT, IoT, medical, and OT devices, threat reports, and live threat feeds."
+  description: "Forescout's research arm: vulnerability research on IT, IoT, medical, and OT devices and threat reports, shared with CERTs and ISACs."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.forescout.com/research-labs/"
     how: browser
-  notes: "A script received status 403; the page was read in a browser. It says the team's research is shared with CISA and other agencies, CERTs and ISACs."
+  notes: "A script received status 403; the page was read in a browser. It says the team's research is shared with CISA and other agencies, CERTs and ISACs. The page also links live threat feeds and a newsletter sign-up, which this record does not describe."
 
 - id: binarly-advisories
   name: "Binarly Advisories"
@@ -404,7 +404,7 @@
     status: 200
     final: "https://www.modbus.org/"
     how: script
-  notes: "Publisher from the footer copyright. The site's menu lists Specifications and Implementation and Conformance Testing; membership has its own account area."
+  notes: "Publisher from the footer copyright. The site's menu lists Specifications and Implementation and Conformance Testing; membership has its own account area. Its specifications page offers the documents for download after a license agreement is accepted on the page."
 
 - id: opc-ua
   name: "OPC Unified Architecture (OPC UA)"
@@ -899,7 +899,7 @@
     status: 200
     final: "https://www.iotsecurityfoundation.org/"
     how: script
-  notes: "The lead, iotsecurityfoundation.org, redirects to the www address. Publisher from the footer copyright. The page says the foundation has worked since May 2015."
+  notes: "The lead, iotsecurityfoundation.org, redirects to the www address. Publisher from the footer copyright. The page says the foundation has worked since May 2015. Its publications, the assurance framework among them, are offered for download or online reading from the site."
 
 - id: psa-certified
   name: "PSA Certified"
@@ -953,13 +953,13 @@
   section: iot-and-connected-products
   kind: organization
   cost: free
-  description: "The auto industry's information sharing center for vehicle cybersecurity: member intelligence sharing, publications and project resources, and summits."
+  description: "The auto industry's information sharing center for vehicle cybersecurity: public pages on its publications, project resources, and summits; intelligence sharing itself is for members."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://automotiveisac.com/"
     how: script
-  notes: "Publisher from the footer. The page title is Automotive ISAC. Intelligence sharing is for members; the public pages open without an account."
+  notes: "Publisher from the footer. The page title is Automotive ISAC. Cost describes the public pages; membership terms were not read."
 
 - id: fcc-cyber-trust-mark
   name: "U.S. Cyber Trust Mark"
@@ -1163,10 +1163,10 @@
   section: training-and-communities
   kind: organization
   cost: free
-  description: "The North American electricity sector's information sharing center: how to join, the GridEx exercise, the GridSecCon conference, and incident reporting through its portal."
+  description: "The North American electricity sector's information sharing center: who can join and how, the GridEx exercise, and the GridSecCon conference; its portal is for members."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.eisac.com/s/"
     how: browser
-  notes: "The page needs JavaScript and was read in a browser, where eisac.com leads to this address. Publisher from the footer copyright. The portal is for members; the public pages open without an account."
+  notes: "The page needs JavaScript and was read in a browser, where eisac.com leads to this address. Publisher from the footer copyright. Cost describes the public pages; the portal, through which members also report incidents, needs a member login, and what membership costs, if anything, was not read."
