@@ -56,3 +56,10 @@
 ^https://www\.nsa\.gov/SISC/$
 ^https://www\.deeplearning\.ai/courses/red\-teaming\-llm\-applications$
 ^https://www\.iso\.org/standard/42001$
+^https://inl\.gov/national\-security/cie/$
+^https://www\.forescout\.com/research\-labs/$
+^https://www\.odva\.org/technology\-standards/key\-technologies/ethernet\-ip/$
+^https://www\.fcc\.gov/oet/ea/fccid$
+^https://www\.fcc\.gov/CyberTrustMark$
+^https://www\.shodan\.io/explore/category/industrial\-control\-systems$
+^https://www\.fda\.gov/medical\-devices/medical\-device\-cybersecurity$

@@ -1,0 +1,1172 @@
+# Resources in the domain "ics-ot-and-hardware". One record per resource; field rules are in docs/DATA.md.
+# The file name is the domain id from data/taxonomy.yaml.
+
+- id: nist-sp-800-82
+  name: "Guide to Operational Technology (OT) Security (NIST SP 800-82 Rev. 3)"
+  url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+  publisher: "NIST"
+  section: standards-and-guidance
+  kind: standard
+  cost: free
+  description: "NIST's guide to securing operational technology: what OT is and how its systems are laid out, the usual threats and vulnerabilities, and recommended countermeasures."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+    how: script
+  notes: "The page says this revision supersedes Rev. 2 of 2015, and a planning note dated 09/21/2026 points to an initial public draft of Revision 4 with comments due by November 30."
+
+- id: isa-iec-62443
+  name: "ISA/IEC 62443 Series of Standards"
+  url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+  publisher: "International Society of Automation (ISA)"
+  section: standards-and-guidance
+  kind: standard
+  cost: paid
+  description: "ISA's page for the 62443 series it publishes with IEC on securing industrial automation: what it covers, each published part, and where to buy them."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: the page sells the standards as PDFs and as a bundle, and says ISA members can view most ISA standards free; reading this overview is free. It also points to free material from the ISA Global Cybersecurity Alliance."
+
+- id: isasecure
+  name: "ISASecure"
+  url: "https://isasecure.org/"
+  publisher: "ISASecure"
+  section: standards-and-guidance
+  kind: organization
+  cost: free
+  description: "Certification program, a subsidiary of ISA, that tests OT products and suppliers against ISA/IEC 62443; the site lists certified components, systems, and development organizations."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://isasecure.org/"
+    how: script
+  notes: "Publisher from the footer copyright; the page says ISASecure was founded in 2007 and is a wholly owned subsidiary of ISA. Certification is a paid service for suppliers; cost describes reading the site."
+
+- id: isa-global-cybersecurity-alliance
+  name: "ISA Global Cybersecurity Alliance (ISAGCA)"
+  url: "https://isagca.org/"
+  publisher: "ISA Global Cybersecurity Alliance"
+  section: standards-and-guidance
+  kind: organization
+  cost: free
+  description: "Consortium created by ISA to advance OT security awareness, education, and standardization around ISA/IEC 62443; member companies fund its work."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://isagca.org/"
+    how: script
+  notes: "The lead, gca.isa.org, redirects to isagca.org. Publisher from the footer copyright; the page says the alliance was created by the International Society of Automation. Membership is offered to companies."
+
+- id: doe-c2m2
+  name: "Cybersecurity Capability Maturity Model (C2M2)"
+  url: "https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2"
+  publisher: "U.S. Department of Energy"
+  section: standards-and-guidance
+  kind: standard
+  cost: free
+  description: "Free self-evaluation model from the US energy sector for rating an organization's cybersecurity practices across IT and OT, usable in any industry."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2"
+    how: script
+  notes: "The page says the model was developed by the U.S. energy industry and can be used by any entity, and that the department never collects or shares self-evaluation data from the facilitations it offers. It gives the HTML-based tool at c2m2.doe.gov and the PDF-based tool by email request."
+
+- id: cisa-ics-recommended-practices
+  name: "ICS Recommended Practices"
+  url: "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+  publisher: "CISA"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "CISA's collection of documents on control system weaknesses and how to mitigate them, listed with file type and size for download."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+    how: script
+  notes: "The page is a table of resource materials."
+
+- id: cisa-ot-asset-inventory-guidance
+  name: "Foundations for OT Cybersecurity: Asset Inventory Guidance for Owners and Operators"
+  url: "https://www.cisa.gov/resources-tools/resources/foundations-ot-cybersecurity-asset-inventory-guidance-owners-and-operators"
+  publisher: "CISA"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "CISA guidance on inventorying OT assets and building a taxonomy to organize them, with steps for owners and operators and what to do afterwards."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/foundations-ot-cybersecurity-asset-inventory-guidance-owners-and-operators"
+    how: script
+  notes: "The page carries the guidance as text, with an executive summary, the steps, and sections on risk management, maintenance and reliability."
+
+- id: nist-csf-manufacturing-profile
+  name: "Cybersecurity Framework Version 1.1 Manufacturing Profile (NIST IR 8183 Rev. 1)"
+  url: "https://csrc.nist.gov/pubs/ir/8183/r1/final"
+  publisher: "NIST"
+  section: standards-and-guidance
+  kind: standard
+  cost: free
+  description: "NIST's application of the Cybersecurity Framework to manufacturing: a plan manufacturers can follow to lower cyber risk, written against framework version 1.1."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/ir/8183/r1/final"
+    how: script
+  notes: "A planning note dated 02/26/2024 on the page says the report references version 1.1 of the framework."
+
+- id: ncsc-operational-technology
+  name: "Operational Technology"
+  url: "https://www.ncsc.gov.uk/collection/operational-technology"
+  publisher: "NCSC, a part of GCHQ"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "The UK NCSC's collection of pages on securing operational technology, starting from what OT is and where it runs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/operational-technology"
+    how: script
+  notes: "The collection's summary line reads Making sense of cyber security in OT environments."
+
+- id: sans-five-ics-critical-controls
+  name: "The Five ICS Cybersecurity Critical Controls"
+  url: "https://www.sans.org/white-papers/five-ics-cybersecurity-critical-controls"
+  publisher: "SANS Institute"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "SANS white paper naming five controls to build an ICS security program on, with guidance on putting each in place."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sans.org/white-papers/five-ics-cybersecurity-critical-controls"
+    how: script
+  notes: "Publisher follows the catalog's other SANS records; the footer copyright names The Escal Institute of Advanced Technologies, Inc. The page gives the paper's date as 07 Nov, 2022 and its authors as Robert M. Lee and Tim Conway. Its Download File link leads to a file-sharing page that answered without a sign-in; the file itself was not downloaded."
+
+- id: top-20-secure-plc-coding-practices
+  name: "Top 20 Secure PLC Coding Practices"
+  url: "https://plc-security.com/"
+  publisher: "admeritia GmbH"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "Community list of twenty practices for programming PLCs securely, using features the controllers already have; available in several languages."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://plc-security.com/"
+    how: script
+  notes: "Publisher from the footer, which gives admeritia GmbH the copyright and credits it for the site's hosting and design; the page calls the list a community project written for engineers by engineers. The page gives the current version of the document as 1.0, dated 06.15.2021, and its newest news item is from August 2022; the record treats it as a finished document, like the other guidance documents in this section, and carries no maintenance state."
+
+- id: ics4ics
+  name: "Incident Command System for Industrial Control Systems (ICS4ICS)"
+  url: "https://www.ics4ics.org/"
+  publisher: "International Society of Automation (ISA)"
+  section: standards-and-guidance
+  kind: organization
+  cost: free
+  description: "ISAGCA program that applies the Incident Command System used by emergency responders to cyber incidents in industry; the site explains the approach, training, and exercises."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ics4ics.org/"
+    how: script
+  notes: "Publisher from the footer copyright; the page says the program was established by ISA as part of its ISA Global Cybersecurity Alliance and that it builds on NIMS. Cost describes reading the site; what its group training costs was not read."
+
+- id: nerc-cip
+  name: "NERC CIP - Critical Infrastructure Protection"
+  url: "https://www.nerc.com/standards/reliability-standards/cip"
+  publisher: "North American Electric Reliability Corporation (NERC)"
+  section: standards-and-guidance
+  kind: standard
+  cost: free
+  description: "The cyber security standards that North American bulk power operators must meet, listed by number with each version's enforcement status."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nerc.com/standards/reliability-standards/cip"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The lead was NERC's reliability standards page under its old address, which redirects to nerc.com/standards/reliability-standards; this record is the CIP family page it links. The page heading is CIP - Critical Infrastructure Protection. Publisher from the footer copyright."
+
+- id: asd-principles-of-ot-cyber-security
+  name: "Principles of operational technology cyber security"
+  url: "https://www.cyber.gov.au/publication/principles-of-operational-technology-cyber-security"
+  publisher: "Australian Signals Directorate"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "Co-sealed guidance from Australia's cyber security agency on principles for decisions about OT: new and legacy systems, choice of vendors, and continuity and security planning."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cyber.gov.au/publication/principles-of-operational-technology-cyber-security"
+    how: browser
+  notes: "A script could not connect; the page was read in a browser, where the lead redirected to this address. The page marks the publication as co-sealed, published 02 Oct 2024. Publisher follows the catalog's other records for this site; the footer reads Authorised by the Australian Government, Canberra."
+
+- id: inl-cyber-informed-engineering
+  name: "Cyber-Informed Engineering (CIE)"
+  url: "https://inl.gov/national-security/cie/"
+  publisher: "Idaho National Laboratory"
+  section: standards-and-guidance
+  kind: reference
+  cost: free
+  description: "Idaho National Laboratory's home for Cyber-Informed Engineering, which limits what a cyberattack can do physically through design features such as manual overrides and functional isolation."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://inl.gov/national-security/cie/"
+    how: browser
+  notes: "A script received status 403 and a page titled Just a moment; the page opened in a browser without any step on my part. Publisher from the footer copyright. The page links a fact sheet."
+
+- id: attack-for-ics
+  name: "MITRE ATT&CK Matrix for ICS"
+  url: "https://attack.mitre.org/matrices/ics/"
+  publisher: "MITRE"
+  section: threats-and-research
+  kind: reference
+  cost: free
+  description: "The ATT&CK matrix of tactics and techniques seen against industrial control systems, covering embedded devices, Windows, Linux, and network devices."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://attack.mitre.org/matrices/ics/"
+    how: script
+  notes: "The page heading is ICS Matrix. Publisher from the footer copyright, The MITRE Corporation, in the catalog's form."
+
+- id: ics-advisory-project
+  name: "ICS Advisory Project"
+  url: "https://www.icsadvisoryproject.com/"
+  publisher: "ICS Advisory Project"
+  section: threats-and-research
+  kind: dataset
+  cost: free
+  description: "CISA's ICS advisories turned into dashboards and CSV files, so that OT vulnerabilities can be searched and analyzed in bulk."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.icsadvisoryproject.com/"
+    how: script
+  notes: "Publisher from the footer copyright. The page calls itself an open-source project and is hosted on Google Sites."
+
+- id: icsstrive
+  name: "ICSSTRIVE"
+  url: "https://icsstrive.com/"
+  publisher: "ICSSTRIVE"
+  section: threats-and-research
+  kind: dataset
+  cost: free
+  description: "Searchable database of cyber incidents that affected industrial operations, filterable by country, industry, and threat source."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://icsstrive.com/"
+    how: script
+  notes: "Publisher: the footer reads Copyright 2026, ICSSTRIVE, beside a Powered By logo whose name a script cannot read. The site also offers yearly threat reports through a request form, which this record does not describe; the incident search opens without one."
+
+- id: claroty-team82
+  name: "Team82"
+  url: "https://claroty.com/team82"
+  publisher: "Claroty"
+  section: threats-and-research
+  kind: research
+  cost: free
+  description: "Claroty's research team: vulnerability disclosures across industrial, medical, and building systems, a disclosure dashboard, research write-ups, and free tools."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://claroty.com/team82"
+    how: script
+  notes: "Publisher from the footer copyright. The page heading is Team82: The Claroty Research Team."
+
+- id: nozomi-networks-labs
+  name: "Nozomi Networks Labs"
+  url: "https://www.nozominetworks.com/labs"
+  publisher: "Nozomi Networks"
+  section: threats-and-research
+  kind: research
+  cost: free
+  description: "Nozomi's research arm: vulnerability advisories, threat research, and a recurring OT and IoT security report, drawn partly from its honeypots."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nozominetworks.com/labs"
+    how: script
+  notes: "Publisher from the footer copyright, Nozomi Networks Inc."
+
+- id: kaspersky-ics-cert
+  name: "Kaspersky ICS CERT"
+  url: "https://ics-cert.kaspersky.com/"
+  publisher: "Kaspersky"
+  section: threats-and-research
+  kind: research
+  cost: free
+  description: "Kaspersky's team for industrial systems: quarterly threat statistics for industrial computers, advisories on vulnerabilities it finds, and reports on campaigns against industry."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ics-cert.kaspersky.com/"
+    how: script
+  notes: "Publisher from the footer copyright, AO Kaspersky Lab, in the catalog's form. The newest report on the day was the threat landscape for the third quarter of 2026."
+
+- id: dragos-ot-cert
+  name: "Dragos OT-CERT"
+  url: "https://www.dragos.com/community/ot-cert"
+  publisher: "Dragos"
+  section: threats-and-research
+  kind: organization
+  cost: free-with-account
+  description: "Dragos's free program of OT security resources aimed at small and mid-sized operators; registration opens its portal."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.dragos.com/community/ot-cert"
+    how: script
+  notes: "The lead, dragos.com/ot-cert/, redirects to dragos.com/community/ot-cert. Publisher from the footer copyright. Cost: the page says to register for access to free resources and describes logging in to the portal."
+
+- id: eclypsium-blog
+  name: "Eclypsium Blog"
+  url: "https://eclypsium.com/blog/"
+  publisher: "Eclypsium, Inc."
+  section: threats-and-research
+  kind: research
+  cost: free
+  description: "Eclypsium's blog on firmware and hardware supply chain security: research on weaknesses below the operating system and in network appliances, with defensive guidance."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://eclypsium.com/blog/"
+    how: script
+  notes: "Publisher from the footer copyright. The newest post on the day was dated November 18, 2026."
+
+- id: industrial-cyber
+  name: "Industrial Cyber"
+  url: "https://industrialcyber.co/"
+  publisher: "Industrial Cyber"
+  section: threats-and-research
+  kind: news
+  cost: free
+  description: "News site covering industrial cybersecurity: attacks and vulnerabilities, regulation and standards, vendor announcements, and features on securing critical infrastructure."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://industrialcyber.co/"
+    how: script
+  notes: "Publisher from the footer copyright."
+
+- id: forescout-vedere-labs
+  name: "Forescout Research - Vedere Labs"
+  url: "https://www.forescout.com/research-labs/"
+  publisher: "Forescout"
+  section: threats-and-research
+  kind: research
+  cost: free
+  description: "Forescout's research arm: vulnerability research on IT, IoT, medical, and OT devices and threat reports, shared with CERTs and ISACs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.forescout.com/research-labs/"
+    how: browser
+  notes: "A script received status 403; the page was read in a browser. It says the team's research is shared with CISA and other agencies, CERTs and ISACs. The page also links live threat feeds and a newsletter sign-up, which this record does not describe."
+
+- id: binarly-advisories
+  name: "Binarly Advisories"
+  url: "https://www.binarly.io/advisories"
+  publisher: "Binarly"
+  section: threats-and-research
+  kind: advisories
+  cost: free
+  description: "Firmware vulnerability advisories from Binarly's research team, each with an identifier, CVSS score, CVE, affected vendor, and disclosure date; filter by severity."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.binarly.io/advisories"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser. The newest advisory on the day was disclosed 2026-11-02. The company's blog is a record of its own."
+
+- id: modbus-organization
+  name: "Modbus Organization"
+  url: "https://www.modbus.org/"
+  publisher: "Modbus Organization"
+  section: protocols-and-references
+  kind: organization
+  cost: free
+  description: "Trade group of automation users and suppliers behind the Modbus protocols: downloadable specifications and implementation guides, and directories of members and tested devices."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.modbus.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The site's menu lists Specifications and Implementation and Conformance Testing; membership has its own account area. Its specifications page offers the documents for download after a license agreement is accepted on the page. The site also offers conformance testing, whose terms were not read and which this record does not describe."
+
+- id: opc-ua
+  name: "OPC Unified Architecture (OPC UA)"
+  url: "https://opcfoundation.org/about/opc-technologies/opc-ua/"
+  publisher: "OPC Foundation"
+  section: protocols-and-references
+  kind: standard
+  cost: free
+  description: "OPC Foundation's overview of OPC UA, the platform-independent architecture for industrial data exchange: its security, information modeling, and companion specifications by industry."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://opcfoundation.org/about/opc-technologies/opc-ua/"
+    how: script
+  notes: "The page heading is Unified Architecture, Landingpage. It says OPC UA was released in 2008. Publisher: the site is the OPC Foundation's; its footer copyright line gives no name."
+
+- id: profinet
+  name: "PROFINET"
+  url: "https://www.profibus.com/profinet-technology"
+  publisher: "PROFIBUS Nutzerorganisation e.V. (PNO)"
+  section: protocols-and-references
+  kind: standard
+  cost: free
+  description: "The standards body's pages on PROFINET, an Industrial Ethernet standard: how devices are integrated, its performance and diagnostics features, and the current specification version."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.profibus.com/profinet-technology"
+    how: script
+  notes: "The lead, profibus.com/technologies/profinet, redirects to profibus.com/profinet-technology. Publisher from the footer copyright and contact block. The page named version 2.5 on the day."
+
+- id: bacnet
+  name: "BACnet Committee (ASHRAE SSPC 135)"
+  url: "https://bacnet.org/"
+  publisher: "BACnet International"
+  section: protocols-and-references
+  kind: organization
+  cost: free
+  description: "Site of the ASHRAE committee that maintains the BACnet standard for building automation networks: addenda, errata, and official interpretations as they are published."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://bacnet.org/"
+    how: script
+  notes: "Publisher from the footer copyright, BACnet International; the page says the committee, ASHRAE SSPC 135, developed and maintains the standard. A news item on the day announced ANSI/ASHRAE 135-2024."
+
+- id: mqtt
+  name: "MQTT"
+  url: "https://mqtt.org/"
+  publisher: "MQTT"
+  section: protocols-and-references
+  kind: standard
+  cost: free
+  description: "MQTT's own site: the OASIS publish and subscribe messaging protocol for IoT, why it suits small devices and poor networks, plus the specification and software."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://mqtt.org/"
+    how: script
+  notes: "Publisher: the footer reads MQTT, 2024, and names no organization; the page calls MQTT an OASIS standard. The menu lists Getting started, MQTT Specification, Software, Use Cases and FAQ."
+
+- id: can-in-automation
+  name: "CAN in Automation (CiA)"
+  url: "https://www.can-cia.org/"
+  publisher: "CAN in Automation"
+  section: protocols-and-references
+  kind: organization
+  cost: free
+  description: "The association behind CAN standards work, including CANopen, CAN XL, CAN FD, and CANsec; its site reports on working groups, events, and new publications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.can-cia.org/"
+    how: script
+  notes: "Publisher from the footer copyright, 1992 to 2026. Members have accounts on the site; the public pages open without one. What its specifications, webinars and other publications cost was not read, so the sentence describes the site's public news only."
+
+- id: ethernet-ip
+  name: "EtherNet/IP"
+  url: "https://www.odva.org/technology-standards/key-technologies/ethernet-ip/"
+  publisher: "ODVA"
+  section: protocols-and-references
+  kind: standard
+  cost: free
+  description: "ODVA's page on EtherNet/IP, its industrial Ethernet network built on standard TCP/IP with UDP for cyclic real-time data, linking conformance testing and the document library."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.odva.org/technology-standards/key-technologies/ethernet-ip/"
+    how: browser
+  notes: "A script received status 403 and a page titled Checking your browser; in a browser the same check ran by itself and the page then loaded, with no step on my part. The page title is EtherNet/IP, ODVA Technologies, Industrial Automation."
+
+- id: cisa-cset
+  name: "Cyber Security Evaluation Tool (CSET)"
+  url: "https://github.com/cisagov/cset"
+  publisher: "CISA"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "CISA and Idaho National Laboratory's tool for asset owners to evaluate the security of their control systems and IT; installs locally or runs in Docker."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisagov/cset"
+    how: script
+  notes: "Publisher: the repository is under the cisagov organization, and the README says CISA and the Idaho National Laboratory develop the tool. Last commit on the default branch: 2026-10-09. GitHub's API gives the license as MIT."
+
+- id: malcolm
+  name: "Malcolm"
+  url: "https://github.com/cisagov/Malcolm"
+  publisher: "CISA"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "Network traffic analysis suite that takes in packet captures plus output of Zeek and Suricata, by browser upload or live forwarders, built from open-source tools."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisagov/Malcolm"
+    how: script
+  notes: "Publisher: the repository is under the cisagov organization. Last commit on the default branch: 2026-11-03. Documentation is at cisagov.github.io/Malcolm."
+
+- id: icsnpp
+  name: "ICSNPP"
+  url: "https://github.com/cisagov/ICSNPP"
+  publisher: "CISA"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "CISA's parsers that teach the Zeek network monitor to decode industrial protocols such as BACnet, so that OT traffic shows up in Zeek logs."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/cisagov/ICSNPP"
+    how: script
+  notes: "Publisher: the repository is under the cisagov organization. Last commit on the default branch: 2026-11-10. The README expands the name as Industrial Control Systems Network Protocol Parsers. GitHub's API gives the license as BSD-3-Clause."
+
+- id: conpot
+  name: "Conpot"
+  url: "https://github.com/mushorg/conpot"
+  publisher: "MushMush"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "Honeypot that imitates industrial control systems to collect what attackers who probe them do; runs from a quick install or a host install with templates."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mushorg/conpot"
+    how: script
+  notes: "Publisher: the display name of the mushorg organization on GitHub. Last commit on the default branch: 2026-12-02. GitHub's API gives the license as GPL-2.0."
+
+- id: openplc
+  name: "OpenPLC"
+  url: "https://autonomylogic.com/"
+  publisher: "Autonomy Logic Inc."
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: freemium
+  description: "Open-source PLC stack: an editor for IEC 61131-3 logic and a runtime for ordinary hardware, handy for labs; commercial licenses are sold for proprietary use."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://autonomylogic.com/"
+    how: script
+  notes: "Publisher from the footer, which gives Autonomy Logic Inc. the trademark. Cost: the licensing page says every part is open source under GPLv3, and that a commercial license for the runtime is sold to those who keep their programs and products proprietary. The page heading is The Future of Industrial Automation is OpenPLC."
+
+- id: pymodbus
+  name: "PyModbus"
+  url: "https://github.com/pymodbus-dev/pymodbus"
+  publisher: "pymodbus"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "Python implementation of the Modbus protocol with a client, a server, and a simulator, synchronous or asynchronous; useful for scripting tests against Modbus devices."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/pymodbus-dev/pymodbus"
+    how: script
+  notes: "Publisher: the display name of the pymodbus-dev organization on GitHub. Last commit on the default branch: 2026-12-01. The README says it follows standard Modbus and has limited support for non-standard devices."
+
+- id: python-snap7
+  name: "python-snap7"
+  url: "https://github.com/gijzelaerr/python-snap7"
+  publisher: "Gijs Molenaar (gijzelaerr)"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "Pure Python library for talking to Siemens S7 PLCs over the classic S7 protocol; the 1200 and 1500 series need PUT/GET access enabled."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/gijzelaerr/python-snap7"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. Last commit on the default branch: 2026-11-30. GitHub's API gives the license as MIT."
+
+- id: caldera-for-ot
+  name: "MITRE Caldera for OT Plugins"
+  url: "https://github.com/mitre/caldera-ot"
+  publisher: "MITRE"
+  section: assessment-and-monitoring-tools
+  kind: tool
+  cost: free
+  description: "Plugins that extend the Caldera adversary emulation platform to OT protocols such as IEC 61850 and IEC 104, built on ATT&CK for ICS."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mitre/caldera-ot"
+    how: script
+  notes: "Publisher: the repository is under The MITRE Corporation's organization. Last commit on the default branch: 2026-11-20. The README calls the base platform Apache Caldera. GitHub's API gives the license as Apache-2.0."
+
+- id: shodan-ics
+  name: "Shodan: Industrial Control Systems"
+  url: "https://www.shodan.io/explore/category/industrial-control-systems"
+  publisher: "Shodan"
+  section: assessment-and-monitoring-tools
+  kind: service
+  cost: freemium
+  description: "Shodan's explainer and search starting points for internet-exposed control systems, protocol by protocol; the ics tag filter needs an enterprise subscription."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.shodan.io/explore/category/industrial-control-systems"
+    how: script
+  notes: "The page heading is The Basics, under Industrial Control Systems. Cost: the page itself opens without an account; it says the ics tag search needs an enterprise subscription, and Shodan's billing page lists paid plans."
+
+- id: labshock
+  name: "Labshock"
+  url: "https://github.com/zakharb/labshock"
+  publisher: "Zakhar Bernhardt (zakharb)"
+  section: assessment-and-monitoring-tools
+  kind: training
+  cost: freemium
+  description: "OT security lab that runs in Docker with a simulated SCADA, PLCs, and stations for attack and monitoring; free in a time-limited trial mode."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/zakharb/labshock"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. Last commit on the default branch: 2026-05-28. Cost: the README says the lab is free to explore in a built-in trial mode and that, run without a license, it starts with an initialization delay and a session limit; the project's site lists plans and pricing for individual and organization licenses. Its disclaimer limits use to isolated environments for education and training."
+
+- id: grfics
+  name: "GRFICSv3"
+  url: "https://github.com/Fortiphyd/GRFICSv3"
+  publisher: "Fortiphyd Logic Inc"
+  section: assessment-and-monitoring-tools
+  kind: training
+  cost: free
+  description: "Containerized OT lab built around a simulated chemical plant, with plant protocols, engineering tools, and an attacker's toolkit; for practicing attack, defense, and incident response."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Fortiphyd/GRFICSv3"
+    how: script
+  notes: "Publisher: the display name of the Fortiphyd organization on GitHub. Last commit on the default branch: 2026-11-11. The lead was version 2, whose README says version 3 is available and that version 2 has only limited support. GitHub's API gives the license as GPL-3.0."
+
+- id: binwalk
+  name: "Binwalk"
+  url: "https://github.com/ReFirmLabs/binwalk"
+  publisher: "ReFirm Labs"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Tool that finds and optionally extracts the files and data packed inside a firmware image, with entropy analysis to spot compressed or encrypted regions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/ReFirmLabs/binwalk"
+    how: script
+  notes: "Publisher: the display name of the ReFirmLabs organization on GitHub. Last commit on the default branch: 2026-08-11. The README calls this version 3, rewritten in Rust. GitHub's API gives the license as MIT."
+
+- id: emba
+  name: "EMBA"
+  url: "https://github.com/e-m-b-a/emba"
+  publisher: "EMBA"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Firmware analyzer for penetration testers and product security teams: extracts an image, runs static and emulated dynamic analysis, builds an SBOM, and writes a report."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/e-m-b-a/emba"
+    how: script
+  notes: "Publisher: the display name of the e-m-b-a organization on GitHub. Last commit on the default branch: 2026-12-01. GitHub's API gives the license as GPL-3.0."
+
+- id: unblob
+  name: "unblob"
+  url: "https://unblob.org/"
+  publisher: "ONEKEY GmbH"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Extraction suite that takes unknown firmware blobs apart recursively, recognizing many compression, archive, and file system formats; a command-line tool and Python library."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://unblob.org/"
+    how: script
+  notes: "Publisher from the footer copyright; the page says ONEKEY developed and maintains the tool and uses it in its own platform. The page says it is free to use under the MIT license. The source repository, onekey-sec/unblob, had its last commit on 2026-11-30."
+
+- id: fact-core
+  name: "Firmware Analysis and Comparison Tool (FACT)"
+  url: "https://github.com/fkie-cad/FACT_core"
+  publisher: "FKIE-CAD"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Tool that automates firmware analysis and comparison with a growing set of analysis plugins, run locally, in Vagrant, or in Docker, with a REST API."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/fkie-cad/FACT_core"
+    how: script
+  notes: "Publisher: the display name of the fkie-cad organization on GitHub. Last commit on the default branch: 2026-11-26. GitHub's API gives the license as GPL-3.0."
+
+- id: ofrak
+  name: "OFRAK"
+  url: "https://ofrak.com/"
+  publisher: "Red Balloon Security"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: freemium
+  description: "Platform for unpacking, analyzing, modifying, and repacking binaries, firmware included, through a GUI and Python API; free for personal and educational use, licensed commercially."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ofrak.com/"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: the license page offers a Community license, free for fun, educational and other personal uses, and paid licenses for commercial and enterprise use. The name stands for Open Firmware Reverse Analysis Konsole. The source repository, redballoonsecurity/ofrak, had its last commit on 2026-11-03."
+
+- id: firmae
+  name: "FirmAE"
+  url: "https://github.com/pr0v3rbs/FirmAE"
+  publisher: "Mingeun Kim (pr0v3rbs)"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Framework that emulates firmware from routers and IP cameras so it can be tested while running, using five arbitration techniques to get more images booting."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/pr0v3rbs/FirmAE"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. Last commit on the default branch: 2026-06-24. The README compares its emulation success rate with Firmadyne's. GitHub's API gives the license as MIT."
+
+- id: qiling
+  name: "Qiling"
+  url: "https://github.com/qilingframework/qiling"
+  publisher: "qiling.io"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Binary emulation framework covering many operating systems, architectures, and file formats, UEFI and MBR included, with instrumentation for analysis."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/qilingframework/qiling"
+    how: script
+  notes: "Publisher: the display name of the qilingframework organization on GitHub. Last commit on the default branch: 2026-09-05. GitHub's API gives the license as GPL-2.0."
+
+- id: routersploit
+  name: "RouterSploit"
+  url: "https://github.com/threat9/routersploit"
+  publisher: "Threat9"
+  section: firmware-and-embedded-analysis
+  kind: tool
+  cost: free
+  description: "Open-source framework for exploiting embedded devices, with modules for exploits, credential testing, and scanning; for authorized testing of routers and similar devices."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/threat9/routersploit"
+    how: script
+  notes: "Publisher: the copyright line of the repository's LICENSE file, The RouterSploit Framework (RSF) by Threat9; the threat9 organization on GitHub shows no display name. Last commit on the default branch: 2026-05-05. GitHub's API does not name the license; the LICENSE file permits redistribution and use in source and binary forms under conditions."
+
+- id: owasp-fstm
+  name: "OWASP Firmware Security Testing Methodology"
+  url: "https://github.com/scriptingxss/owasp-fstm"
+  publisher: "Aaron G (scriptingxss)"
+  section: firmware-and-embedded-analysis
+  kind: reference
+  cost: free
+  description: "Nine-stage methodology for assessing firmware, from reconnaissance and obtaining the image through extracting and analyzing the filesystem to emulation and later stages."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/scriptingxss/owasp-fstm"
+    how: script
+  notes: "Publisher: a personal repository; the name is the account's display name. The OWASP Internet of Things project page links this methodology. Last commit on the default branch: 2025-10-05. GitHub's API gives the license as CC-BY-SA-4.0."
+
+- id: owasp-istg
+  name: "OWASP IoT Security Testing Guide"
+  url: "https://owasp.org/projects/iot-security-testing-guide"
+  publisher: "OWASP Foundation"
+  section: firmware-and-embedded-analysis
+  kind: reference
+  cost: free
+  description: "OWASP incubator project that sets out how to run penetration tests on IoT devices; the project page links the guide's latest version and documentation."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/iot-security-testing-guide"
+    how: script
+  notes: "The lead, owasp.org/www-project-iot-security-testing-guide/, redirects to owasp.org/projects/iot-security-testing-guide. The page calls it an OWASP incubator project."
+
+- id: iotgoat
+  name: "IoTGoat"
+  url: "https://github.com/OWASP/IoTGoat"
+  publisher: "OWASP"
+  section: firmware-and-embedded-analysis
+  kind: training
+  cost: free
+  description: "Practice firmware built on OpenWrt with flaws planted on purpose, kept by OWASP; its challenges follow OWASP's top ten for IoT."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/OWASP/IoTGoat"
+    how: script
+  notes: "Publisher: the repository belongs to the OWASP organization on GitHub. Last commit on the default branch: 2025-10-05. GitHub's API gives the license as MIT."
+
+- id: fcc-id-search
+  name: "FCC ID Search"
+  url: "https://www.fcc.gov/oet/ea/fccid"
+  publisher: "Federal Communications Commission"
+  section: firmware-and-embedded-analysis
+  kind: service
+  cost: free
+  description: "FCC's lookup of a radio device's equipment authorization by FCC ID, a grantee code plus a product code, with a link to the advanced search."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fcc.gov/oet/ea/fccid"
+    how: browser
+  notes: "A script received status 403; the page was read in a browser. It explains that an FCC ID has two parts, a grantee code and a product code."
+
+- id: owasp-iot-project
+  name: "OWASP Internet of Things"
+  url: "https://owasp.org/projects/internet-of-things"
+  publisher: "OWASP Foundation"
+  section: iot-and-connected-products
+  kind: organization
+  cost: free
+  description: "OWASP's lab project for IoT security: the entry point to its firmware testing methodology and to an archive of its earlier IoT pages."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://owasp.org/projects/internet-of-things"
+    how: script
+  notes: "The lead, owasp.org/www-project-internet-of-things/, redirects to owasp.org/projects/internet-of-things. The page calls it an OWASP lab project."
+
+- id: nist-cybersecurity-for-iot
+  name: "NIST Cybersecurity for IoT Program"
+  url: "https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-iot-program"
+  publisher: "NIST"
+  section: iot-and-connected-products
+  kind: organization
+  cost: free
+  description: "NIST's program for IoT security: standards, guidance, and tools for device makers and buyers, with announcements of new publications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-iot-program"
+    how: script
+  notes: "The page states the program's mission and lists recent announcements and a mailing list."
+
+- id: nist-ir-8259
+  name: "Foundational Cybersecurity Activities for IoT Device Manufacturers (NIST IR 8259)"
+  url: "https://csrc.nist.gov/pubs/ir/8259/final"
+  publisher: "NIST"
+  section: iot-and-connected-products
+  kind: standard
+  cost: free
+  description: "NIST's recommended activities for IoT device makers before and after sale, so that devices ship with the security capabilities customers need."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/ir/8259/final"
+    how: script
+  notes: "A planning note dated 03/31/2021 on the page says translations into Portuguese and Spanish are available."
+
+- id: iot-security-foundation
+  name: "IoT Security Foundation (IoTSF)"
+  url: "https://www.iotsecurityfoundation.org/"
+  publisher: "IoT Security Foundation"
+  section: iot-and-connected-products
+  kind: organization
+  cost: free
+  description: "Membership body for IoT security, founded in 2015, that publishes best practice guides and other tools and tracks regulation through its Regulatory Watch."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.iotsecurityfoundation.org/"
+    how: script
+  notes: "The lead, iotsecurityfoundation.org, redirects to the www address. Publisher from the footer copyright. The page says the foundation has worked since May 2015. Its publications, the assurance framework among them, are offered for download or online reading from the site."
+
+- id: psa-certified
+  name: "PSA Certified"
+  url: "https://www.psacertified.org/"
+  publisher: "GlobalPlatform"
+  section: iot-and-connected-products
+  kind: standard
+  cost: free
+  description: "Security framework and certification scheme for IoT chips, software, and devices, in a four-stage process, plus a list of certified products."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.psacertified.org/"
+    how: script
+  notes: "Publisher from the footer copyright, GlobalPlatform (or its affiliates). Certification is a paid service for vendors; cost describes reading the site and its list of certified products."
+
+- id: eu-cyber-resilience-act
+  name: "Cyber Resilience Act (Shaping Europe's digital future)"
+  url: "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
+  publisher: "European Commission"
+  section: iot-and-connected-products
+  kind: reference
+  cost: free
+  description: "European Commission's page on the EU rulebook that requires connected hardware and software to be secure by design and kept updated: the Cyber Resilience Act."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
+    how: script
+  notes: "The page heading is Cyber Resilience Act, and its title adds the name of the Commission's site, Shaping Europe's digital future."
+
+- id: fda-medical-device-cybersecurity
+  name: "Medical Device Cybersecurity"
+  url: "https://www.fda.gov/medical-devices/medical-device-cybersecurity"
+  publisher: "U.S. Food and Drug Administration"
+  section: iot-and-connected-products
+  kind: reference
+  cost: free
+  description: "FDA's hub for medical device cybersecurity: guidance for manufacturers, safety communications and alerts, and how to contact its device cybersecurity team."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fda.gov/medical-devices/medical-device-cybersecurity"
+    how: script
+  notes: "The lead, an address under digital-health-center-excellence, redirects to fda.gov/medical-devices/medical-device-cybersecurity."
+
+- id: auto-isac
+  name: "Automotive ISAC (Auto-ISAC)"
+  url: "https://automotiveisac.com/"
+  publisher: "Auto-ISAC, Inc."
+  section: iot-and-connected-products
+  kind: organization
+  cost: free
+  description: "The auto industry's information sharing center for vehicle cybersecurity: public pages on its publications, project resources, and summits; intelligence sharing itself is for members."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://automotiveisac.com/"
+    how: script
+  notes: "Publisher from the footer. The page title is Automotive ISAC. Cost describes the public pages; membership terms were not read."
+
+- id: fcc-cyber-trust-mark
+  name: "U.S. Cyber Trust Mark"
+  url: "https://www.fcc.gov/CyberTrustMark"
+  publisher: "Federal Communications Commission"
+  section: iot-and-connected-products
+  kind: reference
+  cost: free
+  description: "FCC's page on its voluntary security label for consumer wireless IoT products: what the label is for and how the program is being set up."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.fcc.gov/CyberTrustMark"
+    how: browser
+  notes: "A script received status 403; the page was read in a browser. On the day it said the FCC was in the process of selecting a Lead Administrator for the program."
+
+- id: cwe-hardware-design
+  name: "CWE VIEW: Hardware Design (CWE-1194)"
+  url: "https://cwe.mitre.org/data/definitions/1194.html"
+  publisher: "MITRE"
+  section: hardware-and-platform-firmware
+  kind: reference
+  cost: free
+  description: "The CWE view that arranges hardware weaknesses by the design concepts engineers work with, for reviewing chip and board designs against known weakness types."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cwe.mitre.org/data/definitions/1194.html"
+    how: script
+  notes: "The view's objective on the page says it organizes weaknesses around concepts frequently used or encountered in hardware design. The page offers the view as a booklet, CSV, XML and Markdown."
+
+- id: cwe-most-important-hardware-weaknesses
+  name: "CWE Most Important Hardware Weaknesses"
+  url: "https://cwe.mitre.org/topHW/index.html"
+  publisher: "MITRE"
+  section: hardware-and-platform-firmware
+  kind: reference
+  cost: free
+  description: "MITRE's list of the hardware weaknesses its community ranks most important, with the method used and suggested uses."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://cwe.mitre.org/topHW/index.html"
+    how: script
+  notes: "The page presents the 2025 list and says it updates the previous one of October 2021."
+
+- id: trusted-computing-group
+  name: "Trusted Computing Group (TCG)"
+  url: "https://www.trustedcomputinggroup.org/"
+  publisher: "Trusted Computing Group"
+  section: hardware-and-platform-firmware
+  kind: organization
+  cost: free
+  description: "Industry body that writes open standards anchoring security in hardware, the TPM among them, for clients, servers, storage, and IoT; its specifications are public."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.trustedcomputinggroup.org/"
+    how: script
+  notes: "The lead, trustedcomputinggroup.org, redirects to the www address. Publisher from the footer copyright. The page says the specifications are public and free to implement; membership is offered to organizations."
+
+- id: opentitan
+  name: "OpenTitan"
+  url: "https://opentitan.org/"
+  publisher: "lowRISC"
+  section: hardware-and-platform-firmware
+  kind: reference
+  cost: free
+  description: "Open-source reference design for root of trust chips, stewarded by the not-for-profit lowRISC, with documentation, governance details, and a quick start guide."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://opentitan.org/"
+    how: script
+  notes: "Publisher from the footer, lowRISC contributors, and the site's menu, which names lowRISC CIC. The source repository, lowRISC/opentitan, had its last commit on 2026-12-01."
+
+- id: caliptra
+  name: "Caliptra"
+  url: "https://github.com/chipsalliance/caliptra"
+  publisher: "CHIPS Alliance"
+  section: hardware-and-platform-firmware
+  kind: standard
+  cost: free
+  description: "Open root of trust design for datacenter chips: specification, logic, ROM, and firmware that give a chip attestation, measured boot, and an identity."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/chipsalliance/caliptra"
+    how: script
+  notes: "Publisher: the display name of the chipsalliance organization on GitHub. Last commit on the default branch: 2026-11-17. The README lists specification versions 1.0 to 2.1. GitHub's API gives the license as Apache-2.0."
+
+- id: nist-sp-800-193
+  name: "Platform Firmware Resiliency Guidelines (NIST SP 800-193)"
+  url: "https://csrc.nist.gov/pubs/sp/800/193/final"
+  publisher: "NIST"
+  section: hardware-and-platform-firmware
+  kind: standard
+  cost: free
+  description: "NIST guidelines for platform firmware that survives destructive attacks: mechanisms to protect it from unauthorized changes, detect them, and recover."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/193/final"
+    how: script
+  notes: "The abstract defines the platform as the hardware and firmware components needed to boot and operate a system."
+
+- id: uefi-forum
+  name: "UEFI Forum"
+  url: "https://uefi.org/"
+  publisher: "UEFI Forum"
+  section: hardware-and-platform-firmware
+  kind: organization
+  cost: free
+  description: "The forum behind the UEFI and ACPI specifications; its site has the specifications library, test tools, the revocation list for Secure Boot, and learning material."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://uefi.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The page title is Unified Extensible Firmware Interface Forum."
+
+- id: lvfs
+  name: "Linux Vendor Firmware Service (LVFS)"
+  url: "https://fwupd.org/"
+  publisher: "Linux Vendor Firmware Service Project, a Series of LF Projects, LLC"
+  section: hardware-and-platform-firmware
+  kind: service
+  cost: free
+  description: "Portal where hardware vendors upload firmware updates, which Linux distributions then deliver to users through fwupd and GNOME Software; free for vendors."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://fwupd.org/"
+    how: script
+  notes: "Publisher from the footer copyright. The page says there is no charge to vendors for hosting or distribution. The client, fwupd/fwupd, had its last commit on 2026-12-02."
+
+- id: ocp-security
+  name: "OCP Security Project"
+  url: "https://www.opencompute.org/projects/security/"
+  publisher: "Open Compute Project Foundation"
+  section: hardware-and-platform-firmware
+  kind: organization
+  cost: free
+  description: "Open Compute Project group writing designs and specifications for hardware security: firmware provisioning, boot code integrity, recovery, and open security firmware."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.opencompute.org/projects/security/"
+    how: script
+  notes: "The page heading is Security. It lists the project's scope, approved publications, and recordings of past calls. Publisher: the site is the Open Compute Project Foundation's."
+
+- id: cisa-ics-training
+  name: "Industrial Control Systems and Operational Technology Cybersecurity Training"
+  url: "https://www.cisa.gov/resources-tools/programs/industrial-control-systems-and-operational-technology-cybersecurity-training"
+  publisher: "CISA"
+  section: training-and-communities
+  kind: training
+  cost: free-with-account
+  description: "CISA's ICS and OT training, run with Idaho National Laboratory: web-based courses on its learning portal and in-person courses and exercises, without tuition."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/programs/industrial-control-systems-and-operational-technology-cybersecurity-training"
+    how: script
+  notes: "The lead redirects to this page's longer address. Cost: the page says there are no tuition costs for the regional sessions, and sends learners to register on the Virtual Learning Portal for the web-based courses."
+
+- id: sans-ics
+  name: "SANS Industrial Control Systems Security"
+  url: "https://www.sans.org/cybersecurity-focus-areas/industrial-control-systems-security"
+  publisher: "SANS Institute"
+  section: training-and-communities
+  kind: training
+  cost: paid
+  description: "SANS's ICS and OT security curriculum: instructor-led and on-demand courses for defenders of industrial systems, tied to GIAC certifications."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.sans.org/cybersecurity-focus-areas/industrial-control-systems-security"
+    how: script
+  notes: "The lead redirects to sans.org/cybersecurity-focus-areas/industrial-control-systems-security. Publisher follows the catalog's other SANS records. Cost: the courses are sold; the site's menu also lists free resources and free training events, which this record does not describe."
+
+- id: waterisac
+  name: "WaterISAC"
+  url: "https://www.waterisac.org/"
+  publisher: "WaterISAC"
+  section: training-and-communities
+  kind: organization
+  cost: freemium
+  description: "Security information sharing network for the water sector, wastewater included: public advisories and a cybersecurity fundamentals guide, with alerts, a library, and webcasts for members."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.waterisac.org/"
+    how: script
+  notes: "Publisher from the footer copyright. Cost: postings marked TLP:CLEAR open without an account, as one did when requested; the membership page lists annual dues by type of organization and offers a 60-day free trial."
+
+- id: e-isac
+  name: "Electricity Information Sharing and Analysis Center (E-ISAC)"
+  url: "https://www.eisac.com/s/"
+  publisher: "E-ISAC"
+  section: training-and-communities
+  kind: organization
+  cost: free
+  description: "The North American electricity sector's information sharing center: who can join and how, the GridEx exercise, and the GridSecCon conference; its portal is for members."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.eisac.com/s/"
+    how: browser
+  notes: "The page needs JavaScript and was read in a browser, where eisac.com leads to this address. Publisher from the footer copyright. Cost describes the public pages; the portal, through which members also report incidents, needs a member login, and what membership costs, if anything, was not read."

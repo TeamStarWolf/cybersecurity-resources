@@ -331,7 +331,7 @@ class Catalog:
             lines.append("")
         planned = [d["title"] for d in self.tax["domains"] if not self.domain_count(d["id"])]
         if planned:
-            lines += [f"The [domain list](domains/README.md) also defines {plural(len(planned), 'domain')} that hold no resources yet: {'; '.join(planned)}.", ""]
+            lines += [f"The [domain list](domains/README.md) also defines {plural(len(planned), 'domain')} that {'holds' if len(planned) == 1 else 'hold'} no resources yet: {'; '.join(planned)}.", ""]
         return "\n".join(lines).rstrip("\n")
 
     def block_kinds(self) -> str:

@@ -411,6 +411,7 @@
   url: "https://s4xevents.com/"
   publisher: "S4 Events Inc."
   section: specialist-conferences
+  also_in: [ics-ot-and-hardware/training-and-communities]
   kind: community
   cost: freemium
   description: "Yearly conference on OT and ICS security; tickets are sold in numbered blocks priced by ticket number, and session videos are released on YouTube afterwards."
@@ -666,6 +667,7 @@
   url: "https://icsvillage.com/"
   publisher: "ICS Village"
   section: villages-and-hands-on-communities
+  also_in: [ics-ot-and-hardware/training-and-communities]
   kind: community
   cost: freemium
   description: "Non-profit for ICS and OT security education, active since 2013, offering events, training, a podcast, and resources; some training courses carry a fee."
