@@ -398,13 +398,13 @@
   section: protocols-and-references
   kind: organization
   cost: free
-  description: "Trade group of automation users and suppliers that keeps the home of the Modbus protocols: specifications and implementation guides, conformance testing, and member directories."
+  description: "Trade group of automation users and suppliers behind the Modbus protocols: downloadable specifications and implementation guides, and directories of members and tested devices."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.modbus.org/"
     how: script
-  notes: "Publisher from the footer copyright. The site's menu lists Specifications and Implementation and Conformance Testing; membership has its own account area. Its specifications page offers the documents for download after a license agreement is accepted on the page."
+  notes: "Publisher from the footer copyright. The site's menu lists Specifications and Implementation and Conformance Testing; membership has its own account area. Its specifications page offers the documents for download after a license agreement is accepted on the page. The site also offers conformance testing, whose terms were not read and which this record does not describe."
 
 - id: opc-ua
   name: "OPC Unified Architecture (OPC UA)"
@@ -473,13 +473,13 @@
   section: protocols-and-references
   kind: organization
   cost: free
-  description: "The association behind CAN standards work, including CANopen, CAN XL, CAN FD, and CANsec; its site carries technical publications, webinars, and working group news."
+  description: "The association behind CAN standards work, including CANopen, CAN XL, CAN FD, and CANsec; its site reports on working groups, events, and new publications."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.can-cia.org/"
     how: script
-  notes: "Publisher from the footer copyright, 1992 to 2026. Members have accounts on the site; the public pages open without one."
+  notes: "Publisher from the footer copyright, 1992 to 2026. Members have accounts on the site; the public pages open without one. What its specifications, webinars and other publications cost was not read, so the sentence describes the site's public news only."
 
 - id: ethernet-ip
   name: "EtherNet/IP"

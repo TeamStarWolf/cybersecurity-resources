@@ -70,12 +70,12 @@ How does this industrial protocol work, and who maintains it?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [Modbus Organization](https://www.modbus.org/) | Modbus Organization | Trade group of automation users and suppliers that keeps the home of the Modbus protocols: specifications and implementation guides, conformance testing, and member directories. | Organization | Free |
+| [Modbus Organization](https://www.modbus.org/) | Modbus Organization | Trade group of automation users and suppliers behind the Modbus protocols: downloadable specifications and implementation guides, and directories of members and tested devices. | Organization | Free |
 | [OPC Unified Architecture (OPC UA)](https://opcfoundation.org/about/opc-technologies/opc-ua/) | OPC Foundation | OPC Foundation's overview of OPC UA, the platform-independent architecture for industrial data exchange: its security, information modeling, and companion specifications by industry. | Standard | Free |
 | [PROFINET](https://www.profibus.com/profinet-technology) | PROFIBUS Nutzerorganisation e.V. (PNO) | The standards body's pages on PROFINET, an Industrial Ethernet standard: how devices are integrated, its performance and diagnostics features, and the current specification version. | Standard | Free |
 | [BACnet Committee (ASHRAE SSPC 135)](https://bacnet.org/) | BACnet International | Site of the ASHRAE committee that maintains the BACnet standard for building automation networks: addenda, errata, and official interpretations as they are published. | Organization | Free |
 | [MQTT](https://mqtt.org/) | MQTT | MQTT's own site: the OASIS publish and subscribe messaging protocol for IoT, why it suits small devices and poor networks, plus the specification and software. | Standard | Free |
-| [CAN in Automation (CiA)](https://www.can-cia.org/) | CAN in Automation | The association behind CAN standards work, including CANopen, CAN XL, CAN FD, and CANsec; its site carries technical publications, webinars, and working group news. | Organization | Free |
+| [CAN in Automation (CiA)](https://www.can-cia.org/) | CAN in Automation | The association behind CAN standards work, including CANopen, CAN XL, CAN FD, and CANsec; its site reports on working groups, events, and new publications. | Organization | Free |
 | [EtherNet/IP](https://www.odva.org/technology-standards/key-technologies/ethernet-ip/) | ODVA | ODVA's page on EtherNet/IP, its industrial Ethernet network built on standard TCP/IP with UDP for cyclic real-time data, linking conformance testing and the document library. | Standard | Free |
 
 ## Assessment, monitoring, and lab tools
