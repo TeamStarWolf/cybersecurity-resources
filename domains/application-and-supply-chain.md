@@ -148,7 +148,7 @@ How do I fuzz my code, and where do I learn to?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [AFL++](https://aflplus.plus/) | AFLplusplus | Community-maintained successor to the AFL fuzzer: afl-fuzz with many mutators, source and binary instrumentation modes, and corpus minimization tools. | Tool | Free |
-| [libFuzzer](https://llvm.org/docs/LibFuzzer.html) | LLVM Project | LLVM's documentation for libFuzzer, a coverage-guided fuzzing engine that runs inside the process of the code being tested: writing a target, options, and corpus handling. | Vendor documentation | Free |
+| [libFuzzer](https://llvm.org/docs/LibFuzzer.html) | LLVM Project | LLVM's documentation for libFuzzer, a coverage-guided fuzzing engine that runs inside the process of the code being tested: writing a target, options, and corpus handling. *In maintenance mode.* | Vendor documentation | Free |
 | [OSS-Fuzz](https://google.github.io/oss-fuzz/) | Google | Google's continuous fuzzing service for open-source projects it accepts as widely used or critical; the documentation covers integrating a project in each supported language. | Online service | Free with account |
 | [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | Google's open-source fuzzing infrastructure, the backend of OSS-Fuzz; production use runs in your own Google Cloud project, while a local instance works for testing. | Tool | Free with account |
 | [Honggfuzz](https://github.com/google/honggfuzz) | Google | General-purpose fuzzer guided by software and hardware code coverage; it uses multiple processes and threads and has a persistent fuzzing mode. | Tool | Free |

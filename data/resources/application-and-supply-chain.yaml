@@ -860,13 +860,15 @@
   section: fuzzing
   kind: documentation
   cost: free
+  maintenance:
+    state: maintenance-mode
   description: "LLVM's documentation for libFuzzer, a coverage-guided fuzzing engine that runs inside the process of the code being tested: writing a target, options, and corpus handling."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://llvm.org/docs/LibFuzzer.html"
     how: script
-  notes: "Part of the LLVM documentation."
+  notes: "Part of the LLVM documentation. Its Status section says the original authors have stopped active work on libFuzzer and moved to another fuzzing engine, Centipede; important bugs will still be fixed, and major new features should not be expected."
 
 - id: oss-fuzz
   name: "OSS-Fuzz"
