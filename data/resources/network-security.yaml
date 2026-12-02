@@ -79,7 +79,7 @@
 - id: nfdump
   name: "nfdump"
   url: "https://github.com/phaag/nfdump"
-  publisher: "Peter Haag"
+  publisher: "Peter Haag (phaag)"
   section: traffic-analysis
   kind: tool
   cost: free
@@ -324,7 +324,7 @@
 - id: maltrail
   name: "Maltrail"
   url: "https://github.com/stamparm/maltrail"
-  publisher: "Miroslav Stampar"
+  publisher: "Miroslav Stampar (stamparm)"
   section: intrusion-detection-and-honeypots
   kind: tool
   cost: free
@@ -699,7 +699,7 @@
 - id: sslyze
   name: "SSLyze"
   url: "https://github.com/nabla-c0d3/sslyze"
-  publisher: "Alban Diquet"
+  publisher: "Alban Diquet (nabla-c0d3)"
   section: transport-encryption-and-vpns
   kind: tool
   cost: free

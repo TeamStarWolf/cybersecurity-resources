@@ -357,7 +357,7 @@
 - id: bert-janp-hunting-queries
   name: "Hunting-Queries-Detection-Rules (Bert-JanP)"
   url: "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules"
-  publisher: "Bert-Jan"
+  publisher: "Bert-Jan (Bert-JanP)"
   section: rules-and-analytics
   kind: dataset
   cost: free
@@ -503,7 +503,7 @@
 - id: zircolite
   name: "Zircolite"
   url: "https://github.com/wagga40/Zircolite"
-  publisher: "wagga40"
+  publisher: "Wagga (wagga40)"
   section: platforms
   kind: tool
   cost: free
@@ -655,7 +655,7 @@
 - id: sysmon-modular
   name: "sysmon-modular"
   url: "https://github.com/olafhartong/sysmon-modular"
-  publisher: "Olaf Hartong"
+  publisher: "Olaf Hartong (olafhartong)"
   section: telemetry-and-logging
   kind: dataset
   cost: free
@@ -893,7 +893,7 @@
 - id: awesome-threat-detection
   name: "Awesome Threat Detection and Hunting"
   url: "https://github.com/0x4D31/awesome-threat-detection"
-  publisher: "Adel Ka"
+  publisher: "Adel Ka (0x4D31)"
   section: threat-hunting
   kind: reference
   cost: free
@@ -1014,7 +1014,7 @@
 - id: awesome-detection-engineering
   name: "Awesome Detection Engineering"
   url: "https://github.com/infosecB/awesome-detection-engineering"
-  publisher: "Brendan Chamberlain"
+  publisher: "Brendan Chamberlain (infosecB)"
   section: detection-engineering-practice
   kind: reference
   cost: free
@@ -1106,7 +1106,7 @@
 - id: cert-sg-irm
   name: "Incident Response Methodologies (IRM)"
   url: "https://github.com/certsocietegenerale/IRM"
-  publisher: "CERT Société Générale"
+  publisher: "CERT Société Générale (certsocietegenerale)"
   section: incident-response
   kind: reference
   cost: free
@@ -1210,7 +1210,7 @@
 - id: awesome-incident-response
   name: "Awesome Incident Response"
   url: "https://github.com/meirwah/awesome-incident-response"
-  publisher: "Meir Wahnon"
+  publisher: "Meir Wahnon (meirwah)"
   section: incident-response
   kind: reference
   cost: free

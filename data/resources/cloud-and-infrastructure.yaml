@@ -378,7 +378,7 @@
 - id: kube-score
   name: "kube-score"
   url: "https://github.com/zegl/kube-score"
-  publisher: "Gustav Westling"
+  publisher: "Gustav Westling (zegl)"
   section: kubernetes-and-containers
   kind: tool
   cost: free
@@ -408,7 +408,7 @@
 - id: popeye
   name: "Popeye"
   url: "https://github.com/derailed/popeye"
-  publisher: "Fernand Galiana"
+  publisher: "Fernand Galiana (derailed)"
   section: kubernetes-and-containers
   kind: tool
   cost: free
@@ -556,7 +556,7 @@
 - id: kubernetes-goat
   name: "Kubernetes Goat"
   url: "https://github.com/madhuakula/kubernetes-goat"
-  publisher: "Madhu Akula"
+  publisher: "Madhu Akula (madhuakula)"
   section: kubernetes-and-containers
   kind: training
   cost: free
@@ -581,7 +581,7 @@
     status: 200
     final: "https://stratus-red-team.cloud/"
     how: script
-  notes: "Apache-2.0 per GitHub for DataDog/stratus-red-team, whose last commit was 2026-11-24. The guide says to use a sandbox account with no production workloads and has sections for AWS, EKS, Azure, GCP, and Kubernetes. Its Kubernetes techniques run against whichever test cluster kubectl points to, and the guide says they were tested with Minikube and EKS."
+  notes: "Apache-2.0 per GitHub for DataDog/stratus-red-team, whose last commit was 2026-11-24. The guide says to use a sandbox account with no production workloads and has sections for AWS, EKS, Azure, GCP, and Kubernetes. Its Kubernetes techniques run against whichever test cluster kubectl points to, and the guide says they were tested with Minikube and EKS; the record is paid because the other techniques act in a cloud account the provider bills."
 
 - id: cloudgoat
   name: "CloudGoat"
@@ -704,7 +704,7 @@
 - id: aws-customer-security-incidents
   name: "AWS Customer Security Incidents"
   url: "https://github.com/ramimac/aws-customer-security-incidents"
-  publisher: "Rami McCarthy"
+  publisher: "Rami McCarthy (ramimac)"
   section: attack-techniques
   kind: reference
   cost: free

@@ -158,6 +158,6 @@ How do I fuzz my code, and where do I learn to?
 | [Jazzer](https://github.com/CodeIntelligenceTesting/jazzer) | Code Intelligence | Fuzzer for Java and other JVM languages that runs inside the process with coverage feedback; based on libFuzzer, from Code Intelligence. | Tool | Free |
 | [Atheris](https://github.com/google/atheris) | Google | Python fuzzing engine with coverage feedback, based on libFuzzer, that can also fuzz extension modules compiled for CPython. | Tool | Free |
 | [RESTler](https://github.com/microsoft/restler-fuzzer) | Microsoft | Stateful fuzzer for REST APIs: it reads an OpenAPI specification, infers dependencies between requests, and sends sequences of calls to find security and reliability bugs. | Tool | Free |
-| [boofuzz](https://github.com/jtpereyda/boofuzz) | Joshua Pereyda | Network protocol fuzzing framework, a fork of and successor to Sulley, written in Python and built to be extended. | Tool | Free |
+| [boofuzz](https://github.com/jtpereyda/boofuzz) | Joshua Pereyda (jtpereyda) | Network protocol fuzzing framework, a fork of and successor to Sulley, written in Python and built to be extended. | Tool | Free |
 
 Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
