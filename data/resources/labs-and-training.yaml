@@ -230,6 +230,7 @@
   url: "https://ctftime.org/"
   publisher: "CTFtime team"
   section: ctf
+  also_in: [conferences-and-community-events/calendars-and-calls-for-papers]
   kind: community
   cost: free
   description: "Calendar of capture-the-flag events, with team ratings, an archive of past CTFs, and writeups."

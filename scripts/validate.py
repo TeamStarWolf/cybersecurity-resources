@@ -196,6 +196,12 @@ def check_taxonomy(tax: dict) -> list[str]:
             for field in ("label", "means"):
                 errs += check_text(item.get(field), f"taxonomy {key} {item.get('id')}", field)
     groups = {g["id"] for g in tax["groups"]}
+    hubs = tax.get("library_hubs") or []
+    for hub in hubs:
+        if not isinstance(hub, str) or not ID_RE.match(hub):
+            errs.append(f"taxonomy library_hubs: bad name {hub!r}")
+    if len(hubs) != len(set(map(str, hubs))):
+        errs.append("taxonomy library_hubs: duplicate name")
     for group in tax["groups"]:
         for field in ("title", "note"):
             errs += check_text(group.get(field), f"taxonomy group {group.get('id')}", field)
@@ -207,6 +213,8 @@ def check_taxonomy(tax: dict) -> list[str]:
             errs += check_text(dom.get(field), f"taxonomy domain {dom.get('id')}", field)
         if dom.get("group") not in groups:
             errs.append(f"taxonomy domain {dom.get('id')}: unknown group {dom.get('group')!r}")
+        if "library_hub" in dom and dom["library_hub"] not in hubs:
+            errs.append(f"taxonomy domain {dom.get('id')}: library_hub {dom['library_hub']!r} is not one of library_hubs")
         sids = [s.get("id") for s in dom.get("sections") or []]
         if len(sids) != len(set(sids)):
             errs.append(f"taxonomy domain {dom['id']}: duplicate section id")
@@ -669,6 +677,14 @@ def self_test() -> int:
             cases.append((label, fn, expected))
             return fn
         return wrap
+
+    @case("a library hub that the library does not have", "is not one of library_hubs")
+    def _(d):
+        next(x for x in d["tax"]["domains"] if x.get("library_hub"))["library_hub"] = "no-such-hub"
+
+    @case("a library hub name that is not a slug", "taxonomy library_hubs: bad name")
+    def _(d):
+        d["tax"]["library_hubs"].append("../README")
 
     @case("a duplicate id", "duplicate id")
     def _(d):

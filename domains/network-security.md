@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 2 resources in 1 section. Running and troubleshooting a network day to day sits in Networking and connectivity; port scanners sit in Offensive security.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/network-security.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/network-security).
 
 | Section | The question it answers | Resources |
 |---|---|---|

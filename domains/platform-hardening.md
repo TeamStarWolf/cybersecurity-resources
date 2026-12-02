@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 44 resources in 5 sections. Managing fleets of devices sits in Endpoint and device management; framework-level control catalogs sit in GRC and security program.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/platform-hardening.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/platform-hardening).
 
 | Section | The question it answers | Resources |
 |---|---|---|

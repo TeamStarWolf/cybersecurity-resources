@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 111 resources in 6 sections. Vulnerability and exploit data sit in Vulnerability management; malware sandboxes sit in DFIR and malware analysis.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/threat-intelligence.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/threat-intelligence).
 
 | Section | The question it answers | Resources |
 |---|---|---|

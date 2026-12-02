@@ -6,12 +6,14 @@ Every page in this repository is generated from the files under `data/`. To chan
 
 | File | What it holds |
 |---|---|
-| `data/taxonomy.yaml` | The groups, domains, and sections; the list of kinds and costs; the rows of the front page's "Start here" table |
+| `data/taxonomy.yaml` | The groups, domains, and sections; the list of kinds and costs; the rows of the front page's "Start here" table; the names of the library's hub pages |
 | `data/resources/<domain>.yaml` | One record for each resource in that domain. The file name is the domain id |
 | `data/compact.yaml` | The compact bookmark set: folders, subsections, and for each link a resource id and the label to show |
 | `data/compact.lock` | The SHA-256 that `LINKS.md` and `bookmarks.html` must have |
 | `data/link-check-ignore.yaml` | Addresses the link check skips, each with a reason and the date it was last opened by hand, and the largest share of the catalog the list may cover |
 | `data/original-292.tsv` | The links this collection began with, kept so that the validator can confirm each one still maps to a record |
+
+A domain that names a `library_hub` gets a line on its page that links the matching hub of the TeamStarWolf library, at `https://library.teamstarwolf.com/#/hubs/<name>`. That site answers any address under `#/` with status 200, so the link check cannot tell a wrong hub name from a right one. `library_hubs` in the taxonomy lists the names the library has, and `scripts/validate.py` rejects any other. When the library adds or renames a hub, change that list in the same pull request.
 
 ## The record
 
@@ -85,6 +87,16 @@ Cost covers everything the description names, not only the first page. Do not re
 If a description says a service can be searched in a browser and queried through an API, and the API needs a free key, the cost is `free-with-account`. When that cannot be said in the sentence, put the detail in `notes`.
 
 A paid tier makes an entry `freemium` when it adds content or features to what the entry describes: bonus episodes, subscriber-only articles, a larger quota. A paid tier that only removes advertising, or a donation, does not; the entry stays `free` and `notes` says what is sold.
+
+### Events
+
+A conference, a meetup series, or a village is a record like any other. Three fields are read in a particular way.
+
+- **Where and when.** The description says where an event is held and in which part of the year only as its usual place and season, and only when the event's own site shows that for more than one edition or states it. It never gives one year's dates, prices, or deadlines; the link carries those. A season is not called unstated on the strength of the landing page alone: read the site's past-edition pages first. When they show no pattern, or the site has none, the description leaves the season out and `notes` says which pages were read.
+- **Cost** describes attending, read on the event's registration, ticket, or FAQ page: `paid` when tickets or registration are sold; `freemium` when the talks can also be watched without paying, live or recorded, or a free way in is offered; look for recordings on the event's own pages and on the channel those pages link before choosing `paid`, and say in `notes` where they are; `free-with-account` when a free ticket must be booked; `free` when no ticket is needed. For an organizer's index of several events, and for an archive of talks, cost describes the page itself, and `notes` says so. A village or track that runs inside a larger event takes that event's cost, and its description says that the event's badge is needed. An event whose cost could not be read is left out until it can be.
+- **Publisher** is the organizer, as the event's own site states it: on a legal, privacy, or about page when the footer gives only the event's name. The organizer's own archive or channel of recorded talks is named in `notes`, or is a record of its own when it stands alone.
+
+An event that has ended is recorded as `retired`, with the organizers' own words in `notes`. When the live site is gone, an archived copy of the organizers' page may be cited for those words, with its date. The record stays in the data and is not shown.
 
 ### Maintenance
 

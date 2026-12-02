@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 112 resources in 8 sections. Securing industrial and embedded devices sits in ICS, OT, and hardware; software-only penetration testing tools sit in Offensive security; packet capture and analysis sit in Network security.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/ics-ot-and-hardware.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/ics-ot-and-hardware).
 
 | Section | The question it answers | Resources |
 |---|---|---|
@@ -26,12 +26,12 @@ How do I script a keystroke injection device or inspect USB traffic?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [Hak5 Product Documentation](https://documentation.hak5.org/hak5-docs) | Hak5 | Hak5's documentation hub, with a manual for each device, including the WiFi Pineapple, USB Rubber Ducky, Bash Bunny, Key Croc, Shark Jack, and legacy gear. | Vendor documentation | Free |
-| [USB Rubber Ducky by Hak5](https://documentation.hak5.org/hak5-usb-rubber-ducky/) | Hak5 | Manual for the USB Rubber Ducky keystroke injector, covering DuckyScript from a first payload to attack modes, variables, loops, functions, and features such as exfiltration. | Vendor documentation | Free |
+| [USB Rubber Ducky by Hak5](https://documentation.hak5.org/hak5-usb-rubber-ducky) | Hak5 | Manual for the USB Rubber Ducky keystroke injector, covering DuckyScript from a first payload to attack modes, variables, loops, functions, and features such as exfiltration. | Vendor documentation | Free |
 | [DuckyScript Quick Reference](https://documentation.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference) | Hak5 | Single-page reference to DuckyScript commands, including keystroke injection, delays, the button and LED, attack modes, variables, and operators, plus device compatibility by language version. | Reference | Free |
 | [USB Rubber Ducky Payloads](https://github.com/hak5/usbrubberducky-payloads) | Hak5 | Official library of community payloads, extensions, and keyboard language files written for Hak5's keystroke injector; the README says payloads must be compiled with PayloadStudio. | Dataset or feed | Free |
-| [Bash Bunny by Hak5](https://documentation.hak5.org/bash-bunny/) | Hak5 | Manual for the Bash Bunny USB attack platform, with sections including getting started, writing payloads, internet connectivity, software updates, troubleshooting, and beginner and video guides. | Vendor documentation | Free |
+| [Bash Bunny by Hak5](https://documentation.hak5.org/bash-bunny) | Hak5 | Manual for the Bash Bunny USB attack platform, with sections including getting started, writing payloads, internet connectivity, software updates, troubleshooting, and beginner and video guides. | Vendor documentation | Free |
 | [Bash Bunny Payloads](https://github.com/hak5/bashbunny-payloads) | Hak5 | Official library of community-written payloads, with extensions, for the Bash Bunny, in DuckyScript and Bash; contributions that are purely destructive are refused. | Dataset or feed | Free |
-| [The Key Croc by Hak5](https://documentation.hak5.org/key-croc/) | Hak5 | Manual for the Key Croc, a keylogger that runs payloads when typed patterns match, with sections including configuration, getting online, Cloud C2, and writing payloads. | Vendor documentation | Free |
+| [The Key Croc by Hak5](https://documentation.hak5.org/key-croc) | Hak5 | Manual for the Key Croc, a keylogger that runs payloads when typed patterns match, with sections including configuration, getting online, Cloud C2, and writing payloads. | Vendor documentation | Free |
 | [Key Croc Payloads](https://github.com/hak5/keycroc-payloads) | Hak5 | Official library of community-written payloads, with extensions and keyboard language files, for the Key Croc; README sections include DuckyScript, PayloadStudio, and Cloud C2. | Dataset or feed | Free |
 | [PayloadStudio](https://payloadstudio.hak5.org/) | Hak5 | Hak5's browser-based editor for DuckyScript payloads, including the DuckyScript 3 compiler, autocomplete, and error checking; a free Community Edition and a paid Pro licence. | Online service | Freemium |
 | [Payload Hub](https://payloadhub.com/) | Hak5 | Hak5's gallery of community payloads for its devices, filtered by device and category, with links to PayloadStudio and the payload awards. | Dataset or feed | Free |
@@ -50,15 +50,15 @@ How do I operate an inline network test device?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [The Shark Jack by Hak5](https://documentation.hak5.org/shark-jack/) | Hak5 | Manual for the Shark Jack, a pocket Ethernet attack and automation tool, with sections including getting started, software updates, writing and managing payloads, and troubleshooting. | Vendor documentation | Free |
+| [The Shark Jack by Hak5](https://documentation.hak5.org/shark-jack) | Hak5 | Manual for the Shark Jack, a pocket Ethernet attack and automation tool, with sections including getting started, software updates, writing and managing payloads, and troubleshooting. | Vendor documentation | Free |
 | [Shark Jack Payloads](https://github.com/hak5/sharkjack-payloads) | Hak5 | Official library of community-written payloads, with extensions, for the Shark Jack, in DuckyScript and Bash, with contributor rules including naming and staged payloads. | Dataset or feed | Free |
-| [Packet Squirrel Mark II by Hak5](https://documentation.hak5.org/packet-squirrel-mark-ii/) | Hak5 | Hak5's manual on its Packet Squirrel Mark II, an inline Ethernet device, with sections including setup, networking modes, a networking tutorial, payload development, and troubleshooting. | Vendor documentation | Free |
+| [Packet Squirrel Mark II by Hak5](https://documentation.hak5.org/packet-squirrel-mark-ii) | Hak5 | Hak5's manual on its Packet Squirrel Mark II, an inline Ethernet device, with sections including setup, networking modes, a networking tutorial, payload development, and troubleshooting. | Vendor documentation | Free |
 | [Packet Squirrel Payloads](https://github.com/hak5/packetsquirrel-payloads) | Hak5 | Official library of community payloads and extensions for both Packet Squirrel versions, with a README section on telling the two versions apart. | Dataset or feed | Free |
-| [LAN Turtle by Hak5](https://documentation.hak5.org/lan-turtle/) | Hak5 | Manual for the LAN Turtle network implant, with sections including getting started, the module system, setup guides, an FAQ and troubleshooting, and video guides. *Last updated in July 2023.* | Vendor documentation | Free |
+| [LAN Turtle by Hak5](https://documentation.hak5.org/lan-turtle) | Hak5 | Manual for the LAN Turtle network implant, with sections including getting started, the module system, setup guides, an FAQ and troubleshooting, and video guides. *Last updated in July 2023.* | Vendor documentation | Free |
 | [LAN Turtle Modules](https://github.com/hak5/lanturtle-modules) | Hak5 | Official repository of modules for the LAN Turtle; its README is a title only, so see the device manual for their use. | Dataset or feed | Free |
-| [Plunder Bug by Hak5](https://documentation.hak5.org/plunder-bug/) | Hak5 | Manual for the Plunder Bug, a pocket LAN tap with USB-C: tapping a link, drivers, switching active and passive modes, and use as a switch. | Vendor documentation | Free |
-| [The Screen Crab by Hak5](https://documentation.hak5.org/screen-crab/) | Hak5 | Manual for the Screen Crab, an inline HDMI implant that captures screenshots, with sections including configuration, LED status, Cloud C2, specifications, and troubleshooting. | Vendor documentation | Free |
-| [Cloud C2 by Hak5](https://documentation.hak5.org/cloud-c2/) | Hak5 | Manual for Cloud C2, the server software for managing Hak5 devices remotely, including licensing and downloads, installation, adding devices, deployment guides, and troubleshooting. | Vendor documentation | Free |
+| [Plunder Bug by Hak5](https://documentation.hak5.org/plunder-bug) | Hak5 | Manual for the Plunder Bug, a pocket LAN tap with USB-C: tapping a link, drivers, switching active and passive modes, and use as a switch. | Vendor documentation | Free |
+| [The Screen Crab by Hak5](https://documentation.hak5.org/screen-crab) | Hak5 | Manual for the Screen Crab, an inline HDMI implant that captures screenshots, with sections including configuration, LED status, Cloud C2, specifications, and troubleshooting. | Vendor documentation | Free |
+| [Cloud C2 by Hak5](https://documentation.hak5.org/cloud-c2) | Hak5 | Manual for Cloud C2, the server software for managing Hak5 devices remotely, including licensing and downloads, installation, adding devices, deployment guides, and troubleshooting. | Vendor documentation | Free |
 | [Throwing Star LAN Tap](https://greatscottgadgets.com/throwingstar/) | Great Scott Gadgets | Maker's page for a passive Ethernet tap sold assembled or as a kit, with assembly instructions, usage, theory of operation, technical information, and help channels. | Vendor documentation | Free |
 
 ## Wi-Fi and Bluetooth test tools
@@ -67,12 +67,12 @@ What do I audit a wireless network with?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [WiFi Pineapple Mark VII](https://documentation.hak5.org/wifi-pineapple/) | Hak5 | The WiFi Pineapple Mark VII manual for 2.x firmware, including setup, the web interface, PineAP, recon, modules, a Wi-Fi basics primer, and troubleshooting. | Vendor documentation | Free |
+| [WiFi Pineapple Mark VII](https://documentation.hak5.org/wifi-pineapple) | Hak5 | The WiFi Pineapple Mark VII manual for 2.x firmware, including setup, the web interface, PineAP, recon, modules, a Wi-Fi basics primer, and troubleshooting. | Vendor documentation | Free |
 | [WiFi Pineapple Mark VII Modules](https://github.com/hak5/pineapple-modules) | Hak5 | Official repository of community-built WiFi Pineapple Mark VII modules; approved ones appear on the download site that the device's management interface uses. *Last updated in January 2024.* | Dataset or feed | Free |
 | [WiFi Pineapple Mark 7 Developer Docs](https://hak5.github.io/mk7-docs/) | Hak5 | Developer documentation for WiFi Pineapple Mark VII modules: an introduction to module development, REST documentation, and TypeScript and Python documentation with helpers. | Vendor documentation | Free |
-| [WiFi Pineapple Pager by Hak5](https://documentation.hak5.org/wifi-pineapple-pager/) | Hak5 | The WiFi Pineapple Pager manual, including setup, recon, PineAP functions, writing payloads in DuckyScript, the command reference, and recovery. | Vendor documentation | Free |
+| [WiFi Pineapple Pager by Hak5](https://documentation.hak5.org/wifi-pineapple-pager) | Hak5 | The WiFi Pineapple Pager manual, including setup, recon, PineAP functions, writing payloads in DuckyScript, the command reference, and recovery. | Vendor documentation | Free |
 | [WiFi Pineapple Pager Payloads](https://github.com/hak5/wifipineapplepager-payloads) | Hak5 | Official library of community-written WiFi Pineapple Pager payloads, in DuckyScript and Bash; contributions that are purely destructive are refused. | Dataset or feed | Free |
-| [The WiFi Coconut by Hak5](https://documentation.hak5.org/wifi-coconut/) | Hak5 | Manual for the WiFi Coconut, a multi-radio capture device for 2.4 GHz Wi-Fi: connecting it, software and drivers by operating system, and capture files. | Vendor documentation | Free |
+| [The WiFi Coconut by Hak5](https://documentation.hak5.org/wifi-coconut) | Hak5 | Manual for the WiFi Coconut, a multi-radio capture device for 2.4 GHz Wi-Fi: connecting it, software and drivers by operating system, and capture files. | Vendor documentation | Free |
 | [Aircrack-ng](https://www.aircrack-ng.org/) | Aircrack-ng | Wi-Fi auditing toolkit covering four areas: monitoring and packet capture, replay and injection attacks, testing cards and drivers, and recovering WEP and WPA-PSK keys. | Tool | Free |
 | [Aircrack-ng Main Documentation](https://www.aircrack-ng.org/documentation.html) | Aircrack-ng | Index to the suite's documentation: a page for each tool, such as airbase-ng and airdecap-ng, then compatibility and drivers, installation, tutorials, an FAQ, and videos. | Reference | Free |
 | [Kismet](https://www.kismetwireless.net/) | Kismet Wireless | Wireless monitor and intrusion detector; features include distributed capture, protocols beyond Wi-Fi such as Bluetooth and Zigbee, a unified log file, and a REST API. | Tool | Free |
@@ -190,4 +190,4 @@ How do I defend against planted devices, rogue access points, and attacks on wir
 
 Listed here from another domain: USBGuard ([Platform hardening](platform-hardening.md#linux-and-container-hardening)).
 
-Every address on this page was opened and read between 2026-11-25 and 2026-11-30. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-01. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

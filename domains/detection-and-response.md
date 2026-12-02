@@ -6,7 +6,7 @@
 
 Part of the [domain list](README.md). 9 resources in 3 sections. Forensic and malware analysis tools sit in DFIR and malware analysis; adversary emulation sits in Threat-informed defense and ATT&CK.
 
-For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://github.com/TeamStarWolf/TeamStarWolf/blob/main/hubs/detection-and-response.md).
+For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/detection-and-response).
 
 | Section | The question it answers | Resources |
 |---|---|---|
