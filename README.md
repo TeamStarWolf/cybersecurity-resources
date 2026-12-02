@@ -93,7 +93,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md) | Vendor lifecycle and end-of-support pages, licensing references, and support portals. | 60 |
 | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md) | The small utilities and lookups an administrator reaches for during an incident or an outage: converters, testers, decoders, and diagnostics. | 69 |
 
-The [domain list](domains/README.md) also defines 1 domain that hold no resources yet: ICS, OT, and hardware.
+The [domain list](domains/README.md) also defines 1 domain that holds no resources yet: ICS, OT, and hardware.
 <!-- domains:end -->
 
 ## How to read an entry
