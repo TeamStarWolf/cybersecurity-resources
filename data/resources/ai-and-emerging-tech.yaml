@@ -90,7 +90,7 @@
     status: 200
     final: "https://www.iso.org/standard/42001"
     how: script
-  notes: "Cost: the page lists the PDF and paper editions at a price in Swiss francs. It gives the edition as 1, published 2023-12, and offers a preview on ISO's Online Browsing Platform."
+  notes: "Cost: the page lists the PDF and paper editions at a price in Swiss francs. It gives the edition as 1, published 2023-12, and offers a preview on ISO's Online Browsing Platform. The first request of the day returned the page; a later one from the same client was answered 403, while the repository's link checker and a browser received the page."
 
 - id: owasp-genai-security-project
   name: "OWASP GenAI Security Project"
@@ -466,7 +466,7 @@
     status: 200
     final: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html"
     how: browser
-  notes: "A script received status 403; the page was read in a browser. Its title is BSI - Artificial Intelligence. The table of contents also lists a guide for developers, detection of AI-generated images, a criteria catalog for integrating externally provided generative models, and explainable AI. Publisher from the footer copyright, in the form the catalog's BSI record uses."
+  notes: "One plain HTTP client received status 403 on each request on the day, and the repository's link checker received the page; it was read in a browser. Its title is BSI - Artificial Intelligence. The table of contents also lists a guide for developers, detection of AI-generated images, a criteria catalog for integrating externally provided generative models, and explainable AI. Publisher from the footer copyright, in the form the catalog's BSI record uses."
 
 - id: mitre-atlas-data
   name: "MITRE ATLAS Data"

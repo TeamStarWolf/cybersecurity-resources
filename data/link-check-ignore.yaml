@@ -247,11 +247,3 @@ entries:
     match: exact
     reason: "Returns 403 to a plain HTTP client; loads in a browser."
     opened: "2026-12-02"
-  - url: "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html"
-    match: exact
-    reason: "Returns 403 to a plain HTTP client; loads in a browser."
-    opened: "2026-12-02"
-  - url: "https://www.iso.org/standard/42001"
-    match: exact
-    reason: "Returned 200 to a plain HTTP client on one request and 403 on the next; loads in a browser."
-    opened: "2026-12-02"
