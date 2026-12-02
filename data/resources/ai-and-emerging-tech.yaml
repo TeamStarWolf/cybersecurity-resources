@@ -714,14 +714,14 @@
   publisher: "Giskard"
   section: red-teaming-and-evaluation
   kind: tool
-  cost: free
-  description: "Open-source library for testing LLM agents: write checks as evals, and run a scanner that hunts for vulnerabilities across multi-turn conversations."
+  cost: free-with-account
+  description: "Open-source library for testing LLM agents: checks written as evals and a vulnerability scanner for multi-turn conversations; the scanner needs an LLM provider's API key."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/Giskard-AI/giskard-oss"
     how: script
-  notes: "Publisher: the repository is under the Giskard organization. Last commit on the default branch: 2026-11-30. The README says version 3 is a rewrite for multi-turn testing of agents, and that version 2, which keeps the scan for tabular models, is no longer actively maintained. The README heading reads Evals, Red Teaming and Test Generation for Agentic Systems."
+  notes: "Publisher: the repository is under the Giskard organization. Last commit on the default branch: 2026-11-30. The README says version 3 is a rewrite for multi-turn testing of agents, and that version 2, which keeps the scan for tabular models, is no longer actively maintained. The README heading reads Evals, Red Teaming and Test Generation for Agentic Systems. Cost: the library is free to install; the README says the scan generators need an LLM provider extra and an API key, as the judges of its checks do."
 
 - id: inspect-ai
   name: "Inspect"
@@ -1254,14 +1254,14 @@
   publisher: "Snyk"
   section: agents-and-mcp-security
   kind: tool
-  cost: free
-  description: "Scanner that finds the agents, MCP servers, and skills installed on a machine and checks them for prompt injection and other vulnerabilities."
+  cost: freemium
+  description: "Snyk's scanner that finds agents, MCP servers, and skills on a machine and checks them for prompt injection and vulnerabilities; needs a Snyk API token."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/snyk/agent-scan"
     how: script
-  notes: "Publisher: the repository is under the Snyk organization. The lead, github.com/invariantlabs-ai/mcp-scan, redirects to this repository. Last commit on the default branch: 2026-11-30. The README says the tool installs with uvx or as a standalone binary and that its command-line output is experimental. GitHub's API gives the license as Apache-2.0."
+  notes: "Publisher: the repository is under the Snyk organization. The lead, github.com/invariantlabs-ai/mcp-scan, redirects to this repository. Last commit on the default branch: 2026-11-30. The README says the tool installs with uvx or as a standalone binary and that its command-line output is experimental. GitHub's API gives the license as Apache-2.0. Cost: the README says to sign up at Snyk and set an API token before running any scan, that free-tier users have a daily usage limit, and to contact the company for higher limits and enterprise features."
 
 - id: cisco-mcp-scanner
   name: "MCP Scanner"
@@ -1276,7 +1276,7 @@
     status: 200
     final: "https://github.com/cisco-ai-defense/mcp-scanner"
     how: script
-  notes: "Publisher: the repository is under the Cisco AI Defense organization. Last commit on the default branch: 2026-12-01. The README names a third engine, the Cisco AI Defense inspect API, which belongs to a Cisco product, and says the engines can be used together or separately. GitHub's API gives the license as Apache-2.0."
+  notes: "Publisher: the repository is under the Cisco AI Defense organization. Last commit on the default branch: 2026-12-01. The README names a third engine, the Cisco AI Defense inspect API, which belongs to a Cisco product, and says the engines can be used together or separately. GitHub's API gives the license as Apache-2.0. Its prerequisites mark each API key as optional, so the YARA engine runs without one."
 
 - id: aws-agentic-ai-security-scoping-matrix
   name: "Agentic AI Security Scoping Matrix"
@@ -1344,14 +1344,14 @@
   publisher: "Microsoft"
   section: practice-and-training
   kind: training
-  cost: free
-  description: "Hands-on challenges Microsoft built for a red teaming course it gave at Black Hat in 2024, published with everything needed to host them yourself."
+  cost: free-with-account
+  description: "Challenges from a red teaming course Microsoft gave at Black Hat in 2024, hosted yourself in Docker; they need an OpenAI or Azure OpenAI key."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs"
     how: script
-  notes: "Publisher: the repository is under the Microsoft organization. Last commit on the default branch: 2025-10-07. The README names the course AI Red Teaming in Practice and says the challenges are available for anyone to use. GitHub's API gives the license as MIT."
+  notes: "Publisher: the repository is under the Microsoft organization. Last commit on the default branch: 2025-10-07. The README names the course AI Red Teaming in Practice and says the challenges are available for anyone to use. GitHub's API gives the license as MIT. Cost: the code is free to download; the README's prerequisites require an Azure OpenAI endpoint with a key or an OpenAI API key. What either provider charges for use of its API was not read here."
 
 - id: damn-vulnerable-llm-agent
   name: "Damn Vulnerable LLM Agent"
@@ -1389,14 +1389,14 @@
   publisher: "Orca Security"
   section: practice-and-training
   kind: training
-  cost: free
-  description: "Deliberately vulnerable AI infrastructure that you deploy to your own AWS account with Terraform, built around OWASP's top ten machine learning security risks."
+  cost: paid
+  description: "Deliberately vulnerable AI infrastructure built around OWASP's top ten machine learning security risks; free code that deploys into your own AWS account, which AWS bills."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://github.com/orcasecurity-research/AIGoat"
     how: script
-  notes: "Publisher: the repository is under the Orca Security Research organization. Last commit on the default branch: 2025-09-16. The README has a pricing section, since the deployment uses AWS resources that are billed to the account owner. GitHub's API gives the license as Apache-2.0."
+  notes: "Publisher: the repository is under the Orca Security Research organization. Last commit on the default branch: 2025-09-16. GitHub's API gives the license as Apache-2.0. Cost: the code is free to download, and the README's pricing section says the resources the deployment creates carry hourly charges on the AWS account. The lab cannot be used without that deployment, so the record is marked paid and the sentence says who bills."
 
 - id: learn-prompting-prompt-hacking
   name: "Learn Prompting: Prompt Hacking"

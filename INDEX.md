@@ -49,14 +49,14 @@
 | [AI Cyber Security Code of Practice](https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice) | UK Department for Science, Innovation and Technology | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Standard | Free |
 | [AI Data Security: Best Practices for Securing Data Used to Train & Operate AI Systems](https://www.cisa.gov/resources-tools/resources/ai-data-security-best-practices-securing-data-used-train-operate-ai-systems) | CISA | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Reference | Free |
 | [AI Incident Database](https://incidentdatabase.ai/) | Responsible AI Collaborative | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Dataset or feed | Free |
-| [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | Microsoft | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free |
+| [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | Microsoft | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free with account |
 | [AI Security Institute (AISI)](https://www.aisi.gov.uk/) | UK Department for Science, Innovation and Technology | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Organization | Free |
 | [AI Security Scoping Matrix](https://aws.amazon.com/ai/security/generative-ai-scoping-matrix/) | Amazon Web Services | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Reference | Free |
 | [AI Village](https://aivillage.org/) | AI Village | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [AI Vulnerability Database (AVID)](https://avidml.org/) | AI Risk and Vulnerability Alliance | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Dataset or feed | Free |
 | [AIAAIC Repository](https://www.aiaaic.org/aiaaic-repository) | AIAAIC | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Dataset or feed | Free |
 | [AIDE - Advanced Intrusion Detection Environment](https://aide.github.io/) | AIDE | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Tool | Free |
-| [AIGoat](https://github.com/orcasecurity-research/AIGoat) | Orca Security | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free |
+| [AIGoat](https://github.com/orcasecurity-research/AIGoat) | Orca Security | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Paid |
 | [Air Marshal](https://documentation.meraki.com/Wireless/Operate_and_Maintain/User_Guides/Monitoring_and_Reporting/Air_Marshal) | Cisco | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Vendor documentation | Free |
 | [Aircrack-ng](https://www.aircrack-ng.org/) | Aircrack-ng | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Aircrack-ng Main Documentation](https://www.aircrack-ng.org/documentation.html) | Aircrack-ng | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Reference | Free |
@@ -546,7 +546,7 @@
 | [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/) | GitLab | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Vendor documentation | Free |
 | [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) | Microsoft | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#support-plans-and-portals) | Vendor documentation | Free |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | National Security Agency | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
-| [Giskard](https://github.com/Giskard-AI/giskard-oss) | Giskard | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
+| [Giskard](https://github.com/Giskard-AI/giskard-oss) | Giskard | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free with account |
 | [Git Reference](https://git-scm.com/docs) | Git, a Software Freedom Conservancy member project | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Vendor documentation | Free |
 | [GitHub Actions documentation](https://docs.github.com/en/actions) | GitHub | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Vendor documentation | Free |
 | [GitHub Advisory Database](https://github.com/advisories) | GitHub | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
@@ -1371,7 +1371,7 @@
 | [Sniffle](https://github.com/nccgroup/Sniffle) | NCC Group | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Snipe-IT](https://snipeitapp.com/) | Grokability, Inc. | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
 | [Snowflake Documentation](https://docs.snowflake.com/en/) | Snowflake, Inc. | [Databases and data platforms](domains/databases-and-data-platforms.md#non-relational-streaming-and-data-platforms) | Vendor documentation | Free |
-| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Snyk | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Tool | Free |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Snyk | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Tool | Freemium |
 | [Snyk Security Database](https://security.snyk.io/) | Snyk | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Social Engineering Community](https://se.community/) | Social Engineering Community, LLC | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [The Sodium crypto library (libsodium)](https://libsodium.gitbook.io/doc) | Frank Denis (jedisct1) | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Vendor documentation | Free |
