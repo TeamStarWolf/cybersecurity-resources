@@ -50,7 +50,7 @@ What watches the network and raises the alarm?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads, features, and training. | Tool | Free |
+| [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions. | Tool | Free |
 | [Suricata User Guide](https://docs.suricata.io/en/latest/) | Open Information Security Foundation (OISF) | Suricata's manual: installation, rule syntax and rule management, reading alerts, configuration, performance tuning, output formats, and Lua scripting. | Vendor documentation | Free |
 | [Snort](https://www.snort.org/) | Cisco | Cisco's intrusion prevention engine, released as open source; it and a community ruleset are free, while the ruleset Talos writes for subscribers is sold. | Tool | Freemium |
 | [Security Onion](https://securityonionsolutions.com/software/) | Security Onion Solutions, LLC | Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features. | Tool | Freemium |
@@ -99,7 +99,7 @@ How do I harden network devices and keep routing and DNS honest?
 | [Is BGP safe yet?](https://isbgpsafeyet.com/) | Cloudflare | Cloudflare's page that tests whether your provider rejects routes RPKI marks invalid, explains the problem in plain terms, and logs which networks have started filtering. | Online service | Free |
 | [NIST RPKI Monitor](https://rpki-monitor.antd.nist.gov/) | NIST | NIST's measurement of RPKI deployment: how many announced routes validate, fail, or have no record, by registry and over time; lookups by prefix or ASN. | Online service | Free |
 | [Resource Public Key Infrastructure (RPKI)](https://www.ripe.net/manage-ips-and-asns/resource-management/rpki/) | RIPE NCC | RIPE NCC's pages on RPKI: what resource certification proves, how origin validation uses it to protect routing, and where its documentation and tools are. | Vendor documentation | Free |
-| [Bogon Networks](https://www.team-cymru.com/bogon-networks) | Team Cymru | Team Cymru's lists of address space that should never be routed, IPv4 and IPv6 blocks that are unallocated or reserved, over HTTP, DNS, and BGP. | Dataset or feed | Free |
+| [Bogon Networks](https://www.team-cymru.com/bogon-networks) | Team Cymru | Team Cymru's lists of address space that should never be routed, IPv4 and IPv6 blocks that are unallocated or reserved, over HTTP, DNS, and BGP. | Dataset or feed | Free with account |
 | [Quad9](https://quad9.net/) | Quad9 | Free public DNS resolver, based in Switzerland, that blocks lookups of hostnames on threat lists gathered from many intelligence providers. | Online service | Free |
 | [DNSViz](https://dnsviz.net/) | Casey Deccio | Enter a domain name to get a diagram of its DNSSEC authentication chain, with the configuration errors the tool found. | Online service | Free |
 | [Cloudflare Radar](https://radar.cloudflare.com/) | Cloudflare | Internet trends as seen by Cloudflare's network: traffic, outages, bots, and domain popularity. | Online service | Free |

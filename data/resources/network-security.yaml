@@ -233,13 +233,13 @@
   section: intrusion-detection-and-honeypots
   kind: tool
   cost: free
-  description: "Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads, features, and training."
+  description: "Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://suricata.io/"
     how: script
-  notes: "The page calls Suricata open source network analysis and threat detection software. Publisher from the footer copyright; the page describes OISF as a 501(c)3 foundation. The engine is GPL-2.0 in its repository."
+  notes: "The page calls Suricata open source network analysis and threat detection software. Publisher from the footer copyright; the page describes OISF as a 501(c)3 foundation. The engine is GPL-2.0 in its repository. The page also advertises training courses, whose terms were not read and which the sentence does not name."
 
 - id: suricata-documentation
   name: "Suricata User Guide"
@@ -667,14 +667,14 @@
   publisher: "Team Cymru"
   section: hardening-and-routing-security
   kind: dataset
-  cost: free
+  cost: free-with-account
   description: "Team Cymru's lists of address space that should never be routed, IPv4 and IPv6 blocks that are unallocated or reserved, over HTTP, DNS, and BGP."
   checked:
     date: "2026-12-02"
     status: 200
     final: "https://www.team-cymru.com/bogon-networks"
     how: script
-  notes: "The page says the lists are offered at no cost in six access formats and have been maintained since 2002. The BGP feed is by application; no list was downloaded and no application was made."
+  notes: "The page says the lists are offered at no cost in six access formats and have been maintained since 2002. The BGP feed is by application, hence the cost; the page presents the HTTP and DNS lists without one. No list was downloaded and no application was made."
 
 - id: quad9
   name: "Quad9"
