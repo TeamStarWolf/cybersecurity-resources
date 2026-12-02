@@ -110,6 +110,7 @@
   url: "https://github.com/redcanaryco/atomic-red-team"
   publisher: "Red Canary, a Zscaler company"
   section: adversary-emulation
+  also_in: [detection-and-response/lab-data]
   kind: dataset
   cost: free
   description: "Library of small, portable detection tests mapped to ATT&CK techniques; run one to check whether a detection fires."

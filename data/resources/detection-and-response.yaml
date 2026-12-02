@@ -142,3 +142,1077 @@
     final: "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES"
     how: script
   notes: "Frozen reference set. Last commit on the default branch: 2023-01-24. The tactic names are the folder names in the repository's root listing."
+
+- id: sigma-website
+  name: "Sigma (sigmahq.io)"
+  url: "https://sigmahq.io/"
+  publisher: "SigmaHQ"
+  section: rules-and-analytics
+  kind: reference
+  cost: free
+  description: "Home of the Sigma detection format: an introduction, documentation, the specification, a changelog, and downloadable packs of community rules."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://sigmahq.io/"
+    how: script
+  notes: "The catalog's Sigma record is the rule repository on GitHub; this is the project's site."
+
+- id: sigma-cli
+  name: "Sigma CLI"
+  url: "https://github.com/SigmaHQ/sigma-cli"
+  publisher: "SigmaHQ"
+  section: rules-and-analytics
+  kind: tool
+  cost: free
+  description: "Command-line tool from the Sigma project that lists, checks, and converts Sigma rules into the query languages of SIEM products, built on the pySigma library."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/SigmaHQ/sigma-cli"
+    how: script
+  notes: "LGPL-2.1. Last commit 2026-11-29."
+
+- id: sigma-specification
+  name: "Sigma specification"
+  url: "https://github.com/SigmaHQ/sigma-specification"
+  publisher: "SigmaHQ"
+  section: rules-and-analytics
+  kind: standard
+  cost: free
+  description: "The Sigma project's specification repository: Markdown documents that define the rule format in detail, with appendices on particular aspects."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/SigmaHQ/sigma-specification"
+    how: script
+  notes: "GitHub does not classify the license file. Last commit 2026-06-09."
+
+- id: splunk-security-content
+  name: "Splunk Security Content"
+  url: "https://research.splunk.com/"
+  publisher: "Splunk Threat Research Team"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Browsable library of the Splunk Threat Research Team's detections, grouped into analytic stories and mapped to ATT&CK, with response playbooks."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://research.splunk.com/"
+    how: script
+  notes: "Version 6.11.1 on the day: 2,229 detections, 376 analytic stories, 86 playbooks. Downloading the content pack was not tried."
+
+- id: azure-sentinel-content
+  name: "Microsoft Sentinel content (Azure/Azure-Sentinel)"
+  url: "https://github.com/Azure/Azure-Sentinel"
+  publisher: "Microsoft"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Microsoft's repository of ready-made Sentinel content: detections, hunting and exploration queries, workbooks, and playbooks, including hunting queries for Microsoft Defender."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Azure/Azure-Sentinel"
+    how: script
+  notes: "MIT license. Last commit 2026-12-02."
+
+- id: chronicle-detection-rules
+  name: "Google Security Operations detection rules"
+  url: "https://github.com/chronicle/detection-rules"
+  publisher: "Google"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Google's sample detection rules in YARA-L, with dashboards, for Google Security Operations, separate from the curated detections that come with the paid product."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/chronicle/detection-rules"
+    how: script
+  notes: "The README says curated detections are for customers with an Enterprise license or higher; the examples here need none to read. Apache-2.0. Last commit 2026-11-19."
+
+- id: panther-analysis
+  name: "Panther detections (panther-analysis)"
+  url: "https://github.com/panther-labs/panther-analysis"
+  publisher: "Panther Labs"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Detection rules and policies that Panther's team and community write as code for the Panther SIEM, published under an open license."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/panther-labs/panther-analysis"
+    how: script
+  notes: "Apache-2.0. Panther itself is a commercial product, which the sentence does not describe. Last commit 2026-12-01."
+
+- id: sublime-rules
+  name: "Sublime Rules"
+  url: "https://github.com/sublime-security/sublime-rules"
+  publisher: "Sublime Security"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Open rules for the Sublime email security platform that detect attacks such as business email compromise, malware delivery, and credential phishing."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/sublime-security/sublime-rules"
+    how: script
+  notes: "MIT license. The README also advertises the maker's cloud service, which the sentence does not name. Last commit 2026-12-01."
+
+- id: falco-rules
+  name: "Falco rules"
+  url: "https://github.com/falcosecurity/rules"
+  publisher: "The Falco Project"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "The Falco project's officially managed rules: predefined detections for security threats and abnormal behavior, with a registry of rule files."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/falcosecurity/rules"
+    how: script
+  notes: "Apache-2.0. The catalog's Falco record is the engine. Last commit 2026-10-22."
+
+- id: elastic-protections-artifacts
+  name: "Elastic protections-artifacts"
+  url: "https://github.com/elastic/protections-artifacts"
+  publisher: "Elastic"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Elastic's published detection logic for its endpoint protection: behavior rules, YARA signatures, and related artifacts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/elastic/protections-artifacts"
+    how: script
+  notes: "GitHub does not classify the license file. Last commit 2026-11-20."
+
+- id: yara-x
+  name: "YARA-X"
+  url: "https://virustotal.github.io/yara-x/"
+  publisher: "VirusTotal"
+  section: rules-and-analytics
+  kind: tool
+  cost: free
+  description: "VirusTotal's rewrite of YARA in Rust, compatible with most existing rules, with bindings for C and C++, Python, and Go, documentation, and an online playground."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://virustotal.github.io/yara-x/"
+    how: browser
+  notes: "A script received little text from the page; read in a browser. The last commit on the default branch of github.com/VirusTotal/yara-x was 2026-12-02 (GitHub's API on the day)."
+
+- id: yara-forge
+  name: "YARA Forge"
+  url: "https://yarahq.github.io/"
+  publisher: "Florian Roth"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "Packages of YARA rules gathered from public repositories, standardized and quality-checked automatically, published as ready-to-use rule sets."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://yarahq.github.io/"
+    how: script
+  notes: "Author as named on the page. The last commit on the default branch of github.com/YARAHQ/yara-forge was 2026-11-12."
+
+- id: signature-base
+  name: "signature-base"
+  url: "https://github.com/Neo23x0/signature-base"
+  publisher: "Florian Roth (Neo23x0)"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "YARA rules and indicator lists that feed the LOKI and THOR Lite scanners, kept for a low false positive rate and usable in other tools."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Neo23x0/signature-base"
+    how: script
+  notes: "Publisher is the repository owner's display name. GitHub does not classify the license file. Last commit 2026-11-30."
+
+- id: reprise99-sentinel-queries
+  name: "Sentinel-Queries (reprise99)"
+  url: "https://github.com/reprise99/Sentinel-Queries"
+  publisher: "reprise99"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "One practitioner's collection of KQL queries for Microsoft Sentinel, with an introduction to the language's basics."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/reprise99/Sentinel-Queries"
+    how: script
+  notes: "A personal project: the repository belongs to one GitHub user, named here by handle. MIT license. Last commit 2026-11-23."
+
+- id: bert-janp-hunting-queries
+  name: "Hunting-Queries-Detection-Rules (Bert-JanP)"
+  url: "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules"
+  publisher: "Bert-Jan"
+  section: rules-and-analytics
+  kind: dataset
+  cost: free
+  description: "One practitioner's KQL hunting queries and detection rules for Microsoft Defender and Sentinel."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules"
+    how: script
+  notes: "A personal project; publisher is the repository owner's display name. BSD-3-Clause. Last commit 2026-11-29."
+
+- id: kqlsearch
+  name: "KQL Search"
+  url: "https://www.kqlsearch.com/"
+  publisher: "Ugur Labs"
+  section: rules-and-analytics
+  kind: service
+  cost: free
+  description: "Search engine for published KQL queries written for Microsoft's security and monitoring products, with filters for table, author, keyword, and operator."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.kqlsearch.com/"
+    how: script
+  notes: "Publisher from the footer. The newest entries on the day were dated Nov 30, 2026."
+
+- id: lolrmm
+  name: "LOLRMM"
+  url: "https://lolrmm.io/"
+  publisher: "LOLRMM"
+  section: rules-and-analytics
+  kind: reference
+  cost: free
+  description: "Catalog of RMM and remote access tools that attackers misuse, each with artifacts and network indicators for detecting it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://lolrmm.io/"
+    how: script
+  notes: "Publisher is the site's name. Counts on the day: 358 entries (262 RMM, 96 RAT) and 727 recorded domains."
+
+- id: rulehound
+  name: "Rulehound"
+  url: "https://rulehound.com/"
+  publisher: "Rulehound"
+  section: rules-and-analytics
+  kind: service
+  cost: free
+  description: "Searchable index of detection rules from public rule sets, among them Splunk Security Content and Panther's rules, listed by name, rule set, and date."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://rulehound.com/rules"
+    how: browser
+  notes: "A script received an empty page; read in a browser, where the home address leads to the rules list. 11,138 rules on the day, the newest dated 2026-12-02. Publisher is the site's name; who runs it was not read."
+
+- id: elastic-security-docs
+  name: "Elastic Security documentation"
+  url: "https://www.elastic.co/docs/solutions/security"
+  publisher: "Elastic"
+  section: platforms
+  kind: documentation
+  cost: free
+  description: "Elastic's documentation for its Security solution: detecting, investigating, and responding to threats on data held in Elasticsearch and viewed in Kibana."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.elastic.co/docs/solutions/security"
+    how: script
+
+- id: microsoft-sentinel-docs
+  name: "Microsoft Sentinel documentation"
+  url: "https://learn.microsoft.com/en-us/azure/sentinel/"
+  publisher: "Microsoft"
+  section: platforms
+  kind: documentation
+  cost: free
+  description: "Microsoft's documentation hub for Sentinel, its cloud SIEM: overview, onboarding, deployment, best practices, and what is new."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/azure/sentinel/"
+    how: script
+
+- id: microsoft-defender-xdr-docs
+  name: "Microsoft Defender XDR documentation"
+  url: "https://learn.microsoft.com/en-us/defender-xdr/"
+  publisher: "Microsoft"
+  section: platforms
+  kind: documentation
+  cost: free
+  description: "Microsoft's documentation hub for Defender XDR: what the product is, recent changes, evaluation and pilot guides, and its component products."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/defender-xdr/"
+    how: script
+
+- id: google-secops-docs
+  name: "Google Security Operations documentation"
+  url: "https://docs.cloud.google.com/chronicle/docs"
+  publisher: "Google Cloud"
+  section: platforms
+  kind: documentation
+  cost: free
+  description: "Google's documentation for Security Operations, its cloud service for storing and analyzing security telemetry and for detecting, investigating, and responding to threats."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.cloud.google.com/chronicle/docs"
+    how: script
+  notes: "The lead, cloud.google.com/chronicle/docs, redirects to this address."
+
+- id: opensearch-security-analytics
+  name: "OpenSearch Security Analytics documentation"
+  url: "https://docs.opensearch.org/latest/security-analytics/"
+  publisher: "OpenSearch Project"
+  section: platforms
+  kind: documentation
+  cost: free
+  description: "Documentation for OpenSearch's built-in SIEM feature, which checks ingested logs against detection rules and raises alerts."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.opensearch.org/latest/security-analytics/"
+    how: script
+
+- id: hayabusa
+  name: "Hayabusa"
+  url: "https://github.com/Yamato-Security/hayabusa"
+  publisher: "Yamato Security"
+  section: platforms
+  kind: tool
+  cost: free
+  description: "Fast Windows event log analyzer that builds forensic timelines and hunts threats with Sigma rules, written in Rust."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/Yamato-Security/hayabusa"
+    how: script
+  notes: "AGPL-3.0. Its rules live in a second repository, Yamato-Security/hayabusa-rules. Last commit 2026-12-02."
+
+- id: zircolite
+  name: "Zircolite"
+  url: "https://github.com/wagga40/Zircolite"
+  publisher: "wagga40"
+  section: platforms
+  kind: tool
+  cost: free
+  description: "Standalone tool that runs Sigma rules over Windows event logs, Linux audit logs, and other formats by loading events into SQLite, with no SIEM needed."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/wagga40/Zircolite"
+    how: script
+  notes: "A personal project: the repository belongs to one GitHub user, named here by handle. GitHub does not classify the license file. Last commit 2026-12-02."
+
+- id: ossec
+  name: "OSSEC"
+  url: "https://www.ossec.net/"
+  publisher: "OSSEC Project"
+  section: platforms
+  kind: tool
+  cost: freemium
+  description: "Host intrusion detection system with an open-source core; the site also offers OSSEC+, free with registration, and the paid Atomic OSSEC edition."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ossec.net/"
+    how: script
+  notes: "The page prices Atomic OSSEC at just under $5 per device per month. The last commit on the default branch of github.com/ossec/ossec-hids was 2026-12-01."
+
+- id: limacharlie
+  name: "LimaCharlie"
+  url: "https://limacharlie.io/"
+  publisher: "LimaCharlie"
+  section: platforms
+  kind: service
+  cost: freemium
+  description: "Cloud security operations platform that sells EDR, log analytics, and automation as metered services, with a free community edition for two endpoints."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://limacharlie.io/"
+    how: script
+  notes: "The pricing page, read the same day, describes the Free Community Edition as for individual researchers and learners, with EDR for up to 2 endpoints."
+
+- id: tetragon
+  name: "Tetragon"
+  url: "https://tetragon.io/"
+  publisher: "Cilium (a CNCF project)"
+  section: platforms
+  kind: tool
+  cost: free
+  description: "eBPF-based tool that watches runtime behavior for security and can enforce policy as events happen, with Kubernetes awareness; a sub-project of Cilium."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://tetragon.io/"
+    how: script
+  notes: "The page calls Tetragon a sub-project under Cilium and a CNCF project. The last commit on the default branch of github.com/cilium/tetragon was 2026-12-02."
+
+- id: kunai
+  name: "Kunai"
+  url: "https://github.com/kunai-project/kunai"
+  publisher: "Kunai Project"
+  section: platforms
+  kind: tool
+  cost: free
+  description: "Linux event monitoring tool for security teams and hunters that its authors compare to Sysmon, delivering events in order with correlation on the host."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/kunai-project/kunai"
+    how: script
+  notes: "GPL-3.0. Last commit 2026-11-30."
+
+- id: tracee
+  name: "Tracee"
+  url: "https://github.com/aquasecurity/tracee"
+  publisher: "Aqua Security"
+  section: platforms
+  kind: tool
+  cost: free
+  description: "Aqua Security's eBPF tool for runtime security on Linux, which turns system and application activity into events you can consume."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/aquasecurity/tracee"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-09-29."
+
+- id: splunk-attack-data
+  name: "Splunk attack_data"
+  url: "https://github.com/splunk/attack_data"
+  publisher: "Splunk"
+  section: lab-data
+  kind: dataset
+  cost: free
+  description: "Splunk's curated datasets recorded from simulated attacks, for building and testing detections without standing up a lab."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/splunk/attack_data"
+    how: script
+  notes: "Apache-2.0. Last commit 2026-12-01."
+
+- id: splunk-attack-range
+  name: "Splunk Attack Range"
+  url: "https://github.com/splunk/attack_range"
+  publisher: "Splunk"
+  section: lab-data
+  kind: tool
+  cost: paid
+  description: "Free Splunk tool that builds an instrumented attack lab in AWS, Azure, or GCP for detection work; the cloud provider bills for the lab."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/splunk/attack_range"
+    how: script
+  notes: "The software is free and its control application runs locally in Docker, but the version 5 README describes ranges built in a cloud account only, which the provider bills, hence the cost. GitHub's one-line description of the repository still speaks of local or cloud environments. Version 5 on the day. Apache-2.0. Last commit 2026-11-03."
+
+- id: ludus
+  name: "Ludus"
+  url: "https://ludus.cloud/"
+  publisher: "Bad Sector Labs"
+  section: lab-data
+  kind: tool
+  cost: freemium
+  description: "Self-hosted, open-source system for standing up cyber ranges, used for red team practice, threat emulation, and detection engineering."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ludus.cloud/"
+    how: script
+  notes: "The pricing page lists an Open Source Community edition and a Pro NFR plan at $0 and two Enterprise plans at custom prices. The last commit on the default branch of github.com/badsectorlabs/ludus, a mirror, was 2026-11-30."
+
+- id: sysmon
+  name: "Sysmon"
+  url: "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon"
+  publisher: "Microsoft (Sysinternals)"
+  section: telemetry-and-logging
+  kind: tool
+  cost: free
+  description: "Microsoft's Sysinternals service for Windows that records process creation, network connections, and file time changes in the event log; this page documents it."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon"
+    how: script
+  notes: "Version 15.22 on the day. The catalog's Sysinternals record is the suite's home page."
+
+- id: sysmon-modular
+  name: "sysmon-modular"
+  url: "https://github.com/olafhartong/sysmon-modular"
+  publisher: "Olaf Hartong"
+  section: telemetry-and-logging
+  kind: dataset
+  cost: free
+  description: "Sysmon configuration built from small XML modules that you select and merge, with a tool to build and validate the result."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/olafhartong/sysmon-modular"
+    how: script
+  notes: "MIT license. Publisher is the repository owner's display name. Last commit 2026-10-14."
+
+- id: sysmon-for-linux
+  name: "Sysmon for Linux"
+  url: "https://github.com/microsoft/Sysmon-Linux"
+  publisher: "Microsoft"
+  section: telemetry-and-logging
+  kind: tool
+  cost: free
+  description: "Microsoft's Linux port of Sysmon, which logs process lifetimes, network connections, and file writes for later analysis."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/microsoft/Sysmon-Linux"
+    how: script
+  notes: "The lead, github.com/microsoft/SysmonForLinux, redirects to this address. MIT license. Last commit 2026-11-13."
+
+- id: laurel
+  name: "LAUREL"
+  url: "https://github.com/threathunters-io/laurel"
+  publisher: "threathunters-io"
+  section: telemetry-and-logging
+  kind: tool
+  cost: free
+  description: "Plugin for the Linux audit daemon that turns its events into enriched JSON lines suited to a SIEM."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/threathunters-io/laurel"
+    how: script
+  notes: "GPL-3.0. Last commit 2026-12-01."
+
+- id: windows-events-to-monitor
+  name: "Appendix L: Events to monitor"
+  url: "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor"
+  publisher: "Microsoft"
+  section: telemetry-and-logging
+  kind: documentation
+  cost: free
+  description: "Microsoft's table of Windows security events worth monitoring in an Active Directory environment, each with a rating of its potential criticality."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor"
+    how: script
+
+- id: windows-security-log-encyclopedia
+  name: "Windows Security Log Encyclopedia"
+  url: "https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/"
+  publisher: "Ultimate IT Security (Monterey Technology Group)"
+  section: telemetry-and-logging
+  kind: reference
+  cost: free
+  description: "Lookup of Windows Security log events by ID and audit category, with Sysmon, SQL Server, SharePoint, and Exchange audit events alongside."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/"
+    how: script
+  notes: "Publisher from the footer, which calls Ultimate IT Security a division of Monterey Technology Group, Inc."
+
+- id: event-logging-best-practices
+  name: "Best Practices for Event Logging and Threat Detection"
+  url: "https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection"
+  publisher: "ASD's ACSC, with CISA and partner agencies"
+  section: telemetry-and-logging
+  kind: reference
+  cost: free
+  description: "Joint guidance of August 2024 that sets out baseline practice for logging events, keeping logs, and using them to detect threats."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection"
+    how: script
+  notes: "Recorded at CISA's copy, published August 21, 2024. The page says the guidance was developed by the Australian Signals Directorate's Australian Cyber Security Centre in cooperation with CISA, the FBI, the NSA and other partners."
+
+- id: nist-sp-800-92
+  name: "NIST SP 800-92"
+  url: "https://csrc.nist.gov/pubs/sp/800/92/final"
+  publisher: "NIST"
+  section: telemetry-and-logging
+  kind: standard
+  cost: free
+  description: "NIST's 2006 guidance on managing the logs that security work depends on, from generation to storage and analysis."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/92/final"
+    how: script
+  notes: "Title: Guide to Computer Security Log Management. Published September 2006; the page shows no later final revision and no withdrawal."
+
+- id: ocsf
+  name: "Open Cybersecurity Schema Framework (OCSF)"
+  url: "https://ocsf.io/"
+  publisher: "OCSF (a Linux Foundation project)"
+  section: telemetry-and-logging
+  kind: standard
+  cost: free
+  description: "Open, vendor-neutral schema for security events, with a framework for extending it, meant to make data from many products easier to ingest and normalize."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://ocsf.io/"
+    how: script
+  notes: "The page carries a news item on OCSF joining the Linux Foundation, dated November 19, 2024. The last commit on the default branch of github.com/ocsf/ocsf-schema was 2026-11-20."
+
+- id: elastic-common-schema
+  name: "Elastic Common Schema (ECS)"
+  url: "https://www.elastic.co/docs/reference/ecs"
+  publisher: "Elastic"
+  section: telemetry-and-logging
+  kind: standard
+  cost: free
+  description: "Elastic's open specification of common field names and data types for events, logs, and metrics kept in Elasticsearch."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.elastic.co/docs/reference/ecs"
+    how: script
+  notes: "The page documented ECS version 9.5.0 on the day."
+
+- id: defender-advanced-hunting-schema
+  name: "Advanced hunting schema (Microsoft Defender XDR)"
+  url: "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables"
+  publisher: "Microsoft"
+  section: telemetry-and-logging
+  kind: documentation
+  cost: free
+  description: "Microsoft's reference to the tables and columns that advanced hunting queries can read in Defender XDR."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables"
+    how: script
+
+- id: kql-documentation
+  name: "Kusto Query Language (KQL) overview"
+  url: "https://learn.microsoft.com/en-us/kusto/query/"
+  publisher: "Microsoft"
+  section: telemetry-and-logging
+  kind: documentation
+  cost: free
+  description: "Microsoft's overview of the Kusto Query Language and entry point to its reference documentation."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/kusto/query/?view=microsoft-fabric"
+    how: script
+  notes: "The address adds a view parameter on loading."
+
+- id: malware-archaeology-cheat-sheets
+  name: "Malware Archaeology cheat sheets"
+  url: "https://www.malwarearchaeology.com/cheat-sheets"
+  publisher: "Malware Archaeology"
+  section: telemetry-and-logging
+  kind: reference
+  cost: free
+  description: "Cheat sheets on what to enable and collect in Windows logging, with versions for Splunk and CrowdStrike LogScale and sheets on registry and file auditing."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.malwarearchaeology.com/cheat-sheets"
+    how: script
+  notes: "The page dates its sheets individually: the two general Windows logging sheets Feb 2019, the LogScale sheet Feb 2024. No file was opened."
+
+- id: peak-threat-hunting-framework
+  name: "PEAK Threat Hunting Framework (Splunk)"
+  url: "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html"
+  publisher: "Splunk"
+  section: threat-hunting
+  kind: reference
+  cost: free
+  description: "Splunk's introduction to PEAK, its hunting framework with three kinds of hunt (hypothesis-driven, baseline, model-assisted), written by David Bianco in 2023."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html"
+    how: script
+  notes: "A blog post dated April 18, 2023, which links the series' later posts on each hunt type, on turning hunts into detections, and on measuring results. The page answered one script request with 200 and later ones with 403; it was also opened in a browser the same day."
+
+- id: threat-hunter-playbook
+  name: "Threat Hunter Playbook"
+  url: "https://threathunterplaybook.com/"
+  publisher: "Open Threat Research"
+  section: threat-hunting
+  kind: reference
+  cost: free
+  description: "Community project that documents hunts as Jupyter notebooks organized by ATT&CK tactic, combining analytics, recorded datasets, and validation queries."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://threathunterplaybook.com/intro.html"
+    how: browser
+  notes: "A script received an empty page; read in a browser, where the home address leads to intro.html. The last commit on the default branch of github.com/OTRF/ThreatHunter-Playbook was 2025-12-30."
+
+- id: hearth
+  name: "HEARTH"
+  url: "https://github.com/THORCollective/HEARTH"
+  publisher: "THOR Collective"
+  section: threat-hunting
+  kind: dataset
+  cost: free
+  description: "Open collection of hunt hypotheses contributed by the community, arranged along the lines of PEAK and open to submissions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/THORCollective/HEARTH"
+    how: script
+  notes: "HEARTH stands for Hunting Exchange and Research Threat Hub. MIT license. Last commit 2026-12-02."
+
+- id: threathunting-keywords
+  name: "ThreatHunting-Keywords"
+  url: "https://github.com/mthcht/ThreatHunting-Keywords"
+  publisher: "mthcht"
+  section: threat-hunting
+  kind: dataset
+  cost: free
+  description: "Large lists of keywords and artifacts tied to offensive tools, for searching logs during a hunt."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/mthcht/ThreatHunting-Keywords"
+    how: script
+  notes: "A personal project: the repository belongs to one GitHub user, named here by handle. Last commit 2026-11-23."
+
+- id: awesome-threat-detection
+  name: "Awesome Threat Detection and Hunting"
+  url: "https://github.com/0x4D31/awesome-threat-detection"
+  publisher: "Adel Ka"
+  section: threat-hunting
+  kind: reference
+  cost: free
+  description: "Curated list for threat hunters and detection engineers: tools, rule sets, datasets, frameworks, and reading."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/0x4D31/awesome-threat-detection"
+    how: script
+  notes: "Publisher is the repository owner's display name. Last commit 2026-01-05."
+
+- id: velociraptor-artifact-exchange
+  name: "Velociraptor Artifact Exchange"
+  url: "https://docs.velociraptor.app/exchange/"
+  publisher: "Velociraptor community"
+  section: threat-hunting
+  kind: dataset
+  cost: free
+  description: "Community-contributed Velociraptor artifacts, searchable; the page says the exchange has no official support and the artifacts' quality and security are not guaranteed."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://docs.velociraptor.app/exchange/"
+    how: script
+  notes: "The page adds that some artifacts fetch external binaries, which the Velociraptor team and Rapid7 have not reviewed or endorsed, and says to review an artifact before deploying it."
+
+- id: msticpy
+  name: "MSTICPy"
+  url: "https://github.com/microsoft/msticpy"
+  publisher: "Microsoft"
+  section: threat-hunting
+  kind: tool
+  cost: free
+  description: "Microsoft's Python library for investigating incidents and hunting from Jupyter notebooks: query log data, enrich it with threat intelligence, extract indicators, and visualize."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/microsoft/msticpy"
+    how: script
+  notes: "On the day the README carried a notice that publishing to PyPI was halted for the time being. GitHub does not classify the license file. Last commit 2026-10-29."
+
+- id: summiting-the-pyramid
+  name: "Summiting the Pyramid"
+  url: "https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/"
+  publisher: "Center for Threat-Informed Defense"
+  section: detection-engineering-practice
+  kind: reference
+  cost: free
+  description: "Research project on building and scoring analytics that are harder for an adversary to evade; version 4.0.0 on the day."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/"
+    how: script
+
+- id: mitre-11-strategies-soc
+  name: "11 Strategies of a World-Class Cybersecurity Operations Center"
+  url: "https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center"
+  publisher: "MITRE"
+  section: detection-engineering-practice
+  kind: reference
+  cost: free
+  description: "MITRE's book on running a security operations center, second edition of 2022, free to download in full or as a 20-page summary."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center"
+    how: browser
+  notes: "The site answers scripts with status 403; read in a browser. The page is dated Mar 31, 2022 and names Kathryn Knerler, Ingrid Parker and Carson Zimmerman as authors. No file was downloaded."
+
+- id: soc-cmm
+  name: "SOC-CMM"
+  url: "https://www.soc-cmm.com/"
+  publisher: "SOC-CMM"
+  section: detection-engineering-practice
+  kind: standard
+  cost: free
+  description: "Model for measuring how mature and capable a security operations center is, with basic and advanced spreadsheets for assessing your own."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.soc-cmm.com/"
+    how: script
+  notes: "The page quotes a factsheet saying the download and use are free. No file was downloaded."
+
+- id: dettect
+  name: "DeTT&CT"
+  url: "https://github.com/rabobank-cdc/DeTTECT"
+  publisher: "Rabobank"
+  section: detection-engineering-practice
+  kind: tool
+  cost: free
+  description: "Rabobank's tool for scoring the quality of your log sources, your visibility, and your detection coverage against ATT&CK."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/rabobank-cdc/DeTTECT"
+    how: script
+  notes: "Version 2.2.0 on the day. GPL-3.0. Last commit 2026-11-05."
+
+- id: detection-engineering-weekly
+  name: "Detection Engineering Weekly"
+  url: "https://www.detectionengineering.net/"
+  publisher: "Zack Allen"
+  section: detection-engineering-practice
+  kind: news
+  cost: free
+  description: "Zack Allen's newsletter of news and how-to articles on detection engineering."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.detectionengineering.net/"
+    how: script
+  notes: "Hosted on Substack. The archive, read in a browser the same day, showed the newest post dated Nov 25, 2026 and no paid-only posts."
+
+- id: awesome-detection-engineering
+  name: "Awesome Detection Engineering"
+  url: "https://github.com/infosecB/awesome-detection-engineering"
+  publisher: "Brendan Chamberlain"
+  section: detection-engineering-practice
+  kind: reference
+  cost: free
+  description: "Curated list of detection engineering reading, rule repositories, tools, and data sources."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/infosecB/awesome-detection-engineering"
+    how: script
+  notes: "CC0-1.0. Publisher is the repository owner's display name. Last commit 2026-11-23."
+
+- id: elastic-debmm
+  name: "Detection Engineering Behavior Maturity Model (Elastic)"
+  url: "https://www.elastic.co/security-labs/threat-command/elastic-releases-debmm"
+  publisher: "Elastic Security Labs"
+  section: detection-engineering-practice
+  kind: reference
+  cost: free
+  description: "Elastic's 2024 maturity model for detection engineering teams, with criteria for each tier and ways to measure progress."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.elastic.co/security-labs/threat-command/elastic-releases-debmm"
+    how: script
+  notes: "The lead redirects to this address under threat-command. Article dated September 06, 2024."
+
+- id: first-csirt-services-framework
+  name: "FIRST CSIRT Services Framework"
+  url: "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1"
+  publisher: "FIRST"
+  section: detection-engineering-practice
+  kind: standard
+  cost: free
+  description: "FIRST's structured description of the services an incident response team may offer, version 2.1, grouped into service areas with their functions."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1"
+    how: script
+  notes: "The page labels its HTML text as for review purposes and offers the framework as a PDF as well; no file was opened."
+
+- id: detection-engineering-maturity-matrix
+  name: "Detection Engineering Maturity Matrix"
+  url: "https://detectionengineering.io/"
+  publisher: "Kyle Bailey"
+  section: detection-engineering-practice
+  kind: reference
+  cost: free
+  maintenance:
+    state: dormant
+    since: "2022-09"
+  description: "Kyle Bailey's matrix for measuring how mature a detection engineering team is, by category and level."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://detectionengineering.io/"
+    how: script
+  notes: "The page gives Published Apr 2021 and Last Updated Sep 2022, and says it needs updating to cover AI."
+
+- id: nist-sp-800-61
+  name: "NIST SP 800-61 Rev. 3"
+  url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  publisher: "NIST"
+  section: incident-response
+  kind: standard
+  cost: free
+  description: "NIST's incident response recommendations, rewritten in 2025 as a profile of the Cybersecurity Framework 2.0 that ties response to overall risk management."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    how: script
+  notes: "Title: Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile. Published April 2025; it supersedes Rev. 2."
+
+- id: cisa-incident-response-playbooks
+  name: "Federal Government Cybersecurity Incident and Vulnerability Response Playbooks"
+  url: "https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks"
+  publisher: "CISA"
+  section: incident-response
+  kind: reference
+  cost: free
+  description: "CISA's standard procedures for federal civilian agencies on planning and carrying out incident response and vulnerability response, written under Executive Order 14028."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks"
+    how: script
+
+- id: cert-sg-irm
+  name: "Incident Response Methodologies (IRM)"
+  url: "https://github.com/certsocietegenerale/IRM"
+  publisher: "CERT Société Générale"
+  section: incident-response
+  kind: reference
+  cost: free
+  description: "Cheat sheets from CERT Société Générale and CERT aDvens, one for each kind of incident, on how to handle it; the 2022 edition."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/certsocietegenerale/IRM"
+    how: script
+  notes: "GitHub does not classify the license file. Last commit 2025-04-11."
+
+- id: microsoft-incident-response-playbooks
+  name: "Incident response playbooks (Microsoft)"
+  url: "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-incident-response-playbooks"
+  publisher: "Microsoft"
+  section: incident-response
+  kind: documentation
+  cost: free
+  description: "Microsoft's step-by-step playbooks for detecting and containing common attacks on its cloud services, such as phishing, password spray, and token theft."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-incident-response-playbooks"
+    how: script
+  notes: "The lead, under security/operations, redirects to this address under security/zero-trust."
+
+- id: ncsc-incident-management
+  name: "Incident management (NCSC)"
+  url: "https://www.ncsc.gov.uk/collection/incident-management"
+  publisher: "NCSC, a part of GCHQ"
+  section: incident-response
+  kind: reference
+  cost: free
+  description: "NCSC guidance on planning for, building, and running an incident response capability, from detection through resolution."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.ncsc.gov.uk/collection/incident-management"
+    how: script
+
+- id: thehive
+  name: "TheHive"
+  url: "https://strangebee.com/thehive/"
+  publisher: "StrangeBee"
+  section: incident-response
+  kind: tool
+  cost: freemium
+  description: "Commercial incident response case management platform; a free Community license covers two users for non-production use."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://strangebee.com/thehive/"
+    how: script
+  notes: "GitHub marks the project's earlier open-source repository, TheHive-Project/TheHive, as archived; its last commit was 2025-07-25. The date it was archived was not read."
+
+- id: dfir-iris
+  name: "DFIR-IRIS"
+  url: "https://www.dfir-iris.org/"
+  publisher: "DFIR-IRIS"
+  section: incident-response
+  kind: tool
+  cost: free
+  description: "Collaborative case platform for incident responders, open source, with timelines and evidence in one workspace, hosted by you."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://www.dfir-iris.org/"
+    how: script
+  notes: "The page says IRIS is free. The last commit on the default branch of github.com/dfir-iris/iris-web (LGPL-3.0) was 2026-09-23."
+
+- id: shuffle
+  name: "Shuffle"
+  url: "https://shuffler.io/"
+  publisher: "Shuffle"
+  section: incident-response
+  kind: tool
+  cost: freemium
+  description: "Workflow automation platform for security teams, open source with a hosted service; the free plan covers 2,000 app runs a month."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://shuffler.io/"
+    how: browser
+  notes: "A script received only a cookie notice; read in a browser. The pricing page, https://shuffler.io/pricing, read in a browser on 2026-12-02, shows a Free plan at 2k app runs a month with a hard limit. Paid plans are named Scale, Business and Enterprise. The last commit on the default branch of github.com/Shuffle/Shuffle (AGPL-3.0) was 2026-11-18."
+
+- id: tracecat
+  name: "Tracecat"
+  url: "https://github.com/TracecatHQ/tracecat"
+  publisher: "Tracecat"
+  section: incident-response
+  kind: tool
+  cost: free
+  description: "Automation platform for security teams, open source, for building workflows, agents, and case handling, which you host yourself."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/TracecatHQ/tracecat"
+    how: script
+  notes: "AGPL-3.0. Last commit 2026-12-02."
+
+- id: awesome-incident-response
+  name: "Awesome Incident Response"
+  url: "https://github.com/meirwah/awesome-incident-response"
+  publisher: "Meir Wahnon"
+  section: incident-response
+  kind: reference
+  cost: free
+  description: "Curated list of incident response tools and resources for analysts and DFIR teams."
+  checked:
+    date: "2026-12-02"
+    status: 200
+    final: "https://github.com/meirwah/awesome-incident-response"
+    how: script
+  notes: "Apache-2.0. Publisher is the repository owner's display name. Last commit 2026-11-26."

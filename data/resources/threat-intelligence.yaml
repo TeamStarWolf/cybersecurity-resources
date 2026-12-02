@@ -491,7 +491,7 @@
   url: "https://thedfirreport.com/"
   publisher: "The DFIR Report"
   section: research-blogs
-  also_in: [dfir-and-malware-analysis/forensics-tools]
+  also_in: [dfir-and-malware-analysis/forensics-tools, detection-and-response/threat-hunting]
   kind: research
   cost: freemium
   description: "Detailed reports drawn from observed intrusions, written to help defenders harden systems and improve detection and response."
@@ -1562,6 +1562,7 @@
   url: "https://redcanary.com/threat-detection-report/"
   publisher: "Red Canary, a Zscaler company"
   section: annual-reports
+  also_in: [detection-and-response/threat-hunting]
   kind: report
   cost: free
   description: "Annual report built from Red Canary's own detections, ranking the techniques and threats it saw most, with its methodology explained."
@@ -1605,6 +1606,7 @@
   url: "https://github.com/TheHive-Project/Cortex"
   publisher: "TheHive Project"
   section: platforms-and-standards
+  also_in: [detection-and-response/incident-response]
   kind: tool
   cost: free
   description: "Analysis and response engine: analysts send in observables, singly or in bulk, and its analyzers examine them; works with TheHive and MISP."

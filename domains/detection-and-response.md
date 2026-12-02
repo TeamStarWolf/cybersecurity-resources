@@ -2,17 +2,21 @@
 
 # Detection and response
 
-> Detection rules and analytics, the platforms that run them, and the data and labs used to build and test detections.
+> Detection rules and the platforms that run them, test data and labs, telemetry and logging, threat hunting, detection engineering practice, and incident response.
 
-Part of the [domain list](README.md). 9 resources in 3 sections. Forensic and malware analysis tools sit in DFIR and malware analysis; adversary emulation sits in Threat-informed defense and ATT&CK.
+Part of the [domain list](README.md). 81 resources in 7 sections. Forensic and malware analysis tools sit in DFIR and malware analysis; network sensors and their rules sit in Network security; general logging platforms sit in Monitoring, logging, and observability; adversary emulation sits in Threat-informed defense and ATT&CK.
 
 For references, how-to guides, and learning paths on this subject, see the TeamStarWolf library's [matching domain page](https://library.teamstarwolf.com/#/hubs/detection-and-response).
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Rules and analytics](#rules-and-analytics) | Is there already a detection for this? | 6 |
-| [Detection platforms](#detection-platforms) | What do I run the detections on? | 1 |
-| [Test data and lab builds](#test-data-and-lab-builds) | What can I test a detection against? | 2 |
+| [Rules and analytics](#rules-and-analytics) | Is there already a detection for this? | 24 |
+| [Detection platforms](#detection-platforms) | What do I run the detections on? | 13 |
+| [Test data and lab builds](#test-data-and-lab-builds) | What can I test a detection against? | 5 |
+| [Telemetry and logging](#telemetry-and-logging) | What should I collect, and what does this event mean? | 13 |
+| [Threat hunting](#threat-hunting) | How do I hunt when no alert has fired? | 7 |
+| [Detection engineering and SOC practice](#detection-engineering-and-soc-practice) | How do I build and measure a detection program? | 9 |
+| [Incident response and case management](#incident-response-and-case-management) | What do I do when a detection turns out to be real? | 10 |
 
 ## Rules and analytics
 
@@ -26,6 +30,27 @@ Is there already a detection for this?
 | [Elastic detection rules](https://github.com/elastic/detection-rules) | Elastic | Elastic's repository for developing, testing, and releasing the rules that its Elastic Security detection engine runs. | Dataset or feed | Free |
 | [MITRE Cyber Analytics Repository (CAR)](https://car.mitre.org/) | MITRE | Knowledge base of detection analytics based on the ATT&CK model, with pseudocode and some direct implementations. | Reference | Free |
 | [YARA](https://virustotal.github.io/yara/) | VirusTotal | Tool for identifying and classifying malware samples from rules that describe textual or binary patterns; its successor is YARA-X. *In maintenance mode.* | Tool | Free |
+| [Sigma (sigmahq.io)](https://sigmahq.io/) | SigmaHQ | Home of the Sigma detection format: an introduction, documentation, the specification, a changelog, and downloadable packs of community rules. | Reference | Free |
+| [Sigma CLI](https://github.com/SigmaHQ/sigma-cli) | SigmaHQ | Command-line tool from the Sigma project that lists, checks, and converts Sigma rules into the query languages of SIEM products, built on the pySigma library. | Tool | Free |
+| [Sigma specification](https://github.com/SigmaHQ/sigma-specification) | SigmaHQ | The Sigma project's specification repository: Markdown documents that define the rule format in detail, with appendices on particular aspects. | Standard | Free |
+| [Splunk Security Content](https://research.splunk.com/) | Splunk Threat Research Team | Browsable library of the Splunk Threat Research Team's detections, grouped into analytic stories and mapped to ATT&CK, with response playbooks. | Dataset or feed | Free |
+| [Microsoft Sentinel content (Azure/Azure-Sentinel)](https://github.com/Azure/Azure-Sentinel) | Microsoft | Microsoft's repository of ready-made Sentinel content: detections, hunting and exploration queries, workbooks, and playbooks, including hunting queries for Microsoft Defender. | Dataset or feed | Free |
+| [Google Security Operations detection rules](https://github.com/chronicle/detection-rules) | Google | Google's sample detection rules in YARA-L, with dashboards, for Google Security Operations, separate from the curated detections that come with the paid product. | Dataset or feed | Free |
+| [Panther detections (panther-analysis)](https://github.com/panther-labs/panther-analysis) | Panther Labs | Detection rules and policies that Panther's team and community write as code for the Panther SIEM, published under an open license. | Dataset or feed | Free |
+| [Sublime Rules](https://github.com/sublime-security/sublime-rules) | Sublime Security | Open rules for the Sublime email security platform that detect attacks such as business email compromise, malware delivery, and credential phishing. | Dataset or feed | Free |
+| [Falco rules](https://github.com/falcosecurity/rules) | The Falco Project | The Falco project's officially managed rules: predefined detections for security threats and abnormal behavior, with a registry of rule files. | Dataset or feed | Free |
+| [Elastic protections-artifacts](https://github.com/elastic/protections-artifacts) | Elastic | Elastic's published detection logic for its endpoint protection: behavior rules, YARA signatures, and related artifacts. | Dataset or feed | Free |
+| [YARA-X](https://virustotal.github.io/yara-x/) | VirusTotal | VirusTotal's rewrite of YARA in Rust, compatible with most existing rules, with bindings for C and C++, Python, and Go, documentation, and an online playground. | Tool | Free |
+| [YARA Forge](https://yarahq.github.io/) | Florian Roth | Packages of YARA rules gathered from public repositories, standardized and quality-checked automatically, published as ready-to-use rule sets. | Dataset or feed | Free |
+| [signature-base](https://github.com/Neo23x0/signature-base) | Florian Roth (Neo23x0) | YARA rules and indicator lists that feed the LOKI and THOR Lite scanners, kept for a low false positive rate and usable in other tools. | Dataset or feed | Free |
+| [Sentinel-Queries (reprise99)](https://github.com/reprise99/Sentinel-Queries) | reprise99 | One practitioner's collection of KQL queries for Microsoft Sentinel, with an introduction to the language's basics. | Dataset or feed | Free |
+| [Hunting-Queries-Detection-Rules (Bert-JanP)](https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules) | Bert-Jan | One practitioner's KQL hunting queries and detection rules for Microsoft Defender and Sentinel. | Dataset or feed | Free |
+| [KQL Search](https://www.kqlsearch.com/) | Ugur Labs | Search engine for published KQL queries written for Microsoft's security and monitoring products, with filters for table, author, keyword, and operator. | Online service | Free |
+| [LOLRMM](https://lolrmm.io/) | LOLRMM | Catalog of RMM and remote access tools that attackers misuse, each with artifacts and network indicators for detecting it. | Reference | Free |
+| [Rulehound](https://rulehound.com/) | Rulehound | Searchable index of detection rules from public rule sets, among them Splunk Security Content and Panther's rules, listed by name, rule set, and date. | Online service | Free |
+| [Proofpoint Emerging Threats Rules](https://rules.emergingthreats.net/) | Proofpoint | Download server for the Emerging Threats rulesets for Suricata and Snort: the Open set, block rules, and changelogs; the Pro set needs a purchased code. | Dataset or feed | Freemium |
+
+Listed here from another domain: Proofpoint Emerging Threats Rules ([Network security](network-security.md#intrusion-detection-and-honeypots)).
 
 ## Detection platforms
 
@@ -34,11 +59,28 @@ What do I run the detections on?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [Wazuh](https://wazuh.com/) | Wazuh, Inc. | Open source agent-and-server platform for endpoint and cloud workload monitoring: file integrity, configuration assessment, vulnerability detection, and log analysis, with a paid hosted option. | Tool | Free |
+| [Elastic Security documentation](https://www.elastic.co/docs/solutions/security) | Elastic | Elastic's documentation for its Security solution: detecting, investigating, and responding to threats on data held in Elasticsearch and viewed in Kibana. | Vendor documentation | Free |
+| [Microsoft Sentinel documentation](https://learn.microsoft.com/en-us/azure/sentinel/) | Microsoft | Microsoft's documentation hub for Sentinel, its cloud SIEM: overview, onboarding, deployment, best practices, and what is new. | Vendor documentation | Free |
+| [Microsoft Defender XDR documentation](https://learn.microsoft.com/en-us/defender-xdr/) | Microsoft | Microsoft's documentation hub for Defender XDR: what the product is, recent changes, evaluation and pilot guides, and its component products. | Vendor documentation | Free |
+| [Google Security Operations documentation](https://docs.cloud.google.com/chronicle/docs) | Google Cloud | Google's documentation for Security Operations, its cloud service for storing and analyzing security telemetry and for detecting, investigating, and responding to threats. | Vendor documentation | Free |
+| [OpenSearch Security Analytics documentation](https://docs.opensearch.org/latest/security-analytics/) | OpenSearch Project | Documentation for OpenSearch's built-in SIEM feature, which checks ingested logs against detection rules and raises alerts. | Vendor documentation | Free |
+| [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Yamato Security | Fast Windows event log analyzer that builds forensic timelines and hunts threats with Sigma rules, written in Rust. | Tool | Free |
+| [Zircolite](https://github.com/wagga40/Zircolite) | wagga40 | Standalone tool that runs Sigma rules over Windows event logs, Linux audit logs, and other formats by loading events into SQLite, with no SIEM needed. | Tool | Free |
+| [OSSEC](https://www.ossec.net/) | OSSEC Project | Host intrusion detection system with an open-source core; the site also offers OSSEC+, free with registration, and the paid Atomic OSSEC edition. | Tool | Freemium |
+| [LimaCharlie](https://limacharlie.io/) | LimaCharlie | Cloud security operations platform that sells EDR, log analytics, and automation as metered services, with a free community edition for two endpoints. | Online service | Freemium |
+| [Tetragon](https://tetragon.io/) | Cilium (a CNCF project) | eBPF-based tool that watches runtime behavior for security and can enforce policy as events happen, with Kubernetes awareness; a sub-project of Cilium. | Tool | Free |
+| [Kunai](https://github.com/kunai-project/kunai) | Kunai Project | Linux event monitoring tool for security teams and hunters that its authors compare to Sysmon, delivering events in order with correlation on the host. | Tool | Free |
+| [Tracee](https://github.com/aquasecurity/tracee) | Aqua Security | Aqua Security's eBPF tool for runtime security on Linux, which turns system and application activity into events you can consume. | Tool | Free |
 | [Falco](https://github.com/falcosecurity/falco) | The Falco Project | CNCF graduated project, created by Sysdig, that watches Linux kernel events and raises alerts when they match its rules for abnormal behavior. | Tool | Free |
+| [Velociraptor](https://github.com/Velocidex/velociraptor) | Rapid7 (Velocidex) | Tool for querying endpoints: it collects host state with VQL, its own query language, and ships as a binary for Windows, Linux, and macOS. | Tool | Free |
+| [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | WithSecure | Command-line tool for rapidly searching and hunting through Windows forensic artifacts. | Tool | Free |
 | [osquery](https://osquery.io/) | osquery, a Linux Foundation project | Exposes an operating system as SQL tables, so that you can query processes, users, and configuration on macOS, Windows, and Linux. | Tool | Free |
 | [Zeek](https://zeek.org/) | The Zeek Project | Open source, scriptable network monitor, originally developed under the name Bro. | Tool | Free |
+| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections. | Tool | Free |
+| [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions. | Tool | Free |
+| [Security Onion](https://securityonionsolutions.com/software/) | Security Onion Solutions, LLC | Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features. | Tool | Freemium |
 
-Listed here from another domain: Falco ([Cloud and infrastructure](cloud-and-infrastructure.md#audit-posture-and-runtime-tools)), osquery ([Endpoint and device management](endpoint-and-device-management.md#android-chromeos-and-cross-platform)), Zeek ([Network security](network-security.md#traffic-capture-and-analysis)).
+Listed here from another domain: Falco ([Cloud and infrastructure](cloud-and-infrastructure.md#audit-posture-and-runtime-tools)), Velociraptor ([DFIR and malware analysis](dfir-and-malware-analysis.md#forensic-collection-and-analysis)), Chainsaw ([DFIR and malware analysis](dfir-and-malware-analysis.md#forensic-collection-and-analysis)), osquery ([Endpoint and device management](endpoint-and-device-management.md#android-chromeos-and-cross-platform)), Zeek ([Network security](network-security.md#traffic-capture-and-analysis)), RITA (Real Intelligence Threat Analytics) ([Network security](network-security.md#traffic-capture-and-analysis)), Suricata ([Network security](network-security.md#intrusion-detection-and-honeypots)), Security Onion ([Network security](network-security.md#intrusion-detection-and-honeypots)).
 
 ## Test data and lab builds
 
@@ -48,5 +90,95 @@ What can I test a detection against?
 |---|---|---|---|---|
 | [DetectionLab](https://github.com/clong/DetectionLab) | Chris Long (clong) | Vagrant, Packer, and Terraform code that stands up a Windows domain lab with Sysmon, osquery, and event forwarding already configured. *No longer actively maintained, as of January 1, 2023.* | Tool | Free |
 | [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) | sbousseaden | Recorded Windows event logs of attack techniques, filed by ATT&CK tactic, for replaying against detections or practicing hunts. *Last updated in January 2023.* | Dataset or feed | Free |
+| [Splunk attack_data](https://github.com/splunk/attack_data) | Splunk | Splunk's curated datasets recorded from simulated attacks, for building and testing detections without standing up a lab. | Dataset or feed | Free |
+| [Splunk Attack Range](https://github.com/splunk/attack_range) | Splunk | Free Splunk tool that builds an instrumented attack lab in AWS, Azure, or GCP for detection work; the cloud provider bills for the lab. | Tool | Paid |
+| [Ludus](https://ludus.cloud/) | Bad Sector Labs | Self-hosted, open-source system for standing up cyber ranges, used for red team practice, threat emulation, and detection engineering. | Tool | Freemium |
+| [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net/) | Malware-Traffic-Analysis.net | Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on. | Dataset or feed | Free |
+| [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) | Red Canary, a Zscaler company | Library of small, portable detection tests mapped to ATT&CK techniques; run one to check whether a detection fires. | Dataset or feed | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: Malware-Traffic-Analysis.net ([Network security](network-security.md#traffic-capture-and-analysis)), Atomic Red Team ([Threat-informed defense and ATT&CK](threat-informed-defense.md#adversary-emulation-and-control-testing)).
+
+## Telemetry and logging
+
+What should I collect, and what does this event mean?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) | Microsoft (Sysinternals) | Microsoft's Sysinternals service for Windows that records process creation, network connections, and file time changes in the event log; this page documents it. | Tool | Free |
+| [sysmon-modular](https://github.com/olafhartong/sysmon-modular) | Olaf Hartong | Sysmon configuration built from small XML modules that you select and merge, with a tool to build and validate the result. | Dataset or feed | Free |
+| [Sysmon for Linux](https://github.com/microsoft/Sysmon-Linux) | Microsoft | Microsoft's Linux port of Sysmon, which logs process lifetimes, network connections, and file writes for later analysis. | Tool | Free |
+| [LAUREL](https://github.com/threathunters-io/laurel) | threathunters-io | Plugin for the Linux audit daemon that turns its events into enriched JSON lines suited to a SIEM. | Tool | Free |
+| [Appendix L: Events to monitor](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor) | Microsoft | Microsoft's table of Windows security events worth monitoring in an Active Directory environment, each with a rating of its potential criticality. | Vendor documentation | Free |
+| [Windows Security Log Encyclopedia](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/) | Ultimate IT Security (Monterey Technology Group) | Lookup of Windows Security log events by ID and audit category, with Sysmon, SQL Server, SharePoint, and Exchange audit events alongside. | Reference | Free |
+| [Best Practices for Event Logging and Threat Detection](https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection) | ASD's ACSC, with CISA and partner agencies | Joint guidance of August 2024 that sets out baseline practice for logging events, keeping logs, and using them to detect threats. | Reference | Free |
+| [NIST SP 800-92](https://csrc.nist.gov/pubs/sp/800/92/final) | NIST | NIST's 2006 guidance on managing the logs that security work depends on, from generation to storage and analysis. | Standard | Free |
+| [Open Cybersecurity Schema Framework (OCSF)](https://ocsf.io/) | OCSF (a Linux Foundation project) | Open, vendor-neutral schema for security events, with a framework for extending it, meant to make data from many products easier to ingest and normalize. | Standard | Free |
+| [Elastic Common Schema (ECS)](https://www.elastic.co/docs/reference/ecs) | Elastic | Elastic's open specification of common field names and data types for events, logs, and metrics kept in Elasticsearch. | Standard | Free |
+| [Advanced hunting schema (Microsoft Defender XDR)](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables) | Microsoft | Microsoft's reference to the tables and columns that advanced hunting queries can read in Defender XDR. | Vendor documentation | Free |
+| [Kusto Query Language (KQL) overview](https://learn.microsoft.com/en-us/kusto/query/) | Microsoft | Microsoft's overview of the Kusto Query Language and entry point to its reference documentation. | Vendor documentation | Free |
+| [Malware Archaeology cheat sheets](https://www.malwarearchaeology.com/cheat-sheets) | Malware Archaeology | Cheat sheets on what to enable and collect in Windows logging, with versions for Splunk and CrowdStrike LogScale and sheets on registry and file auditing. | Reference | Free |
+| [osquery](https://osquery.io/) | osquery, a Linux Foundation project | Exposes an operating system as SQL tables, so that you can query processes, users, and configuration on macOS, Windows, and Linux. | Tool | Free |
+| [Sysinternals](https://learn.microsoft.com/en-us/sysinternals/) | Microsoft | Microsoft's Sysinternals utilities for diagnosing Windows and Linux systems, with downloads, documentation, and learning resources. | Tool | Free |
+| [Best Practice Auditd Configuration](https://github.com/Neo23x0/auditd) | Florian Roth (Neo23x0) | An audit.rules file for the Linux audit daemon, with README sections including coverage, related projects, validation, the UID_MIN setting, and sources. | Dataset or feed | Free |
+
+Listed here from another domain: osquery ([Endpoint and device management](endpoint-and-device-management.md#android-chromeos-and-cross-platform)), Sysinternals ([Microsoft 365 and Windows administration](microsoft-365-and-windows-administration.md#admin-tools-and-references)), Best Practice Auditd Configuration ([Platform hardening](platform-hardening.md#audit-and-assessment-tools)).
+
+## Threat hunting
+
+How do I hunt when no alert has fired?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [PEAK Threat Hunting Framework (Splunk)](https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html) | Splunk | Splunk's introduction to PEAK, its hunting framework with three kinds of hunt (hypothesis-driven, baseline, model-assisted), written by David Bianco in 2023. | Reference | Free |
+| [Threat Hunter Playbook](https://threathunterplaybook.com/) | Open Threat Research | Community project that documents hunts as Jupyter notebooks organized by ATT&CK tactic, combining analytics, recorded datasets, and validation queries. | Reference | Free |
+| [HEARTH](https://github.com/THORCollective/HEARTH) | THOR Collective | Open collection of hunt hypotheses contributed by the community, arranged along the lines of PEAK and open to submissions. | Dataset or feed | Free |
+| [ThreatHunting-Keywords](https://github.com/mthcht/ThreatHunting-Keywords) | mthcht | Large lists of keywords and artifacts tied to offensive tools, for searching logs during a hunt. | Dataset or feed | Free |
+| [Awesome Threat Detection and Hunting](https://github.com/0x4D31/awesome-threat-detection) | Adel Ka | Curated list for threat hunters and detection engineers: tools, rule sets, datasets, frameworks, and reading. | Reference | Free |
+| [Velociraptor Artifact Exchange](https://docs.velociraptor.app/exchange/) | Velociraptor community | Community-contributed Velociraptor artifacts, searchable; the page says the exchange has no official support and the artifacts' quality and security are not guaranteed. | Dataset or feed | Free |
+| [MSTICPy](https://github.com/microsoft/msticpy) | Microsoft | Microsoft's Python library for investigating incidents and hunting from Jupyter notebooks: query log data, enrich it with threat intelligence, extract indicators, and visualize. | Tool | Free |
+| [The DFIR Report](https://thedfirreport.com/) | The DFIR Report | Detailed reports drawn from observed intrusions, written to help defenders harden systems and improve detection and response. | Research blog | Freemium |
+| [Red Canary Threat Detection Report](https://redcanary.com/threat-detection-report/) | Red Canary, a Zscaler company | Annual report built from Red Canary's own detections, ranking the techniques and threats it saw most, with its methodology explained. | Report | Free |
+
+Listed here from another domain: The DFIR Report ([Threat intelligence and adversaries](threat-intelligence.md#research-blogs)), Red Canary Threat Detection Report ([Threat intelligence and adversaries](threat-intelligence.md#recurring-threat-reports)).
+
+## Detection engineering and SOC practice
+
+How do I build and measure a detection program?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Summiting the Pyramid](https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/) | Center for Threat-Informed Defense | Research project on building and scoring analytics that are harder for an adversary to evade; version 4.0.0 on the day. | Reference | Free |
+| [11 Strategies of a World-Class Cybersecurity Operations Center](https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center) | MITRE | MITRE's book on running a security operations center, second edition of 2022, free to download in full or as a 20-page summary. | Reference | Free |
+| [SOC-CMM](https://www.soc-cmm.com/) | SOC-CMM | Model for measuring how mature and capable a security operations center is, with basic and advanced spreadsheets for assessing your own. | Standard | Free |
+| [DeTT&CT](https://github.com/rabobank-cdc/DeTTECT) | Rabobank | Rabobank's tool for scoring the quality of your log sources, your visibility, and your detection coverage against ATT&CK. | Tool | Free |
+| [Detection Engineering Weekly](https://www.detectionengineering.net/) | Zack Allen | Zack Allen's newsletter of news and how-to articles on detection engineering. | News | Free |
+| [Awesome Detection Engineering](https://github.com/infosecB/awesome-detection-engineering) | Brendan Chamberlain | Curated list of detection engineering reading, rule repositories, tools, and data sources. | Reference | Free |
+| [Detection Engineering Behavior Maturity Model (Elastic)](https://www.elastic.co/security-labs/threat-command/elastic-releases-debmm) | Elastic Security Labs | Elastic's 2024 maturity model for detection engineering teams, with criteria for each tier and ways to measure progress. | Reference | Free |
+| [FIRST CSIRT Services Framework](https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1) | FIRST | FIRST's structured description of the services an incident response team may offer, version 2.1, grouped into service areas with their functions. | Standard | Free |
+| [Detection Engineering Maturity Matrix](https://detectionengineering.io/) | Kyle Bailey | Kyle Bailey's matrix for measuring how mature a detection engineering team is, by category and level. *Last updated in September 2022.* | Reference | Free |
+
+## Incident response and case management
+
+What do I do when a detection turns out to be real?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | NIST | NIST's incident response recommendations, rewritten in 2025 as a profile of the Cybersecurity Framework 2.0 that ties response to overall risk management. | Standard | Free |
+| [Federal Government Cybersecurity Incident and Vulnerability Response Playbooks](https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks) | CISA | CISA's standard procedures for federal civilian agencies on planning and carrying out incident response and vulnerability response, written under Executive Order 14028. | Reference | Free |
+| [Incident Response Methodologies (IRM)](https://github.com/certsocietegenerale/IRM) | CERT Société Générale | Cheat sheets from CERT Société Générale and CERT aDvens, one for each kind of incident, on how to handle it; the 2022 edition. | Reference | Free |
+| [Incident response playbooks (Microsoft)](https://learn.microsoft.com/en-us/security/zero-trust/security-operations-incident-response-playbooks) | Microsoft | Microsoft's step-by-step playbooks for detecting and containing common attacks on its cloud services, such as phishing, password spray, and token theft. | Vendor documentation | Free |
+| [Incident management (NCSC)](https://www.ncsc.gov.uk/collection/incident-management) | NCSC, a part of GCHQ | NCSC guidance on planning for, building, and running an incident response capability, from detection through resolution. | Reference | Free |
+| [TheHive](https://strangebee.com/thehive/) | StrangeBee | Commercial incident response case management platform; a free Community license covers two users for non-production use. | Tool | Freemium |
+| [DFIR-IRIS](https://www.dfir-iris.org/) | DFIR-IRIS | Collaborative case platform for incident responders, open source, with timelines and evidence in one workspace, hosted by you. | Tool | Free |
+| [Shuffle](https://shuffler.io/) | Shuffle | Workflow automation platform for security teams, open source with a hosted service; the free plan covers 2,000 app runs a month. | Tool | Freemium |
+| [Tracecat](https://github.com/TracecatHQ/tracecat) | Tracecat | Automation platform for security teams, open source, for building workflows, agents, and case handling, which you host yourself. | Tool | Free |
+| [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) | Meir Wahnon | Curated list of incident response tools and resources for analysts and DFIR teams. | Reference | Free |
+| [CISA Stop Ransomware](https://www.cisa.gov/stopransomware) | CISA | CISA's ransomware site: guidance on preparation and response, alerts, and a route to report an incident. | Reference | Free |
+| [FIRST](https://www.first.org/) | FIRST | Membership organization for computer security response teams worldwide; home of CVSS, EPSS, TLP, and the PSIRT framework. | Organization | Free |
+| [The No More Ransom Project](https://www.nomoreransom.org/) | Europol, the Dutch police, Kaspersky, and McAfee | Help for ransomware victims to recover files without paying, including a check for available decryption tools. | Online service | Free |
+| [Incident Response Guide (PagerDuty)](https://docs.pagerduty.com/ops-guides/incident-response-guide) | PagerDuty | PagerDuty's public version of its internal incident response process: being on call, crisis response, training, and what to do before, during, and after an incident. | Reference | Free |
+| [Cortex](https://github.com/TheHive-Project/Cortex) | TheHive Project | Analysis and response engine: analysts send in observables, singly or in bulk, and its analyzers examine them; works with TheHive and MISP. | Tool | Free |
+
+Listed here from another domain: CISA Stop Ransomware ([Government and CERT alerts](government-and-cert-alerts.md#united-states)), FIRST ([Government and CERT alerts](government-and-cert-alerts.md#coordination-bodies-and-law-enforcement)), The No More Ransom Project ([Government and CERT alerts](government-and-cert-alerts.md#coordination-bodies-and-law-enforcement)), Incident Response Guide (PagerDuty) ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#alerting-and-practice)), Cortex ([Threat intelligence and adversaries](threat-intelligence.md#platforms-and-standards)).
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

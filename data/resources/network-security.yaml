@@ -111,6 +111,7 @@
   url: "https://github.com/activecm/rita"
   publisher: "Active Countermeasures"
   section: traffic-analysis
+  also_in: [detection-and-response/platforms]
   kind: tool
   cost: free
   description: "Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections."
@@ -186,6 +187,7 @@
   url: "https://www.malware-traffic-analysis.net/"
   publisher: "Malware-Traffic-Analysis.net"
   section: traffic-analysis
+  also_in: [detection-and-response/lab-data]
   kind: dataset
   cost: free
   description: "Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on."
@@ -231,6 +233,7 @@
   url: "https://suricata.io/"
   publisher: "Open Information Security Foundation (OISF)"
   section: intrusion-detection-and-honeypots
+  also_in: [detection-and-response/platforms]
   kind: tool
   cost: free
   description: "Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions."
@@ -276,6 +279,7 @@
   url: "https://securityonionsolutions.com/software/"
   publisher: "Security Onion Solutions, LLC"
   section: intrusion-detection-and-honeypots
+  also_in: [detection-and-response/platforms]
   kind: tool
   cost: freemium
   description: "Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features."
@@ -291,6 +295,7 @@
   url: "https://rules.emergingthreats.net/"
   publisher: "Proofpoint"
   section: intrusion-detection-and-honeypots
+  also_in: [detection-and-response/rules-and-analytics]
   kind: dataset
   cost: freemium
   description: "Download server for the Emerging Threats rulesets for Suricata and Snort: the Open set, block rules, and changelogs; the Pro set needs a purchased code."

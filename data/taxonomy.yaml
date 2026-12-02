@@ -72,13 +72,17 @@ domains:
   - id: detection-and-response
     group: security
     title: "Detection and response"
-    covers: "Detection rules and analytics, the platforms that run them, and the data and labs used to build and test detections."
-    boundary: "Forensic and malware analysis tools sit in DFIR and malware analysis; adversary emulation sits in Threat-informed defense and ATT&CK."
+    covers: "Detection rules and the platforms that run them, test data and labs, telemetry and logging, threat hunting, detection engineering practice, and incident response."
+    boundary: "Forensic and malware analysis tools sit in DFIR and malware analysis; network sensors and their rules sit in Network security; general logging platforms sit in Monitoring, logging, and observability; adversary emulation sits in Threat-informed defense and ATT&CK."
     library_hub: detection-and-response
     sections:
       - {id: rules-and-analytics, title: "Rules and analytics", question: "Is there already a detection for this?"}
       - {id: platforms, title: "Detection platforms", question: "What do I run the detections on?"}
       - {id: lab-data, title: "Test data and lab builds", question: "What can I test a detection against?"}
+      - {id: telemetry-and-logging, title: "Telemetry and logging", question: "What should I collect, and what does this event mean?"}
+      - {id: threat-hunting, title: "Threat hunting", question: "How do I hunt when no alert has fired?"}
+      - {id: detection-engineering-practice, title: "Detection engineering and SOC practice", question: "How do I build and measure a detection program?"}
+      - {id: incident-response, title: "Incident response and case management", question: "What do I do when a detection turns out to be real?"}
   - id: threat-intelligence
     group: security
     title: "Threat intelligence and adversaries"
@@ -479,6 +483,7 @@ start_here:
   - {want: "Check whether an address, domain, URL, or file is known to be bad", to: "threat-intelligence/indicator-lookup"}
   - {want: "Identify a threat group or malware family", to: "threat-intelligence/adversary-tracking"}
   - {want: "Find or write a detection", to: "detection-and-response/rules-and-analytics"}
+  - {want: "Respond to an incident or write the playbook for one", to: "detection-and-response/incident-response"}
   - {want: "Capture traffic, watch a network, or harden its devices", to: "network-security"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}

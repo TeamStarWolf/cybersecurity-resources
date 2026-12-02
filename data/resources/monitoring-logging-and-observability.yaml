@@ -540,6 +540,7 @@
   url: "https://docs.pagerduty.com/ops-guides/incident-response-guide"
   publisher: "PagerDuty"
   section: alerting-and-practice
+  also_in: [detection-and-response/incident-response]
   kind: reference
   cost: free
   description: "PagerDuty's public version of its internal incident response process: being on call, crisis response, training, and what to do before, during, and after an incident."
