@@ -800,7 +800,7 @@
 | [Hack The Box](https://www.hackthebox.com/) | Hack The Box | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Freemium |
 | [Hack This Site](https://www.hackthissite.org/) | HackThisSite.org | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [The Hacker News](https://thehackernews.com/) | The Hacker News | [News and research](domains/news-and-research.md#news-sites) | News | Free |
-| [Hacker101](https://www.hacker101.com/) | HackerOne | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free |
+| [Hacker101](https://www.hacker101.com/) | HackerOne | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [Hackfest](https://hackfest.ca/) | Hackfest Communication inc. | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
 | [Hacking The Cloud](https://hackingthe.cloud/) | Hacking The Cloud (volunteer contributors) | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Reference | Free |
 | [Hackread](https://hackread.com/) | Gray Dot Media Group | [News and research](domains/news-and-research.md#news-sites) | News | Free |

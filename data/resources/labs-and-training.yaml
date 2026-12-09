@@ -276,14 +276,14 @@
   publisher: "HackerOne"
   section: offensive-labs
   kind: training
-  cost: free
+  cost: free-with-account
   description: "HackerOne's free class in web security: video lessons and guides, with capture-the-flag levels modeled on real-world flaws."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://www.hacker101.com/"
     how: script
-  notes: "The page says it is powered by HackerOne. Its capture-the-flag site is a separate address and is not a record of its own."
+  notes: "The page says it is powered by HackerOne. The video lessons open without an account; the capture-the-flag site, a separate address that is not a record of its own, asks players to sign up on its How To Play page (https://ctf.hacker101.com/howtoplay, read 2026-12-09)."
 
 - id: exploit-education
   name: "Exploit Education"
