@@ -124,6 +124,7 @@
   url: "https://cyberdefenders.org/"
   publisher: "CyberDefenders"
   section: defensive-labs
+  also_in: [dfir-and-malware-analysis/references-and-standards]
   kind: training
   cost: freemium
   description: "Cyber range labs for SOC analysts and DFIR practitioners, with certification and team assessment; joining is free, and labs are community, premium, or trial."
@@ -139,6 +140,7 @@
   url: "https://blueteamlabs.online/"
   publisher: "Centri"
   section: defensive-labs
+  also_in: [dfir-and-malware-analysis/references-and-standards]
   kind: training
   cost: freemium
   description: "Game-style practice platform for defenders: investigations and challenges in threat hunting, reverse engineering, security operations, forensics, and incident response; free, with a PRO subscription."

@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 2019 resources in 34 domains. 2013 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 2095 resources in 34 domains. 2089 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -26,6 +26,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Respond to an incident or write the playbook for one | [Detection and response: Incident response and case management](domains/detection-and-response.md#incident-response-and-case-management) |
 | Capture traffic, watch a network, or harden its devices | [Network security](domains/network-security.md) |
 | Analyze a suspicious file or investigate a host | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) |
+| Capture memory or examine a phone | [DFIR and malware analysis: Memory and mobile forensics](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) |
 | Run an authorized penetration test | [Offensive security](domains/offensive-security.md) |
 | Build, scan, or sign software and check its supply chain | [Application and supply chain security](domains/application-and-supply-chain.md) |
 | Secure, test, or govern an AI system | [AI and emerging tech](domains/ai-and-emerging-tech.md) |
@@ -72,7 +73,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Vulnerability management](domains/vulnerability-management.md) | Vulnerability databases, prioritization and scoring, public exploits, scanners, product lifecycle dates, and weakness taxonomies. | 94 |
 | [Vendor advisories and PSIRTs](domains/vendor-advisories.md) | The security advisory and bulletin pages of the vendors whose products you run, grouped by kind of product. | 103 |
 | [Government and CERT alerts](domains/government-and-cert-alerts.md) | Alerts, advisories, and guidance from national cyber security agencies and coordination centers. | 38 |
-| [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) | Malware sandboxes, forensic collection and analysis tools, and reverse engineering tools. | 20 |
+| [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) | Malware sandboxes and static analysis tools, forensic collection and analysis for disks, memory, and phones, reverse engineering tools, and the standards and references behind the work. | 96 |
 | [Labs and training](domains/labs-and-training.md) | Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications. | 54 |
 | [News and research](domains/news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | 31 |
 
@@ -208,7 +209,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 2023 addresses the catalog publishes (4.3%). The validator fails if that share passes 10%.
+The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 2099 addresses the catalog publishes (4.1%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.

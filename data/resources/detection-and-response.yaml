@@ -299,6 +299,7 @@
   url: "https://virustotal.github.io/yara-x/"
   publisher: "VirusTotal"
   section: rules-and-analytics
+  also_in: [dfir-and-malware-analysis/malware-triage-tools]
   kind: tool
   cost: free
   description: "VirusTotal's rewrite of YARA in Rust, compatible with most existing rules, with bindings for C and C++, Python, and Go, documentation, and an online playground."
@@ -490,6 +491,7 @@
   url: "https://github.com/Yamato-Security/hayabusa"
   publisher: "Yamato Security"
   section: platforms
+  also_in: [dfir-and-malware-analysis/forensics-tools]
   kind: tool
   cost: free
   description: "Fast Windows event log analyzer that builds forensic timelines and hunts threats with Sigma rules, written in Rust."
@@ -912,6 +914,7 @@
   url: "https://docs.velociraptor.app/exchange/"
   publisher: "Velociraptor community"
   section: threat-hunting
+  also_in: [dfir-and-malware-analysis/forensics-tools]
   kind: dataset
   cost: free
   description: "Community-contributed Velociraptor artifacts, searchable; the page says the exchange has no official support and the artifacts' quality and security are not guaranteed."
@@ -1081,6 +1084,7 @@
   url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
   publisher: "NIST"
   section: incident-response
+  also_in: [dfir-and-malware-analysis/references-and-standards]
   kind: standard
   cost: free
   description: "NIST's incident response recommendations, rewritten in 2025 as a profile of the Cybersecurity Framework 2.0 that ties response to overall risk management."
