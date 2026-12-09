@@ -640,6 +640,7 @@
   url: "https://github.com/zakharb/labshock"
   publisher: "Zakhar Bernhardt (zakharb)"
   section: assessment-and-monitoring-tools
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: freemium
   description: "OT security lab that runs in Docker with a simulated SCADA, PLCs, and stations for attack and monitoring; free in a time-limited trial mode."
@@ -655,6 +656,7 @@
   url: "https://github.com/Fortiphyd/GRFICSv3"
   publisher: "Fortiphyd Logic Inc"
   section: assessment-and-monitoring-tools
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: free
   description: "Containerized OT lab built around a simulated chemical plant, with plant protocols, engineering tools, and an attacker's toolkit; for practicing attack, defense, and incident response."

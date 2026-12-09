@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 1981 resources in 34 domains. 1975 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 2019 resources in 34 domains. 2013 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -37,6 +37,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Find the framework or control catalog an audit asks for | [GRC and security program](domains/grc-and-security-program.md) |
 | Check what a security law or regulation requires | [GRC and security program: Laws and regulations](domains/grc-and-security-program.md#laws-and-regulations) |
 | Practice in a lab or take a course | [Labs and training](domains/labs-and-training.md) |
+| Plan a security career or choose a certification | [Labs and training: Careers and certifications](domains/labs-and-training.md#careers-and-certifications) |
 | Keep up with security news | [News and research](domains/news-and-research.md) |
 | Administer Microsoft 365 or Windows | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md) |
 | Check whether a Windows update or a Microsoft service has a known problem | [Microsoft 365 and Windows administration: Release health, updates, and roadmap](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) |
@@ -72,7 +73,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Vendor advisories and PSIRTs](domains/vendor-advisories.md) | The security advisory and bulletin pages of the vendors whose products you run, grouped by kind of product. | 103 |
 | [Government and CERT alerts](domains/government-and-cert-alerts.md) | Alerts, advisories, and guidance from national cyber security agencies and coordination centers. | 38 |
 | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) | Malware sandboxes, forensic collection and analysis tools, and reverse engineering tools. | 20 |
-| [Labs and training](domains/labs-and-training.md) | Practice labs, ranges, courses, and capture-the-flag events for building security skills. | 16 |
+| [Labs and training](domains/labs-and-training.md) | Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications. | 54 |
 | [News and research](domains/news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | 31 |
 
 **Gear and community.** Security test hardware and how to work with it, and the conferences, local groups, and recorded talks where practitioners meet.
@@ -207,7 +208,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 1985 addresses the catalog publishes (4.4%). The validator fails if that share passes 10%.
+The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 2023 addresses the catalog publishes (4.3%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.

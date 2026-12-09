@@ -827,6 +827,7 @@
   url: "https://mad20.com/"
   publisher: "MAD20"
   section: learning-and-guides
+  also_in: [labs-and-training/courses]
   kind: training
   cost: paid
   description: "Paid ATT&CK training and certification program that MITRE originally developed as ATT&CK Defender and MAD20 now runs."
@@ -842,6 +843,7 @@
   url: "https://www.academy.attackiq.com/"
   publisher: "AttackIQ"
   section: learning-and-guides
+  also_in: [labs-and-training/courses]
   kind: training
   cost: free-with-account
   description: "AttackIQ's free courses on threat-informed defense, ATT&CK, purple teaming, and breach and attack simulation; taking one needs registration."

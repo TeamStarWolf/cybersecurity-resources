@@ -1314,6 +1314,7 @@
   url: "https://github.com/harishsg993010/damn-vulnerable-MCP-server"
   publisher: "Harish (harishsg993010)"
   section: agents-and-mcp-security
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: free
   description: "Deliberately vulnerable MCP implementation with challenges of rising difficulty, for learning how MCP servers are attacked; its README recommends running it in Docker."
@@ -1344,6 +1345,7 @@
   url: "https://github.com/microsoft/AI-Red-Teaming-Playground-Labs"
   publisher: "Microsoft"
   section: practice-and-training
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "Challenges from a Microsoft red teaming course at Black Hat 2024, self-hosted in Docker; they need an OpenAI or Azure OpenAI model, which is billed."
@@ -1389,6 +1391,7 @@
   url: "https://github.com/orcasecurity-research/AIGoat"
   publisher: "Orca Security"
   section: practice-and-training
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "Deliberately vulnerable AI infrastructure built around OWASP's top ten machine learning security risks; free code that deploys into your own AWS account, which AWS bills."

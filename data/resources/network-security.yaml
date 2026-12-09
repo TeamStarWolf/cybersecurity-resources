@@ -187,7 +187,7 @@
   url: "https://www.malware-traffic-analysis.net/"
   publisher: "Malware-Traffic-Analysis.net"
   section: traffic-analysis
-  also_in: [detection-and-response/lab-data]
+  also_in: [detection-and-response/lab-data, labs-and-training/defensive-labs]
   kind: dataset
   cost: free
   description: "Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on."
