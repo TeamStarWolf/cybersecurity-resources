@@ -502,14 +502,14 @@
   publisher: "OpenSecurityTraining2"
   section: courses
   kind: training
-  cost: free
+  cost: free-with-account
   description: "Free, self-paced cybersecurity classes open to anyone at any time, with openly licensed materials and classes arranged into learning paths."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://ost2.fyi/"
     how: script
-  notes: "The page says the class materials are under open source licenses such as Creative Commons."
+  notes: "The page says the class materials are under open source licenses such as Creative Commons. The classes run on a separate site, https://p.ost2.fyi/, whose header on 2026-12-09 read \"Register to start\"; enrolling in a class and keeping progress need a free account there. The course page opened that day (Architecture 1001) also offers a preview without an account, which showed the outline and the first lesson's video, while completion and discussion asked for sign-in and enrolment."
 
 - id: cybrary
   name: "Cybrary"
@@ -539,12 +539,12 @@
     status: 200
     final: "https://tcm-sec.com/academy/"
     how: script
-  notes: "The plan prices load by script and were read in a browser on 2026-12-09 at https://tcm-sec.com/academy/: a Free Pass at no charge opening 7 of 31 courses, and paid memberships from 29.99 US dollars a month. The lead address, academy.tcm-sec.com, redirects here. The footer names TCM Security; the page header also carries an Educate 360 logo."
+  notes: "The plan prices were read on 2026-12-09 at https://tcm-sec.com/academy/, in the page as served: a Free Pass at no charge opening 7 of 31 courses, and paid memberships from 29.99 US dollars a month. The lead address, academy.tcm-sec.com, redirects here. The footer names TCM Security; the page header also carries an Educate 360 logo."
 
 - id: professor-messer
   name: "Professor Messer"
   url: "https://www.professormesser.com/"
-  publisher: "Professor Messer"
+  publisher: "Messer Studios"
   section: courses
   kind: training
   cost: freemium
@@ -554,7 +554,7 @@
     status: 200
     final: "https://www.professormesser.com/"
     how: script
-  notes: "On 2026-12-09 the page listed videos for A+ 220-1201 and 220-1202, Network+ N10-009, and Security+ SY0-701, beside older codes. CompTIA's own Security+ page showed a new version (V8) that day, with the V7 English exam retiring on June 11, 2027; check the code against the exam you will sit."
+  notes: "On 2026-12-09 the site's menu offered A+ 220-1201 and 220-1202, Network+ N10-009, and Security+ in two versions, V7 and V8, which its version page gives as SY0-701 and SY0-801; older codes remain in its category list. CompTIA's own pages gave the same codes that day: A+ V15 (220-1201 and 220-1202), Network+ V9 (N10-009), Security+ V7 (SY0-701) and V8 (SY0-801, launched November 17, 2026), with the V7 English exam retiring on June 11, 2027; check the code against the exam you will sit. The footer settled the publisher: its copyright line names Messer Studios LLC, which holds the Professor Messer trademark."
 
 - id: cs50-cybersecurity
   name: "CS50's Introduction to Cybersecurity"
@@ -681,19 +681,19 @@
   publisher: "SANS Institute"
   section: ctf
   kind: training
-  cost: free
+  cost: free-with-account
   description: "SANS's free seasonal challenge of hands-on security puzzles, pitched at all skill levels, with prizes for the best written reports."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://www.sans.org/cyber-ranges/holiday-hack-challenge"
     how: script
-  notes: "The page on 2026-12-09 presented the 2026 edition. The lead address redirects to this one."
+  notes: "The page on 2026-12-09 presented the 2026 edition and calls the challenges free. The lead address redirects to this one. The game runs on a separate site, https://2026.holidayhackchallenge.com/, which that day sent a visitor to a sign-in page (account.counterhack.com) saying a Counter Hack account is needed to play, with a link to register; the game is entered from a dashboard after signing in."
 
 - id: us-cyber-games
   name: "US Cyber Games"
   url: "https://www.uscybergames.com/"
-  publisher: "US Cyber Games (Katzcy)"
+  publisher: "Katzcy"
   section: ctf
   kind: training
   cost: free-with-account
@@ -703,7 +703,7 @@
     status: 200
     final: "https://www.uscybergames.com/"
     how: script
-  notes: "The About page (https://www.uscybergames.com/about) names the founder and the stages; the FAQ (read 2026-12-09) says there are no costs to apply or to join the team. The home page announced Season VI and links a registration page for the open CTF."
+  notes: "The home page settled the publisher: it says US Cyber Games is led by Katzcy, in cooperation with the NICE program at NIST; the footer's copyright line gives only the program's name. The About page (https://www.uscybergames.com/about) names the founder and the stages; the FAQ (read 2026-12-09) says there are no costs to apply or to join the team. The home page announced Season VI and links a registration page for the open CTF."
 
 - id: cyberpatriot
   name: "CyberPatriot"
@@ -770,12 +770,16 @@
   section: careers-and-certifications
   kind: reference
   cost: free
+  maintenance:
+    state: dormant
+    since: "2024-07"
   description: "Paul Jerimy's chart of security certifications, grouped by domain from network security and IAM to forensics and penetration testing."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://pauljerimy.com/security-certification-roadmap/"
     how: script
+  notes: "The chart's header on 2026-12-09 read 481 certifications listed, dated July 2024. The newest news item on the page is dated July 31, 2024, and the last commit on the source repository the page links (PaulJerimy/SecCertRoadmapHTML) is from 2024-07-03."
 
 - id: roadmap-sh-cyber-security
   name: "roadmap.sh: Cyber Security"

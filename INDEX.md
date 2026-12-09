@@ -1374,7 +1374,7 @@
 | [OpenSCAP](https://www.open-scap.org/) | Red Hat | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
 | [OpenSearch Documentation](https://docs.opensearch.org/latest/index.html) | OpenSearch, a Linux Foundation project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [OpenSearch Security Analytics documentation](https://docs.opensearch.org/latest/security-analytics/) | OpenSearch Project | [Detection and response](domains/detection-and-response.md#detection-platforms) | Vendor documentation | Free |
-| [OpenSecurityTraining2 (OST2)](https://ost2.fyi/) | OpenSecurityTraining2 | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free |
+| [OpenSecurityTraining2 (OST2)](https://ost2.fyi/) | OpenSecurityTraining2 | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free with account |
 | [OpenShift Container Platform (Red Hat Documentation)](https://docs.redhat.com/en/documentation/openshift_container_platform/) | Red Hat | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
 | [OpenSSF AI/ML Security Working Group](https://github.com/ossf/ai-ml-security) | Open Source Security Foundation (OpenSSF) | [AI and emerging tech](domains/ai-and-emerging-tech.md#model-and-supply-chain-security) | Community | Free |
 | [OpenSSF Best Practices Badge](https://www.bestpractices.dev/en) | OpenSSF | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Online service | Free with account |
@@ -1542,7 +1542,7 @@
 | [Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter) | Data Privacy and Trustworthy Machine Learning Research Lab | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
 | [Pro Git](https://git-scm.com/book/en/v2) | Git, a Software Freedom Conservancy member project | [Automation and scripting](domains/automation-and-scripting.md#version-control-and-pipelines) | Reference | Free |
 | [Probo](https://github.com/getprobo/probo) | Probo | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
-| [Professor Messer](https://www.professormesser.com/) | Professor Messer | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Freemium |
+| [Professor Messer](https://www.professormesser.com/) | Messer Studios | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Freemium |
 | [PROFINET](https://www.profibus.com/profinet-technology) | PROFIBUS Nutzerorganisation e.V. (PNO) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
 | [Prometheus documentation](https://prometheus.io/docs/introduction/overview/) | Prometheus, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [Prompt Airlines](https://promptairlines.com/) | Wiz (part of Google Cloud) | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free |
@@ -1722,7 +1722,7 @@
 | [SANS Community Resources](https://www.sans.org/security-resources) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free with account |
 | [SANS Cyber Ranges](https://www.sans.org/cyber-ranges) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Paid |
 | [SANS DFIR courses](https://www.sans.org/cyber-security-courses?refinementList%5Bfacets.focusArea%5D%5B0%5D=Digital%20Forensics%20and%20Incident%20Response) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Paid |
-| [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | SANS Institute | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free |
+| [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | SANS Institute | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
 | [SANS Industrial Control Systems Security](https://www.sans.org/cybersecurity-focus-areas/industrial-control-systems-security) | SANS Institute | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Training or lab | Paid |
 | [SANS Internet Storm Center](https://isc.sans.edu/) | SANS | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
 | [SANS NewsBites](https://www.sans.org/newsletters/newsbites/) | SANS Institute | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
@@ -2004,7 +2004,7 @@
 | [UrBackup](https://www.urbackup.org/) | Martin Raiber | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Freemium |
 | [URLhaus](https://urlhaus.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [urlscan.io](https://urlscan.io/) | urlscan GmbH | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Freemium |
-| [US Cyber Games](https://www.uscybergames.com/) | US Cyber Games (Katzcy) | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
+| [US Cyber Games](https://www.uscybergames.com/) | Katzcy | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
 | [USB Keystroke Injection Protection](https://github.com/google/ukip) | Google | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Tool | Free |
 | [USB Rubber Ducky by Hak5](https://documentation.hak5.org/hak5-usb-rubber-ducky) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
 | [USB Rubber Ducky Payloads](https://github.com/hak5/usbrubberducky-payloads) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Dataset or feed | Free |
