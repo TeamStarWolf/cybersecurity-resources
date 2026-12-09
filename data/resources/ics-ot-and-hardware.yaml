@@ -762,6 +762,7 @@
   url: "https://github.com/qilingframework/qiling"
   publisher: "qiling.io"
   section: firmware-and-embedded-analysis
+  also_in: [dfir-and-malware-analysis/reverse-engineering]
   kind: tool
   cost: free
   description: "Binary emulation framework covering many operating systems, architectures, and file formats, UEFI and MBR included, with instrumentation for analysis."

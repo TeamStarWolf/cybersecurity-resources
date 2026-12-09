@@ -264,13 +264,16 @@ domains:
   - id: dfir-and-malware-analysis
     group: own
     title: "DFIR and malware analysis"
-    covers: "Malware sandboxes, forensic collection and analysis tools, and reverse engineering tools."
+    covers: "Malware sandboxes and static analysis tools, forensic collection and analysis for disks, memory, and phones, reverse engineering tools, and the standards and references behind the work."
     boundary: "Detection rules and platforms sit in Detection and response; indicator lookup sits in Threat intelligence and adversaries."
     library_hub: detection-and-response
     sections:
       - {id: sandboxes, title: "Sandboxes and sample analysis", question: "What does this file do when it runs?"}
+      - {id: malware-triage-tools, title: "Static analysis and analysis environments", question: "What is this file, and where can I take it apart safely?"}
       - {id: forensics-tools, title: "Forensic collection and analysis", question: "What happened on this host?"}
+      - {id: memory-and-mobile, title: "Memory and mobile forensics", question: "What was in memory, or on the phone?"}
       - {id: reverse-engineering, title: "Reverse engineering", question: "How does this binary work?"}
+      - {id: references-and-standards, title: "Standards, references, and learning", question: "Which standards guide the work, and where do I learn and keep up?"}
   - id: labs-and-training
     group: own
     title: "Labs and training"
@@ -493,6 +496,7 @@ start_here:
   - {want: "Respond to an incident or write the playbook for one", to: "detection-and-response/incident-response"}
   - {want: "Capture traffic, watch a network, or harden its devices", to: "network-security"}
   - {want: "Analyze a suspicious file or investigate a host", to: "dfir-and-malware-analysis"}
+  - {want: "Capture memory or examine a phone", to: "dfir-and-malware-analysis/memory-and-mobile"}
   - {want: "Run an authorized penetration test", to: "offensive-security"}
   - {want: "Build, scan, or sign software and check its supply chain", to: "application-and-supply-chain"}
   - {want: "Secure, test, or govern an AI system", to: "ai-and-emerging-tech"}

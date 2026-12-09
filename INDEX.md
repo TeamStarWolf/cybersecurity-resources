@@ -2,7 +2,7 @@
 
 # Index, A to Z
 
-> Every resource in the catalog by name: 2019 entries. Each name links to the resource; the domain links to its place in the catalog.
+> Every resource in the catalog by name: 2095 entries. Each name links to the resource; the domain links to its place in the catalog.
 
 [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -15,6 +15,7 @@
 | [1.1.1.1 DNS resolver help](https://one.one.one.one/help/) | Cloudflare | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#dns-ip-and-registration-lookups) | Online service | Free |
 | [10 Steps to Cyber Security](https://www.ncsc.gov.uk/collection/10-steps) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [11 Strategies of a World-Class Cybersecurity Operations Center](https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center) | MITRE | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
+| [13Cubed training](https://training.13cubed.com/) | 13Cubed Studios LLC | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Training or lab | Paid |
 | [2600 Meetings](https://www.2600.com/meetings) | 2600 Enterprises, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
 | [389 Directory Server](https://www.port389.org/) | Red Hat | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
 | [404 Media](https://www.404media.co/) | 404 Media | [News and research](domains/news-and-research.md#news-sites) | News | Freemium |
@@ -27,6 +28,7 @@
 |---|---|---|---|---|
 | [ABB cyber security alerts and notifications](https://www.abb.com/global/en/company/about/cybersecurity/alerts-and-notifications) | ABB | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [About Lockdown Mode](https://support.apple.com/en-us/105120) | Apple | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Vendor documentation | Free |
+| [AboutDFIR](https://aboutdfir.com/) | Devon Ackerman | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Reference | Free |
 | [abuse.ch Hunting](https://hunting.abuse.ch/) | abuse.ch | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Free with account |
 | [AbuseIPDB](https://www.abuseipdb.com/) \* | AbuseIPDB LLC | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Freemium |
 | [ACM CCS (Conference on Computer and Communications Security)](https://www.sigsac.org/ccs.html) | ACM SIGSAC | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Free |
@@ -67,6 +69,7 @@
 | [Aircrack-ng Main Documentation](https://www.aircrack-ng.org/documentation.html) | Aircrack-ng | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Reference | Free |
 | [airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon) | airgeddon | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Akamai Security Research](https://www.akamai.com/blog/security-research) | Akamai | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
+| [ALEAPP](https://github.com/abrignoni/ALEAPP) | Brigs (abrignoni) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) | Prometheus, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Vendor documentation | Free |
 | [AlmaLinux Product Errata](https://errata.almalinux.org/) | AlmaLinux | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [AlmaLinux Release Notes](https://wiki.almalinux.org/release-notes/) | AlmaLinux OS Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
@@ -88,6 +91,7 @@
 | [Android Enterprise Help](https://support.google.com/work/android/) | Google | [Endpoint and device management](domains/endpoint-and-device-management.md#android-chromeos-and-cross-platform) | Vendor documentation | Free |
 | [Android Security and Update Bulletins](https://source.android.com/docs/security/bulletin) | Google (Android Open Source Project) | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [Android security features](https://source.android.com/docs/security/features) | Google (Android Open Source Project) | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Vendor documentation | Free |
+| [angr](https://angr.io/) | The angr project | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Ansible community documentation](https://docs.ansible.com/) | Ansible community (Red Hat) | [Automation and scripting](domains/automation-and-scripting.md#configuration-management) | Vendor documentation | Free |
 | [Ansible Lint Documentation](https://docs.ansible.com/projects/lint/) | Red Hat | [Automation and scripting](domains/automation-and-scripting.md#configuration-management) | Vendor documentation | Free |
 | [Ansible: Releases and maintenance](https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html) | Ansible community (Red Hat) | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Vendor documentation | Free |
@@ -101,6 +105,7 @@
 | [Apache Software Foundation Security Team](https://www.apache.org/security/) | Apache Software Foundation | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Organization | Free |
 | [Apache SpamAssassin](https://spamassassin.apache.org/) | Apache Software Foundation | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Tool | Free |
 | [Apache Tomcat security](https://tomcat.apache.org/security.html) | Apache Tomcat | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
+| [Apktool](https://apktool.org/) | Connor Tumbleson (iBotPeaches) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [APNIC](https://www.apnic.net/) | APNIC | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Organization | Freemium |
 | [APNIC Blog](https://blog.apnic.net/) | APNIC | [Networking and connectivity](domains/networking-and-connectivity.md#learning-and-community) | News | Free |
 | [AppArmor Documentation](https://apparmor.net/) | AppArmor project (Canonical) | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Vendor documentation | Free |
@@ -121,6 +126,7 @@
 | [Arista Security Advisories](https://www.arista.com/en/support/advisories-notices) | Arista Networks | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
 | [Arkime](https://arkime.com/) | Arkime | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [Ars Technica: Security](https://arstechnica.com/security/) | Condé Nast | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [Arsenal Image Mounter](https://arsenalrecon.com/products/arsenal-image-mounter) | Arsenal Recon | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Freemium |
 | [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) | Joshua Levy (jlevy) | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#quick-references-and-practice) | Reference | Free |
 | [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Standard | Free |
 | [Atheris](https://github.com/google/atheris) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
@@ -162,6 +168,7 @@
 | [Automotive ISAC (Auto-ISAC)](https://automotiveisac.com/) | Auto-ISAC, Inc. | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Organization | Free |
 | [AutoPkg](https://github.com/autopkg/autopkg) | AutoPkg | [Endpoint and device management](domains/endpoint-and-device-management.md#apple-device-management) | Tool | Free |
 | [Autopsy](https://www.autopsy.com/) | Sleuth Kit Labs | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
+| [AVML](https://github.com/microsoft/avml) | Microsoft | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [Awesome Detection Engineering](https://github.com/infosecB/awesome-detection-engineering) | Brendan Chamberlain (infosecB) | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
 | [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) | Meir Wahnon (meirwah) | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Reference | Free |
 | [Awesome Prometheus Alerts](https://samber.github.io/awesome-prometheus-alerts/) | Samuel Berthe (samber) | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Dataset or feed | Free |
@@ -245,8 +252,10 @@
 | [Binarly Advisories](https://www.binarly.io/advisories) | Binarly | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Advisory source | Free |
 | [Binarly Blog](https://www.binarly.io/blog) | Binarly | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Binary Ninja](https://binary.ninja/) | Vector 35 | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Freemium |
+| [Binary Refinery](https://github.com/binref/refinery) | Team Binary Refinery | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [BIND 9 Administrator Reference Manual](https://bind9.readthedocs.io/en/stable/) | Internet Systems Consortium (ISC) | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
 | [BIND 9 Software Vulnerability Matrix](https://kb.isc.org/docs/aa-00913) | Internet Systems Consortium (ISC) | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
+| [BinDiff](https://github.com/google/bindiff) | Google | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Binwalk](https://github.com/ReFirmLabs/binwalk) | ReFirm Labs | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#firmware-and-embedded-analysis) | Tool | Free |
 | [Biohacking Village](https://www.villageb.io/) | Biohacking Village | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [Bishop Fox Offensive Security Blog](https://bishopfox.com/blog) | Bishop Fox | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -278,6 +287,7 @@
 | [BSides London](https://bsides.london/) | Security B-Sides London | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Free with account |
 | [Build with Ping Identity](https://docs.pingidentity.com/) | Ping Identity | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
 | [Building Secure Contracts](https://secure-contracts.com/) | Trail of Bits | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Reference | Free |
+| [bulk_extractor](https://github.com/simsong/bulk_extractor) | Simson L. Garfinkel (simsong) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Burp Suite](https://portswigger.net/burp) | PortSwigger | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Freemium |
 | [Bus Pirate Docs](https://docs.buspirate.com/) | Where Labs | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Vendor documentation | Free |
 
@@ -288,12 +298,16 @@
 | [C5 criteria catalogue](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html) | Federal Office for Information Security (BSI), Germany | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Standard | Free |
 | [CAI open source SDK](https://opensource.contentauthenticity.org/docs/introduction/) | Adobe | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Vendor documentation | Free |
 | [Caido](https://www.caido.io/) | Caido | [Offensive security](domains/offensive-security.md#web-application-testing) | Tool | Freemium |
+| [CAINE](https://www.caine-live.net/) | Nanni Bassetti | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [California Consumer Privacy Act (CCPA)](https://oag.ca.gov/privacy/ccpa) | State of California Department of Justice, Office of the Attorney General | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Reference | Free |
 | [California Privacy Protection Agency (CPPA)](https://cppa.ca.gov/) | California Privacy Protection Agency | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Organization | Free |
 | [Caliptra](https://github.com/chipsalliance/caliptra) | CHIPS Alliance | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#hardware-and-platform-firmware) | Standard | Free |
 | [CAN in Automation (CiA)](https://www.can-cia.org/) | CAN in Automation | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Organization | Free |
 | [Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en) | Communications Security Establishment Canada | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
 | [Canadian Centre for Cyber Security alerts and advisories](https://www.cyber.gc.ca/en/alerts-advisories) | Communications Security Establishment Canada | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Advisory source | Free |
+| [capa](https://github.com/mandiant/capa) | Google Cloud (Mandiant) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
+| [CAPE Sandbox](https://github.com/kevoreilly/CAPEv2) | Kevin O'Reilly (kevoreilly) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Tool | Free |
+| [Capstone](https://www.capstone-engine.org/) | Capstone | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Car Hacking Village](https://www.carhackingvillage.com/) | Car Hacking Village | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [Cartography](https://github.com/cartography-cncf/cartography) | Cartography project | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [The Case for Memory Safe Roadmaps](https://www.cisa.gov/resources-tools/resources/case-memory-safe-roadmaps) | CISA | [Application and supply chain security](domains/application-and-supply-chain.md#standards-testing-guides-and-maturity-models) | Reference | Free |
@@ -312,11 +326,13 @@
 | [CERT@VDE advisories](https://certvde.com/en/advisories/) | CERT@VDE | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Certificate Transparency](https://certificate.transparency.dev/) | Google | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Reference | Free |
 | [CFPTime](https://www.cfptime.org/) | CFPTime | [Conferences and community events](domains/conferences-and-community-events.md#calendars-and-calls-for-papers) | Community | Free |
+| [CFReDS (Computer Forensic Reference DataSet Portal)](https://cfreds.nist.gov/) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Dataset or feed | Free |
 | [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | WithSecure | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [ChameleonUltra](https://github.com/RfidResearchGroup/ChameleonUltra) | RFID Research Group | [Security hardware and gear](domains/security-hardware-and-gear.md#rfid-and-nfc-research-tools) | Tool | Free |
 | [Chaos Communication Congress](https://events.ccc.de/en/congress/) | Chaos Computer Club | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [Chaos Monkey](https://github.com/Netflix/chaosmonkey) | Netflix | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Tool | Free |
 | [Chaos Studio Workspaces documentation](https://learn.microsoft.com/en-us/azure/chaos-studio/) | Microsoft | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Vendor documentation | Free |
+| [Cheat Sheet for Analyzing Malicious Software](https://zeltser.com/malware-analysis-cheat-sheet) | Lenny Zeltser | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Reference | Free |
 | [cheat.sh](https://cheat.sh/) | Igor Chubin (chubin) | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#quick-references-and-practice) | Reference | Free |
 | [Check Point Advisories Archive (IPS protections)](https://advisories.checkpoint.com/advisories/) | Check Point Software Technologies | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
 | [Check Point Research](https://research.checkpoint.com/) | Check Point | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -404,9 +420,11 @@
 | [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE | [Vulnerability management](domains/vulnerability-management.md#weakness-and-attack-pattern-taxonomies) | Reference | Free |
 | [Comp AI (Community Edition)](https://github.com/trycompai/comp) | Comp AI | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [Compare AWS and Azure services to Google Cloud](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Reference | Free |
+| [Compiler Explorer](https://godbolt.org/) | Compiler Explorer LLC | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Online service | Free |
 | [Compliance Trestle](https://github.com/oscal-compass/compliance-trestle) | OSCAL Compass | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [ComplianceAsCode content](https://github.com/ComplianceAsCode/content) | ComplianceAsCode | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Dataset or feed | Free |
 | [Computer Crime and Intellectual Property Section (CCIPS)](https://www.justice.gov/criminal/criminal-ccips) | U.S. Department of Justice | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
+| [Computer Forensics Tool Testing Program (CFTT)](https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Reference | Free |
 | [Concise Guide for Developing More Secure Software](https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software) | OpenSSF Best Practices Working Group | [Application and supply chain security](domains/application-and-supply-chain.md#standards-testing-guides-and-maturity-models) | Reference | Free |
 | [Confluence Cloud support](https://support.atlassian.com/confluence-cloud/) | Atlassian | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Vendor documentation | Free |
 | [ConnectWise Security Bulletins](https://www.connectwise.com/company/trust/security-bulletins) | ConnectWise | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
@@ -445,6 +463,7 @@
 | [CTFd](https://ctfd.io/) | CTFd | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Tool | Freemium |
 | [CTFtime](https://ctftime.org/) | CTFtime team | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Community | Free |
 | [CTI Blueprints](https://ctid.mitre.org/projects/cti-blueprints/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Tool | Free |
+| [Cuckoo3](https://github.com/cert-ee/cuckoo3) | CERT-EE, part of the Estonian Information System Authority | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Tool | Free |
 | [curl CVEs](https://curl.se/docs/security.html) | curl | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
 | [curl documentation overview](https://curl.se/docs/) | curl | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Vendor documentation | Free |
 | [curlconverter](https://curlconverter.com/) | Nick Carneiro | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Free |
@@ -467,6 +486,7 @@
 | [Cyber Resilience Act (Shaping Europe's digital future)](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) | European Commission | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Reference | Free |
 | [Cyber Security Evaluation Tool (CSET)](https://github.com/cisagov/cset) | CISA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Tool | Free |
 | [Cyber Security Toolkit for Boards](https://www.ncsc.gov.uk/collection/board-toolkit) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
+| [Cyber Triage](https://www.cybertriage.com/) | Sleuth Kit Labs | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Paid |
 | [Cyber-Informed Engineering (CIE)](https://inl.gov/national-security/cie/) | Idaho National Laboratory | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Reference | Free |
 | [cyber.gov.au (Australian Cyber Security Centre)](https://www.cyber.gov.au/) | Australian Signals Directorate | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Organization | Free |
 | [cyber.gov.au alerts and advisories](https://www.cyber.gov.au/alerts-and-advisories) | Australian Signals Directorate | [Government and CERT alerts](domains/government-and-cert-alerts.md#national-and-regional-centers) | Advisory source | Free |
@@ -526,6 +546,7 @@
 | [DefiLlama: Hacks](https://defillama.com/hacks) | DefiLlama | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
 | [Dell Security Advisories, Notices and Resources](https://www.dell.com/support/security/en-us/) | Dell Technologies | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#hardware-firmware-and-chips) | Advisory source | Free |
 | [Dependency-Track](https://dependencytrack.org/) | OWASP Foundation | [Vulnerability management](domains/vulnerability-management.md#triage-and-remediation-tracking) | Tool | Free |
+| [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) | Hors (horsicq) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [detect-secrets](https://github.com/Yelp/detect-secrets) | Yelp | [Application and supply chain security](domains/application-and-supply-chain.md#dependencies-secrets-and-sbom-tools) | Tool | Free |
 | [Detection Engineering Behavior Maturity Model (Elastic)](https://www.elastic.co/security-labs/threat-command/elastic-releases-debmm) | Elastic Security Labs | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
 | [Detection Engineering Maturity Matrix](https://detectionengineering.io/) | Kyle Bailey | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
@@ -538,18 +559,24 @@
 | [Device security guidance](https://www.ncsc.gov.uk/collection/device-security-guidance) | NCSC, a part of GCHQ | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Reference | Free |
 | [DevSec Hardening Framework](https://dev-sec.io/) | DevSec Hardening Framework Team | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Dataset or feed | Free |
 | [DevToys](https://devtoys.app/) | Etienne Baudoux and Benjamin Titeux | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Tool | Free |
+| [DFIR Diva](https://dfirdiva.com/) | DFIR Diva | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Reference | Free |
+| [DFIR ORC](https://github.com/DFIR-ORC/dfir-orc) | ANSSI | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [The DFIR Report](https://thedfirreport.com/) | The DFIR Report | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Freemium |
 | [DFIR-IRIS](https://www.dfir-iris.org/) | DFIR-IRIS | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Free |
 | [DFRWS](https://dfrws.org/) | DFRWS (Digital Forensic Research Workshop, Inc.) | [Conferences and community events](domains/conferences-and-community-events.md#specialist-conferences) | Community | Freemium |
 | [DFS Cybersecurity Resource Center](https://www.dfs.ny.gov/cybersecurity) | New York State Department of Financial Services | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
+| [Didier Stevens Suite](https://blog.didierstevens.com/didier-stevens-suite/) | Didier Stevens | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [Diffchecker](https://www.diffchecker.com/) | Checker Software Inc. | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#decoders-encoders-and-converters) | Online service | Freemium |
 | [Dig web interface](https://www.digwebinterface.com/) | Martin Holk Rasmussen | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#dns-ip-and-registration-lookups) | Online service | Free |
+| [Digital Corpora](https://digitalcorpora.org/) | Digital Corpora | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Dataset or feed | Free |
+| [Digital Forensics Artifacts Repository](https://github.com/ForensicArtifacts/artifacts) | Forensic Artifacts | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Dataset or feed | Free |
 | [Dioptra](https://pages.nist.gov/dioptra/) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
 | [Directive (EU) 2022/2555 (NIS 2 Directive)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) | Publications Office of the European Union | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Disaster Recovery of Workloads on AWS: Recovery in the Cloud](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) | Amazon Web Services | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
 | [Disaster recovery planning guide (Google Cloud)](https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide) | Google | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
 | [disclose.io](https://disclose.io/) | disclose.io | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Reference | Free |
 | [Disobey](https://disobey.fi/) | Disobey ry | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
+| [Dissect](https://github.com/fox-it/dissect) | Fox-IT (part of NCC Group) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Diátaxis](https://diataxis.fr/) | Daniele Procida | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
 | [DMARC.org](https://dmarc.org/) | DMARC.org | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#email-standards-and-authentication) | Reference | Free |
 | [dmarcian DMARC tools](https://dmarcian.com/dmarc-tools/) | dmarcian, Inc. | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Free |
@@ -557,6 +584,7 @@
 | [DNS in Windows and Windows Server](https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview) | Microsoft | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
 | [DNSDumpster](https://dnsdumpster.com/) | Hacker Target | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Freemium |
 | [Dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) | Simon Kelley | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Tool | Free |
+| [dnSpyEx](https://github.com/dnSpyEx/dnSpy) | dnSpyEx | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [DNSViz](https://dnsviz.net/) | Casey Deccio | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Online service | Free |
 | [Docker Bench for Security](https://github.com/docker/docker-bench-security) | Docker | [Platform hardening](domains/platform-hardening.md#linux-and-container-hardening) | Tool | Free |
 | [Docker Docs](https://docs.docker.com/) | Docker Inc | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
@@ -570,6 +598,7 @@
 | [Dragos OT Cybersecurity Year in Review](https://www.dragos.com/ot-cybersecurity-year-in-review/) | Dragos | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
 | [Dragos OT-CERT](https://www.dragos.com/community/ot-cert) | Dragos | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Organization | Free with account |
 | [Dragos Threat Groups](https://www.dragos.com/threat-groups/) | Dragos | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
+| [DRAKVUF Sandbox](https://github.com/CERT-Polska/drakvuf-sandbox) | CERT Polska, part of NASK | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Tool | Free |
 | [Drupal security advisories](https://www.drupal.org/security) | Drupal | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
 | [DuckyScript Quick Reference](https://documentation.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Reference | Free |
 | [Duo Documentation](https://duo.com/docs) | Cisco | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
@@ -644,6 +673,7 @@
 | [Failover Clustering in Windows Server and Azure Local](https://learn.microsoft.com/en-us/windows-server/failover-clustering/failover-clustering-overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
 | [Failure Modes in Machine Learning](https://learn.microsoft.com/en-us/security/engineering/failure-modes-in-machine-learning) | Microsoft | [AI and emerging tech](domains/ai-and-emerging-tech.md#threats-and-incidents) | Reference | Free |
 | [FAIR Institute](https://www.fairinstitute.org/) | FAIR Institute | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Organization | Freemium |
+| [FakeNet-NG](https://github.com/mandiant/flare-fakenet-ng) | Google Cloud (Mandiant) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Tool | Free |
 | [Falco](https://github.com/falcosecurity/falco) | The Falco Project | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [Falco rules](https://github.com/falcosecurity/rules) | The Falco Project | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Dataset or feed | Free |
 | [FBI Cyber](https://www.fbi.gov/investigate/cyber) | FBI | [Government and CERT alerts](domains/government-and-cert-alerts.md#coordination-bodies-and-law-enforcement) | Organization | Free |
@@ -659,6 +689,7 @@
 | [FIDO Passkeys](https://fidoalliance.org/passkeys/) | FIDO Alliance | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
 | [FIDO User Authentication Specifications](https://fidoalliance.org/specifications/) | FIDO Alliance | [Identity and data protection](domains/identity-and-data-protection.md#authentication-standards-and-guidance) | Standard | Free |
 | [Fight Financial Fraud](https://ctid.mitre.org/projects/fight-financial-fraud/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
+| [Filescan.io](https://www.filescan.io/scan) | OPSWAT | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Online service | Free |
 | [Find Security Bugs](https://find-sec-bugs.github.io/) | Find Security Bugs project | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
 | [FinOps Framework](https://www.finops.org/framework/) | FinOps Foundation, a Linux Foundation project | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Standard | Free |
 | [Firefox Network Monitor](https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/) | Mozilla | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Vendor documentation | Free |
@@ -670,6 +701,7 @@
 | [FIRST CSIRT Services Framework](https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1) | FIRST | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Standard | Free |
 | [FitSM](https://www.fitsm.eu/) | FitSM e.V. | [IT service management and operations](domains/it-service-management-and-operations.md#frameworks-and-standards) | Standard | Free |
 | [The Five ICS Cybersecurity Critical Controls](https://www.sans.org/white-papers/five-ics-cybersecurity-critical-controls) | SANS Institute | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Reference | Free |
+| [FLARE-VM](https://github.com/mandiant/flare-vm) | Google Cloud (Mandiant) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [flashrom](https://www.flashrom.org/) | flashrom project | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Tool | Free |
 | [flAWS](http://flaws.cloud/) | Scott Piper | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Training or lab | Free |
 | [Flight Hub (Windows Insider Program)](https://learn.microsoft.com/en-us/windows-insider/flight-hub/) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Reference | Free |
@@ -678,6 +710,7 @@
 | [Flipper Lab](https://lab.flipper.net/) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Online service | Free |
 | [Flipper Zero Documentation](https://docs.flipper.net/zero) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Vendor documentation | Free |
 | [Flipper Zero Firmware](https://github.com/flipperdevices/flipperzero-firmware) | Flipper Devices | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Tool | Free |
+| [FLOSS (FLARE Obfuscated String Solver)](https://github.com/mandiant/flare-floss) | Google Cloud (Mandiant) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [Fluent Bit documentation](https://docs.fluentbit.io/manual) | Fluent Bit, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [Fluentd Documentation](https://docs.fluentd.org/) | Fluentd, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
 | [FOG Project](https://fogproject.org/) | FOG Project | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
@@ -691,8 +724,10 @@
 | [FreeBSD Security Advisories](https://www.freebsd.org/security/advisories/) | The FreeBSD Project | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [FreeBSD Security Information](https://www.freebsd.org/security/) | The FreeBSD Project | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
 | [FreeIPA](https://www.freeipa.org/) | FreeIPA | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
+| [Frida](https://frida.re/) | Frida | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [FRRouting User Guide](https://docs.frrouting.org/en/latest/) | FRRouting | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
 | [FTC Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) | Federal Trade Commission | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
+| [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager) | Exterro | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free with account |
 | [Full Disclosure mailing list](https://seclists.org/fulldisclosure/) | SecLists.org | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Community | Free |
 | [The Fuzzing Book](https://www.fuzzingbook.org/) | Andreas Zeller's group at CISPA | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Training or lab | Free |
 | [FuzzyAI Fuzzer](https://github.com/cyberark/FuzzyAI) | CyberArk | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
@@ -709,6 +744,7 @@
 | [gcloud reference](https://docs.cloud.google.com/sdk/gcloud/reference) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Vendor documentation | Free |
 | [GCVE](https://gcve.eu/) | GCVE initiative | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
 | [GDPR-Info.eu](https://gdpr-info.eu/) | intersoft consulting services AG | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
+| [GEF (GDB Enhanced Features)](https://github.com/hugsy/gef) | crazy hugsy (hugsy) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [GenAI Red Teaming Guide](https://genai.owasp.org/resource/genai-red-teaming-guide/) | OWASP Foundation | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Reference | Free |
 | [The General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) | European Commission | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Standard | Free |
 | [Generating provenance statements (npm Docs)](https://docs.npmjs.com/generating-provenance-statements/) | npm | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Vendor documentation | Free |
@@ -784,6 +820,7 @@
 | [Group Policy overview for Windows Server](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#admin-tools-and-references) | Vendor documentation | Free |
 | [Group Policy Search](https://gpsearch.azurewebsites.net/) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#admin-tools-and-references) | Online service | Free |
 | [Group-IB Blog](https://www.group-ib.com/blog/) | Group-IB | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
+| [GRR Rapid Response](https://github.com/google/grr) | Google | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [GrrCON](https://grrcon.com/) | Midwest InfoSec LLC | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
 | [Grype](https://github.com/anchore/grype) | Anchore | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Free |
 | [GTFOBins](https://gtfobins.org/) | GTFOBins | [Offensive security](domains/offensive-security.md#cheat-sheets-payloads-and-utilities) | Reference | Free |
@@ -883,6 +920,9 @@
 | [IEEE Annual Computer Security Applications Conference (ACSAC)](https://www.acsac.org/) | Applied Computer Security Associates (ACSA) | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Paid |
 | [IEEE Symposium on Security and Privacy (S&P)](https://www.ieee-security.org/TC/SP-Index.html) | IEEE Computer Society Technical Community on Security and Privacy | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Free |
 | [IETF Datatracker](https://datatracker.ietf.org/) | IETF | [Networking and connectivity](domains/networking-and-connectivity.md#protocols-and-standards) | Reference | Free |
+| [iLEAPP](https://github.com/abrignoni/iLEAPP) | Brigs (abrignoni) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
+| [ILSpy](https://github.com/icsharpcode/ILSpy) | ICSharpCode | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
+| [ImHex](https://github.com/WerWolv/ImHex) | Nik (WerWolv) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Immunefi](https://immunefi.com/) | Immunefi | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Online service | Free with account |
 | [Impacket](https://github.com/fortra/impacket) | Fortra | [Offensive security](domains/offensive-security.md#active-directory-and-windows) | Tool | Free |
 | [in-toto](https://in-toto.io/) | in-toto Authors | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
@@ -948,6 +988,7 @@
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
 | [JA4+ network fingerprinting](https://github.com/FoxIO-LLC/ja4) | FoxIO | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
+| [JADX](https://github.com/skylot/jadx) | skylot | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Jaeger Documentation](https://www.jaegertracing.io/docs/latest/) | Jaeger, a CNCF project | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#tracing-and-open-standards) | Vendor documentation | Free |
 | [JailbreakBench](https://jailbreakbench.github.io/) | JailbreakBench | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Dataset or feed | Free |
 | [Jamf Learning Hub](https://learn.jamf.com/) | Jamf | [Endpoint and device management](domains/endpoint-and-device-management.md#apple-device-management) | Vendor documentation | Free |
@@ -979,6 +1020,7 @@
 |---|---|---|---|---|
 | [K3s](https://docs.k3s.io/) | K3s Project Authors | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
 | [K5903: BIG-IP software support policy](https://my.f5.com/manage/s/article/K5903) | F5 | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#hardware-and-network-vendors) | Reference | Free |
+| [Kaitai Struct](https://kaitai.io/) | Kaitai Project | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Kali NetHunter Documentation](https://www.kali.org/docs/nethunter/) | OffSec | [Security hardware and gear](domains/security-hardware-and-gear.md#multi-tool-handhelds) | Vendor documentation | Free |
 | [KAPE (Kroll Artifact Parser and Extractor)](https://www.kroll.com/en/publications/cyber/kroll-artifact-parser-extractor-kape) | Kroll | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Freemium |
 | [Kaspersky ICS CERT](https://ics-cert.kaspersky.com/) | Kaspersky | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Research blog | Free |
@@ -1042,7 +1084,9 @@
 | [libnfc](https://github.com/nfc-tools/libnfc) | nfc-tools | [Security hardware and gear](domains/security-hardware-and-gear.md#rfid-and-nfc-research-tools) | Tool | Free |
 | [LibreNMS Docs](https://docs.librenms.org/) | LibreNMS | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [libvirt documentation](https://libvirt.org/docs.html) | libvirt | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#virtualization) | Vendor documentation | Free |
+| [LIEF](https://lief.re/) | LIEF project | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [LimaCharlie](https://limacharlie.io/) | LimaCharlie | [Detection and response](domains/detection-and-response.md#detection-platforms) | Online service | Freemium |
+| [LiME (Linux Memory Extractor)](https://github.com/jtsylve/LiME) | Joe Sylve (jtsylve) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [LINDDUN](https://linddun.org/) | DistriNet Research Unit, KU Leuven | [Application and supply chain security](domains/application-and-supply-chain.md#design-and-review-tools) | Reference | Free |
 | [The Linux Kernel Archives: Releases](https://www.kernel.org/category/releases.html) | The Linux Kernel Organization | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#operating-systems-and-platforms) | Reference | Free |
 | [Linux kernel CVEs](https://docs.kernel.org/process/cve.html) | The Linux kernel community | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Reference | Free |
@@ -1075,9 +1119,12 @@
 | [macOS Security Compliance Project](https://pages.nist.gov/macos_security/) | NIST | [Platform hardening](domains/platform-hardening.md#macos-and-mobile-hardening) | Dataset or feed | Free |
 | [MAD20 (MITRE ATT&CK Defender)](https://mad20.com/) | MAD20 | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#learning-attck) | Training or lab | Paid |
 | [Maester](https://maester.dev/) | Maester Team | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Tool | Freemium |
+| [Magnet Forensics free tools](https://www.magnetforensics.com/free-tools/) | Magnet Forensics | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free with account |
 | [Mail-in-a-Box](https://mailinabox.email/) | Joshua Tauberer | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Tool | Free |
 | [mail-tester](https://mail-tester.com/) | MAIL TESTER LLC | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Freemium |
 | [mailcow: dockerized documentation](https://docs.mailcow.email/) | The Infrastructure Company GmbH | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#mail-servers-and-delivery) | Vendor documentation | Free |
+| [MalAPI.io](https://malapi.io/) | MalAPI | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Reference | Free |
+| [Malcat](https://malcat.fr/) | Malcat | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Freemium |
 | [Malcolm](https://github.com/cisagov/Malcolm) | CISA | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Tool | Free |
 | [Malicious Cable Detector Wiki](https://github.com/O-MG/MaliciousCableDetector/wiki) | O.MG (Mischief Gadgets) | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Vendor documentation | Free |
 | [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) | Fraunhofer FKIE | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
@@ -1099,6 +1146,7 @@
 | [media.ccc.de](https://media.ccc.de/) | Chaos Computer Club e.V. | [Conferences and community events](domains/conferences-and-community-events.md#recorded-talks-and-proceedings) | Reference | Free |
 | [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) | Wikimedia Foundation | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
 | [Medical Device Cybersecurity](https://www.fda.gov/medical-devices/medical-device-cybersecurity) | U.S. Food and Drug Administration | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Reference | Free |
+| [MemProcFS](https://github.com/ufrisk/MemProcFS) | Ulf Frisk (ufrisk) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [Memtest86+](https://www.memtest.org/) | Samuel Demeulemeester | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
 | [Mend Vulnerability Database](https://www.mend.io/vulnerability-database/) | Mend.io | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Mess with DNS](https://messwithdns.net/) | Wizard Zines | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#quick-references-and-practice) | Training or lab | Free |
@@ -1180,6 +1228,7 @@
 | [mitreattack-python](https://github.com/mitre-attack/mitreattack-python) | MITRE | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
 | [Mitsubishi Electric Vulnerability Information](https://www.mitsubishielectric.com/psirt/vulnerability/index.html) | Mitsubishi Electric | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Mobile Security Framework (MobSF)](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | MobSF | [Application and supply chain security](domains/application-and-supply-chain.md#code-scanning-and-application-testing) | Tool | Free |
+| [Mobile Verification Toolkit (MVT)](https://github.com/mvt-project/mvt) | Amnesty International | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [Modbus Organization](https://www.modbus.org/) | Modbus Organization | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Organization | Free |
 | [Model Armor overview](https://docs.cloud.google.com/model-armor/overview) | Google | [AI and emerging tech](domains/ai-and-emerging-tech.md#guardrails-and-runtime-defenses) | Vendor documentation | Free |
 | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) | Model Context Protocol, a Series of LF Projects, LLC | [AI and emerging tech](domains/ai-and-emerging-tech.md#agents-and-mcp-security) | Standard | Free |
@@ -1223,6 +1272,7 @@
 | [National Cybersecurity Alliance](https://www.staysafeonline.org/) | National Cybersecurity Alliance | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Organization | Free |
 | [National Cybersecurity Center of Excellence (NCCoE)](https://www.nccoe.nist.gov/) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Organization | Free |
 | [National Online Informative References Program (OLIR)](https://csrc.nist.gov/projects/olir) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Online service | Free |
+| [National Software Reference Library (NSRL)](https://www.nist.gov/itl/csd/secure-systems-and-applications/national-software-reference-library-nsrl) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Dataset or feed | Free |
 | [National Vulnerability Database (NVD)](https://nvd.nist.gov/) | NIST | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
 | [Ncat](https://nmap.org/ncat/) | Nmap Project | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Tool | Free |
 | [NCC Group Research](https://www.nccgroup.com/research/) | NCC Group | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1261,6 +1311,7 @@
 | [NIST Risk Management Framework (RMF)](https://csrc.nist.gov/projects/risk-management/about-rmf) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST RPKI Monitor](https://rpki-monitor.antd.nist.gov/) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Online service | Free |
 | [NIST SI Resource Center (AIRC)](https://airc.nist.gov/) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Reference | Free |
+| [NIST SP 800-101 Rev. 1](https://csrc.nist.gov/pubs/sp/800/101/r1/final) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Standard | Free |
 | [NIST SP 800-121 Rev. 2](https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
 | [NIST SP 800-124 Rev. 2](https://csrc.nist.gov/pubs/sp/800/124/r2/final) | NIST | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Standard | Free |
 | [NIST SP 800-144: Guidelines on Security and Privacy in Public Cloud Computing](https://csrc.nist.gov/pubs/sp/800/144/final) | NIST | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#frameworks-and-guidance) | Standard | Free |
@@ -1293,6 +1344,7 @@
 | [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) | NIST | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Standard | Free |
 | [NIST SP 800-81 Rev. 3](https://csrc.nist.gov/pubs/sp/800/81/r3/final) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Standard | Free |
 | [NIST SP 800-84](https://csrc.nist.gov/pubs/sp/800/84/final) | NIST | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Standard | Free |
+| [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Standard | Free |
 | [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Standard | Free |
 | [NIST SP 800-92](https://csrc.nist.gov/pubs/sp/800/92/final) | NIST | [Detection and response](domains/detection-and-response.md#telemetry-and-logging) | Standard | Free |
 | [NIST SP 800-98](https://csrc.nist.gov/pubs/sp/800/98/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
@@ -1350,6 +1402,7 @@
 | [Okta Documentation](https://help.okta.com/) | Okta | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
 | [Okta security advisories](https://trust.okta.com/security-advisories/) | Okta | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#enterprise-applications-and-it-operations-software) | Advisory source | Free |
 | [Okta Status](https://status.okta.com/) | Okta | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Status page | Free |
+| [oletools](https://github.com/decalage2/oletools) | Philippe Lagadec (decalage2) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [OneLogin SAML online tools](https://developers.onelogin.com/docs/saml/online-tools/) | OneLogin | [Identity and directory services administration](domains/identity-and-directory-administration.md#token-and-protocol-tools) | Online service | Free |
 | [ONYPHE](https://www.onyphe.com/) | ONYPHE | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Paid |
 | [OPC Unified Architecture (OPC UA)](https://opcfoundation.org/about/opc-technologies/opc-ua/) | OPC Foundation (OPC Federation AISBL) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#protocols-and-references) | Standard | Free |
@@ -1478,12 +1531,14 @@
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Swissky (swisskyrepo) | [Offensive security](domains/offensive-security.md#cheat-sheets-payloads-and-utilities) | Reference | Free |
 | [PayloadStudio](https://payloadstudio.hak5.org/) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Online service | Freemium |
 | [PCI Data Security Standard (PCI DSS)](https://www.pcisecuritystandards.org/standards/pci-dss/) | PCI Security Standards Council | [GRC and security program](domains/grc-and-security-program.md#frameworks-controls-and-benchmarks) | Standard | Free |
+| [PE-bear](https://github.com/hasherezade/pe-bear) | hasherezade | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [PEAK Threat Hunting Framework (Splunk)](https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html) | Splunk | [Detection and response](domains/detection-and-response.md#threat-hunting) | Reference | Free |
 | [PeeringDB](https://www.peeringdb.com/) | PeeringDB | [Networking and connectivity](domains/networking-and-connectivity.md#registries-and-numbering) | Dataset or feed | Free |
 | [PentesterLab](https://pentesterlab.com/) | PentesterLab | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Freemium |
 | [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/) | Python Software Foundation | [Automation and scripting](domains/automation-and-scripting.md#python) | Standard | Free |
 | [Percona Toolkit Documentation](https://docs.percona.com/percona-toolkit/) | Percona LLC | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Vendor documentation | Free |
 | [Pester](https://pester.dev/) | Pester Team | [Automation and scripting](domains/automation-and-scripting.md#powershell) | Tool | Free |
+| [pestudio](https://www.winitor.com/) | Marc Ochsenmeier | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Freemium |
 | [pfSense](https://www.pfsense.org/) | Netgate | [Network security](domains/network-security.md#firewalls-and-segmentation) | Tool | Freemium |
 | [pfSense Documentation](https://docs.netgate.com/pfsense/en/latest/) | Netgate (Rubicon Communications LLC) | [Networking and connectivity](domains/networking-and-connectivity.md#vendor-documentation) | Vendor documentation | Free |
 | [pgAdmin](https://www.pgadmin.org/) | pgAdmin Development Team | [Databases and data platforms](domains/databases-and-data-platforms.md#administration-and-tuning-tools) | Tool | Free |
@@ -1571,6 +1626,7 @@
 | [pwn.college](https://pwn.college/) | Arizona State University | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [Pwnagotchi](https://pwnagotchi.ai/) | Simone Margaritelli (evilsocket) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [Pwnagotchi (jayofelony)](https://github.com/jayofelony/pwnagotchi) | Jayofelony (jayofelony) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
+| [pwndbg](https://github.com/pwndbg/pwndbg) | Pwndbg | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Pwned Passwords](https://haveibeenpwned.com/Passwords) | Have I Been Pwned (Superlative Enterprises Pty Ltd) | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Online service | Free |
 | [pwntools](https://github.com/Gallopsled/pwntools) | Gallopsled | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [pyfair](https://github.com/Derive-Risk/pyfair) | Derive | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Tool | Free |
@@ -1604,6 +1660,7 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
+| [radare2](https://github.com/radareorg/radare2) | radare org | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [RangeForce](https://www.rangeforce.com/) | RangeForce (Cyberbit) | [Labs and training](domains/labs-and-training.md#defensive-practice-labs) | Training or lab | Freemium |
 | [RansomLook](https://www.ransomlook.io/) | RansomLook | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
 | [Ransomware.live](https://www.ransomware.live/) | Julien Mousqueton | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
@@ -1629,11 +1686,13 @@
 | [Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)](https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Standard | Free |
 | [regex101](https://regex101.com/) | Firas Dib (firasdib) | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Online service | Freemium |
 | [The Register: Security](https://www.theregister.com/security/) | Situation Publishing | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [RegRipper3.0](https://github.com/keydet89/RegRipper3.0) | H. Carvey (keydet89) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | Publications Office of the European Union | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Reference | Free |
 | [Regulation (EU) 2022/2554 (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) | Publications Office of the European Union | [GRC and security program](domains/grc-and-security-program.md#laws-and-regulations) | Reference | Free |
 | [Regulation (EU) 2024/1689 (Artificial Intelligence Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) | Publications Office of the European Union | [AI and emerging tech](domains/ai-and-emerging-tech.md#government-guidance-and-regulation) | Reference | Free |
 | [Rekt](https://rekt.news/) | RektHQ | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | News | Free |
 | [Reliability (AWS Well-Architected Framework)](https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html) | Amazon Web Services | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#disaster-recovery-and-resilience) | Reference | Free |
+| [REMnux](https://remnux.org/) | Zeltser Security Corp | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [Renovate](https://docs.renovatebot.com/) | Mend | [Application and supply chain security](domains/application-and-supply-chain.md#dependencies-secrets-and-sbom-tools) | Tool | Free |
 | [Reproducible Builds](https://reproducible-builds.org/) | Reproducible Builds project | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Organization | Free |
 | [Request Tracker](https://requesttracker.com/request-tracker/) | Best Practical Solutions, LLC | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
@@ -1642,6 +1701,7 @@
 | [restic](https://restic.net/) | restic | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Free |
 | [RESTler](https://github.com/microsoft/restler-fuzzer) | Microsoft | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
 | [REUSE](https://reuse.software/) | Free Software Foundation Europe | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Standard | Free |
+| [Reverse Engineering 101](https://malwareunicorn.org/workshops/re101.html) | Malware Unicorn | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Training or lab | Free |
 | [Reverse Shell Generator](https://www.revshells.com/) | revshells.com | [Offensive security](domains/offensive-security.md#cheat-sheets-payloads-and-utilities) | Online service | Free |
 | [RF Hackers Sanctuary](https://rfhackers.com/) | RF Hackers Sanctuary | [Conferences and community events](domains/conferences-and-community-events.md#villages-and-hands-on-communities) | Community | Freemium |
 | [RFC 1034: Domain names - concepts and facilities](https://www.rfc-editor.org/info/rfc1034/) | IETF | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Standard | Free |
@@ -1649,6 +1709,7 @@
 | [RFC 1918: Address Allocation for Private Internets](https://www.rfc-editor.org/info/rfc1918/) | IETF | [Networking and connectivity](domains/networking-and-connectivity.md#protocols-and-standards) | Standard | Free |
 | [RFC 2131: Dynamic Host Configuration Protocol](https://www.rfc-editor.org/info/rfc2131/) | IETF | [Networking and connectivity](domains/networking-and-connectivity.md#protocols-and-standards) | Standard | Free |
 | [RFC 2328: OSPF Version 2](https://www.rfc-editor.org/info/rfc2328/) | IETF | [Networking and connectivity](domains/networking-and-connectivity.md#protocols-and-standards) | Standard | Free |
+| [RFC 3227: Guidelines for Evidence Collection and Archiving](https://www.rfc-editor.org/info/rfc3227/) | IETF | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Standard | Free |
 | [RFC 3411: An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks](https://www.rfc-editor.org/info/rfc3411/) | IETF | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#tracing-and-open-standards) | Standard | Free |
 | [RFC 4033: DNS Security Introduction and Requirements](https://www.rfc-editor.org/info/rfc4033/) | IETF | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-standards-and-references) | Standard | Free |
 | [RFC 4120: The Kerberos Network Authentication Service (V5)](https://www.rfc-editor.org/info/rfc4120/) | IETF | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
@@ -1679,6 +1740,7 @@
 | [Risk management (NCSC)](https://www.ncsc.gov.uk/collection/risk-management) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risky Business](https://risky.biz/) | Risky Business Media | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
 | [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
+| [Rizin](https://rizin.re/) | Rizin | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [roadmap.sh: Cyber Security](https://roadmap.sh/cyber-security) | roadmap.sh | [Labs and training](domains/labs-and-training.md#careers-and-certifications) | Reference | Free |
 | [ROADtools](https://github.com/dirkjanm/ROADtools) | Dirk-jan (dirkjanm) | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
 | [RobustBench](https://robustbench.github.io/) | RobustBench | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Dataset or feed | Free |
@@ -1722,6 +1784,7 @@
 | [SANS Community Resources](https://www.sans.org/security-resources) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free with account |
 | [SANS Cyber Ranges](https://www.sans.org/cyber-ranges) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Paid |
 | [SANS DFIR courses](https://www.sans.org/cyber-security-courses?refinementList%5Bfacets.focusArea%5D%5B0%5D=Digital%20Forensics%20and%20Incident%20Response) | SANS Institute | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Paid |
+| [SANS DFIR posters and cheat sheets](https://www.sans.org/posters?focus-area=digital-forensics) | SANS Institute | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Reference | Free with account |
 | [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | SANS Institute | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
 | [SANS Industrial Control Systems Security](https://www.sans.org/cybersecurity-focus-areas/industrial-control-systems-security) | SANS Institute | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Training or lab | Paid |
 | [SANS Internet Storm Center](https://isc.sans.edu/) | SANS | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
@@ -1733,6 +1796,7 @@
 | [Scapy](https://scapy.net/) | Scapy community | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [Schneider Electric security notifications](https://www.se.com/ww/en/work/support/cybersecurity/security-notifications/) | Schneider Electric | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
 | [Schneier on Security](https://www.schneier.com/) | Bruce Schneier | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
+| [Scientific Working Group on Digital Evidence (SWGDE)](https://www.swgde.org/) | Scientific Working Group on Digital Evidence | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Organization | Free |
 | [SCIM: System for Cross-domain Identity Management](https://scim.cloud/) | Aaron Parecki (aaronpk) | [Identity and directory services administration](domains/identity-and-directory-administration.md#protocols-and-standards) | Standard | Free |
 | [Scoop](https://scoop.sh/) | Scoop | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Tool | Free |
 | [Scout Suite](https://github.com/nccgroup/ScoutSuite) | NCC Group | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
@@ -1793,6 +1857,7 @@
 | [Shodan: Industrial Control Systems](https://www.shodan.io/explore/category/industrial-control-systems) | Shodan | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools) | Online service | Freemium |
 | [Shuffle](https://shuffler.io/) | Shuffle | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Freemium |
 | [Siemens ProductCERT](https://productcert.siemens.com/) | Siemens | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#ics-and-ot) | Advisory source | Free |
+| [SIFT Workstation](https://www.sans.org/tools/sift-workstation) | SANS Institute | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Sightings Ecosystem](https://ctid.mitre.org/projects/sightings-ecosystem/) | Center for Threat-Informed Defense | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#center-for-threat-informed-defense-projects) | Reference | Free |
 | [Sigma (sigmahq.io)](https://sigmahq.io/) | SigmaHQ | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Reference | Free |
 | [Sigma CLI](https://github.com/SigmaHQ/sigma-cli) | SigmaHQ | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Tool | Free |
@@ -1807,6 +1872,7 @@
 | [SimpleRisk](https://www.simplerisk.com/) | SimpleRisk | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Freemium |
 | [Site Reliability Engineering (Google SRE book)](https://sre.google/sre-book/table-of-contents/) | Google | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Reference | Free |
 | [The Site Reliability Workbook (Google SRE workbook)](https://sre.google/workbook/table-of-contents/) | Google | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Reference | Free |
+| [The Sleuth Kit](https://www.sleuthkit.org/) | Sleuth Kit Labs | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Slither](https://github.com/crytic/slither) | Crytic | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Tool | Free |
 | [Sliver](https://github.com/BishopFox/sliver) | Bishop Fox | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Free |
 | [SlowMist Hacked](https://hacked.slowmist.io/) | SlowMist | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Dataset or feed | Free |
@@ -1840,6 +1906,7 @@
 | [SPARTA](https://sparta.aerospace.org/) | The Aerospace Corporation | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#knowledge-bases) | Reference | Free |
 | [SPDX](https://spdx.dev/) | Linux Foundation | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
 | [SPDX License List](https://spdx.org/licenses/) | Linux Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Reference | Free |
+| [Speakeasy](https://github.com/mandiant/speakeasy) | Google Cloud (Mandiant) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#static-analysis-and-analysis-environments) | Tool | Free |
 | [SpecterOps Blog](https://specterops.io/blog/) | SpecterOps | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Spiceworks Cloud Help Desk](https://www.spiceworks.com/free-cloud-help-desk-software/) | Spiceworks (owned by Ziff Davis Inc) | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Online service | Freemium |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | Steve Micallef (smicallef) | [Offensive security](domains/offensive-security.md#reconnaissance-and-osint) | Tool | Free |
@@ -1934,6 +2001,8 @@
 | [TextAttack](https://github.com/QData/TextAttack) | QData | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
 | [theHarvester](https://github.com/laramies/theHarvester) | Christian Martorella (laramies) | [Offensive security](domains/offensive-security.md#reconnaissance-and-osint) | Tool | Free |
 | [TheHive](https://strangebee.com/thehive/) | StrangeBee | [Detection and response](domains/detection-and-response.md#incident-response-and-case-management) | Tool | Freemium |
+| [This Week in 4n6](https://thisweekin4n6.com/) | Phill Moore | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | News | Free |
+| [THOR Lite](https://www.nextron-systems.com/thor-lite/) | Nextron Systems | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free with account |
 | [THOTCON](https://www.thotcon.org/) | THOTCON Infinity NFP | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Paid |
 | [Threagile](https://threagile.io/) | Christian Schneider | [Application and supply chain security](domains/application-and-supply-chain.md#design-and-review-tools) | Tool | Free |
 | [Threat Actor Groups Tracked by Unit 42](https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/) | Palo Alto Networks | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
@@ -1976,12 +2045,14 @@
 | [Trusted Computing Group (TCG)](https://www.trustedcomputinggroup.org/) | Trusted Computing Group | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#hardware-and-platform-firmware) | Organization | Free |
 | [TryHackMe](https://tryhackme.com/) | TryHackMe | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Freemium |
 | [tshark(1) manual page](https://www.wireshark.org/docs/man-pages/tshark.html) | Wireshark Foundation | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Vendor documentation | Free |
+| [Tsurugi Linux](https://tsurugi-linux.org/) | Tsurugi Linux project | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 
 ## U
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
 | [U.S. Cyber Trust Mark](https://www.fcc.gov/CyberTrustMark) | Federal Communications Commission | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#iot-and-connected-products) | Reference | Free |
+| [UAC (Unix-like Artifacts Collector)](https://github.com/tclahr/uac) | Thiago Canozzo Lahr (tclahr) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Free |
 | [Ubertooth Documentation](https://ubertooth.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Vendor documentation | Free |
 | [Ubuntu CVE reports](https://ubuntu.com/security/cves) | Canonical | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Dataset or feed | Free |
 | [Ubuntu Pro](https://ubuntu.com/pro) | Canonical | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#support-plans-and-portals) | Vendor documentation | Freemium |
@@ -1994,6 +2065,7 @@
 | [unblob](https://unblob.org/) | ONEKEY GmbH | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#firmware-and-embedded-analysis) | Tool | Free |
 | [Unbound documentation](https://unbound.docs.nlnetlabs.nl/en/latest/) | NLnet Labs | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
 | [Uncoder IO](https://uncoder.io/) | SOC Prime | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Online service | Paid |
+| [Unicorn Engine](https://github.com/unicorn-engine/unicorn) | Unicorn Engine | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [Unit 42](https://unit42.paloaltonetworks.com/) | Palo Alto Networks | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [Unit 42 Global Incident Response Report](https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report) | Palo Alto Networks | [Threat intelligence and adversaries](domains/threat-intelligence.md#recurring-threat-reports) | Report | Free |
 | [Universal Radio Hacker](https://github.com/jopohl/urh) | Dr.-Ing. Johannes Pohl (jopohl) | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Tool | Free |
@@ -2084,6 +2156,7 @@
 | [WiGLE](https://wigle.net/) | WiGLE.net | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Online service | Free with account |
 | [Wiki.js](https://js.wiki/) | Wiki.js | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
 | [Wild West Hackin' Fest](https://wildwesthackinfest.com/) | Wild West Hackin' Fest (Black Hills Information Security) | [Conferences and community events](domains/conferences-and-community-events.md#regional-and-volunteer-run-conferences) | Community | Freemium |
+| [WinDbg](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/) | Microsoft | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Vendor documentation | Free |
 | [Windows 11 release information](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Reference | Free |
 | [Windows 365 documentation](https://learn.microsoft.com/en-us/windows-365/) | Microsoft | [Endpoint and device management](domains/endpoint-and-device-management.md#windows-management-and-deployment) | Vendor documentation | Free |
 | [Windows Admin Center overview](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
@@ -2092,6 +2165,7 @@
 | [Windows commands](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#admin-tools-and-references) | Reference | Free |
 | [Windows deployment documentation](https://learn.microsoft.com/en-us/windows/deployment/) | Microsoft | [Endpoint and device management](domains/endpoint-and-device-management.md#windows-management-and-deployment) | Vendor documentation | Free |
 | [Windows documentation](https://learn.microsoft.com/en-us/windows/) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#documentation-hubs) | Vendor documentation | Free |
+| [Windows Forensic Artifacts](https://github.com/Psmths/windows-forensic-artifacts) | Psmth (Psmths) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Reference | Free |
 | [Windows help and learning](https://support.microsoft.com/en-us/windows) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#documentation-hubs) | Vendor documentation | Free |
 | [Windows LAPS overview](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview) | Microsoft | [Identity and directory services administration](domains/identity-and-directory-administration.md#active-directory-and-microsoft-entra) | Vendor documentation | Free |
 | [Windows release health](https://learn.microsoft.com/en-us/windows/release-health/) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Reference | Free |
@@ -2105,6 +2179,7 @@
 | [windows_exporter](https://github.com/prometheus-community/windows_exporter) | Prometheus Monitoring Community | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Tool | Free |
 | [WinGet (Windows Package Manager)](https://learn.microsoft.com/en-us/windows/package-manager/) | Microsoft | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Vendor documentation | Free |
 | [winget-pkgs](https://github.com/microsoft/winget-pkgs) | Microsoft | [Endpoint and device management](domains/endpoint-and-device-management.md#packaging-imaging-and-software-deployment) | Dataset or feed | Free |
+| [WinPmem](https://github.com/Velocidex/WinPmem) | Rapid7 (Velocidex) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [WIRED: Security](https://www.wired.com/category/security/) | Condé Nast | [News and research](domains/news-and-research.md#news-sites) | News | Freemium |
 | [WireGuard](https://www.wireguard.com/) | Jason A. Donenfeld | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Tool | Free |
 | [Wireshark](https://www.wireshark.org/) | Wireshark Foundation | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
@@ -2122,6 +2197,7 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
+| [X-Ways Forensics](https://www.x-ways.net/forensics/) | X-Ways Software Technology AG | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#forensic-collection-and-analysis) | Tool | Paid |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | x64dbg | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [XCP-ng documentation](https://docs.xcp-ng.org/) | XCP-ng Project | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#virtualization) | Vendor documentation | Free |
 | [Xen Security Advisories](https://xenbits.xen.org/xsa/) | Xen Project | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |

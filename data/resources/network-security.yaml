@@ -51,6 +51,7 @@
   url: "https://www.netresec.com/?page=NetworkMiner"
   publisher: "Netresec"
   section: traffic-analysis
+  also_in: [dfir-and-malware-analysis/forensics-tools]
   kind: tool
   cost: freemium
   description: "Forensics tool that pulls passwords, emails, images, and files out of packet captures and inventories the hosts seen; free edition, paid Professional edition."
