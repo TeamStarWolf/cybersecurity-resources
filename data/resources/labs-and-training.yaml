@@ -239,3 +239,574 @@
     status: 200
     final: "https://ctftime.org/"
     how: script
+
+- id: offsec-proving-grounds
+  name: "OffSec Proving Grounds"
+  url: "https://www.offsec.com/products/proving-grounds/"
+  publisher: "OffSec"
+  section: offensive-labs
+  kind: training
+  cost: freemium
+  description: "OffSec's hosted machines for penetration testing practice: Play is a free set of Linux machines, Practice a paid subscription with Windows machines too."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.offsec.com/products/proving-grounds/"
+    how: script
+  notes: "The page's own FAQ (https://www.offsec.com/products/proving-grounds/, read 2026-12-09) says Proving Grounds Play is free and Practice is a paid subscription; the page title gives Practice as starting at 19 US dollars a month. The lead address, under /labs/, redirects here."
+
+- id: hackthissite
+  name: "Hack This Site"
+  url: "https://www.hackthissite.org/"
+  publisher: "HackThisSite.org"
+  section: offensive-labs
+  kind: training
+  cost: free-with-account
+  description: "Free and legal training ground of hacking challenges, from basic missions to realistic and programming ones, with forums and articles; active since 2003."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.hackthissite.org/"
+    how: script
+  notes: "The page calls the site free and asks for donations toward its running costs. Its basic missions page (https://www.hackthissite.org/missions/basic/, read 2026-12-09) showed a script only the login and registration box; no account was made."
+
+- id: hacker101
+  name: "Hacker101"
+  url: "https://www.hacker101.com/"
+  publisher: "HackerOne"
+  section: offensive-labs
+  kind: training
+  cost: free-with-account
+  description: "HackerOne's free class in web security: video lessons and guides, with capture-the-flag levels modeled on real-world flaws."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.hacker101.com/"
+    how: script
+  notes: "The page says it is powered by HackerOne. The video lessons open without an account; the capture-the-flag site, a separate address that is not a record of its own, asks players to sign up on its How To Play page (https://ctf.hacker101.com/howtoplay, read 2026-12-09)."
+
+- id: exploit-education
+  name: "Exploit Education"
+  url: "https://exploit.education/"
+  publisher: "Andrew Griffiths"
+  section: offensive-labs
+  kind: training
+  cost: free
+  description: "Andrew Griffiths' downloadable virtual machines for learning vulnerability analysis, exploit development, and binary analysis, starting with Nebula's Linux privilege escalation challenges."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://exploit.education/"
+    how: script
+  notes: "The author's name is in the page title. No file was downloaded."
+
+- id: rop-emporium
+  name: "ROP Emporium"
+  url: "https://ropemporium.com/"
+  publisher: "ROP Emporium"
+  section: offensive-labs
+  kind: training
+  cost: free
+  description: "Series of downloadable challenges that teach return-oriented programming step by step, with a beginners' guide."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://ropemporium.com/"
+    how: script
+  notes: "The page names no author or organization. No file was downloaded."
+
+- id: cryptohack
+  name: "CryptoHack"
+  url: "https://cryptohack.org/"
+  publisher: "CryptoHack"
+  section: offensive-labs
+  kind: training
+  cost: free-with-account
+  description: "Free platform that teaches modern cryptography through interactive puzzles and challenges, with points, trophies, and levels to track progress."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://cryptohack.org/"
+    how: script
+  notes: "The page calls the platform free and has Register and Login links; the points and levels the sentence names are kept on an account. No account was made."
+
+- id: owasp-juice-shop
+  name: "OWASP Juice Shop"
+  url: "https://owasp.org/projects/juice-shop"
+  publisher: "OWASP Foundation"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "OWASP's deliberately insecure web shop for training and CTFs: a JavaScript application whose hacking challenges cover the OWASP Top Ten and other flaws."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://owasp.org/projects/juice-shop"
+    how: script
+  notes: "The lead address redirects to this one. The last commit on the default branch of its repository, juice-shop/juice-shop, was 2026-12-08."
+
+- id: owasp-webgoat
+  name: "OWASP WebGoat"
+  url: "https://owasp.org/projects/webgoat"
+  publisher: "OWASP Foundation"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "OWASP's deliberately insecure Java application for trying out common web vulnerabilities and for testing security tools against a known target."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://owasp.org/projects/webgoat"
+    how: script
+  notes: "The lead address redirects to this one. The last commit on the default branch of its repository, WebGoat/WebGoat, was 2026-12-09."
+
+- id: dvwa
+  name: "Damn Vulnerable Web Application (DVWA)"
+  url: "https://github.com/digininja/DVWA"
+  publisher: "Robin Wood (digininja)"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "PHP and MariaDB web application made vulnerable on purpose, so testers can practice and try tools legally and developers can see how flaws arise."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/digininja/DVWA"
+    how: script
+  notes: "GPL-3.0. A personal account on GitHub, whose profile gives the name Robin Wood. Last commit 2026-11-17."
+
+- id: crapi
+  name: "crAPI"
+  url: "https://github.com/OWASP/crAPI"
+  publisher: "OWASP Foundation"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "OWASP's deliberately vulnerable API, built as microservices, for learning the main API security risks by running it on your own machine."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/OWASP/crAPI"
+    how: script
+  notes: "The name stands for completely ridiculous API. Apache-2.0. Last commit 2026-09-09."
+
+- id: dvga
+  name: "Damn Vulnerable GraphQL Application"
+  url: "https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application"
+  publisher: "Dolev Farhi (dolevf)"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "Deliberately vulnerable implementation of GraphQL for learning and practicing GraphQL security, with a Docker image for running it."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application"
+    how: script
+  notes: "MIT license. A personal account on GitHub, whose profile gives the name Dolev Farhi. Last commit 2025-05-24."
+
+- id: metasploitable3
+  name: "Metasploitable3"
+  url: "https://github.com/rapid7/metasploitable3"
+  publisher: "Rapid7"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "Rapid7's deliberately vulnerable virtual machine, made to be attacked with Metasploit for practice; it comes as prebuilt images or can be built locally."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/rapid7/metasploitable3"
+    how: script
+  notes: "The README says it is released under a BSD-style license; GitHub does not classify the license file. Last commit 2025-02-13."
+
+- id: vulhub
+  name: "Vulhub"
+  url: "https://github.com/vulhub/vulhub"
+  publisher: "Vulhub"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "Open-source collection of ready-made vulnerable Docker environments, each started with one command, for research, learning, and demonstrations."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/vulhub/vulhub"
+    how: script
+  notes: "MIT license. GitHub names the owning organization The Vulnerabilities Hub. Last commit 2026-10-17."
+
+- id: goad
+  name: "GOAD (Game of Active Directory)"
+  url: "https://github.com/Orange-Cyberdefense/GOAD"
+  publisher: "Orange Cyberdefense"
+  section: vulnerable-apps-and-lab-builders
+  kind: training
+  cost: free
+  description: "Orange Cyberdefense's lab project that builds a deliberately vulnerable Active Directory environment for penetration testers to practice on, on local hypervisors or a cloud."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://github.com/Orange-Cyberdefense/GOAD"
+    how: script
+  notes: "GPL-3.0. Its documentation (https://orange-cyberdefense.github.io/GOAD/, read 2026-12-09) lists VirtualBox, VMware Workstation, VMware ESXi, Proxmox, and Ludus as providers, which need no cloud account, and AWS and Azure, which the provider bills. Last commit 2026-10-23."
+
+- id: owasp-vwad
+  name: "OWASP Vulnerable Web Applications Directory"
+  url: "https://owasp.org/projects/vulnerable-web-applications-directory"
+  publisher: "OWASP Foundation"
+  section: vulnerable-apps-and-lab-builders
+  kind: reference
+  cost: free
+  description: "OWASP's directory of deliberately vulnerable web and mobile apps that can be used lawfully to practice security testing."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://owasp.org/projects/vulnerable-web-applications-directory"
+    how: script
+  notes: "The lead address redirects to this one."
+
+- id: kc7
+  name: "KC7"
+  url: "https://kc7cyber.com/"
+  publisher: "KC7 Foundation"
+  section: defensive-labs
+  kind: training
+  cost: free
+  description: "Free cyber detective game from the nonprofit KC7 Foundation: you investigate realistic intrusions case by case, following the logs and evidence."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://kc7cyber.com/"
+    how: script
+  notes: "The FAQ (https://kc7cyber.com/faq, read 2026-12-09) says the game is free for players and that KC7 is a nonprofit; the home page offers sign-up or play as a guest, whose progress is not saved."
+
+- id: centri
+  name: "Centri"
+  formerly: "Security Blue Team"
+  url: "https://www.centri.org/"
+  publisher: "Centri"
+  section: defensive-labs
+  kind: training
+  cost: freemium
+  description: "Defensive security training and certifications, among them Blue Team Level 1, from the company formerly called Security Blue Team; some courses are free."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.centri.org/"
+    how: script
+  notes: "The About page (https://www.centri.org/about) says Centri was formerly Security Blue Team, and the lead address, securityblue.team, redirects here. The course list has a Free filter beside Paid (https://www.centri.org/training?prices=Free, read 2026-12-09); the home page advertised a discount on its certifications."
+
+- id: ost2
+  name: "OpenSecurityTraining2 (OST2)"
+  url: "https://ost2.fyi/"
+  publisher: "OpenSecurityTraining2"
+  section: courses
+  kind: training
+  cost: free-with-account
+  description: "Free, self-paced cybersecurity classes open to anyone at any time, with openly licensed materials and classes arranged into learning paths."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://ost2.fyi/"
+    how: script
+  notes: "The page says the class materials are under open source licenses such as Creative Commons. The classes run on a separate site, https://p.ost2.fyi/, whose header on 2026-12-09 read \"Register to start\"; enrolling in a class and keeping progress need a free account there. The course page opened that day (Architecture 1001) also offers a preview without an account, which showed the outline and the first lesson's video, while completion and discussion asked for sign-in and enrolment."
+
+- id: cybrary
+  name: "Cybrary"
+  url: "https://www.cybrary.it/"
+  publisher: "Cybrary"
+  section: courses
+  kind: training
+  cost: freemium
+  description: "Online cybersecurity courses with practical labs and paths that prepare for certification exams; a free tier gives limited access and paid plans open the rest."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.cybrary.it/"
+    how: script
+  notes: "The pricing page (https://www.cybrary.it/upgrade, read 2026-12-09) lists Free Access with limited access to the catalog, a paid plan for individuals at 49.17 US dollars a month billed annually, and team pricing on request."
+
+- id: tcm-security-academy
+  name: "TCM Security Academy"
+  url: "https://tcm-sec.com/academy/"
+  publisher: "TCM Security"
+  section: courses
+  kind: training
+  cost: freemium
+  description: "TCM Security's self-paced courses in ethical hacking, bug bounty hunting, SOC work, and malware analysis, sold as a membership; a free pass opens a few."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://tcm-sec.com/academy/"
+    how: script
+  notes: "The plan prices were read on 2026-12-09 at https://tcm-sec.com/academy/, in the page as served: a Free Pass at no charge opening 7 of 31 courses, and paid memberships from 29.99 US dollars a month. The lead address, academy.tcm-sec.com, redirects here. The footer names TCM Security; the page header also carries an Educate 360 logo."
+
+- id: professor-messer
+  name: "Professor Messer"
+  url: "https://www.professormesser.com/"
+  publisher: "Messer Studios"
+  section: courses
+  kind: training
+  cost: freemium
+  description: "Video courses and study material for CompTIA's Security+, Network+, and A+ exams; the videos are free, and course notes and practice exams are sold."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.professormesser.com/"
+    how: script
+  notes: "On 2026-12-09 the site's menu offered A+ 220-1201 and 220-1202, Network+ N10-009, and Security+ in two versions, V7 and V8, which its version page gives as SY0-701 and SY0-801; older codes remain in its category list. CompTIA's own pages gave the same codes that day: A+ V15 (220-1201 and 220-1202), Network+ V9 (N10-009), Security+ V7 (SY0-701) and V8 (SY0-801, launched November 17, 2026), with the V7 English exam retiring on June 11, 2027; check the code against the exam you will sit. The footer settled the publisher: its copyright line names Messer Studios LLC, which holds the Professor Messer trademark."
+
+- id: cs50-cybersecurity
+  name: "CS50's Introduction to Cybersecurity"
+  url: "https://cs50.harvard.edu/cybersecurity/"
+  publisher: "Harvard University"
+  section: courses
+  kind: training
+  cost: free
+  description: "Harvard's introductory cybersecurity course, pitched at audiences with or without a technical background and offered as OpenCourseWare: securing software, systems, data, and accounts."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://cs50.harvard.edu/cybersecurity/"
+    how: script
+  notes: "The page links edX and other platforms that carry the course; a paid certificate there is not what the sentence describes."
+
+- id: google-cybersecurity-certificate
+  name: "Google Cybersecurity Certificate"
+  url: "https://grow.google/certificates/cybersecurity/"
+  publisher: "Google"
+  section: courses
+  kind: training
+  cost: paid
+  description: "Google's professional certificate for people starting out as cybersecurity analysts, taken self-paced on Coursera for a monthly subscription."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://grow.google/certificates/cybersecurity/"
+    how: script
+  notes: "The page's FAQ (read 2026-12-09) gives 49 US dollars a month in the US and Canada after a seven-day free trial, and says the cost may be lower elsewhere."
+
+- id: offsec-metasploit-unleashed
+  name: "Metasploit Unleashed"
+  url: "https://www.offsec.com/metasploit-unleashed/"
+  publisher: "OffSec"
+  section: courses
+  kind: training
+  cost: free
+  description: "OffSec's free online course on using Metasploit, offered at no charge with a request to donate to Hackers for Charity."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.offsec.com/metasploit-unleashed/"
+    how: script
+
+- id: sans-cyber-ranges
+  name: "SANS Cyber Ranges"
+  url: "https://www.sans.org/cyber-ranges"
+  publisher: "SANS Institute"
+  section: courses
+  kind: training
+  cost: paid
+  description: "SANS's paid hands-on cyber ranges: NetWars tournaments, self-paced ranges, and custom ranges."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.sans.org/cyber-ranges"
+    how: script
+  notes: "The page gave 495 US dollars for a self-paced range on 2026-12-09."
+
+- id: sans-free-resources
+  name: "SANS Community Resources"
+  url: "https://www.sans.org/security-resources"
+  publisher: "SANS Institute"
+  section: courses
+  kind: training
+  cost: free-with-account
+  description: "SANS's free material for members: webinars and presentations, newsletters and white papers, open-source tools, cheat sheets, and policy templates."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.sans.org/security-resources"
+    how: script
+  notes: "The page heads the list Free Membership and Community Resources and asks visitors to become a member; no account was made. The lead address, /free/, redirects here."
+
+- id: black-hills-webcasts
+  name: "BHIS Webcasts"
+  url: "https://www.blackhillsinfosec.com/webcasts/"
+  publisher: "Black Hills Information Security"
+  section: courses
+  kind: training
+  cost: free-with-account
+  description: "Black Hills Information Security's free webcasts, held several times a month, with recordings on its YouTube channel."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.blackhillsinfosec.com/webcasts/"
+    how: script
+  notes: "Attending a live webcast needs registration, and the page offers a sign-up to be told of the next one; the recordings on YouTube need neither. Nothing was submitted. The lead address redirects to this one."
+
+- id: ctfd
+  name: "CTFd"
+  url: "https://ctfd.io/"
+  publisher: "CTFd"
+  section: ctf
+  kind: tool
+  cost: freemium
+  description: "Platform for hosting capture-the-flag competitions and workshops: run the open-source code on your own server or pay for a hosted plan."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://ctfd.io/"
+    how: script
+  notes: "The pricing page (https://ctfd.io/pricing, read 2026-12-09) starts hosted plans at 50 US dollars a month billed yearly, 60 billed monthly. Apache-2.0 per GitHub for CTFd/CTFd, whose last commit was 2026-12-07."
+
+- id: national-cyber-league
+  name: "National Cyber League (NCL)"
+  url: "https://nationalcyberleague.org/"
+  publisher: "National Cyber League"
+  section: ctf
+  kind: training
+  cost: paid
+  description: "Learning-centered cybersecurity competition for students, with practice, individual, and team games each season and a scouting report of each player's skills."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://nationalcyberleague.org/"
+    how: script
+  notes: "The FAQ (https://nationalcyberleague.org/competition/faq, read 2026-12-09) gives regular student registration as 45 US dollars for a season; the site also has a registration waiver form."
+
+- id: sans-holiday-hack-challenge
+  name: "SANS Holiday Hack Challenge"
+  url: "https://www.sans.org/cyber-ranges/holiday-hack-challenge"
+  publisher: "SANS Institute"
+  section: ctf
+  kind: training
+  cost: free-with-account
+  description: "SANS's free seasonal challenge of hands-on security puzzles, pitched at all skill levels, with prizes for the best written reports."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.sans.org/cyber-ranges/holiday-hack-challenge"
+    how: script
+  notes: "The page on 2026-12-09 presented the 2026 edition and calls the challenges free. The lead address redirects to this one. The game runs on a separate site, https://2026.holidayhackchallenge.com/, which that day sent a visitor to a sign-in page (account.counterhack.com) saying a Counter Hack account is needed to play, with a link to register; the game is entered from a dashboard after signing in."
+
+- id: us-cyber-games
+  name: "US Cyber Games"
+  url: "https://www.uscybergames.com/"
+  publisher: "Katzcy"
+  section: ctf
+  kind: training
+  cost: free-with-account
+  description: "Program that selects the US Cyber Team through an open CTF and a combine, founded by Katzcy together with NIST's NICE program."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.uscybergames.com/"
+    how: script
+  notes: "The home page settled the publisher: it says US Cyber Games is led by Katzcy, in cooperation with the NICE program at NIST; the footer's copyright line gives only the program's name. The About page (https://www.uscybergames.com/about) names the founder and the stages; the FAQ (read 2026-12-09) says there are no costs to apply or to join the team. The home page announced Season VI and links a registration page for the open CTF."
+
+- id: cyberpatriot
+  name: "CyberPatriot"
+  url: "https://www.uscyberpatriot.org/"
+  publisher: "Air & Space Forces Association"
+  section: ctf
+  kind: training
+  cost: paid
+  description: "The Air & Space Forces Association's youth cyber education program, built around a national defense competition for school teams, with a registration fee per team."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.uscyberpatriot.org/"
+    how: script
+  notes: "The fees page (https://www.uscyberpatriot.org/competition-overview/competition-fees/, read 2026-12-09) gives 225 US dollars a team for the Open Division and 175 for the Middle School Division, waived for the All Service Division, and describes fee waivers."
+
+- id: nice-framework
+  name: "NICE Framework Resource Center"
+  url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  publisher: "NIST"
+  section: careers-and-certifications
+  kind: standard
+  cost: free
+  description: "NIST's resource center for the NICE Framework of cybersecurity work roles: the current version, change logs, tools, and resources for employers and educators."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+    how: script
+
+- id: niccs
+  name: "NICCS (National Initiative for Cybersecurity Careers and Studies)"
+  url: "https://niccs.cisa.gov/"
+  publisher: "CISA"
+  section: careers-and-certifications
+  kind: reference
+  cost: free
+  description: "CISA's National Initiative for Cybersecurity Careers and Studies: a catalog of training courses, interactive career tools built on the NICE Framework, and resources by audience."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://niccs.cisa.gov/"
+    how: script
+
+- id: cyberseek
+  name: "CyberSeek"
+  url: "https://www.cyberseek.org/"
+  publisher: "CyberSeek"
+  section: careers-and-certifications
+  kind: reference
+  cost: free
+  description: "Interactive data on the cybersecurity job market: a workforce map of supply and demand and a career pathway dashboard tied to the NICE Framework."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.cyberseek.org/"
+    how: script
+  notes: "The page names Lightcast and CompTIA among its project partners."
+
+- id: security-certification-roadmap
+  name: "Security Certification Roadmap"
+  url: "https://pauljerimy.com/security-certification-roadmap/"
+  publisher: "Paul Jerimy"
+  section: careers-and-certifications
+  kind: reference
+  cost: free
+  maintenance:
+    state: dormant
+    since: "2024-07"
+  description: "Paul Jerimy's chart of security certifications, grouped by domain from network security and IAM to forensics and penetration testing."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://pauljerimy.com/security-certification-roadmap/"
+    how: script
+  notes: "The chart's header on 2026-12-09 read 481 certifications listed, dated July 2024. The newest news item on the page is dated July 31, 2024, and the last commit on the source repository the page links (PaulJerimy/SecCertRoadmapHTML) is from 2024-07-03."
+
+- id: roadmap-sh-cyber-security
+  name: "roadmap.sh: Cyber Security"
+  url: "https://roadmap.sh/cyber-security"
+  publisher: "roadmap.sh"
+  section: careers-and-certifications
+  kind: reference
+  cost: free
+  description: "Community-made roadmap of the topics to learn on the way to a cybersecurity role, laid out step by step, from the roadmap.sh project."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://roadmap.sh/cyber-security"
+    how: script
+  notes: "The page offers progress tracking and an AI tutor beside the roadmap; neither was tried."
+
+- id: isc2-certified-in-cybersecurity
+  name: "ISC2 Certified in Cybersecurity (CC)"
+  url: "https://www.isc2.org/certifications/cc"
+  publisher: "ISC2"
+  section: careers-and-certifications
+  kind: reference
+  cost: paid
+  description: "ISC2's entry-level certification, with no work experience required and an exam over five domains from security principles to security operations."
+  checked:
+    date: "2026-12-09"
+    status: 200
+    final: "https://www.isc2.org/certifications/cc"
+    how: script
+  notes: "The page (read 2026-12-09) speaks of purchasing the exam, alone or with training, and gives no price in its text."

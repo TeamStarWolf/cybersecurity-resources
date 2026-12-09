@@ -129,6 +129,7 @@
   url: "http://flaws.cloud/"
   publisher: "Scott Piper"
   section: attack-techniques
+  also_in: [labs-and-training/offensive-labs]
   kind: training
   cost: free
   description: "Scott Piper's hands-on AWS challenge: each level hides a common misconfiguration to find, with hints if you get stuck."
@@ -558,6 +559,7 @@
   url: "https://github.com/madhuakula/kubernetes-goat"
   publisher: "Madhu Akula (madhuakula)"
   section: kubernetes-and-containers
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: free
   description: "Deliberately vulnerable Kubernetes environment with guided scenarios for learning cluster security; it installs into a cluster you run, which can be a local one."
@@ -588,6 +590,7 @@
   url: "https://github.com/RhinoSecurityLabs/cloudgoat"
   publisher: "Rhino Security Labs"
   section: attack-techniques
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "Rhino Security Labs' builder of deliberately vulnerable capture-the-flag scenarios; free code that deploys into your own AWS or Azure account, which the provider bills."
@@ -603,6 +606,7 @@
   url: "https://github.com/BishopFox/iam-vulnerable"
   publisher: "Bishop Fox"
   section: attack-techniques
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "Bishop Fox's Terraform playground for AWS IAM privilege escalation; free code that deploys into your own AWS account, which AWS bills for the non-default modules."
@@ -618,6 +622,7 @@
   url: "https://github.com/BishopFox/cloudfoxable"
   publisher: "Bishop Fox"
   section: attack-techniques
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "Bishop Fox's deliberately vulnerable AWS environment with flags to capture using CloudFox; free code that deploys into your own AWS account, which AWS bills."
@@ -633,6 +638,7 @@
   url: "https://github.com/ine-labs/AWSGoat"
   publisher: "INE"
   section: attack-techniques
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: training
   cost: paid
   description: "INE's deliberately vulnerable AWS infrastructure, in modules that are each a web application; free code that deploys into your own AWS account, which AWS bills."

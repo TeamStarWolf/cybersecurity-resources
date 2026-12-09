@@ -612,6 +612,7 @@
   url: "https://github.com/splunk/attack_range"
   publisher: "Splunk"
   section: lab-data
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: tool
   cost: paid
   description: "Free Splunk tool that builds an instrumented attack lab in AWS, Azure, or GCP for detection work; the cloud provider bills for the lab."
@@ -627,6 +628,7 @@
   url: "https://ludus.cloud/"
   publisher: "Bad Sector Labs"
   section: lab-data
+  also_in: [labs-and-training/vulnerable-apps-and-lab-builders]
   kind: tool
   cost: freemium
   description: "Self-hosted, open-source system for standing up cyber ranges, used for red team practice, threat emulation, and detection engineering."

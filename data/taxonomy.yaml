@@ -274,13 +274,15 @@ domains:
   - id: labs-and-training
     group: own
     title: "Labs and training"
-    covers: "Practice labs, ranges, courses, and capture-the-flag events for building security skills."
+    covers: "Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications."
     boundary: "Reference material you read rather than practice on sits in the domain it is about."
     sections:
       - {id: offensive-labs, title: "Offensive practice labs", question: "Where do I practice attacking?"}
+      - {id: vulnerable-apps-and-lab-builders, title: "Vulnerable applications and lab builders", question: "What can I run myself to practice on?"}
       - {id: defensive-labs, title: "Defensive practice labs", question: "Where do I practice defending and investigating?"}
       - {id: courses, title: "Courses", question: "Where do I take a taught course?"}
       - {id: ctf, title: "Capture the flag", question: "Where do I compete?"}
+      - {id: careers-and-certifications, title: "Careers and certifications", question: "Which role or certification should I aim for?"}
   - id: news-and-research
     group: own
     title: "News and research"
@@ -502,6 +504,7 @@ start_here:
   - {want: "Find the framework or control catalog an audit asks for", to: "grc-and-security-program"}
   - {want: "Check what a security law or regulation requires", to: "grc-and-security-program/laws-and-regulations"}
   - {want: "Practice in a lab or take a course", to: "labs-and-training"}
+  - {want: "Plan a security career or choose a certification", to: "labs-and-training/careers-and-certifications"}
   - {want: "Keep up with security news", to: "news-and-research"}
   - {want: "Administer Microsoft 365 or Windows", to: "microsoft-365-and-windows-administration"}
   - {want: "Check whether a Windows update or a Microsoft service has a known problem", to: "microsoft-365-and-windows-administration/release-health-and-roadmap"}

@@ -594,6 +594,7 @@
   url: "https://cryptopals.com/"
   publisher: "Cryptography Services, NCC Group"
   section: cryptography-and-pki
+  also_in: [labs-and-training/offensive-labs]
   kind: training
   cost: free
   description: "Sets of programming exercises that have you break cryptography, from basics and block ciphers through stream ciphers, Diffie-Hellman, RSA, DSA, and hashes to abstract algebra."

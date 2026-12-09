@@ -2,16 +2,18 @@
 
 # Labs and training
 
-> Practice labs, ranges, courses, and capture-the-flag events for building security skills.
+> Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications.
 
-Part of the [domain list](README.md). 16 resources in 4 sections. Reference material you read rather than practice on sits in the domain it is about.
+Part of the [domain list](README.md). 54 resources in 6 sections. Reference material you read rather than practice on sits in the domain it is about.
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Offensive practice labs](#offensive-practice-labs) | Where do I practice attacking? | 8 |
-| [Defensive practice labs](#defensive-practice-labs) | Where do I practice defending and investigating? | 4 |
-| [Courses](#courses) | Where do I take a taught course? | 2 |
-| [Capture the flag](#capture-the-flag) | Where do I compete? | 2 |
+| [Offensive practice labs](#offensive-practice-labs) | Where do I practice attacking? | 14 |
+| [Vulnerable applications and lab builders](#vulnerable-applications-and-lab-builders) | What can I run myself to practice on? | 9 |
+| [Defensive practice labs](#defensive-practice-labs) | Where do I practice defending and investigating? | 6 |
+| [Courses](#courses) | Where do I take a taught course? | 12 |
+| [Capture the flag](#capture-the-flag) | Where do I compete? | 7 |
+| [Careers and certifications](#careers-and-certifications) | Which role or certification should I aim for? | 6 |
 
 ## Offensive practice labs
 
@@ -27,6 +29,46 @@ Where do I practice attacking?
 | [pwn.college](https://pwn.college/) | Arizona State University | Free education platform for practicing core cybersecurity skills hands-on, maintained at Arizona State University. | Training or lab | Free with account |
 | [VulnHub](https://www.vulnhub.com/) | VulnHub | Vulnerable-by-design virtual machines to download and attack for hands-on practice. *Last updated in July 2022.* | Training or lab | Free |
 | [OverTheWire Wargames](https://overthewire.org/wargames/) | OverTheWire community | Wargames from the OverTheWire community for learning and practicing security concepts as games. | Training or lab | Free |
+| [OffSec Proving Grounds](https://www.offsec.com/products/proving-grounds/) | OffSec | OffSec's hosted machines for penetration testing practice: Play is a free set of Linux machines, Practice a paid subscription with Windows machines too. | Training or lab | Freemium |
+| [Hack This Site](https://www.hackthissite.org/) | HackThisSite.org | Free and legal training ground of hacking challenges, from basic missions to realistic and programming ones, with forums and articles; active since 2003. | Training or lab | Free with account |
+| [Hacker101](https://www.hacker101.com/) | HackerOne | HackerOne's free class in web security: video lessons and guides, with capture-the-flag levels modeled on real-world flaws. | Training or lab | Free with account |
+| [Exploit Education](https://exploit.education/) | Andrew Griffiths | Andrew Griffiths' downloadable virtual machines for learning vulnerability analysis, exploit development, and binary analysis, starting with Nebula's Linux privilege escalation challenges. | Training or lab | Free |
+| [ROP Emporium](https://ropemporium.com/) | ROP Emporium | Series of downloadable challenges that teach return-oriented programming step by step, with a beginners' guide. | Training or lab | Free |
+| [CryptoHack](https://cryptohack.org/) | CryptoHack | Free platform that teaches modern cryptography through interactive puzzles and challenges, with points, trophies, and levels to track progress. | Training or lab | Free with account |
+| [flAWS](http://flaws.cloud/) | Scott Piper | Scott Piper's hands-on AWS challenge: each level hides a common misconfiguration to find, with hints if you get stuck. | Training or lab | Free |
+| [The Cryptopals Crypto Challenges](https://cryptopals.com/) | Cryptography Services, NCC Group | Sets of programming exercises that have you break cryptography, from basics and block ciphers through stream ciphers, Diffie-Hellman, RSA, DSA, and hashes to abstract algebra. | Training or lab | Free |
+
+Listed here from another domain: flAWS ([Cloud and infrastructure](cloud-and-infrastructure.md#cloud-attack-techniques-and-practice)), The Cryptopals Crypto Challenges ([Identity and data protection](identity-and-data-protection.md#cryptography-and-pki)).
+
+## Vulnerable applications and lab builders
+
+What can I run myself to practice on?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [OWASP Juice Shop](https://owasp.org/projects/juice-shop) | OWASP Foundation | OWASP's deliberately insecure web shop for training and CTFs: a JavaScript application whose hacking challenges cover the OWASP Top Ten and other flaws. | Training or lab | Free |
+| [OWASP WebGoat](https://owasp.org/projects/webgoat) | OWASP Foundation | OWASP's deliberately insecure Java application for trying out common web vulnerabilities and for testing security tools against a known target. | Training or lab | Free |
+| [Damn Vulnerable Web Application (DVWA)](https://github.com/digininja/DVWA) | Robin Wood (digininja) | PHP and MariaDB web application made vulnerable on purpose, so testers can practice and try tools legally and developers can see how flaws arise. | Training or lab | Free |
+| [crAPI](https://github.com/OWASP/crAPI) | OWASP Foundation | OWASP's deliberately vulnerable API, built as microservices, for learning the main API security risks by running it on your own machine. | Training or lab | Free |
+| [Damn Vulnerable GraphQL Application](https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application) | Dolev Farhi (dolevf) | Deliberately vulnerable implementation of GraphQL for learning and practicing GraphQL security, with a Docker image for running it. | Training or lab | Free |
+| [Metasploitable3](https://github.com/rapid7/metasploitable3) | Rapid7 | Rapid7's deliberately vulnerable virtual machine, made to be attacked with Metasploit for practice; it comes as prebuilt images or can be built locally. | Training or lab | Free |
+| [Vulhub](https://github.com/vulhub/vulhub) | Vulhub | Open-source collection of ready-made vulnerable Docker environments, each started with one command, for research, learning, and demonstrations. | Training or lab | Free |
+| [GOAD (Game of Active Directory)](https://github.com/Orange-Cyberdefense/GOAD) | Orange Cyberdefense | Orange Cyberdefense's lab project that builds a deliberately vulnerable Active Directory environment for penetration testers to practice on, on local hypervisors or a cloud. | Training or lab | Free |
+| [OWASP Vulnerable Web Applications Directory](https://owasp.org/projects/vulnerable-web-applications-directory) | OWASP Foundation | OWASP's directory of deliberately vulnerable web and mobile apps that can be used lawfully to practice security testing. | Reference | Free |
+| [Damn Vulnerable Model Context Protocol (DVMCP)](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | Harish (harishsg993010) | Deliberately vulnerable MCP implementation with challenges of rising difficulty, for learning how MCP servers are attacked; its README recommends running it in Docker. | Training or lab | Free |
+| [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | Microsoft | Challenges from a Microsoft red teaming course at Black Hat 2024, self-hosted in Docker; they need an OpenAI or Azure OpenAI model, which is billed. | Training or lab | Paid |
+| [AIGoat](https://github.com/orcasecurity-research/AIGoat) | Orca Security | Deliberately vulnerable AI infrastructure built around OWASP's top ten machine learning security risks; free code that deploys into your own AWS account, which AWS bills. | Training or lab | Paid |
+| [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | Madhu Akula (madhuakula) | Deliberately vulnerable Kubernetes environment with guided scenarios for learning cluster security; it installs into a cluster you run, which can be a local one. | Training or lab | Free |
+| [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) | Rhino Security Labs | Rhino Security Labs' builder of deliberately vulnerable capture-the-flag scenarios; free code that deploys into your own AWS or Azure account, which the provider bills. | Training or lab | Paid |
+| [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) | Bishop Fox | Bishop Fox's Terraform playground for AWS IAM privilege escalation; free code that deploys into your own AWS account, which AWS bills for the non-default modules. | Training or lab | Paid |
+| [CloudFoxable](https://github.com/BishopFox/cloudfoxable) | Bishop Fox | Bishop Fox's deliberately vulnerable AWS environment with flags to capture using CloudFox; free code that deploys into your own AWS account, which AWS bills. | Training or lab | Paid |
+| [AWSGoat](https://github.com/ine-labs/AWSGoat) | INE | INE's deliberately vulnerable AWS infrastructure, in modules that are each a web application; free code that deploys into your own AWS account, which AWS bills. | Training or lab | Paid |
+| [Splunk Attack Range](https://github.com/splunk/attack_range) | Splunk | Free Splunk tool that builds an instrumented attack lab in AWS, Azure, or GCP for detection work; the cloud provider bills for the lab. | Tool | Paid |
+| [Ludus](https://ludus.cloud/) | Bad Sector Labs | Self-hosted, open-source system for standing up cyber ranges, used for red team practice, threat emulation, and detection engineering. | Tool | Freemium |
+| [Labshock](https://github.com/zakharb/labshock) | Zakhar Bernhardt (zakharb) | OT security lab that runs in Docker with a simulated SCADA, PLCs, and stations for attack and monitoring; free in a time-limited trial mode. | Training or lab | Freemium |
+| [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3) | Fortiphyd Logic Inc | Containerized OT lab built around a simulated chemical plant, with plant protocols, engineering tools, and an attacker's toolkit; for practicing attack, defense, and incident response. | Training or lab | Free |
+
+Listed here from another domain: Damn Vulnerable Model Context Protocol (DVMCP) ([AI and emerging tech](ai-and-emerging-tech.md#agents-and-mcp-security)), AI Red Teaming Playground Labs ([AI and emerging tech](ai-and-emerging-tech.md#practice-and-training)), AIGoat ([AI and emerging tech](ai-and-emerging-tech.md#practice-and-training)), Kubernetes Goat ([Cloud and infrastructure](cloud-and-infrastructure.md#kubernetes-and-container-security)), CloudGoat ([Cloud and infrastructure](cloud-and-infrastructure.md#cloud-attack-techniques-and-practice)), IAM Vulnerable ([Cloud and infrastructure](cloud-and-infrastructure.md#cloud-attack-techniques-and-practice)), CloudFoxable ([Cloud and infrastructure](cloud-and-infrastructure.md#cloud-attack-techniques-and-practice)), AWSGoat ([Cloud and infrastructure](cloud-and-infrastructure.md#cloud-attack-techniques-and-practice)), Splunk Attack Range ([Detection and response](detection-and-response.md#test-data-and-lab-builds)), Ludus ([Detection and response](detection-and-response.md#test-data-and-lab-builds)), Labshock ([ICS, OT, and hardware](ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools)), GRFICSv3 ([ICS, OT, and hardware](ics-ot-and-hardware.md#assessment-monitoring-and-lab-tools)).
 
 ## Defensive practice labs
 
@@ -38,6 +80,11 @@ Where do I practice defending and investigating?
 | [Blue Team Labs Online](https://blueteamlabs.online/) | Centri | Game-style practice platform for defenders: investigations and challenges in threat hunting, reverse engineering, security operations, forensics, and incident response; free, with a PRO subscription. | Training or lab | Freemium |
 | [LetsDefend](https://letsdefend.io/) | LetsDefend | Blue team training inside a simulated SOC, with free and paid courses; the site says Hack The Box is acquiring LetsDefend. | Training or lab | Freemium |
 | [RangeForce](https://www.rangeforce.com/) | RangeForce (Cyberbit) | Hosted cyber range for team exercises, plus individual labs, aimed at SOC and threat hunting staff; the site says RangeForce has joined Cyberbit. | Training or lab | Freemium |
+| [KC7](https://kc7cyber.com/) | KC7 Foundation | Free cyber detective game from the nonprofit KC7 Foundation: you investigate realistic intrusions case by case, following the logs and evidence. | Training or lab | Free |
+| [Centri](https://www.centri.org/) (formerly Security Blue Team) | Centri | Defensive security training and certifications, among them Blue Team Level 1, from the company formerly called Security Blue Team; some courses are free. | Training or lab | Freemium |
+| [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net/) | Malware-Traffic-Analysis.net | Blog that shares packet captures and malware samples, with traffic analysis training exercises, tutorials, and posts listed by year from 2013 on. | Dataset or feed | Free |
+
+Listed here from another domain: Malware-Traffic-Analysis.net ([Network security](network-security.md#traffic-capture-and-analysis)).
 
 ## Courses
 
@@ -47,6 +94,20 @@ Where do I take a taught course?
 |---|---|---|---|---|
 | [Antisyphon Training](https://www.antisyphontraining.com/) | Antisyphon Training | Security courses taught live or on demand, for red and blue teams; its Pay What You Can sessions can be taken from $0. | Training or lab | Freemium |
 | [SANS DFIR courses](https://www.sans.org/cyber-security-courses?refinementList%5Bfacets.focusArea%5D%5B0%5D=Digital%20Forensics%20and%20Incident%20Response) | SANS Institute | The SANS course catalog with its filter set to forensics and incident response. | Training or lab | Paid |
+| [OpenSecurityTraining2 (OST2)](https://ost2.fyi/) | OpenSecurityTraining2 | Free, self-paced cybersecurity classes open to anyone at any time, with openly licensed materials and classes arranged into learning paths. | Training or lab | Free with account |
+| [Cybrary](https://www.cybrary.it/) | Cybrary | Online cybersecurity courses with practical labs and paths that prepare for certification exams; a free tier gives limited access and paid plans open the rest. | Training or lab | Freemium |
+| [TCM Security Academy](https://tcm-sec.com/academy/) | TCM Security | TCM Security's self-paced courses in ethical hacking, bug bounty hunting, SOC work, and malware analysis, sold as a membership; a free pass opens a few. | Training or lab | Freemium |
+| [Professor Messer](https://www.professormesser.com/) | Messer Studios | Video courses and study material for CompTIA's Security+, Network+, and A+ exams; the videos are free, and course notes and practice exams are sold. | Training or lab | Freemium |
+| [CS50's Introduction to Cybersecurity](https://cs50.harvard.edu/cybersecurity/) | Harvard University | Harvard's introductory cybersecurity course, pitched at audiences with or without a technical background and offered as OpenCourseWare: securing software, systems, data, and accounts. | Training or lab | Free |
+| [Google Cybersecurity Certificate](https://grow.google/certificates/cybersecurity/) | Google | Google's professional certificate for people starting out as cybersecurity analysts, taken self-paced on Coursera for a monthly subscription. | Training or lab | Paid |
+| [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) | OffSec | OffSec's free online course on using Metasploit, offered at no charge with a request to donate to Hackers for Charity. | Training or lab | Free |
+| [SANS Cyber Ranges](https://www.sans.org/cyber-ranges) | SANS Institute | SANS's paid hands-on cyber ranges: NetWars tournaments, self-paced ranges, and custom ranges. | Training or lab | Paid |
+| [SANS Community Resources](https://www.sans.org/security-resources) | SANS Institute | SANS's free material for members: webinars and presentations, newsletters and white papers, open-source tools, cheat sheets, and policy templates. | Training or lab | Free with account |
+| [BHIS Webcasts](https://www.blackhillsinfosec.com/webcasts/) | Black Hills Information Security | Black Hills Information Security's free webcasts, held several times a month, with recordings on its YouTube channel. | Training or lab | Free with account |
+| [MAD20 (MITRE ATT&CK Defender)](https://mad20.com/) | MAD20 | Paid ATT&CK training and certification program that MITRE originally developed as ATT&CK Defender and MAD20 now runs. | Training or lab | Paid |
+| [AttackIQ Academy](https://www.academy.attackiq.com/) | AttackIQ | AttackIQ's free courses on threat-informed defense, ATT&CK, purple teaming, and breach and attack simulation; taking one needs registration. | Training or lab | Free with account |
+
+Listed here from another domain: MAD20 (MITRE ATT&CK Defender) ([Threat-informed defense and ATT&CK](threat-informed-defense.md#learning-attck)), AttackIQ Academy ([Threat-informed defense and ATT&CK](threat-informed-defense.md#learning-attck)).
 
 ## Capture the flag
 
@@ -56,5 +117,23 @@ Where do I compete?
 |---|---|---|---|---|
 | [CyLab Security Academy](https://cylabacademy.org/) (formerly picoCTF) | Carnegie Mellon University | Carnegie Mellon's free cybersecurity learning platform, which took over from picoCTF: challenges to work through alone, in class, or in competition. | Training or lab | Free with account |
 | [CTFtime](https://ctftime.org/) | CTFtime team | Calendar of capture-the-flag events, with team ratings, an archive of past CTFs, and writeups. | Community | Free |
+| [CTFd](https://ctfd.io/) | CTFd | Platform for hosting capture-the-flag competitions and workshops: run the open-source code on your own server or pay for a hosted plan. | Tool | Freemium |
+| [National Cyber League (NCL)](https://nationalcyberleague.org/) | National Cyber League | Learning-centered cybersecurity competition for students, with practice, individual, and team games each season and a scouting report of each player's skills. | Training or lab | Paid |
+| [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | SANS Institute | SANS's free seasonal challenge of hands-on security puzzles, pitched at all skill levels, with prizes for the best written reports. | Training or lab | Free with account |
+| [US Cyber Games](https://www.uscybergames.com/) | Katzcy | Program that selects the US Cyber Team through an open CTF and a combine, founded by Katzcy together with NIST's NICE program. | Training or lab | Free with account |
+| [CyberPatriot](https://www.uscyberpatriot.org/) | Air & Space Forces Association | The Air & Space Forces Association's youth cyber education program, built around a national defense competition for school teams, with a registration fee per team. | Training or lab | Paid |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+## Careers and certifications
+
+Which role or certification should I aim for?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [NICE Framework Resource Center](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) | NIST | NIST's resource center for the NICE Framework of cybersecurity work roles: the current version, change logs, tools, and resources for employers and educators. | Standard | Free |
+| [NICCS (National Initiative for Cybersecurity Careers and Studies)](https://niccs.cisa.gov/) | CISA | CISA's National Initiative for Cybersecurity Careers and Studies: a catalog of training courses, interactive career tools built on the NICE Framework, and resources by audience. | Reference | Free |
+| [CyberSeek](https://www.cyberseek.org/) | CyberSeek | Interactive data on the cybersecurity job market: a workforce map of supply and demand and a career pathway dashboard tied to the NICE Framework. | Reference | Free |
+| [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) | Paul Jerimy | Paul Jerimy's chart of security certifications, grouped by domain from network security and IAM to forensics and penetration testing. *Last updated in July 2024.* | Reference | Free |
+| [roadmap.sh: Cyber Security](https://roadmap.sh/cyber-security) | roadmap.sh | Community-made roadmap of the topics to learn on the way to a cybersecurity role, laid out step by step, from the roadmap.sh project. | Reference | Free |
+| [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/certifications/cc) | ISC2 | ISC2's entry-level certification, with no work experience required and an exam over five domains from security principles to security operations. | Reference | Paid |
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-09. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
