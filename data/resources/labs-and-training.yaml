@@ -321,13 +321,14 @@
   publisher: "CryptoHack"
   section: offensive-labs
   kind: training
-  cost: free
+  cost: free-with-account
   description: "Free platform that teaches modern cryptography through interactive puzzles and challenges, with points, trophies, and levels to track progress."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://cryptohack.org/"
     how: script
+  notes: "The page calls the platform free and has Register and Login links; the points and levels the sentence names are kept on an account. No account was made."
 
 - id: owasp-juice-shop
   name: "OWASP Juice Shop"
@@ -635,14 +636,14 @@
   publisher: "Black Hills Information Security"
   section: courses
   kind: training
-  cost: free
+  cost: free-with-account
   description: "Black Hills Information Security's free webcasts, held several times a month, with recordings on its YouTube channel."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://www.blackhillsinfosec.com/webcasts/"
     how: script
-  notes: "The page offers a sign-up to be told of the next webcast; nothing was submitted. The lead address redirects to this one."
+  notes: "Attending a live webcast needs registration, and the page offers a sign-up to be told of the next one; the recordings on YouTube need neither. Nothing was submitted. The lead address redirects to this one."
 
 - id: ctfd
   name: "CTFd"
@@ -695,14 +696,14 @@
   publisher: "US Cyber Games (Katzcy)"
   section: ctf
   kind: training
-  cost: free
+  cost: free-with-account
   description: "Program that selects the US Cyber Team through an open CTF and a combine, founded by Katzcy together with NIST's NICE program."
   checked:
     date: "2026-12-09"
     status: 200
     final: "https://www.uscybergames.com/"
     how: script
-  notes: "The About page (https://www.uscybergames.com/about) names the founder and the stages; the FAQ (read 2026-12-09) says there are no costs to apply or to join the team. The home page announced Season VI."
+  notes: "The About page (https://www.uscybergames.com/about) names the founder and the stages; the FAQ (read 2026-12-09) says there are no costs to apply or to join the team. The home page announced Season VI and links a registration page for the open CTF."
 
 - id: cyberpatriot
   name: "CyberPatriot"

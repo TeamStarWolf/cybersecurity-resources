@@ -34,7 +34,7 @@ Where do I practice attacking?
 | [Hacker101](https://www.hacker101.com/) | HackerOne | HackerOne's free class in web security: video lessons and guides, with capture-the-flag levels modeled on real-world flaws. | Training or lab | Free with account |
 | [Exploit Education](https://exploit.education/) | Andrew Griffiths | Andrew Griffiths' downloadable virtual machines for learning vulnerability analysis, exploit development, and binary analysis, starting with Nebula's Linux privilege escalation challenges. | Training or lab | Free |
 | [ROP Emporium](https://ropemporium.com/) | ROP Emporium | Series of downloadable challenges that teach return-oriented programming step by step, with a beginners' guide. | Training or lab | Free |
-| [CryptoHack](https://cryptohack.org/) | CryptoHack | Free platform that teaches modern cryptography through interactive puzzles and challenges, with points, trophies, and levels to track progress. | Training or lab | Free |
+| [CryptoHack](https://cryptohack.org/) | CryptoHack | Free platform that teaches modern cryptography through interactive puzzles and challenges, with points, trophies, and levels to track progress. | Training or lab | Free with account |
 | [flAWS](http://flaws.cloud/) | Scott Piper | Scott Piper's hands-on AWS challenge: each level hides a common misconfiguration to find, with hints if you get stuck. | Training or lab | Free |
 | [The Cryptopals Crypto Challenges](https://cryptopals.com/) | Cryptography Services, NCC Group | Sets of programming exercises that have you break cryptography, from basics and block ciphers through stream ciphers, Diffie-Hellman, RSA, DSA, and hashes to abstract algebra. | Training or lab | Free |
 
@@ -103,7 +103,7 @@ Where do I take a taught course?
 | [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) | OffSec | OffSec's free online course on using Metasploit, offered at no charge with a request to donate to Hackers for Charity. | Training or lab | Free |
 | [SANS Cyber Ranges](https://www.sans.org/cyber-ranges) | SANS Institute | SANS's paid hands-on cyber ranges: NetWars tournaments, self-paced ranges, and custom ranges. | Training or lab | Paid |
 | [SANS Community Resources](https://www.sans.org/security-resources) | SANS Institute | SANS's free material for members: webinars and presentations, newsletters and white papers, open-source tools, cheat sheets, and policy templates. | Training or lab | Free with account |
-| [BHIS Webcasts](https://www.blackhillsinfosec.com/webcasts/) | Black Hills Information Security | Black Hills Information Security's free webcasts, held several times a month, with recordings on its YouTube channel. | Training or lab | Free |
+| [BHIS Webcasts](https://www.blackhillsinfosec.com/webcasts/) | Black Hills Information Security | Black Hills Information Security's free webcasts, held several times a month, with recordings on its YouTube channel. | Training or lab | Free with account |
 | [MAD20 (MITRE ATT&CK Defender)](https://mad20.com/) | MAD20 | Paid ATT&CK training and certification program that MITRE originally developed as ATT&CK Defender and MAD20 now runs. | Training or lab | Paid |
 | [AttackIQ Academy](https://www.academy.attackiq.com/) | AttackIQ | AttackIQ's free courses on threat-informed defense, ATT&CK, purple teaming, and breach and attack simulation; taking one needs registration. | Training or lab | Free with account |
 
@@ -120,7 +120,7 @@ Where do I compete?
 | [CTFd](https://ctfd.io/) | CTFd | Platform for hosting capture-the-flag competitions and workshops: run the open-source code on your own server or pay for a hosted plan. | Tool | Freemium |
 | [National Cyber League (NCL)](https://nationalcyberleague.org/) | National Cyber League | Learning-centered cybersecurity competition for students, with practice, individual, and team games each season and a scouting report of each player's skills. | Training or lab | Paid |
 | [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) | SANS Institute | SANS's free seasonal challenge of hands-on security puzzles, pitched at all skill levels, with prizes for the best written reports. | Training or lab | Free |
-| [US Cyber Games](https://www.uscybergames.com/) | US Cyber Games (Katzcy) | Program that selects the US Cyber Team through an open CTF and a combine, founded by Katzcy together with NIST's NICE program. | Training or lab | Free |
+| [US Cyber Games](https://www.uscybergames.com/) | US Cyber Games (Katzcy) | Program that selects the US Cyber Team through an open CTF and a combine, founded by Katzcy together with NIST's NICE program. | Training or lab | Free with account |
 | [CyberPatriot](https://www.uscyberpatriot.org/) | Air & Space Forces Association | The Air & Space Forces Association's youth cyber education program, built around a national defense competition for school teams, with a registration fee per team. | Training or lab | Paid |
 
 ## Careers and certifications

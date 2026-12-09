@@ -238,7 +238,7 @@
 | [Best practices for securing Active Directory](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory) | Microsoft | [Identity and data protection](domains/identity-and-data-protection.md#active-directory-and-entra-defense) | Vendor documentation | Free |
 | [bettercap](https://www.bettercap.org/) | bettercap | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [BGP.Tools](https://bgp.tools/) | Port 179 Ltd | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Online service | Freemium |
-| [BHIS Webcasts](https://www.blackhillsinfosec.com/webcasts/) | Black Hills Information Security | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free |
+| [BHIS Webcasts](https://www.blackhillsinfosec.com/webcasts/) | Black Hills Information Security | [Labs and training](domains/labs-and-training.md#courses) | Training or lab | Free with account |
 | [Bicep documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/) | Microsoft | [Cloud platform administration](domains/cloud-platform-administration.md#microsoft-azure) | Vendor documentation | Free |
 | [BigQuery documentation](https://docs.cloud.google.com/bigquery/docs) | Google Cloud | [Databases and data platforms](domains/databases-and-data-platforms.md#cloud-database-services) | Vendor documentation | Free |
 | [BIMI Group](https://bimigroup.org/) | AuthIndicators Working Group | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#email-standards-and-authentication) | Reference | Free |
@@ -429,7 +429,7 @@
 | [crt.sh](https://crt.sh/) | Sectigo | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Free |
 | [Cryptographic Module Validation Program](https://csrc.nist.gov/projects/cryptographic-module-validation-program) | NIST and the Canadian Centre for Cyber Security | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Reference | Free |
 | [Cryptographic Standards and Guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines) | NIST | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Reference | Free |
-| [CryptoHack](https://cryptohack.org/) | CryptoHack | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free |
+| [CryptoHack](https://cryptohack.org/) | CryptoHack | [Labs and training](domains/labs-and-training.md#offensive-practice-labs) | Training or lab | Free with account |
 | [Cryptomator](https://cryptomator.org/) | Skymatic GmbH | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Tool | Freemium |
 | [The Cryptopals Crypto Challenges](https://cryptopals.com/) | Cryptography Services, NCC Group | [Identity and data protection](domains/identity-and-data-protection.md#cryptography-and-pki) | Training or lab | Free |
 | [cryptsetup](https://gitlab.com/cryptsetup/cryptsetup) | cryptsetup | [Identity and data protection](domains/identity-and-data-protection.md#data-protection-and-privacy) | Tool | Free |
@@ -2004,7 +2004,7 @@
 | [UrBackup](https://www.urbackup.org/) | Martin Raiber | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Freemium |
 | [URLhaus](https://urlhaus.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |
 | [urlscan.io](https://urlscan.io/) | urlscan GmbH | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Freemium |
-| [US Cyber Games](https://www.uscybergames.com/) | US Cyber Games (Katzcy) | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free |
+| [US Cyber Games](https://www.uscybergames.com/) | US Cyber Games (Katzcy) | [Labs and training](domains/labs-and-training.md#capture-the-flag) | Training or lab | Free with account |
 | [USB Keystroke Injection Protection](https://github.com/google/ukip) | Google | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Tool | Free |
 | [USB Rubber Ducky by Hak5](https://documentation.hak5.org/hak5-usb-rubber-ducky) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
 | [USB Rubber Ducky Payloads](https://github.com/hak5/usbrubberducky-payloads) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Dataset or feed | Free |
