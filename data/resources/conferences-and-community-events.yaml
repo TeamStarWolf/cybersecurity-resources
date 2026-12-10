@@ -805,6 +805,7 @@
   url: "https://www.usenix.org/publications/proceedings"
   publisher: "USENIX"
   section: recorded-talks-and-proceedings
+  also_in: [news-and-research/papers-and-zines]
   kind: reference
   cost: free
   description: "USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors."
