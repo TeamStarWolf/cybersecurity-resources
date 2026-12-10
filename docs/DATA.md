@@ -86,7 +86,24 @@ Cost covers everything the description names, not only the first page. Do not re
 
 If a description says a service can be searched in a browser and queried through an API, and the API needs a free key, the cost is `free-with-account`. When that cannot be said in the sentence, put the detail in `notes`.
 
+A newsletter, a mailing list, or a forum is `free` when it can be read on the web with no form: issues published as pages, an open archive, threads that open without signing in. Open an issue or the archive on the day and say in `notes` which one. An account needed only to post or to join does not change the cost, as long as the description does not name posting or joining. A feed (RSS, Atom, CSAF) needs no form.
+
+Delivery by email, an email or alert sign-up, and any subscription that only a form or an account gives are not `free`, so the description of a `free` entry does not name them. When the sign-up is an extra on a resource that otherwise reads with no form, such as a news site's email edition or an advisories page's alerts, leave it out of the sentence, keep `free`, and say in `notes` what the form asks for. The words vary (newsletter, mailing list, subscribe, sign up, notifications, alerts by email), so read the sentence for the thing behind the form and not for one word.
+
 A paid tier makes an entry `freemium` when it adds content or features to what the entry describes: bonus episodes, subscriber-only articles, a larger quota. A paid tier that only removes advertising, or a donation, does not; the entry stays `free` and `notes` says what is sold.
+
+A tool whose maker, steward, or sponsoring company also sells something is judged by the same test: does what is sold add content or features to what the entry describes?
+
+- `freemium` when a page read that day names what the paid offering adds to the tool itself: a hosted or managed version, a commercial edition with more than the free one, paid apps or modules, or a paid layer built on its engine.
+- `free` when what is sold is a service around the tool (support, consulting, training, installation), a book, a different product, or a donation. `notes` then say what is offered, and the description does not name it.
+
+The description says which tool the record is about; it does not limit this test. A record is `freemium` when a page read names, for that tool, anything the `freemium` bullet lists, even if the description names only the open-source part. A different product is one that does not include the tool. The same software offered by subscription is not a different product, and it is not a commercial edition with more unless a page read names what the subscription adds.
+
+When the description of a `free` record names something that is sold, decide the cost from the pages first. If the record stays `free`, the description gives way and what is sold moves to `notes`. If the pages make it `freemium`, the cost changes and the description may keep the paid part.
+
+NetBox is the example of `freemium`: its README lists NetBox Cloud and NetBox Enterprise beside the community edition and marks three plugins as for Cloud and Enterprise, and NetBox Labs' pricing page calls NetBox Cloud fully-managed hosted NetBox and lists three plans, each through a sales contact, so the editions NetBox Labs sells add hosting and features. 389 Directory Server is the example of `free`: Red Hat offers Red Hat Directory Server by subscription, the project's documentation page says that product's documents apply to 389 DS as well, the project's FAQ says 389 is not a commercial product, and no page read names anything the subscription adds to the software. So the record is `free`, and its note says what Red Hat offers. Both examples are as their pages read on 2026-12-10.
+
+The evidence is what the record's own page, its README, a page they link, or a page those link with the trail given in `notes` says, read that day. A guide or manual published over several pages counts as one page; `notes` then name the chapter. When no page read names what the paid version adds, the record is `free`.
 
 A lab or tool that cannot be used without deploying into a cloud account that the provider bills is `paid`, even when its code is free: the description says the code is free and names who bills. When the same lab or tool also runs entirely on the reader's own machine, it takes the cost of that local use, and `notes` says what the cloud option needs. A tool that only examines an account the reader already has is not such a lab.
 

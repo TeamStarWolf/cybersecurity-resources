@@ -372,3 +372,8 @@ entries:
     match: exact
     reason: "Answered 200 to scripted requests at first, then 403 to every automated client, on two runs of scripts/check_links.py the same day; opens in a browser."
     opened: "2026-12-10"
+  - url: "https://glasgow-embedded.org/en/intro.html"
+    match: exact
+    only: ci
+    reason: "Times out for GitHub-hosted runners on repeated runs; answers 200 from a desktop network."
+    opened: "2026-12-10"
