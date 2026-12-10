@@ -49,7 +49,7 @@ What do other national centers advise?
 | [ENISA](https://www.enisa.europa.eu/) | European Union Agency for Cybersecurity (ENISA) | The EU's cybersecurity agency: guidance, tools, and resources for national authorities, the private sector, and the public. | Organization | Free |
 | [CERT-EU Security Advisories](https://cert.europa.eu/publications/security-advisories/) | CERT-EU | Security advisories from CERT-EU, organized by year, with an RSS feed. | Advisory source | Free |
 | [NCSC reports and advisories](https://www.ncsc.gov.uk/section/keep-up-to-date/reports-advisories) | NCSC, a part of GCHQ | The NCSC's listing of the reports and advisories it publishes about cyber security in the UK. | Advisory source | Free |
-| [cyber.gov.au alerts and advisories](https://www.cyber.gov.au/alerts-and-advisories) | Australian Signals Directorate | Australia's alerts on vulnerabilities and advisories on threats, with filters, an archive of older ones, and an email sign-up. | Advisory source | Free |
+| [cyber.gov.au alerts and advisories](https://www.cyber.gov.au/alerts-and-advisories) | Australian Signals Directorate | Australia's alerts on vulnerabilities and advisories on threats, with filters, an archive of older ones, and RSS feeds. | Advisory source | Free |
 | [Canadian Centre for Cyber Security alerts and advisories](https://www.cyber.gc.ca/en/alerts-advisories) | Communications Security Establishment Canada | The Cyber Centre's notices of cyber threats, vulnerabilities, and incidents that affect Canada's critical infrastructure, with a web feed, search, and a filter by type. | Advisory source | Free |
 | [BSI (Federal Office for Information Security)](https://www.bsi.bund.de/EN/Home/home_node.html) | Federal Office for Information Security (BSI), Germany | English site of Germany's Federal Office for Information Security. | Organization | Free |
 | [CERT-FR](https://cert.cyber.gouv.fr/) | ANSSI | France's national and governmental CERT, which publishes security alerts and advisories in French. | Advisory source | Free |
@@ -74,4 +74,4 @@ Who coordinates across borders, and who handles the crime?
 | [FBI Cyber](https://www.fbi.gov/investigate/cyber) | FBI | The FBI's cyber investigations page, with its cyber strategy and cyber alerts. | Organization | Free |
 | [Computer Crime and Intellectual Property Section (CCIPS)](https://www.justice.gov/criminal/criminal-ccips) | U.S. Department of Justice | The Justice Department section that prosecutes computer crime, with its press releases and strategy documents. | Organization | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

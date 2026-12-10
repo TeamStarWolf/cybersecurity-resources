@@ -523,11 +523,11 @@
   cost: free
   description: "LDAP directory server for Linux, developed in the open, with documentation, release notes, and mailing lists on this site."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.port389.org/"
     how: script
-  notes: "Publisher from the footer copyright."
+  notes: "Publisher from the footer copyright. Cost: the page says the server can be downloaded for free, and the site's FAQ (https://www.port389.org/docs/389ds/FAQ/faq.html, requested 2026-12-10) says it is not a commercial product but a development project. Red Hat offers Red Hat Directory Server by subscription: the site's documentation page (https://www.port389.org/docs/389ds/documentation.html, requested the same day) points to that product's documents and says they apply to 389 DS as well, and Red Hat's installation guide among them (https://docs.redhat.com/en/documentation/red_hat_directory_server/12/html-single/installing_red_hat_directory_server/index, read in a browser on 2026-12-10 UTC; it answers 403 to a plain HTTP client) lists a valid Red Hat Directory Server subscription as a prerequisite and installs the 389-ds-base packages. No page read names a feature the subscription adds, and no price is shown, so the cost stays free. The mailing lists are kept on lists.fedoraproject.org: the 389-users archive answered a script with a bot-check page and, in a browser the same day, listed threads without signing in."
 
 - id: authelia
   name: "Authelia"

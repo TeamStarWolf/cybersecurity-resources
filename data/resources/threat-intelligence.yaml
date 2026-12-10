@@ -1626,10 +1626,10 @@
   section: research-blogs
   kind: research
   cost: free
-  description: "Research from DomainTools Investigations: intelligence assessments of campaigns and their infrastructure, with a newsletter and a podcast."
+  description: "Research from DomainTools Investigations: intelligence assessments of campaigns and their infrastructure, with newsletter editions published on the site."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://dti.domaintools.com/"
     how: script
-  notes: "Replaces the DomainTools blog, which the site's own menu describes as thought leadership articles; its research is published here."
+  notes: "Replaces the DomainTools blog, which the site's own menu describes as thought leadership articles; its research is published here. The site's menu still lists Podcast Episodes, but that category (https://dti.domaintools.com/category/podcast-episodes) and the two episode addresses the home page links each answered 301 to the home page on 2026-12-10, so the podcast is left out of the sentence. Newsletter editions are pages on the site (https://dti.domaintools.com/category/newsletters, requested the same day), and the newest read in full with no sign-in. Delivery by email is an optional sign-up; no form was filled."

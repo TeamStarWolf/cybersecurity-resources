@@ -23,7 +23,7 @@ What happened today?
 | [The Hacker News](https://thehackernews.com/) | The Hacker News | Cybersecurity news site covering malware, vulnerabilities, data breaches, and espionage campaigns. | News | Free |
 | [Dark Reading](https://www.darkreading.com/) | Informa TechTarget | Security news and analysis for practitioners and security leaders, with a CISO section. | News | Free |
 | [SecurityWeek](https://www.securityweek.com/) | Wired Business Media | News site for enterprise security staff: reporting on flaws, breaches, and attacks, with expert analysis. | News | Free |
-| [Help Net Security](https://www.helpnetsecurity.com/) | Help Net Security | Security news for enterprise readers, with a CISO section, industry announcements, videos, and daily and weekly email newsletters. | News | Free |
+| [Help Net Security](https://www.helpnetsecurity.com/) | Help Net Security | Security news for enterprise readers, with a CISO section, industry announcements, and videos. | News | Free |
 | [DataBreaches.net](https://databreaches.net/) \* | DataBreaches.net | Site that reports on data breaches and follows up on incident disclosures. | News | Free |
 | [Ars Technica: Security](https://arstechnica.com/security/) | Condé Nast | The security section of Ars Technica, with reported stories on exploits, breaches, and security research. | News | Free |
 | [CSO Online](https://www.csoonline.com/) | Foundry (FoundryCo, Inc.) | News and features on trends, practices, and products for enterprise security leaders. | News | Free |
@@ -64,4 +64,4 @@ Where do practitioners discuss it?
 |---|---|---|---|---|
 | [Infosec Exchange](https://infosec.exchange/) | Infosec Exchange | A Mastodon instance for people who work in or follow information security. | Community | Free |
 
-Of the 31 addresses on this page, 29 were opened and read on 2026-11-25. The 2 marked \* refused every client used for checking, a script and a browser, so each of those entries was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Of the 31 addresses on this page, 29 were opened and read between 2026-11-25 and 2026-12-10. The 2 marked \* refused every client used for checking, a script and a browser, so each of those entries was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

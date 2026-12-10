@@ -78,7 +78,7 @@ How do I see what the network is doing?
 | [DNSViz](https://dnsviz.net/) | Casey Deccio | Enter a domain name to get a diagram of its DNSSEC authentication chain, with the configuration errors the tool found. | Online service | Free |
 | [iperf3](https://github.com/esnet/iperf) | ESnet (Energy Sciences Network) | Measures the maximum bandwidth achievable on an IP network over TCP, UDP, or SCTP; maintained by ESnet. | Tool | Free |
 | [mtr](https://github.com/traviscross/mtr) | Travis Cross (traviscross) | Network diagnostic tool that does the work of traceroute and ping in one program. | Tool | Free |
-| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | Open source application for documenting and modeling a network, from cabling to device configuration, kept as the authoritative record for network automation. | Tool | Free |
+| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | Open source application for documenting and modeling a network, from cabling to device configuration, to drive automation; NetBox Labs sells hosted and enterprise editions. | Tool | Freemium |
 | [Test your IPv6](https://test-ipv6.com/) | APNIC Labs | Tests whether your browser and connection can reach sites over IPv6, and displays the IPv4 and IPv6 addresses you are using. | Online service | Free |
 | [RouteViews](https://www.routeviews.org/routeviews/) | University of Oregon (Network Startup Resource Center) | Archive of BGP routing data collected from networks around the world, free for operations and research with attribution. | Dataset or feed | Free |
 | [tcpdump and libpcap](https://www.tcpdump.org/) | The Tcpdump Group | Project site for the tcpdump packet analyzer, a command-line tool, and for libpcap, a library for capturing network traffic, with releases, man pages, and documentation. | Tool | Free |
@@ -95,4 +95,4 @@ Who explains it well?
 | [APNIC Blog](https://blog.apnic.net/) | APNIC | APNIC's blog, where the Internet community discusses network engineering and Internet topics. | News | Free |
 | [RIPE Labs](https://labs.ripe.net/) | RIPE NCC | The RIPE NCC's community site, where contributors publish articles and analyses about the Internet, and where new tools are showcased and tested. | News | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

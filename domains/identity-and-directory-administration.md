@@ -79,4 +79,4 @@ What do I debug a sign-in with?
 | [jwt.io](https://www.jwt.io/) | Okta | Debugger for decoding, verifying, and generating JSON Web Tokens. | Online service | Free |
 | [OneLogin SAML online tools](https://developers.onelogin.com/docs/saml/online-tools/) | OneLogin | Browser tools for SAML work: decode and validate requests and responses, build metadata, format certificates, and generate a self-signed certificate. | Online service | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

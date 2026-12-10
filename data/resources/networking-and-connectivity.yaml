@@ -559,14 +559,14 @@
   section: lookup-and-diagnostic-tools
   also_in: [it-service-management-and-operations/asset-and-configuration-management]
   kind: tool
-  cost: free
-  description: "Open source application for documenting and modeling a network, from cabling to device configuration, kept as the authoritative record for network automation."
+  cost: freemium
+  description: "Open source application for documenting and modeling a network, from cabling to device configuration, to drive automation; NetBox Labs sells hosted and enterprise editions."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://github.com/netbox-community/netbox"
     how: script
-  notes: "The repository also advertises a hosted NetBox Cloud, which the entry does not cover. Last commit on the default branch: 2026-11-25."
+  notes: "Apache-2.0 per GitHub. Cost: the application is free to run yourself. The README (https://raw.githubusercontent.com/netbox-community/netbox/main/README.md, requested 2026-12-10) lists NetBox Cloud and NetBox Enterprise beside NetBox Community, says NetBox forms the heart of the NetBox Labs platform, points to a NetBox Cloud Free Tier, and marks three plugins as Cloud & Enterprise. NetBox Labs' pricing page (https://netboxlabs.com/pricing/, requested the same day) calls NetBox Cloud fully-managed hosted NetBox and lists Starter, Professional, and Premium plans, each through a sales contact, with no price shown. Publisher is the GitHub organization's name; the README does not say who maintains the project, and the repository's homepage link goes to NetBox Labs' site. Last commit by a person on 2026-12-09 per GitHub's API on 2026-12-10."
 
 - id: test-ipv6
   name: "Test your IPv6"

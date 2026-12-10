@@ -1317,7 +1317,7 @@
 | [NDSS Symposium](https://www.ndss-symposium.org/) | Internet Society | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Freemium |
 | [NERC CIP - Critical Infrastructure Protection](https://www.nerc.com/standards/reliability-standards/cip) | North American Electric Reliability Corporation (NERC) | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#standards-and-guidance) | Standard | Free |
 | [NetApp product documentation](https://docs.netapp.com/) | NetApp | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#storage-and-hardware) | Vendor documentation | Free |
-| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Tool | Free |
+| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | [Networking and connectivity](domains/networking-and-connectivity.md#lookup-and-diagnostic-tools) | Tool | Freemium |
 | [NetExec](https://github.com/Pennyw0rth/NetExec) | Pennyw0rth | [Offensive security](domains/offensive-security.md#active-directory-and-windows) | Tool | Free |
 | [Netlas](https://netlas.io/) | Netlas | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Freemium |
 | [Netskope Threat Research](https://www.netskope.com/the-lens/threat-research) | Netskope | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
@@ -1484,7 +1484,7 @@
 | [OpenTofu Documentation](https://opentofu.org/docs/) | OpenTofu, a Linux Foundation project | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Vendor documentation | Free |
 | [OPENVAS (Open Vulnerability Assessment Scanner)](https://www.openvas.org/) | Greenbone | [Vulnerability management](domains/vulnerability-management.md#scanners) | Tool | Freemium |
 | [OpenVEX Specification](https://github.com/openvex/spec) | OpenVEX | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
-| [OpenVPN Community Edition](https://openvpn.net/community/) | OpenVPN Inc. | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Tool | Free |
+| [OpenVPN Community Edition](https://openvpn.net/community/) | OpenVPN Inc. | [Network security](domains/network-security.md#transport-encryption-and-vpns) | Tool | Freemium |
 | [OpenVPN Security Advisories](https://openvpn.net/security-advisories/) | OpenVPN | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#network-security-and-edge-device-vendors) | Advisory source | Free |
 | [OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts) | OpenZeppelin | [AI and emerging tech](domains/ai-and-emerging-tech.md#blockchain-and-smart-contract-security) | Vendor documentation | Free |
 | [OpenZFS Documentation](https://openzfs.github.io/openzfs-docs/) | OpenZFS | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#storage-and-hardware) | Vendor documentation | Free |
