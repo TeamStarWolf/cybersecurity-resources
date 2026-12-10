@@ -97,9 +97,13 @@ A tool whose maker, steward, or sponsoring company also sells something is judge
 - `freemium` when a page read that day names what the paid offering adds to the tool itself: a hosted or managed version, a commercial edition with more than the free one, paid apps or modules, or a paid layer built on its engine.
 - `free` when what is sold is a service around the tool (support, consulting, training, installation), a book, a different product, or a donation. `notes` then say what is offered, and the description does not name it.
 
+The description says which tool the record is about; it does not limit this test. A record is `freemium` when a page read names a hosted version, a commercial edition, or a paid layer of that tool, even if the description names only the open-source part. A different product is one that does not include the tool.
+
+When the description of a `free` record names something that is sold, decide the cost from the pages first. If the record stays `free`, the description gives way and what is sold moves to `notes`. If the pages make it `freemium`, the cost changes and the description may keep the paid part.
+
 NetBox is the example of `freemium`: its README lists NetBox Cloud and NetBox Enterprise beside the community edition and marks three plugins as for Cloud and Enterprise, so the paid editions add hosting and features. 389 Directory Server is the example of `free`: Red Hat offers Red Hat Directory Server by subscription, the project's documentation page says that product's documents apply to 389 DS as well, the project's FAQ says 389 is not a commercial product, and no page read names a feature the subscription adds. A subscription for the same software with support is a service around the tool, so the record is `free` and its note says what Red Hat offers. Both examples are as their pages read on 2026-12-10.
 
-The evidence is what the record's own page, its README, a page they link, or a page those link with the trail given in `notes` says, read that day. When no page read names what the paid version adds, the record is `free`.
+The evidence is what the record's own page, its README, a page they link, or a page those link with the trail given in `notes` says, read that day. A guide or manual published over several pages counts as one page; `notes` then name the chapter. When no page read names what the paid version adds, the record is `free`.
 
 A lab or tool that cannot be used without deploying into a cloud account that the provider bills is `paid`, even when its code is free: the description says the code is free and names who bills. When the same lab or tool also runs entirely on the reader's own machine, it takes the cost of that local use, and `notes` says what the cloud option needs. A tool that only examines an account the reader already has is not such a lab.
 
