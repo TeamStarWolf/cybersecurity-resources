@@ -433,3 +433,933 @@
     status: 200
     final: "https://www.usenix.org/system-administrators-code-ethics"
     how: script
+
+- id: itil
+  name: "ITIL"
+  url: "https://www.peoplecert.org/Frameworks-Professionals/ITIL-framework"
+  publisher: "PeopleCert"
+  section: frameworks-and-standards
+  kind: standard
+  cost: paid
+  description: "PeopleCert's page for ITIL, its best practice framework for running digital services and products, shown through the certification scheme built on it; exams are paid."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.peoplecert.org/Frameworks-Professionals/ITIL-framework"
+    how: script
+  notes: "Publisher from the footer's copyright line. The page calls the current edition ITIL (Version 5) and offers holders of ITIL 4 Foundation a bridge module. Cost: PeopleCert's page for ITIL Foundation (Version 5), https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154, requested 2026-12-10, sells the exam in bundles with the official eBook. The older address https://www.axelos.com/certifications/itil-service-management opened this page in a browser the same day. The record's address answered 200 to scripted requests at 00:00 UTC on 2026-12-10 and 403 to every automated client from about 00:22 UTC, on two runs of the link check; it opened in a browser at about 00:29 UTC, where a cookie banner was shown and not answered. It is on the link-check ignore list for that reason."
+
+- id: usm-method
+  name: "USM Portal"
+  url: "https://usm-portal.com/?lang=en"
+  publisher: "SURVUZ Foundation"
+  section: frameworks-and-standards
+  kind: standard
+  cost: free
+  description: "Portal for USM (Unified Service Management), a method that sets out one management system for any service provider, with a library of instruments and guidance."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://usm-portal.com/?lang=en"
+    how: script
+  notes: "Publisher from the footer and from the page about the SURVUZ Foundation (https://usm-portal.com/the-survuz-foundation/?lang=en, requested 2026-12-10), which calls it a non-profit organization that manages USM. Cost: the library page opened without an account. The portal's menu has a shop with books and training, and its free online workshop takes a sign-up (https://usm-portal.com/online-usm-workshop/?lang=en, requested the same day); nothing was signed up for. The portal also links a wiki at usmwiki.com, which answered a scripted request with a bot-verification page; that check was not passed, and the wiki is not described here."
+
+- id: siam-body-of-knowledge
+  name: "SIAM Body of Knowledge"
+  url: "https://www.scopism.com/learn/siam-body-of-knowledge/"
+  publisher: "Scopism"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free-with-account
+  description: "Scopism's practitioner-written publications on service integration and management across multiple suppliers, from Foundation and Professional volumes to topical compendiums; free after joining its online community."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.scopism.com/learn/siam-body-of-knowledge/"
+    how: script
+  notes: "Cost: the page says access is free of charge through the Scopism SIAM Community, with registration required; no account was created. Publisher from the footer's copyright line; the about page (https://www.scopism.com/about/scopism/, requested 2026-12-10) says Scopism was founded in 2016."
+
+- id: it-process-wiki
+  name: "IT Process Wiki"
+  url: "https://wiki.en.it-processmaps.com/index.php/Main_Page"
+  publisher: "IT Process Maps"
+  section: frameworks-and-standards
+  kind: reference
+  cost: free
+  description: "Wiki about IT service management as ITIL describes it, across ITIL 4, V3, and V2: processes, roles, KPIs, checklists, and templates, from a process-model vendor."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://wiki.en.it-processmaps.com/index.php/Main_Page"
+    how: script
+  notes: "Publisher from the page body, which says the wiki is run and sponsored by IT Process Maps and links that company's paid process models. The page does not mention ITIL (Version 5), which PeopleCert's ITIL page named as the current edition on 2026-12-10. The main page says it was last edited on 10 January 2024. The wiki's news page (https://wiki.en.it-processmaps.com/index.php/ITIL_Wiki_News, requested 2026-12-10) says in its footer that it was last edited on 12 January 2026; its newest item is headed Mon, 12 January 2025, a date that fell on a Sunday, while 12 January 2026 was a Monday, so the item is probably from 2026, which is an inference and not the page's statement. No maintenance state is set, because the wiki's last change is under two years old. The wiki's about page (https://wiki.en.it-processmaps.com/index.php/IT_Process_Wiki:About, requested the same day) gives the content's license as Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Germany."
+
+- id: sfia
+  name: "SFIA"
+  url: "https://sfia-online.org/en"
+  publisher: "SFIA Foundation"
+  section: frameworks-and-standards
+  kind: standard
+  cost: freemium
+  description: "Framework of skills and competencies for technology, data, and digital work; free to browse and for most employers, with fee-bearing licences for some commercial uses."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://sfia-online.org/en"
+    how: script
+  notes: "Cost from https://sfia-online.org/en/about-sfia/licensing-sfia, requested 2026-12-10: all use of SFIA is under licence; it is free of charge for an organization's own staff management and workforce development, and other uses may need a licence with a fee. The home page says it is free to browse for all. The site's menu calls SFIA 9 the current version and lists SFIA 10 as in consultation. Publisher from the footer, which calls the SFIA Foundation a private company limited by guarantee."
+
+- id: itsmf-uk
+  name: "itSMF UK"
+  url: "https://www.itsmf.co.uk/"
+  publisher: "itSMF UK"
+  section: frameworks-and-standards
+  kind: organization
+  cost: paid
+  description: "British association of service management practitioners and their employers, with events, communities of practice, awards, and member resources; membership is by paid annual subscription."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.itsmf.co.uk/"
+    how: script
+  notes: "Cost from https://www.itsmf.co.uk/services/faq/, requested 2026-12-10: annual membership from 165 pounds for an individual to 5,500 pounds for an unlimited company membership, excluding VAT, with lower rates for students, retired members, and military veterans. Publisher is the association's own name; the page calls itSMF UK the country's leading membership association for service management professionals."
+
+- id: hdi
+  name: "HDI"
+  url: "https://www.thinkhdi.com/"
+  publisher: "Informa TechTarget"
+  section: frameworks-and-standards
+  kind: organization
+  cost: freemium
+  description: "Association for technical support and IT service management staff, with certification courses, conferences, research, and local chapters; recorded virtual-event sessions are free, membership is paid."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.thinkhdi.com/"
+    how: script
+  notes: "Cost: the home page (requested 2026-12-10) says the sessions of its virtual event are available on demand for free, and offers a free account; the membership page (https://www.thinkhdi.com/membership, requested 2026-12-10) sells membership for $295, and the home page advertised a sale on training courses that day. Whether watching the sessions takes the free account was not tried; no account was created. Publisher from the footer, which says the website is owned and operated by Informa TechTarget."
+
+- id: freescout
+  name: "FreeScout"
+  url: "https://freescout.net/"
+  publisher: "FreeScout"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: freemium
+  description: "Self-hosted help desk with a shared mailbox, open source and written in PHP on Laravel, light enough for shared hosting; extra modules are sold."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://freescout.net/"
+    how: script
+  notes: "Cost: the page calls the application free and open source; its modules page (https://freescout.net/modules/, requested 2026-12-10) sells modules under lifetime licenses for a single installation and says the modules are AGPL-3.0 too. Publisher is the project's own name, from the footer's copyright line; the page names no organization."
+
+- id: znuny
+  name: "Znuny"
+  url: "https://www.znuny.org/en"
+  publisher: "Znuny GmbH"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: freemium
+  description: "Open source service desk and ticketing system, a fork of the ((OTRS)) Community Edition with long-term support releases; Znuny GmbH sells hosting, support, and consulting."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.znuny.org/en"
+    how: script
+  notes: "The page listed two long-term support lines that day: 7.5.2, dated 2026-12-09, and 6.5.27, dated 2026-11-25. Cost: the page calls the software free, and its menu links Znuny's professional services; that page (https://www.znuny.com/services/, requested 2026-12-10) offers support, hosting, consulting, training, and development. Prices were not read. Publisher from the footer's copyright line and the imprint (https://www.znuny.org/en/imprint, requested 2026-12-10)."
+
+- id: otobo
+  name: "OTOBO"
+  url: "https://otobo.io/en/"
+  publisher: "Rother OSS GmbH"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: freemium
+  description: "Open source platform for IT and customer service management, forked from the ((OTRS)) Community Edition; Rother OSS sells consulting, support, and managed operation."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://otobo.io/en/"
+    how: script
+  notes: "Cost: the page calls OTOBO 100% open source and license-free, and offers paid consulting, training, support, and managed services, including full operation in a German data center. The fork from the ((OTRS)) Community Edition 6 is from the company page (https://otobo.io/en/company/, requested 2026-12-10). The page announced OTOBO 11.1 that day. Publisher from the footer's copyright line."
+
+- id: uvdesk
+  name: "UVdesk Open Source"
+  url: "https://www.uvdesk.com/en/opensource/"
+  publisher: "Webkul Software Pvt Ltd"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: freemium
+  description: "Open source edition of the UVdesk help desk, a PHP ticket system that uses Symfony; a hosted edition is sold by subscription."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.uvdesk.com/en/opensource/"
+    how: script
+  notes: "Cost from https://www.uvdesk.com/en/pricing/, requested 2026-12-10: the open source edition is a free download for your own server with unlimited agents, and the hosted plan is charged per agent, at $11 a month or $8 a month when billed annually, for at least two agents, with a 30-day free trial. Publisher from the footer, which calls UVdesk an open source initiative by Webkul and carries the copyright line of Webkul Software Pvt Ltd."
+
+- id: frappe-helpdesk
+  name: "Frappe Helpdesk"
+  url: "https://frappe.io/helpdesk"
+  publisher: "Frappe Technologies Pvt. Ltd."
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: freemium
+  description: "Ticketing system for support teams, open source and free to self-host, with email intake, assignment rules, SLAs, and customer self-service; Frappe sells hosting per site."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://frappe.io/helpdesk"
+    how: script
+  notes: "Cost: the page gives the license as AGPL-3.0 and says you are free to self-host; https://frappe.io/helpdesk/pricing, requested 2026-12-10, lists hosting on Frappe Cloud from $25 a month per site, with a 7-day free trial. Publisher from the site's terms and contact pages (https://frappe.io/terms and https://frappe.io/contact, requested the same day), which name Frappe Technologies Pvt. Ltd."
+
+- id: libredesk
+  name: "libredesk"
+  url: "https://libredesk.io/"
+  publisher: "Abhinav Raut (abhinavxd)"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: free
+  description: "Self-hosted support desk for customer conversations, open source, that brings email, WhatsApp, and live chat into one inbox and ships as a single binary."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://libredesk.io/"
+    how: script
+  notes: "Publisher: the page names no organization, its footer's copyright line names only the project, and its source and release links all go to a repository under a personal account on GitHub (abhinavxd); the display name, Abhinav Raut, comes from that account's profile per GitHub's API on 2026-12-10. AGPL-3.0 per GitHub. The page gave v2.10.0, dated December 2, 2026, as the latest release. Its FAQ says there is no hosted version and names a third party's one-click deploy, which is not covered here."
+
+- id: redmine
+  name: "Redmine"
+  url: "https://www.redmine.org/"
+  publisher: "Jean-Philippe Lang"
+  section: service-desk-and-ticketing
+  kind: tool
+  cost: free
+  description: "Self-hosted project management and issue tracking web application on Ruby on Rails, with per-project wikis and forums, time tracking, and role-based access control; GPL v2."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.redmine.org/"
+    how: script
+  notes: "Publisher from the footer copyright, which names a person. The page listed three releases dated 2026-12-02 that day: 6.0.13, 6.1.7, and 7.0.4."
+
+- id: i-doit
+  name: "i-doit Open"
+  url: "https://i-doit.org/en/"
+  publisher: "i-doit GmbH"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: freemium
+  description: "Web-based open source CMDB and IT documentation tool on PHP and MariaDB; the Open edition is free, beside a paid Pro edition with more features."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://i-doit.org/en/"
+    how: script
+  notes: "Cost: the Open edition is free. The page offers its installer through a download form, which was not filled, and its footer links the project's files on SourceForge (https://sourceforge.net/projects/i-doit/files/i-doit/), which answered a script with 403 and, in a browser on 2026-12-10 UTC, listed idoit-open-39.2.zip under a Download Latest Version link and showed no sign-in or form; the download was not started. The page promotes i-doit Pro as the edition with more features and links the company's site for it, whose pricing page (https://www.i-doit.com/en/pwr/pricing, requested 2026-12-10) lists yearly plans by the number of documented objects, from 619 euros a year before VAT, with a free 30-day trial. The license page (https://i-doit.org/en/license, requested 2026-12-10) links the AGPL 3.0. Publisher from the footer's copyright line."
+
+- id: datagerry
+  name: "DataGerry"
+  url: "https://datagerry.com/en/"
+  publisher: "becon GmbH"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: freemium
+  description: "Open source CMDB and asset management with a data model you define yourself and an integrated ISMS; the Community Edition is free, with paid subscriptions."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://datagerry.com/en/"
+    how: script
+  notes: "Cost from https://datagerry.com/en/pricing/, requested 2026-12-10: the Community Edition is free with unlimited assets and active users, and paid subscriptions come in sizes from Small to X-Large, priced per year from 799 euros. Publisher from the footer, which says the site is designed and powered by becon GmbH."
+
+- id: cmdbuild
+  name: "CMDBuild"
+  url: "https://www.cmdbuild.org/en"
+  publisher: "PAT Srl"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: freemium
+  description: "Web environment, open source, for building custom asset management applications, with workflows, reports, and dashboards; PAT sells a subscription that adds advanced features and support."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.cmdbuild.org/en"
+    how: script
+  notes: "Cost: the page offers the software as a free download, and its Subscription section offers a certified appliance, assistance, upgrades, a mobile app, and connectors. The subscription page on the Tecnoteca site (https://www.tecnoteca.com/en/services/cmdbuild/maintenance, requested 2026-12-10) sells an annual subscription per production instance, priced by the instance's complexity and the service level, and says customers who do not renew cannot go on using the Advanced Features, which it names as the mobile app and the advanced connector. Publisher from the page's section on the maintainer, which says CMDBuild is maintained by PAT srl, and from the footer's copyright line, which names PAT Srl. The footer's trademark line still names Tecnoteca srl, a Zucchetti Group company; Tecnoteca's about page (https://www.tecnoteca.com/en/company/about-us, requested 2026-12-10) says PAT S.r.l., part of the Zucchetti Group, has owned Tecnoteca since December 2021 and finished the integration in January 2026 through a merger by incorporation, and that Tecnoteca goes on as a brand. A brand is not a publisher, so the record names PAT."
+
+- id: open-audit
+  name: "Open-AudIT"
+  url: "https://www.open-audit.org/"
+  publisher: "FirstWave"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: freemium
+  description: "Application for Windows and Linux that discovers the devices on a network and tracks their configuration over time; free for up to 100 devices."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.open-audit.org/"
+    how: script
+  notes: "Cost from https://www.open-audit.org/editions/, requested 2026-12-10: every download starts as Enterprise, free for the first 30 days with no device cap, and then the Free edition keeps working on up to 100 devices; Professional and Enterprise are commercial licences. Publisher from the about page (https://www.open-audit.org/about/, requested the same day), which says Open-AudIT is part of FirstWave. The page announced v7.0.2 that day."
+
+- id: glpi-agent
+  name: "GLPI Agent"
+  url: "https://github.com/glpi-project/glpi-agent"
+  publisher: "Teclib'"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: free
+  description: "Management agent that runs tasks such as inventory on a machine for a GLPI server; a fork of the FusionInventory agent, compatible with its plugin."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/glpi-project/glpi-agent"
+    how: script
+  notes: "GPL-2.0 per GitHub, which names the organization GLPI and describes it as the official GLPI Project organization. Publisher from the agent's own documentation, which the README links (https://glpi-agent.readthedocs.io/en/latest/, requested 2026-12-10): its footer's copyright line names GLPI Project, Teclib'. The README's newest copyright line names Teclib Editions. A project's name is a brand, so the record names the company, as the catalog's GLPI record does. Teclib' sells hosting and subscriptions for GLPI itself, which that record covers; the agent's README and the documentation's front page name nothing for sale. Last commit 2026-12-04."
+
+- id: shelf
+  name: "Shelf"
+  url: "https://www.shelf.nu/"
+  publisher: "Shelf Asset Management, Inc."
+  section: asset-and-configuration-management
+  kind: service
+  cost: freemium
+  description: "Hosted equipment tracking platform with locations, custody assignment, and kits, plus bookings on a paid plan; free for one user."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.shelf.nu/"
+    how: script
+  notes: "Cost from https://www.shelf.nu/pricing, requested 2026-12-10: a Personal plan at $0 for one user, a Plus plan at $190 a year, and a Team plan at $370 a year, which adds bookings and has a 7-day trial; every plan needs an account. The page's title calls the software open source. Publisher from the footer's copyright line."
+
+- id: opendcim
+  name: "openDCIM"
+  url: "https://opendcim.org/"
+  publisher: "openDCIM"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: free
+  description: "Free web-based application for data center infrastructure management that keeps a physical inventory of cabinets and devices, with power and cable tracking; GPL v3."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://opendcim.org/"
+    how: script
+  notes: "Publisher is the project's own name: the footer's line reads Copyleft (c) 2023 openDCIM.org and Scott Milliken, and the page asks for donations to the openDCIM Foundation, Inc. The footer year is not the project's last update: its repository (opendcim/openDCIM on GitHub) had its last commit on 2026-11-21 per GitHub's API on 2026-12-10."
+
+- id: racktables
+  name: "RackTables"
+  url: "https://www.racktables.org/"
+  publisher: "Denis Ovsienko and contributors"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: free
+  description: "Free software asset management system for data centers and server rooms that documents hardware, network addresses, rack space, and network configuration; GPL v2."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.racktables.org/"
+    how: script
+  notes: "Publisher from the footer's newest copyright line, which names a person and contributors. The page gave RackTables 0.22.0 as the latest stable release; the project's repository (RackTables/racktables on GitHub) had its last commit on 2026-06-26 per GitHub's API on 2026-12-10."
+
+- id: ralph
+  name: "Ralph"
+  url: "https://github.com/allegro/ralph"
+  publisher: "Allegro"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: free
+  description: "Allegro's open source system that combines asset management, a CMDB, and DCIM for back offices and data centers, tracking purchases and each asset's life cycle."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/allegro/ralph"
+    how: script
+  notes: "Apache-2.0 per GitHub, which names the organization Allegro Tech. The project site the repository links, ralph.allegro.tech, did not connect on 2026-12-10. The README (https://raw.githubusercontent.com/allegro/ralph/ng/README.md, requested 2026-12-10) says Allegro continues development under what it calls a source-only maintenance model, without guarantees of outside support or of accepting outside contributions, and tells readers who need commercial support to contact the maintainers; that is a service around the tool, so the cost stays free. Last commit 2026-12-07."
+
+- id: nautobot
+  name: "Nautobot"
+  url: "https://github.com/nautobot/nautobot"
+  publisher: "Network to Code"
+  section: asset-and-configuration-management
+  kind: tool
+  cost: freemium
+  description: "Open source platform that serves as a network's source of truth and a base for network automation; Network to Code, its steward, sells commercial editions."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/nautobot/nautobot"
+    how: script
+  notes: "Apache-2.0 per GitHub. Cost: the README says commercial editions from Network to Code build on the same open source core, and names Nautobot Professional, Nautobot Enterprise, and Nautobot Cloud, a managed SaaS offering; prices were not read. Publisher from the README, which says Network to Code is the sponsor and official steward of Nautobot; GitHub names the organization Nautobot. Last commit 2026-12-09."
+
+- id: nist-sp-1800-5
+  name: "NIST SP 1800-5"
+  url: "https://csrc.nist.gov/pubs/sp/1800/5/final"
+  publisher: "NIST"
+  section: asset-and-configuration-management
+  kind: standard
+  cost: free
+  description: "NIST publication of September 2018 on IT asset management for the financial services sector, describing a solution that ties physical and virtual assets together."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/1800/5/final"
+    how: script
+  notes: "The page's title is SP 1800-5, IT Asset Management; it lists financial services as the sector."
+
+- id: nist-sp-800-128
+  name: "NIST SP 800-128"
+  url: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+  publisher: "NIST"
+  section: asset-and-configuration-management
+  kind: standard
+  cost: free
+  description: "NIST guidelines on managing the configuration of information systems with security in view, published August 2011 and updated in October 2019."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+    how: script
+  notes: "The page's title is Guide for Security-Focused Configuration Management of Information Systems. It gives the date as August 2011, including updates as of 10-10-2019, and says this edition supersedes the one of 08/12/2011."
+
+- id: itam-review
+  name: "The ITAM Review"
+  url: "https://itassetmanagement.net/"
+  publisher: "ITAM Review"
+  section: asset-and-configuration-management
+  kind: news
+  cost: free
+  description: "Independent analysis site on IT asset management, with articles on ITAM tools, audits, careers, and AI."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://itassetmanagement.net/"
+    how: script
+  notes: "Publisher from the footer's copyright line. The about page (https://itassetmanagement.net/about-the-itam-review/, requested 2026-12-10), signed by Martin Thompson in January 2026, calls the site his independent work, privately owned, and says it is becoming a separate entity again as the ITAM Forum transitions into the Linux Foundation. The newest article on the home page was dated December 2, 2026. The home page also offers a newsletter sign-up; no form was filled, and the newsletter is not part of the cost here. The ITAM Forum's own address, itamforum.org, showed a domain-parking page in a browser on 2026-12-10 and has no record here."
+
+- id: outline
+  name: "Outline"
+  url: "https://www.getoutline.com/"
+  publisher: "General Outline, Inc."
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "Team knowledge base and wiki with a Markdown editor, real-time collaboration, and search; hosted by subscription, or self-hosted in a free Community Edition."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.getoutline.com/"
+    how: script
+  notes: "Cost from https://www.getoutline.com/pricing, requested 2026-12-10: hosted plans at $3 and $4 per user a month, with the first 30 days free; for your own server, a Community Edition at $0, which the page describes as limited in features and without support, and paid Business and Enterprise editions. Publisher from the footer's copyright line."
+
+- id: dokuwiki
+  name: "DokuWiki"
+  url: "https://github.com/dokuwiki/dokuwiki"
+  publisher: "Andreas Gohr and the DokuWiki Community"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: free
+  description: "Source repository of DokuWiki, an open source wiki engine written in PHP that works without a database and has built-in access control."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/dokuwiki/dokuwiki"
+    how: script
+  notes: "GPL-2.0 per GitHub, which names the organization DokuWiki.org. Publisher from the README's copyright line. The record points at the repository because the project's own site, https://www.dokuwiki.org/dokuwiki, answered a plain scripted request with 200 on 2026-12-10 and answered 402 with a bot-check page to requests that carried python-urllib's name or a Chrome client name; that check was not passed. The statement that no database is needed is from the site's page as the plain request returned it that day. Last commit 2026-12-08."
+
+- id: xwiki
+  name: "XWiki"
+  url: "https://www.xwiki.org/xwiki/bin/view/Main/WebHome"
+  publisher: "XWiki.org community"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "Open source wiki platform in Java, with a WYSIWYG editor, rights management, and several hundred extensions; XWiki SAS sells cloud hosting, paid apps, and support."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.xwiki.org/xwiki/bin/view/Main/WebHome"
+    how: script
+  notes: "Publisher from the site's legal notice (https://www.xwiki.org/xwiki/bin/view/Main/LegalNotice/, requested 2026-12-10), which says the website is managed by the XWiki.org community and hosted by XWiki SAS. LGPL per the page. Cost: the software is free. The site's support page (https://www.xwiki.org/xwiki/bin/view/Main/Support, requested 2026-12-10) says XWiki SAS, the company founded by XWiki's creator, sponsors the project's development and offers XWiki Cloud, XWiki Pro, paid apps, support, hosting, development, consulting, and training; prices were not read. The page listed XWiki 18.4.9, announced on 03 Dec 2026, among its newest releases."
+
+- id: docusaurus
+  name: "Docusaurus"
+  url: "https://docusaurus.io/"
+  publisher: "Meta Platforms, Inc."
+  section: knowledge-and-documentation
+  kind: tool
+  cost: free
+  description: "Static site generator for documentation sites that turns Markdown and MDX files into a React-based website, with versioned docs, translations, and search support."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://docusaurus.io/"
+    how: script
+  notes: "Publisher from the footer's copyright line. The page announced Docusaurus 3.10 that day."
+
+- id: mkdocs
+  name: "MkDocs"
+  url: "https://www.mkdocs.org/"
+  publisher: "MkDocs Team"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: free
+  description: "Static site generator for project documentation that builds a website from Markdown source files and one YAML configuration file, with built-in and third-party themes."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.mkdocs.org/"
+    how: script
+  notes: "Publisher from the footer, which reads Copyright 2014 Tom Christie, Maintained by the MkDocs Team. The project's repository (mkdocs/mkdocs on GitHub, BSD-2-Clause) had its last commit on 2025-10-20 per GitHub's API on 2026-12-10. Material for MkDocs, a widely used theme for it, is not listed: its own page (https://squidfunk.github.io/mkdocs-material/, requested the same day) announces its end of life on May 5, 2027 and names Zensical as its successor."
+
+- id: zensical
+  name: "Zensical"
+  url: "https://github.com/zensical/zensical"
+  publisher: "Zensical"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "Static site generator for Markdown documentation from the makers of Material for MkDocs; MIT licensed, with paid Studio plans and Spark memberships sold alongside."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/zensical/zensical"
+    how: script
+  notes: "MIT per GitHub, which names the organization Zensical. Cost: the generator is free; the README names Zensical Studio and Zensical Spark, and the project's sustainability page (https://zensical.org/about/sustainability/, requested 2026-12-10) says the two add optional commercial value, that neither is required to build or publish a site, and that revenue from them funds the work. The Studio license page (https://zensical.org/studio/license/, requested the same day) calls Studio a commercial product that is not open source, and says the Studio edition is free while Studio Pro and Studio Team add paid automation. The pricing pages gave a script no text, so no price is given here. The Material for MkDocs page (https://squidfunk.github.io/mkdocs-material/, requested the same day) says Zensical is built to work with existing MkDocs projects. Last commit 2026-12-08."
+
+- id: read-the-docs
+  name: "Read the Docs"
+  url: "https://about.readthedocs.com/"
+  publisher: "Read the Docs, Inc"
+  section: knowledge-and-documentation
+  kind: service
+  cost: freemium
+  description: "Hosting platform that builds and serves documentation from a Git repository; free for open source projects, with paid plans for private and commercial ones."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://about.readthedocs.com/"
+    how: script
+  notes: "Cost from the page, requested 2026-12-10: Read the Docs Community is free for open source software, and Read the Docs Business has plans starting at $50 a month with a 30-day free trial; both need an account. Publisher from the footer's copyright line."
+
+- id: sphinx
+  name: "Sphinx"
+  url: "https://www.sphinx-doc.org/en/master/"
+  publisher: "Sphinx developers"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: free
+  description: "Documentation generator that turns reStructuredText or MyST Markdown sources into HTML, PDF through LaTeX, ePub, and other formats, with cross-references and automatic API documentation."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.sphinx-doc.org/en/master/"
+    how: script
+  notes: "Publisher from the footer's copyright line, which names the Sphinx developers. The footer said the page was created using Sphinx 9.3.0."
+
+- id: kcs-v6-practices-guide
+  name: "KCS v6 Practices Guide"
+  url: "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide"
+  publisher: "Consortium for Service Innovation"
+  section: knowledge-and-documentation
+  kind: reference
+  cost: free
+  description: "Guide to Knowledge-Centered Service, laid out as two loops, Solve and Evolve, with practices and techniques for capturing, structuring, reusing, and improving support knowledge."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide"
+    how: script
+  notes: "The page says v6 was released on 21 April 2016 and the guide was updated on 7 April 2025. Creative Commons Attribution-NonCommercial 4.0 per the page. The guide read without signing in; the page also links a PDF copy, which was not downloaded."
+
+- id: good-docs-project
+  name: "The Good Docs Project"
+  url: "https://www.thegooddocsproject.dev/"
+  publisher: "The Good Docs Project"
+  section: knowledge-and-documentation
+  kind: dataset
+  cost: free
+  description: "Free, open source templates for writing software documentation, released in named versions by a volunteer community that also runs a blog and working groups."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.thegooddocsproject.dev/"
+    how: script
+  notes: "The page announced the Iron release, v1.6.0, of the templates that day. Publisher is the project's own name; the page names no other organization."
+
+- id: mermaid
+  name: "Mermaid"
+  url: "https://mermaid.js.org/"
+  publisher: "Mermaid"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "JavaScript library that draws sequence diagrams, flowcharts, Gantt charts, and more from short text definitions; its team's hosted editor has paid plans."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://mermaid.js.org/"
+    how: script
+  notes: "Publisher is the project's own name: the page names no organization; it lists a team and names Knut Sveidqvist as creator. The page's menu showed version 12.4.1 and announced a beta of v13 that day. Cost: the library is free. The page's Open Editor link goes to mermaid.ai, whose home page (requested 2026-12-10) says the product was created by the team behind Mermaid.js and whose pricing page (https://mermaid.ai/pricing, requested the same day) lists a free Basic plan, Plus at $10 and Premium at $20 per user a month, both billed annually, and an Enterprise plan. The page also links a live editor at mermaid.live, which was not read."
+
+- id: drawio
+  name: "draw.io"
+  url: "https://www.drawio.com/"
+  publisher: "draw.io Ltd and draw.io AG"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "Browser and desktop diagramming tool, free with no sign-up, that keeps files in storage you choose; its apps for Confluence and Jira are licensed separately."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.drawio.com/"
+    how: script
+  notes: "Cost: for the editor in the browser and on the desktop, the page says free forever, no sign-up required, and no paywalls, and gives the source code's license as Apache 2.0. The publisher's apps for Atlassian Confluence and Jira are licensed through the Atlassian Marketplace: its licensing page (https://www.drawio.com/docs/integrations/atlassian/licensing/, requested 2026-12-10) says partners and charitable organisations are eligible for a free license and that quotes are given for Data Center and Server, and the Marketplace listing's pricing tab (https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-for-confluence?tab=pricing, requested the same day) offers Standard and Advanced editions priced by the number of users, each with a free trial. No price was read from its calculator. Publisher from the footer's copyright line."
+
+- id: vale
+  name: "Vale"
+  url: "https://vale.sh/"
+  publisher: "Joseph Kato"
+  section: knowledge-and-documentation
+  kind: tool
+  cost: freemium
+  description: "Open source linter that checks prose against a style guide, in an editor or in CI; Vale CMS, a hosted rule editor, has paid plans."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://vale.sh/"
+    how: script
+  notes: "MIT per the page. Publisher from the footer, which says Vale is built and maintained by Joseph Kato. Cost: the linter is free. The page advertises Vale CMS, and that product's page (https://vale.sh/cms, requested 2026-12-10) describes it as hosted authoring on top of Vale, with a Free plan at $0, Pro at $19 a month, and Site at $1,000 a year, the two paid plans starting with a free month; it says Vale itself stays free, open source, and MIT licensed."
+
+- id: markdown-guide
+  name: "Markdown Guide"
+  url: "https://www.markdownguide.org/"
+  publisher: "Matt Cone"
+  section: knowledge-and-documentation
+  kind: reference
+  cost: free
+  description: "Reference for Markdown syntax, with a getting-started section, a cheat sheet, pages on basic and extended syntax, and a directory of tools that support it."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.markdownguide.org/"
+    how: script
+  notes: "Publisher from the footer, which calls the site a Matt Cone project and gives the license as CC BY-SA 4.0. The site's menu links a book, which is not covered here."
+
+- id: plain-language-guides
+  name: "Plain Language Guide Series"
+  url: "https://digital.gov/guides/plain-language"
+  publisher: "U.S. General Services Administration"
+  section: knowledge-and-documentation
+  kind: reference
+  cost: free
+  description: "Digital.gov's series of guides on plain language for government web content: principles, writing, design, and testing for understanding, adapted from PlainLanguage.gov."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://digital.gov/guides/plain-language"
+    how: script
+  notes: "Publisher from the footer, which calls Digital.gov an official website of the U.S. General Services Administration. The older address https://www.plainlanguage.gov/ redirected to this page on 2026-12-10."
+
+- id: arc42
+  name: "arc42"
+  url: "https://arc42.org/"
+  publisher: "arc42"
+  section: knowledge-and-documentation
+  kind: dataset
+  cost: free
+  description: "Template for documenting and communicating software and system architecture, open source and free to use, with downloads in AsciiDoc, Markdown, and Word."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://arc42.org/"
+    how: script
+  notes: "Publisher from the footer's copyright line, which names arc42 and says it was created by Peter Hruschka and Gernot Starke; CC BY-SA 4.0 per the same line. The page also links paid architecture training, which is not covered here. No file was downloaded."
+
+- id: c4-model
+  name: "C4 model"
+  url: "https://c4model.com/"
+  publisher: "Simon Brown"
+  section: knowledge-and-documentation
+  kind: reference
+  cost: free
+  description: "Simon Brown's way of diagramming software architecture at four levels, from system context through containers and components to code, with a review checklist."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://c4model.com/"
+    how: script
+  notes: "Publisher from the page, which calls itself the official website of the C4 model, written by its creator Simon Brown. The website and its example diagrams are under a Creative Commons Attribution 4.0 International License per the page. The page's menu also links a book and training, which are not covered here."
+
+- id: adr
+  name: "Architectural Decision Records"
+  url: "https://adr.github.io/"
+  publisher: "ADR GitHub organization"
+  section: knowledge-and-documentation
+  kind: reference
+  cost: free
+  description: "Home page of a GitHub organization devoted to architectural decision records, defining the terms and collecting templates, practices, and tools for capturing design decisions."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://adr.github.io/"
+    how: script
+  notes: "Publisher from the page's header, which calls the site the homepage of the ADR GitHub organization; the footer's copyright line reads adr.github.io."
+
+- id: pagerduty-postmortems
+  name: "PagerDuty Postmortem Best Practices"
+  url: "https://docs.pagerduty.com/ops-guides/postmortem-best-practices"
+  publisher: "PagerDuty"
+  section: incident-and-change-practice
+  kind: reference
+  cost: free
+  description: "PagerDuty's guide to postmortems: building a blameless culture, what to put in the write-up, and running the meeting, with a template and a checklist."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://docs.pagerduty.com/ops-guides/postmortem-best-practices"
+    how: script
+  notes: "The page says the guidance applies to any tool, and gives the documentation's license as Apache License 2.0. The older address https://postmortems.pagerduty.com/ redirected to this page on 2026-12-10."
+
+- id: howie-guide
+  name: "Howie Guide"
+  url: "https://docs.pagerduty.com/ops-guides/howie-guide"
+  publisher: "PagerDuty"
+  section: incident-and-change-practice
+  kind: reference
+  cost: free
+  description: "Guide to investigating incidents after the fact, step by step from assigning an investigator through interviews to the report, first published with the Jeli team."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://docs.pagerduty.com/ops-guides/howie-guide"
+    how: script
+  notes: "The page gives the full title as The Howie Guide to Post-Incident Investigations, names Dr. Laura Maguire, Nora Jones, and Vanessa Huerta Granda as the original authors, and says PagerDuty acquired Jeli in 2023 and now hosts the guide. The older address https://www.jeli.io/howie/welcome redirected to this page on 2026-12-10."
+
+- id: danluu-post-mortems
+  name: "A List of Post-mortems"
+  url: "https://github.com/danluu/post-mortems"
+  publisher: "Dan Luu (danluu)"
+  section: incident-and-change-practice
+  kind: reference
+  cost: free
+  description: "Dan Luu's collection of public postmortems, each summarized briefly and grouped by cause, such as configuration errors, hardware and power failures, and time."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/danluu/post-mortems"
+    how: script
+  notes: "GitHub shows no license for the repository. Publisher: a personal account on GitHub. Last commit 2026-08-31."
+
+- id: incident-io-guide
+  name: "The Practical Guide to Incident Management"
+  url: "https://incident.io/guide"
+  publisher: "Pineapple Technology Ltd"
+  section: incident-and-change-practice
+  kind: reference
+  cost: free
+  description: "Guide from incident.io, in chapters, to on-call, defining incidents and severities, running a response, learning through reviews and post-mortems, and using incident data."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://incident.io/guide"
+    how: script
+  notes: "Publisher from the footer's copyright line, which names Pineapple Technology Ltd; incident.io is its product and site. The chapters read without an account. The site sells an incident management product, which is not covered here."
+
+- id: sre-weekly
+  name: "SRE Weekly"
+  url: "https://sreweekly.com/"
+  publisher: "Tinker Tinker Tinker, LLC"
+  section: incident-and-change-practice
+  kind: news
+  cost: free
+  description: "Weekly newsletter of links with short comments on keeping sites and services available, from outages to human factors, with issues readable on the site."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://sreweekly.com/"
+    how: script
+  notes: "Publisher from the footer, which calls the site a production of Tinker Tinker Tinker, LLC. The newest issue on the page was #546, dated December 6, 2026. Issues carry a sponsor's message at the top. Subscribing by email asks for an address; no form was filled."
+
+- id: art-of-slos
+  name: "The Art of SLOs"
+  url: "https://sre.google/resources/practices-and-processes/art-of-slos/"
+  publisher: "Google"
+  section: incident-and-change-practice
+  kind: training
+  cost: free
+  description: "Google's workshop on service level objectives, released as slides with speaker notes, a participant handbook, a facilitator handbook, and worksheets for others to run."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://sre.google/resources/practices-and-processes/art-of-slos/"
+    how: script
+  notes: "The page says the workshop was developed by Google's Customer Reliability Engineering team and that its documents are released under the Creative Commons CC-BY-4.0 license. No file was downloaded."
+
+- id: google-incident-management-guide
+  name: "Incident Management Guide (Google SRE)"
+  url: "https://sre.google/resources/practices-and-processes/incident-management-guide/"
+  publisher: "Google"
+  section: incident-and-change-practice
+  kind: reference
+  cost: free
+  description: "Google SRE's guide to its incident response system, built on emergency services' Incident Command System: the incident commander, communications lead, and operations lead roles."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://sre.google/resources/practices-and-processes/incident-management-guide/"
+    how: script
+  notes: "The page calls the system IMAG. It offers the guide as a PDF as well, which was not downloaded."
+
+- id: goalert
+  name: "GoAlert"
+  url: "https://github.com/target/goalert"
+  publisher: "Target"
+  section: on-call-and-status
+  kind: tool
+  cost: free
+  description: "Target's open source tool for on-call schedules, automatic escalation, and alert notifications by SMS or voice call, distributed as one binary and as container images."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/target/goalert"
+    how: script
+  notes: "Apache-2.0 per GitHub, which names the organization Target. Last commit by a person 2026-11-25; a dependency bot's commit followed on 2026-12-07, per GitHub's API on 2026-12-10."
+
+- id: cachet
+  name: "Cachet"
+  url: "https://cachethq.io/"
+  publisher: "Alt Three Services Limited"
+  section: on-call-and-status
+  kind: tool
+  cost: free
+  description: "Self-hosted, open source software for publishing a status page that tells customers about downtime and incidents; free, and funded by sponsors."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://cachethq.io/"
+    how: script
+  notes: "Cost: the page's own answer to what Cachet costs is zero, open source and free to self-host. The page also offers professional installation for businesses, with no price given, and asks for sponsors; a service around the tool and a donation do not change the cost. Publisher from the footer, which calls Cachet a trademark of Alt Three Services Limited and carries that company's copyright line. The page says version 3 is a rebuild with Laravel, Tailwind, and Filament. The project's repository (cachethq/cachet on GitHub) had its last commit on 2026-12-02 per GitHub's API on 2026-12-10."
+
+- id: upptime
+  name: "Upptime"
+  url: "https://upptime.js.org/"
+  publisher: "Koj"
+  section: on-call-and-status
+  kind: tool
+  cost: free-with-account
+  description: "Open source uptime monitoring and status page that run from a GitHub repository, with Actions checking sites on a schedule and keeping response-time history."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://upptime.js.org/"
+    how: script
+  notes: "Cost: free with an account, because the getting-started page (https://upptime.js.org/docs/get-started, requested 2026-12-10) begins by creating a repository on GitHub from the project's template, which takes a GitHub account, though the page does not use that word; its billing note says GitHub's build minutes are free for a public repository and paid for a private one. Publisher from the footer, which calls Upptime an open-source project by Koj. The page says checks run every 5 minutes. MIT per GitHub (upptime/upptime), where the newest commits are the project's bot recording checks and updating graphs: the last commit by a person was on 2026-07-23, and the bot last raised the workflows to a new version of the project's package on 2026-10-26, per GitHub's API on 2026-12-10."
+
+- id: cstate
+  name: "cState"
+  url: "https://github.com/cstate/cstate"
+  publisher: "cState"
+  section: on-call-and-status
+  kind: tool
+  cost: free
+  description: "Open source static status page generated with Hugo, needing no server-side code, with a read-only API, badges, and support for very old browsers; MIT licensed."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/cstate/cstate"
+    how: script
+  notes: "MIT per GitHub, which names the organization cState. Last commit 2026-10-15."
+
+- id: oneuptime
+  name: "OneUptime"
+  url: "https://oneuptime.com/"
+  publisher: "HackerBay, Inc."
+  section: on-call-and-status
+  kind: tool
+  cost: freemium
+  description: "Open source platform combining status pages, monitoring, on-call alerting, incident management, and observability; free plan on the hosted service, with paid plans, or self-hosted."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://oneuptime.com/"
+    how: script
+  notes: "Cost from https://oneuptime.com/pricing, requested 2026-12-10: a Free plan covers status pages, incidents, and manual monitors at $0, with active monitors at $1 a month each; paid plans start at $22 per user, with a 14-day trial. Publisher from the footer's copyright line."
+
+- id: keep
+  name: "Keep"
+  url: "https://www.keephq.dev/"
+  publisher: "Keep (part of Elastic)"
+  section: on-call-and-status
+  kind: tool
+  cost: freemium
+  description: "Open source AIOps platform that gathers alerts from monitoring tools into one view, groups them, and automates responses with YAML workflows; paid hosted plans exist."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.keephq.dev/"
+    how: script
+  notes: "Cost from https://www.keephq.dev/pricing, requested 2026-12-10: self-host, or a managed Startup plan at $0 a month for personal or non-commercial projects, a Growth plan at $199 a month, and an Enterprise plan. Publisher: the footer's copyright line names Keep and is dated 2025, and a banner on the page says Keep is joining forces with Elastic. The post the banner links (https://www.elastic.co/blog/elastic-and-keep-join-forces, dated May 07, 2025, requested 2026-12-10) says Elastic had entered into an agreement to acquire Keep Alerting Ltd; Elastic's press release of May 21, 2025 (https://www.businesswire.com/news/home/20250521686867/en/Elastic-Completes-Acquisition-of-Keep, which answered a script with 403 and was read in a browser on 2026-12-10 UTC) says the acquisition was completed. The project's repository (keephq/keep on GitHub) had its last commit on 2026-12-05 per GitHub's API on 2026-12-10. Both the Keep page and the press release's page showed a cookie banner, which was not answered."
+
+- id: gatus
+  name: "Gatus"
+  url: "https://github.com/TwiN/gatus"
+  publisher: "TwiN"
+  section: on-call-and-status
+  kind: tool
+  cost: freemium
+  description: "Open source health dashboard and status page that checks services over HTTP, ICMP, TCP, or DNS and sends alerts; its author sells a managed version."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/TwiN/gatus"
+    how: script
+  notes: "Apache-2.0 per GitHub. Publisher: a personal account on GitHub that shows no display name, so the account name stands. The checks and alerting are from the README (https://raw.githubusercontent.com/TwiN/gatus/master/README.md, requested 2026-12-10), which also points to a managed solution at Gatus.io. Cost: the software is free to host yourself; gatus.io gives a script no text, and its pricing page (https://gatus.io/pricing, read in a browser on 2026-12-10 UTC) lists plans from $10 a month, each with a free 7-day trial. Its FAQ (https://gatus.io/faq, read the same way) answers in the first person as the project's author and says that paying funds work on Gatus; the footer's copyright line names Gatus Technologies. Last commit 2026-12-02."
+
+- id: kener
+  name: "Kener"
+  url: "https://github.com/rajnandan1/kener"
+  publisher: "Raj Nandan Sharma (rajnandan1)"
+  section: on-call-and-status
+  kind: tool
+  cost: free
+  description: "Lightweight, open source software for running a status page, written in SvelteKit on Node.js and started with Docker Compose; MIT licensed."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://github.com/rajnandan1/kener"
+    how: script
+  notes: "MIT per GitHub. Publisher: a personal account on GitHub. The record points at the repository because the project's site, https://kener.ing/, gives a script only a short shell of text. Last commit 2026-11-22."
+
+- id: openstatus
+  name: "openstatus"
+  url: "https://www.openstatus.dev/"
+  publisher: "OpenStatus SARL"
+  section: on-call-and-status
+  kind: tool
+  cost: freemium
+  description: "Open source service for status pages, uptime monitoring from many regions, and handling incidents in Slack; free to start, with paid plans, and self-hostable."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://www.openstatus.dev/"
+    how: script
+  notes: "Cost from https://www.openstatus.dev/pricing, requested 2026-12-10: free to start, then Starter at $30, Pro at $100, and Scale at $500 a month, with a 14-day trial of Starter. Publisher from the terms of service (https://www.openstatus.dev/terms, requested the same day), which name OpenStatus SARL as the company behind the site. Self-hosting is from the about page (https://www.openstatus.dev/about)."
+
+- id: ntfy
+  name: "ntfy"
+  url: "https://ntfy.sh/"
+  publisher: "ntfy LLC"
+  section: on-call-and-status
+  kind: tool
+  cost: freemium
+  description: "Notification service that pushes messages to a phone or desktop from a script or an HTTP request; open source and self-hostable, with paid hosted plans."
+  checked:
+    date: "2026-12-10"
+    status: 200
+    final: "https://ntfy.sh/"
+    how: script
+  notes: "Cost: the page says ntfy can be tried for free without sign-up, and sells paid plans, from a Supporter plan at $6 a month, or $5 a month billed annually. Dual-licensed under Apache 2.0 and GPLv2 per the page. Publisher from the footer's copyright line; the same line says ntfy is made by Philipp Heckel."

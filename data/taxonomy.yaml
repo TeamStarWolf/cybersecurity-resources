@@ -427,7 +427,7 @@ domains:
   - id: it-service-management-and-operations
     group: enterprise-it
     title: "IT service management and operations"
-    covers: "Service desks, change and incident management, asset management, and the frameworks that describe them."
+    covers: "Service desks, asset and configuration management, documentation, incident and change practice, on-call and status pages, and the frameworks that describe them."
     boundary: "Security governance frameworks sit in GRC and security program."
     sections:
       - {id: frameworks-and-standards, title: "Frameworks and standards", question: "What do the service management frameworks ask for?"}
@@ -435,6 +435,7 @@ domains:
       - {id: asset-and-configuration-management, title: "Asset and configuration management", question: "How do I keep track of what we own and how it is set up?"}
       - {id: knowledge-and-documentation, title: "Knowledge and documentation", question: "Where do we write things down, and how do we write them well?"}
       - {id: incident-and-change-practice, title: "Incident and change practice", question: "How do other operations teams handle incidents and the daily work?"}
+      - {id: on-call-and-status, title: "On-call and status pages", question: "Who gets paged, and how do we tell people what is happening?"}
   - id: email-dns-and-collaboration
     group: enterprise-it
     title: "Email, DNS, and collaboration"
@@ -514,3 +515,4 @@ start_here:
   - {want: "Check whether a Windows update or a Microsoft service has a known problem", to: "microsoft-365-and-windows-administration/release-health-and-roadmap"}
   - {want: "Run a directory or debug a sign-in", to: "identity-and-directory-administration"}
   - {want: "Deploy, manage, and patch devices", to: "endpoint-and-device-management"}
+  - {want: "Run a help desk, track IT assets, or write up an incident", to: "it-service-management-and-operations"}

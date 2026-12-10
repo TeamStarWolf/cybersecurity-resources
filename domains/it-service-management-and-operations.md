@@ -2,17 +2,18 @@
 
 # IT service management and operations
 
-> Service desks, change and incident management, asset management, and the frameworks that describe them.
+> Service desks, asset and configuration management, documentation, incident and change practice, on-call and status pages, and the frameworks that describe them.
 
-Part of the [domain list](README.md). 29 resources in 5 sections. Security governance frameworks sit in GRC and security program.
+Part of the [domain list](README.md). 91 resources in 6 sections. Security governance frameworks sit in GRC and security program.
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [Frameworks and standards](#frameworks-and-standards) | What do the service management frameworks ask for? | 4 |
-| [Service desk and ticketing](#service-desk-and-ticketing) | What can I run a help desk on? | 7 |
-| [Asset and configuration management](#asset-and-configuration-management) | How do I keep track of what we own and how it is set up? | 3 |
-| [Knowledge and documentation](#knowledge-and-documentation) | Where do we write things down, and how do we write them well? | 8 |
-| [Incident and change practice](#incident-and-change-practice) | How do other operations teams handle incidents and the daily work? | 7 |
+| [Frameworks and standards](#frameworks-and-standards) | What do the service management frameworks ask for? | 11 |
+| [Service desk and ticketing](#service-desk-and-ticketing) | What can I run a help desk on? | 14 |
+| [Asset and configuration management](#asset-and-configuration-management) | How do I keep track of what we own and how it is set up? | 16 |
+| [Knowledge and documentation](#knowledge-and-documentation) | Where do we write things down, and how do we write them well? | 26 |
+| [Incident and change practice](#incident-and-change-practice) | How do other operations teams handle incidents and the daily work? | 14 |
+| [On-call and status pages](#on-call-and-status-pages) | Who gets paged, and how do we tell people what is happening? | 10 |
 
 ## Frameworks and standards
 
@@ -24,6 +25,16 @@ What do the service management frameworks ask for?
 | [FitSM](https://www.fitsm.eu/) | FitSM e.V. | Site of the FitSM standard for IT service management, free and lightweight: its goals, its compatibility with ISO/IEC 20000-1 and ITIL, and who maintains it. | Standard | Free |
 | [IT4IT Reference Architecture](https://www.opengroup.org/it4it) | The Open Group | The Open Group's page for the IT4IT standard, a reference architecture built around value streams; the Library offers it free for non-commercial use after registration. | Standard | Freemium |
 | [DORA](https://dora.dev/) | Google Cloud | Google Cloud's software delivery research program: capability guides, DORA Core, a Quick Check, and yearly reports; the 2025 report downloads through a sign-up form. | Organization | Free with account |
+| [ITIL](https://www.peoplecert.org/Frameworks-Professionals/ITIL-framework) | PeopleCert | PeopleCert's page for ITIL, its best practice framework for running digital services and products, shown through the certification scheme built on it; exams are paid. | Standard | Paid |
+| [USM Portal](https://usm-portal.com/?lang=en) | SURVUZ Foundation | Portal for USM (Unified Service Management), a method that sets out one management system for any service provider, with a library of instruments and guidance. | Standard | Free |
+| [SIAM Body of Knowledge](https://www.scopism.com/learn/siam-body-of-knowledge/) | Scopism | Scopism's practitioner-written publications on service integration and management across multiple suppliers, from Foundation and Professional volumes to topical compendiums; free after joining its online community. | Reference | Free with account |
+| [IT Process Wiki](https://wiki.en.it-processmaps.com/index.php/Main_Page) | IT Process Maps | Wiki about IT service management as ITIL describes it, across ITIL 4, V3, and V2: processes, roles, KPIs, checklists, and templates, from a process-model vendor. | Reference | Free |
+| [SFIA](https://sfia-online.org/en) | SFIA Foundation | Framework of skills and competencies for technology, data, and digital work; free to browse and for most employers, with fee-bearing licences for some commercial uses. | Standard | Freemium |
+| [itSMF UK](https://www.itsmf.co.uk/) | itSMF UK | British association of service management practitioners and their employers, with events, communities of practice, awards, and member resources; membership is by paid annual subscription. | Organization | Paid |
+| [HDI](https://www.thinkhdi.com/) | Informa TechTarget | Association for technical support and IT service management staff, with certification courses, conferences, research, and local chapters; recorded virtual-event sessions are free, membership is paid. | Organization | Freemium |
+| [COBIT](https://www.isaca.org/resources/cobit) | ISACA | ISACA's framework for governing enterprise IT; version 7 comes as a digital platform, free at its basic level, with paid premium and bundle access. | Standard | Freemium |
+
+Listed here from another domain: COBIT ([GRC and security program](grc-and-security-program.md#frameworks-controls-and-benchmarks)).
 
 ## Service desk and ticketing
 
@@ -38,6 +49,13 @@ What can I run a help desk on?
 | [iTop](https://combodo.com/) | Combodo | Combodo's open source service management software: a service catalog, request and incident handling, problem and change management, and a CMDB; paid subscriptions add features. | Tool | Freemium |
 | [Request Tracker](https://requesttracker.com/request-tracker/) | Best Practical Solutions, LLC | Open source ticketing from Best Practical: requests arrive by email, form, or portal and route through rule-driven queues with SLAs; hosted plans are sold. | Tool | Freemium |
 | [Spiceworks Cloud Help Desk](https://www.spiceworks.com/free-cloud-help-desk-software/) | Spiceworks (owned by Ziff Davis Inc) | Hosted help desk with a web portal for tickets, automatic routing, custom queues, and a knowledge base; free for up to five technician seats. | Online service | Freemium |
+| [FreeScout](https://freescout.net/) | FreeScout | Self-hosted help desk with a shared mailbox, open source and written in PHP on Laravel, light enough for shared hosting; extra modules are sold. | Tool | Freemium |
+| [Znuny](https://www.znuny.org/en) | Znuny GmbH | Open source service desk and ticketing system, a fork of the ((OTRS)) Community Edition with long-term support releases; Znuny GmbH sells hosting, support, and consulting. | Tool | Freemium |
+| [OTOBO](https://otobo.io/en/) | Rother OSS GmbH | Open source platform for IT and customer service management, forked from the ((OTRS)) Community Edition; Rother OSS sells consulting, support, and managed operation. | Tool | Freemium |
+| [UVdesk Open Source](https://www.uvdesk.com/en/opensource/) | Webkul Software Pvt Ltd | Open source edition of the UVdesk help desk, a PHP ticket system that uses Symfony; a hosted edition is sold by subscription. | Tool | Freemium |
+| [Frappe Helpdesk](https://frappe.io/helpdesk) | Frappe Technologies Pvt. Ltd. | Ticketing system for support teams, open source and free to self-host, with email intake, assignment rules, SLAs, and customer self-service; Frappe sells hosting per site. | Tool | Freemium |
+| [libredesk](https://libredesk.io/) | Abhinav Raut (abhinavxd) | Self-hosted support desk for customer conversations, open source, that brings email, WhatsApp, and live chat into one inbox and ships as a single binary. | Tool | Free |
+| [Redmine](https://www.redmine.org/) | Jean-Philippe Lang | Self-hosted project management and issue tracking web application on Ruby on Rails, with per-project wikis and forums, time tracking, and role-based access control; GPL v2. | Tool | Free |
 
 ## Asset and configuration management
 
@@ -48,6 +66,24 @@ How do I keep track of what we own and how it is set up?
 | [Snipe-IT](https://snipeitapp.com/) | Grokability, Inc. | Open source system for managing IT assets in place of spreadsheets, with a REST API and 2FA; free to host yourself, with paid hosting plans. | Tool | Freemium |
 | [OCS Inventory](https://ocsinventory-ng.org/?lang=en) | FactorFX | Open source inventory project: agents that report each machine's hardware and software, network discovery, remote software deployment, and plugins; its publisher sells hosting and support. | Tool | Freemium |
 | [Lansweeper Knowledge Center](https://docs.lansweeper.com/) | Lansweeper | Lansweeper's documentation for its Platform and Classic products: first setup, discovering and managing assets, dashboards and risk insights, automated workflows, and integrations. | Vendor documentation | Free |
+| [i-doit Open](https://i-doit.org/en/) | i-doit GmbH | Web-based open source CMDB and IT documentation tool on PHP and MariaDB; the Open edition is free, beside a paid Pro edition with more features. | Tool | Freemium |
+| [DataGerry](https://datagerry.com/en/) | becon GmbH | Open source CMDB and asset management with a data model you define yourself and an integrated ISMS; the Community Edition is free, with paid subscriptions. | Tool | Freemium |
+| [CMDBuild](https://www.cmdbuild.org/en) | PAT Srl | Web environment, open source, for building custom asset management applications, with workflows, reports, and dashboards; PAT sells a subscription that adds advanced features and support. | Tool | Freemium |
+| [Open-AudIT](https://www.open-audit.org/) | FirstWave | Application for Windows and Linux that discovers the devices on a network and tracks their configuration over time; free for up to 100 devices. | Tool | Freemium |
+| [GLPI Agent](https://github.com/glpi-project/glpi-agent) | Teclib' | Management agent that runs tasks such as inventory on a machine for a GLPI server; a fork of the FusionInventory agent, compatible with its plugin. | Tool | Free |
+| [Shelf](https://www.shelf.nu/) | Shelf Asset Management, Inc. | Hosted equipment tracking platform with locations, custody assignment, and kits, plus bookings on a paid plan; free for one user. | Online service | Freemium |
+| [openDCIM](https://opendcim.org/) | openDCIM | Free web-based application for data center infrastructure management that keeps a physical inventory of cabinets and devices, with power and cable tracking; GPL v3. | Tool | Free |
+| [RackTables](https://www.racktables.org/) | Denis Ovsienko and contributors | Free software asset management system for data centers and server rooms that documents hardware, network addresses, rack space, and network configuration; GPL v2. | Tool | Free |
+| [Ralph](https://github.com/allegro/ralph) | Allegro | Allegro's open source system that combines asset management, a CMDB, and DCIM for back offices and data centers, tracking purchases and each asset's life cycle. | Tool | Free |
+| [Nautobot](https://github.com/nautobot/nautobot) | Network to Code | Open source platform that serves as a network's source of truth and a base for network automation; Network to Code, its steward, sells commercial editions. | Tool | Freemium |
+| [NIST SP 1800-5](https://csrc.nist.gov/pubs/sp/1800/5/final) | NIST | NIST publication of September 2018 on IT asset management for the financial services sector, describing a solution that ties physical and virtual assets together. | Standard | Free |
+| [NIST SP 800-128](https://csrc.nist.gov/pubs/sp/800/128/upd1/final) | NIST | NIST guidelines on managing the configuration of information systems with security in view, published August 2011 and updated in October 2019. | Standard | Free |
+| [The ITAM Review](https://itassetmanagement.net/) | ITAM Review | Independent analysis site on IT asset management, with articles on ITAM tools, audits, careers, and AI. | News | Free |
+| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | Open source application for documenting and modeling a network, from cabling to device configuration, kept as the authoritative record for network automation. | Tool | Free |
+| [ISO/IEC 19770-1:2017](https://www.iso.org/standard/68531.html) | ISO | ISO's page for ISO/IEC 19770-1:2017, the standard for IT asset management systems, with its abstract, an amendment, a preview, and the document for sale. | Standard | Paid |
+| [endoflife.date](https://endoflife.date/) | endoflife.date project | End-of-life dates and support schedules for hundreds of products, with an API and iCalendar support. | Reference | Free |
+
+Listed here from another domain: NetBox ([Networking and connectivity](networking-and-connectivity.md#lookup-and-diagnostic-tools)), ISO/IEC 19770-1:2017 ([Product lifecycle, licensing, and support](product-lifecycle-licensing-and-support.md#licensing-references)), endoflife.date ([Vulnerability management](vulnerability-management.md#lifecycle-and-end-of-life)).
 
 ## Knowledge and documentation
 
@@ -63,6 +99,24 @@ Where do we write things down, and how do we write them well?
 | [Write the Docs: Software documentation guide](https://www.writethedocs.org/guide/) | Write the Docs | Community-written guide to software documentation: how to start, approaches such as docs as code, markup languages, documentation tools, and writing for an API. | Reference | Free |
 | [Google developer documentation style guide](https://developers.google.com/style) | Google | The style guide Google uses for developer documentation; this page covers which reference to consult first, other editorial resources, annotations, and breaking the rules. | Reference | Free |
 | [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/) | Microsoft | Welcome page of Microsoft's guide to writing about technology, with its voice described and links to ten top tips, bias-free communication, and global communications. | Reference | Free |
+| [Outline](https://www.getoutline.com/) | General Outline, Inc. | Team knowledge base and wiki with a Markdown editor, real-time collaboration, and search; hosted by subscription, or self-hosted in a free Community Edition. | Tool | Freemium |
+| [DokuWiki](https://github.com/dokuwiki/dokuwiki) | Andreas Gohr and the DokuWiki Community | Source repository of DokuWiki, an open source wiki engine written in PHP that works without a database and has built-in access control. | Tool | Free |
+| [XWiki](https://www.xwiki.org/xwiki/bin/view/Main/WebHome) | XWiki.org community | Open source wiki platform in Java, with a WYSIWYG editor, rights management, and several hundred extensions; XWiki SAS sells cloud hosting, paid apps, and support. | Tool | Freemium |
+| [Docusaurus](https://docusaurus.io/) | Meta Platforms, Inc. | Static site generator for documentation sites that turns Markdown and MDX files into a React-based website, with versioned docs, translations, and search support. | Tool | Free |
+| [MkDocs](https://www.mkdocs.org/) | MkDocs Team | Static site generator for project documentation that builds a website from Markdown source files and one YAML configuration file, with built-in and third-party themes. | Tool | Free |
+| [Zensical](https://github.com/zensical/zensical) | Zensical | Static site generator for Markdown documentation from the makers of Material for MkDocs; MIT licensed, with paid Studio plans and Spark memberships sold alongside. | Tool | Freemium |
+| [Read the Docs](https://about.readthedocs.com/) | Read the Docs, Inc | Hosting platform that builds and serves documentation from a Git repository; free for open source projects, with paid plans for private and commercial ones. | Online service | Freemium |
+| [Sphinx](https://www.sphinx-doc.org/en/master/) | Sphinx developers | Documentation generator that turns reStructuredText or MyST Markdown sources into HTML, PDF through LaTeX, ePub, and other formats, with cross-references and automatic API documentation. | Tool | Free |
+| [KCS v6 Practices Guide](https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide) | Consortium for Service Innovation | Guide to Knowledge-Centered Service, laid out as two loops, Solve and Evolve, with practices and techniques for capturing, structuring, reusing, and improving support knowledge. | Reference | Free |
+| [The Good Docs Project](https://www.thegooddocsproject.dev/) | The Good Docs Project | Free, open source templates for writing software documentation, released in named versions by a volunteer community that also runs a blog and working groups. | Dataset or feed | Free |
+| [Mermaid](https://mermaid.js.org/) | Mermaid | JavaScript library that draws sequence diagrams, flowcharts, Gantt charts, and more from short text definitions; its team's hosted editor has paid plans. | Tool | Freemium |
+| [draw.io](https://www.drawio.com/) | draw.io Ltd and draw.io AG | Browser and desktop diagramming tool, free with no sign-up, that keeps files in storage you choose; its apps for Confluence and Jira are licensed separately. | Tool | Freemium |
+| [Vale](https://vale.sh/) | Joseph Kato | Open source linter that checks prose against a style guide, in an editor or in CI; Vale CMS, a hosted rule editor, has paid plans. | Tool | Freemium |
+| [Markdown Guide](https://www.markdownguide.org/) | Matt Cone | Reference for Markdown syntax, with a getting-started section, a cheat sheet, pages on basic and extended syntax, and a directory of tools that support it. | Reference | Free |
+| [Plain Language Guide Series](https://digital.gov/guides/plain-language) | U.S. General Services Administration | Digital.gov's series of guides on plain language for government web content: principles, writing, design, and testing for understanding, adapted from PlainLanguage.gov. | Reference | Free |
+| [arc42](https://arc42.org/) | arc42 | Template for documenting and communicating software and system architecture, open source and free to use, with downloads in AsciiDoc, Markdown, and Word. | Dataset or feed | Free |
+| [C4 model](https://c4model.com/) | Simon Brown | Simon Brown's way of diagramming software architecture at four levels, from system context through containers and components to code, with a review checklist. | Reference | Free |
+| [Architectural Decision Records](https://adr.github.io/) | ADR GitHub organization | Home page of a GitHub organization devoted to architectural decision records, defining the terms and collecting templates, practices, and tools for capturing design decisions. | Reference | Free |
 
 ## Incident and change practice
 
@@ -77,5 +131,38 @@ How do other operations teams handle incidents and the daily work?
 | [Server Fault](https://serverfault.com/) | Stack Exchange Inc | Stack Exchange's site about running servers and networks: questions listed with votes and answer counts, under tags such as Linux, Windows, nginx, and Active Directory. | Community | Free |
 | [Awesome Site Reliability Engineering](https://github.com/dastergon/awesome-sre) | Pavlos Ratis (dastergon) | Curated reading list for site reliability engineering: culture, education, books, monitoring and alerting, on-call, postmortems, capacity planning, and service level agreements. | Reference | Free |
 | [System Administrators' Code of Ethics](https://www.usenix.org/system-administrators-code-ethics) | USENIX | Code of ethics for system administrators, with USENIX, LOPSA, and LISA as signatories: professionalism, personal integrity, privacy, laws and policies, communication, system integrity, and more. | Reference | Free |
+| [PagerDuty Postmortem Best Practices](https://docs.pagerduty.com/ops-guides/postmortem-best-practices) | PagerDuty | PagerDuty's guide to postmortems: building a blameless culture, what to put in the write-up, and running the meeting, with a template and a checklist. | Reference | Free |
+| [Howie Guide](https://docs.pagerduty.com/ops-guides/howie-guide) | PagerDuty | Guide to investigating incidents after the fact, step by step from assigning an investigator through interviews to the report, first published with the Jeli team. | Reference | Free |
+| [A List of Post-mortems](https://github.com/danluu/post-mortems) | Dan Luu (danluu) | Dan Luu's collection of public postmortems, each summarized briefly and grouped by cause, such as configuration errors, hardware and power failures, and time. | Reference | Free |
+| [The Practical Guide to Incident Management](https://incident.io/guide) | Pineapple Technology Ltd | Guide from incident.io, in chapters, to on-call, defining incidents and severities, running a response, learning through reviews and post-mortems, and using incident data. | Reference | Free |
+| [SRE Weekly](https://sreweekly.com/) | Tinker Tinker Tinker, LLC | Weekly newsletter of links with short comments on keeping sites and services available, from outages to human factors, with issues readable on the site. | News | Free |
+| [The Art of SLOs](https://sre.google/resources/practices-and-processes/art-of-slos/) | Google | Google's workshop on service level objectives, released as slides with speaker notes, a participant handbook, a facilitator handbook, and worksheets for others to run. | Training or lab | Free |
+| [Incident Management Guide (Google SRE)](https://sre.google/resources/practices-and-processes/incident-management-guide/) | Google | Google SRE's guide to its incident response system, built on emergency services' Incident Command System: the incident commander, communications lead, and operations lead roles. | Reference | Free |
+| [Rundeck Runbook Automation Documentation](https://docs.rundeck.com/docs/) | PagerDuty | Documentation for the open source Rundeck project and the Runbook Automation product: fundamentals, distributed automation, integrations and plugins, administration, and security. | Vendor documentation | Free |
+| [Site Reliability Engineering (Google SRE book)](https://sre.google/sre-book/table-of-contents/) | Google | Table of contents of Google's book Site Reliability Engineering, readable online: principles such as service level objectives, eliminating toil, and monitoring distributed systems, then practices. | Reference | Free |
+| [The Site Reliability Workbook (Google SRE workbook)](https://sre.google/workbook/table-of-contents/) | Google | Table of contents of Google's Site Reliability Workbook, readable online: implementing SLOs, monitoring, alerting on SLOs, on-call, incident response, and postmortem culture. | Reference | Free |
+| [Incident Response Guide (PagerDuty)](https://docs.pagerduty.com/ops-guides/incident-response-guide) | PagerDuty | PagerDuty's public version of its internal incident response process: being on call, crisis response, training, and what to do before, during, and after an incident. | Reference | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: Rundeck Runbook Automation Documentation ([Automation and scripting](automation-and-scripting.md#configuration-management)), Site Reliability Engineering (Google SRE book) ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#alerting-and-practice)), The Site Reliability Workbook (Google SRE workbook) ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#alerting-and-practice)), Incident Response Guide (PagerDuty) ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#alerting-and-practice)).
+
+## On-call and status pages
+
+Who gets paged, and how do we tell people what is happening?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [GoAlert](https://github.com/target/goalert) | Target | Target's open source tool for on-call schedules, automatic escalation, and alert notifications by SMS or voice call, distributed as one binary and as container images. | Tool | Free |
+| [Cachet](https://cachethq.io/) | Alt Three Services Limited | Self-hosted, open source software for publishing a status page that tells customers about downtime and incidents; free, and funded by sponsors. | Tool | Free |
+| [Upptime](https://upptime.js.org/) | Koj | Open source uptime monitoring and status page that run from a GitHub repository, with Actions checking sites on a schedule and keeping response-time history. | Tool | Free with account |
+| [cState](https://github.com/cstate/cstate) | cState | Open source static status page generated with Hugo, needing no server-side code, with a read-only API, badges, and support for very old browsers; MIT licensed. | Tool | Free |
+| [OneUptime](https://oneuptime.com/) | HackerBay, Inc. | Open source platform combining status pages, monitoring, on-call alerting, incident management, and observability; free plan on the hosted service, with paid plans, or self-hosted. | Tool | Freemium |
+| [Keep](https://www.keephq.dev/) | Keep (part of Elastic) | Open source AIOps platform that gathers alerts from monitoring tools into one view, groups them, and automates responses with YAML workflows; paid hosted plans exist. | Tool | Freemium |
+| [Gatus](https://github.com/TwiN/gatus) | TwiN | Open source health dashboard and status page that checks services over HTTP, ICMP, TCP, or DNS and sends alerts; its author sells a managed version. | Tool | Freemium |
+| [Kener](https://github.com/rajnandan1/kener) | Raj Nandan Sharma (rajnandan1) | Lightweight, open source software for running a status page, written in SvelteKit on Node.js and started with Docker Compose; MIT licensed. | Tool | Free |
+| [openstatus](https://www.openstatus.dev/) | OpenStatus SARL | Open source service for status pages, uptime monitoring from many regions, and handling incidents in Slack; free to start, with paid plans, and self-hostable. | Tool | Freemium |
+| [ntfy](https://ntfy.sh/) | ntfy LLC | Notification service that pushes messages to a phone or desktop from a script or an HTTP request; open source and self-hostable, with paid hosted plans. | Tool | Freemium |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Louis Lam (louislam) | Self-hosted monitoring tool that checks uptime over HTTP, TCP, ping, DNS, and other monitor types and sends notifications through many services; with a live demo. | Tool | Free |
+
+Listed here from another domain: Uptime Kuma ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#metrics-and-monitoring-systems)).
+
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

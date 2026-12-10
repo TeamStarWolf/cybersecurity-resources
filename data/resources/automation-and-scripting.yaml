@@ -489,6 +489,7 @@
   url: "https://docs.rundeck.com/docs/"
   publisher: "PagerDuty"
   section: configuration-management
+  also_in: [it-service-management-and-operations/incident-and-change-practice]
   kind: documentation
   cost: free
   description: "Documentation for the open source Rundeck project and the Runbook Automation product: fundamentals, distributed automation, integrations and plugins, administration, and security."
