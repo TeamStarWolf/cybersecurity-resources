@@ -49,7 +49,7 @@ What about the other identity systems?
 | [Keycloak](https://www.keycloak.org/) | Keycloak, a CNCF project | Open source server for identity management: single sign-on, identity brokering, social login, user federation with LDAP or Active Directory, and authorization services. | Tool | Free |
 | [FreeIPA](https://www.freeipa.org/) | FreeIPA | Open source identity, policy, and audit system for managing Linux users and hosts. | Tool | Free |
 | [OpenLDAP](https://www.openldap.org/) | OpenLDAP Foundation | Home of the community-developed OpenLDAP software, with its documentation. | Tool | Free |
-| [389 Directory Server](https://www.port389.org/) | Red Hat | Open source LDAP directory server for Linux, with documentation, release notes, and mailing lists; Red Hat sells a subscription version, Red Hat Directory Server. | Tool | Freemium |
+| [389 Directory Server](https://www.port389.org/) | Red Hat | LDAP directory server for Linux, developed in the open, with documentation, release notes, and mailing lists on this site. | Tool | Free |
 | [Authelia](https://www.authelia.com/) | Authelia | Open source server for authentication and authorization that is certified as an OpenID Connect provider. | Tool | Free |
 | [authentik](https://goauthentik.io/) | Authentik Security | Identity provider that you host yourself, with an open source core and paid enterprise plans. | Tool | Freemium |
 
