@@ -492,7 +492,7 @@
     status: 200
     final: "https://wiki.en.it-processmaps.com/index.php/Main_Page"
     how: script
-  notes: "Publisher from the page body, which says the wiki is run and sponsored by IT Process Maps and links that company's paid process models. The page does not mention ITIL (Version 5), which PeopleCert's ITIL page named as the current edition on 2026-12-10. The main page says it was last edited on 10 January 2024; the newest item on the wiki's news page (https://wiki.en.it-processmaps.com/index.php/ITIL_Wiki_News, requested 2026-12-10) is dated 12 January 2025. The wiki's about page (https://wiki.en.it-processmaps.com/index.php/IT_Process_Wiki:About, requested the same day) gives the content's license as Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Germany."
+  notes: "Publisher from the page body, which says the wiki is run and sponsored by IT Process Maps and links that company's paid process models. The page does not mention ITIL (Version 5), which PeopleCert's ITIL page named as the current edition on 2026-12-10. The main page says it was last edited on 10 January 2024. The wiki's news page (https://wiki.en.it-processmaps.com/index.php/ITIL_Wiki_News, requested 2026-12-10) says in its footer that it was last edited on 12 January 2026; its newest item is headed Mon, 12 January 2025, a date that fell on a Sunday, while 12 January 2026 was a Monday, so the item is probably from 2026, which is an inference and not the page's statement. No maintenance state is set, because the wiki's last change is under two years old. The wiki's about page (https://wiki.en.it-processmaps.com/index.php/IT_Process_Wiki:About, requested the same day) gives the content's license as Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Germany."
 
 - id: sfia
   name: "SFIA"
@@ -530,14 +530,14 @@
   publisher: "Informa TechTarget"
   section: frameworks-and-standards
   kind: organization
-  cost: paid
-  description: "Membership association for technical support and IT service management staff, with certification and training courses, conferences, research, and local chapters; membership and courses are paid."
+  cost: freemium
+  description: "Association for technical support and IT service management staff, with certification courses, conferences, research, and local chapters; recorded virtual-event sessions are free, membership is paid."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.thinkhdi.com/"
     how: script
-  notes: "Cost: the membership page (https://www.thinkhdi.com/membership, requested 2026-12-10) offers membership for $295, and the home page advertised a sale on training courses that day; the home page also offers a free account and says the sessions of its virtual event are available on demand for free. Publisher from the footer, which says the website is owned and operated by Informa TechTarget."
+  notes: "Cost: the home page (requested 2026-12-10) says the sessions of its virtual event are available on demand for free, and offers a free account; the membership page (https://www.thinkhdi.com/membership, requested 2026-12-10) sells membership for $295, and the home page advertised a sale on training courses that day. Whether watching the sessions takes the free account was not tried; no account was created. Publisher from the footer, which says the website is owned and operated by Informa TechTarget."
 
 - id: freescout
   name: "FreeScout"
@@ -617,7 +617,7 @@
 - id: libredesk
   name: "libredesk"
   url: "https://libredesk.io/"
-  publisher: "libredesk"
+  publisher: "Abhinav Raut (abhinavxd)"
   section: service-desk-and-ticketing
   kind: tool
   cost: free
@@ -627,7 +627,7 @@
     status: 200
     final: "https://libredesk.io/"
     how: script
-  notes: "Publisher is the project's own name, from the footer's copyright line; the page names no organization, and its source link goes to a personal account on GitHub (abhinavxd, display name Abhinav Raut). AGPL-3.0 per GitHub. The page gave v2.10.0, dated December 2, 2026, as the latest release."
+  notes: "Publisher: the page names no organization, its footer's copyright line names only the project, and its source and release links all go to a repository under a personal account on GitHub (abhinavxd); the display name, Abhinav Raut, comes from that account's profile per GitHub's API on 2026-12-10. AGPL-3.0 per GitHub. The page gave v2.10.0, dated December 2, 2026, as the latest release. Its FAQ says there is no hosted version and names a third party's one-click deploy, which is not covered here."
 
 - id: redmine
   name: "Redmine"
@@ -650,14 +650,14 @@
   publisher: "i-doit GmbH"
   section: asset-and-configuration-management
   kind: tool
-  cost: free-with-account
-  description: "Web-based open source CMDB and IT documentation tool on PHP and MariaDB; the Open edition comes through a download form, beside a separate Pro edition."
+  cost: freemium
+  description: "Web-based open source CMDB and IT documentation tool on PHP and MariaDB; the Open edition is free, beside a paid Pro edition with more features."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://i-doit.org/en/"
     how: script
-  notes: "Cost: the page says to fill in the download form to receive the installation package and instructions; the form was not filled. The license page (https://i-doit.org/en/license, requested 2026-12-10) links the AGPL 3.0. The page promotes i-doit Pro as the edition with more features; its price was not read, so it is not part of the cost here. Publisher from the footer's copyright line."
+  notes: "Cost: the Open edition is free. The page offers its installer through a download form, which was not filled, and its footer links the project's files on SourceForge (https://sourceforge.net/projects/i-doit/files/i-doit/), which answered a script with 403 and, in a browser on 2026-12-10 UTC, listed idoit-open-39.2.zip under a Download Latest Version link and showed no sign-in or form; the download was not started. The page promotes i-doit Pro as the edition with more features and links the company's site for it, whose pricing page (https://www.i-doit.com/en/pwr/pricing, requested 2026-12-10) lists yearly plans by the number of documented objects, from 619 euros a year before VAT, with a free 30-day trial. The license page (https://i-doit.org/en/license, requested 2026-12-10) links the AGPL 3.0. Publisher from the footer's copyright line."
 
 - id: datagerry
   name: "DataGerry"
@@ -677,17 +677,17 @@
 - id: cmdbuild
   name: "CMDBuild"
   url: "https://www.cmdbuild.org/en"
-  publisher: "Tecnoteca srl"
+  publisher: "PAT Srl"
   section: asset-and-configuration-management
   kind: tool
   cost: freemium
-  description: "Web environment, open source, for building custom asset management applications, with workflows, reports, and dashboards; Tecnoteca sells a subscription that adds advanced features and support."
+  description: "Web environment, open source, for building custom asset management applications, with workflows, reports, and dashboards; PAT sells a subscription that adds advanced features and support."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.cmdbuild.org/en"
     how: script
-  notes: "Cost: the page offers the software as a free download; Tecnoteca's subscription page (https://www.tecnoteca.com/en/services/cmdbuild/maintenance, requested 2026-12-10) sells an annual subscription per production instance, priced by the instance's complexity and the service level, and says customers who do not renew cannot go on using the Advanced Features, which it names as the mobile app and the advanced connector. Publisher from the footer, which calls CMDBuild a registered trademark of Tecnoteca srl, a Zucchetti Group company; the footer's copyright line names PAT Srl."
+  notes: "Cost: the page offers the software as a free download, and its Subscription section offers a certified appliance, assistance, upgrades, a mobile app, and connectors. The subscription page on the Tecnoteca site (https://www.tecnoteca.com/en/services/cmdbuild/maintenance, requested 2026-12-10) sells an annual subscription per production instance, priced by the instance's complexity and the service level, and says customers who do not renew cannot go on using the Advanced Features, which it names as the mobile app and the advanced connector. Publisher from the page's section on the maintainer, which says CMDBuild is maintained by PAT srl, and from the footer's copyright line, which names PAT Srl. The footer's trademark line still names Tecnoteca srl, a Zucchetti Group company; Tecnoteca's about page (https://www.tecnoteca.com/en/company/about-us, requested 2026-12-10) says PAT S.r.l., part of the Zucchetti Group, has owned Tecnoteca since December 2021 and finished the integration in January 2026 through a merger by incorporation, and that Tecnoteca goes on as a brand. A brand is not a publisher, so the record names PAT."
 
 - id: open-audit
   name: "Open-AudIT"
@@ -707,7 +707,7 @@
 - id: glpi-agent
   name: "GLPI Agent"
   url: "https://github.com/glpi-project/glpi-agent"
-  publisher: "GLPI Project"
+  publisher: "Teclib'"
   section: asset-and-configuration-management
   kind: tool
   cost: free
@@ -717,7 +717,7 @@
     status: 200
     final: "https://github.com/glpi-project/glpi-agent"
     how: script
-  notes: "GPL-2.0 per GitHub, which names the organization GLPI. Last commit 2026-12-04."
+  notes: "GPL-2.0 per GitHub, which names the organization GLPI and describes it as the official GLPI Project organization. Publisher from the agent's own documentation, which the README links (https://glpi-agent.readthedocs.io/en/latest/, requested 2026-12-10): its footer's copyright line names GLPI Project, Teclib'. The README's newest copyright line names Teclib Editions. A project's name is a brand, so the record names the company, as the catalog's GLPI record does. Teclib' sells hosting and subscriptions for GLPI itself, which that record covers; the agent's README and the documentation's front page name nothing for sale. Last commit 2026-12-04."
 
 - id: shelf
   name: "Shelf"
@@ -777,7 +777,7 @@
     status: 200
     final: "https://github.com/allegro/ralph"
     how: script
-  notes: "Apache-2.0 per GitHub, which names the organization Allegro Tech. The project site the repository links, ralph.allegro.tech, did not connect on 2026-12-10. Last commit 2026-12-07."
+  notes: "Apache-2.0 per GitHub, which names the organization Allegro Tech. The project site the repository links, ralph.allegro.tech, did not connect on 2026-12-10. The README (https://raw.githubusercontent.com/allegro/ralph/ng/README.md, requested 2026-12-10) says Allegro continues development under what it calls a source-only maintenance model, without guarantees of outside support or of accepting outside contributions, and tells readers who need commercial support to contact the maintainers; that is a service around the tool, so the cost stays free. Last commit 2026-12-07."
 
 - id: nautobot
   name: "Nautobot"
@@ -799,7 +799,7 @@
   url: "https://csrc.nist.gov/pubs/sp/1800/5/final"
   publisher: "NIST"
   section: asset-and-configuration-management
-  kind: reference
+  kind: standard
   cost: free
   description: "NIST publication of September 2018 on IT asset management for the financial services sector, describing a solution that ties physical and virtual assets together."
   checked:
@@ -814,7 +814,7 @@
   url: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
   publisher: "NIST"
   section: asset-and-configuration-management
-  kind: reference
+  kind: standard
   cost: free
   description: "NIST guidelines on managing the configuration of information systems with security in view, published August 2011 and updated in October 2019."
   checked:
@@ -875,14 +875,14 @@
   publisher: "XWiki.org community"
   section: knowledge-and-documentation
   kind: tool
-  cost: free
-  description: "Open source wiki platform developed in Java, with a WYSIWYG editor, rights management, and several hundred extensions, for knowledge bases and for building collaborative applications."
+  cost: freemium
+  description: "Open source wiki platform in Java, with a WYSIWYG editor, rights management, and several hundred extensions; XWiki SAS sells cloud hosting, paid apps, and support."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.xwiki.org/xwiki/bin/view/Main/WebHome"
     how: script
-  notes: "Publisher from the site's legal notice (https://www.xwiki.org/xwiki/bin/view/Main/LegalNotice/, requested 2026-12-10), which says the website is managed by the XWiki.org community and hosted by XWiki SAS. LGPL per the page. The page's menu links professional support, which is not covered here. The page listed XWiki 18.4.9, announced on 03 Dec 2026, among its newest releases."
+  notes: "Publisher from the site's legal notice (https://www.xwiki.org/xwiki/bin/view/Main/LegalNotice/, requested 2026-12-10), which says the website is managed by the XWiki.org community and hosted by XWiki SAS. LGPL per the page. Cost: the software is free. The site's support page (https://www.xwiki.org/xwiki/bin/view/Main/Support, requested 2026-12-10) says XWiki SAS, the company founded by XWiki's creator, sponsors the project's development and offers XWiki Cloud, XWiki Pro, paid apps, support, hosting, development, consulting, and training; prices were not read. The page listed XWiki 18.4.9, announced on 03 Dec 2026, among its newest releases."
 
 - id: docusaurus
   name: "Docusaurus"
@@ -979,9 +979,9 @@
   url: "https://www.thegooddocsproject.dev/"
   publisher: "The Good Docs Project"
   section: knowledge-and-documentation
-  kind: reference
+  kind: dataset
   cost: free
-  description: "Volunteer community that publishes free, open source templates for writing software documentation, released in named versions, alongside a blog and working groups."
+  description: "Free, open source templates for writing software documentation, released in named versions by a volunteer community that also runs a blog and working groups."
   checked:
     date: "2026-12-10"
     status: 200
@@ -995,14 +995,14 @@
   publisher: "Mermaid"
   section: knowledge-and-documentation
   kind: tool
-  cost: free
-  description: "JavaScript library that draws diagrams such as sequence diagrams, flowcharts, and Gantt charts from short text definitions written in a Markdown-like syntax."
+  cost: freemium
+  description: "JavaScript library that draws sequence diagrams, flowcharts, Gantt charts, and more from short text definitions; its team's hosted editor has paid plans."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://mermaid.js.org/"
     how: script
-  notes: "Publisher is the project's own name: the page names no organization; it lists a team and names Knut Sveidqvist as creator. The page's menu showed version 12.4.1 and announced a beta of v13 that day. The page links a live editor, which is not covered here."
+  notes: "Publisher is the project's own name: the page names no organization; it lists a team and names Knut Sveidqvist as creator. The page's menu showed version 12.4.1 and announced a beta of v13 that day. Cost: the library is free. The page's Open Editor link goes to mermaid.ai, whose home page (requested 2026-12-10) says the product was created by the team behind Mermaid.js and whose pricing page (https://mermaid.ai/pricing, requested the same day) lists a free Basic plan, Plus at $10 and Premium at $20 per user a month, both billed annually, and an Enterprise plan. The page also links a live editor at mermaid.live, which was not read."
 
 - id: drawio
   name: "draw.io"
@@ -1010,14 +1010,14 @@
   publisher: "draw.io Ltd and draw.io AG"
   section: knowledge-and-documentation
   kind: tool
-  cost: free
-  description: "Diagramming tool that runs in the browser or as a desktop app, keeps files in storage you choose, and needs no sign-up; Apache 2.0."
+  cost: freemium
+  description: "Browser and desktop diagramming tool, free with no sign-up, that keeps files in storage you choose; its apps for Confluence and Jira are licensed separately."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.drawio.com/"
     how: script
-  notes: "Cost: the page says free forever, no sign-up required, and says there are no paywalls. Publisher from the footer's copyright line. The page lists integrations, among them Atlassian Confluence and Jira; their terms were not read and are not part of the cost here."
+  notes: "Cost: for the editor in the browser and on the desktop, the page says free forever, no sign-up required, and no paywalls, and gives the source code's license as Apache 2.0. The publisher's apps for Atlassian Confluence and Jira are licensed through the Atlassian Marketplace: its licensing page (https://www.drawio.com/docs/integrations/atlassian/licensing/, requested 2026-12-10) says partners and charitable organisations are eligible for a free license and that quotes are given for Data Center and Server, and the Marketplace listing's pricing tab (https://marketplace.atlassian.com/apps/1210933/draw-io-diagrams-for-confluence?tab=pricing, requested the same day) offers Standard and Advanced editions priced by the number of users, each with a free trial. No price was read from its calculator. Publisher from the footer's copyright line."
 
 - id: vale
   name: "Vale"
@@ -1025,14 +1025,14 @@
   publisher: "Joseph Kato"
   section: knowledge-and-documentation
   kind: tool
-  cost: free
-  description: "Open source linter for prose that turns a style guide into checks run in an editor or alongside code, offline, on macOS, Windows, and Linux."
+  cost: freemium
+  description: "Open source linter that checks prose against a style guide, in an editor or in CI; Vale CMS, a hosted rule editor, has paid plans."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://vale.sh/"
     how: script
-  notes: "MIT per the page. Publisher from the footer, which says Vale is built and maintained by Joseph Kato."
+  notes: "MIT per the page. Publisher from the footer, which says Vale is built and maintained by Joseph Kato. Cost: the linter is free. The page advertises Vale CMS, and that product's page (https://vale.sh/cms, requested 2026-12-10) describes it as hosted authoring on top of Vale, with a Free plan at $0, Pro at $19 a month, and Site at $1,000 a year, the two paid plans starting with a free month; it says Vale itself stays free, open source, and MIT licensed."
 
 - id: markdown-guide
   name: "Markdown Guide"
@@ -1069,7 +1069,7 @@
   url: "https://arc42.org/"
   publisher: "arc42"
   section: knowledge-and-documentation
-  kind: reference
+  kind: dataset
   cost: free
   description: "Template for documenting and communicating software and system architecture, open source and free to use, with downloads in AsciiDoc, Markdown, and Word."
   checked:
@@ -1227,7 +1227,7 @@
     status: 200
     final: "https://github.com/target/goalert"
     how: script
-  notes: "Apache-2.0 per GitHub, which names the organization Target. Last commit 2026-12-07."
+  notes: "Apache-2.0 per GitHub, which names the organization Target. Last commit by a person 2026-11-25; a dependency bot's commit followed on 2026-12-07, per GitHub's API on 2026-12-10."
 
 - id: cachet
   name: "Cachet"
@@ -1242,7 +1242,7 @@
     status: 200
     final: "https://cachethq.io/"
     how: script
-  notes: "Cost: the page's own answer to what Cachet costs is zero, open source and free to self-host. Publisher from the footer, which calls Cachet a trademark of Alt Three Services Limited and carries that company's copyright line. The page says version 3 is a rebuild with Laravel, Tailwind, and Filament. The project's repository (cachethq/cachet on GitHub) had its last commit on 2026-12-02 per GitHub's API on 2026-12-10."
+  notes: "Cost: the page's own answer to what Cachet costs is zero, open source and free to self-host. The page also offers professional installation for businesses, with no price given, and asks for sponsors; a service around the tool and a donation do not change the cost. Publisher from the footer, which calls Cachet a trademark of Alt Three Services Limited and carries that company's copyright line. The page says version 3 is a rebuild with Laravel, Tailwind, and Filament. The project's repository (cachethq/cachet on GitHub) had its last commit on 2026-12-02 per GitHub's API on 2026-12-10."
 
 - id: upptime
   name: "Upptime"
@@ -1257,7 +1257,7 @@
     status: 200
     final: "https://upptime.js.org/"
     how: script
-  notes: "Cost: free with an account, because the getting-started page (https://upptime.js.org/docs/get-started, requested 2026-12-10) begins by creating a repository on GitHub from the project's template, which takes a GitHub account, though the page does not use that word; its billing note says GitHub's build minutes are free for a public repository and paid for a private one. Publisher from the footer, which calls Upptime an open-source project by Koj. The page says checks run every 5 minutes. MIT per GitHub (upptime/upptime), where the last commit was on 2026-12-09 per GitHub's API on 2026-12-10."
+  notes: "Cost: free with an account, because the getting-started page (https://upptime.js.org/docs/get-started, requested 2026-12-10) begins by creating a repository on GitHub from the project's template, which takes a GitHub account, though the page does not use that word; its billing note says GitHub's build minutes are free for a public repository and paid for a private one. Publisher from the footer, which calls Upptime an open-source project by Koj. The page says checks run every 5 minutes. MIT per GitHub (upptime/upptime), where the newest commits are the project's bot recording checks and updating graphs: the last commit by a person was on 2026-07-23, and the bot last raised the workflows to a new version of the project's package on 2026-10-26, per GitHub's API on 2026-12-10."
 
 - id: cstate
   name: "cState"
@@ -1292,7 +1292,7 @@
 - id: keep
   name: "Keep"
   url: "https://www.keephq.dev/"
-  publisher: "Keep"
+  publisher: "Keep (part of Elastic)"
   section: on-call-and-status
   kind: tool
   cost: freemium
@@ -1302,7 +1302,7 @@
     status: 200
     final: "https://www.keephq.dev/"
     how: script
-  notes: "Cost from https://www.keephq.dev/pricing, requested 2026-12-10: self-host, or a managed Startup plan at $0 a month for personal or non-commercial projects, a Growth plan at $199 a month, and an Enterprise plan. A banner on the page said Keep is joining forces with Elastic. Publisher is the name in the footer's copyright line, which is dated 2025; the project's repository (keephq/keep on GitHub) had its last commit on 2026-12-05 per GitHub's API on 2026-12-10. The page showed a cookie banner, which was not answered."
+  notes: "Cost from https://www.keephq.dev/pricing, requested 2026-12-10: self-host, or a managed Startup plan at $0 a month for personal or non-commercial projects, a Growth plan at $199 a month, and an Enterprise plan. Publisher: the footer's copyright line names Keep and is dated 2025, and a banner on the page says Keep is joining forces with Elastic. The post the banner links (https://www.elastic.co/blog/elastic-and-keep-join-forces, dated May 07, 2025, requested 2026-12-10) says Elastic had entered into an agreement to acquire Keep Alerting Ltd; Elastic's press release of May 21, 2025 (https://www.businesswire.com/news/home/20250521686867/en/Elastic-Completes-Acquisition-of-Keep, which answered a script with 403 and was read in a browser on 2026-12-10 UTC) says the acquisition was completed. The project's repository (keephq/keep on GitHub) had its last commit on 2026-12-05 per GitHub's API on 2026-12-10. Both the Keep page and the press release's page showed a cookie banner, which was not answered."
 
 - id: gatus
   name: "Gatus"

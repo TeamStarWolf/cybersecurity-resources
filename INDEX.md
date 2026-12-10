@@ -120,7 +120,7 @@
 | [APT & CyberCriminal Campaign Collection](https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections) | CyberMonitor | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Dataset or feed | Free |
 | [APT groups and threat actors (Google Cloud)](https://cloud.google.com/security/resources/insights/apt-groups) | Google Cloud | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
 | [AR-in-a-Box](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-box) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#awareness-and-exercises) | Reference | Free |
-| [arc42](https://arc42.org/) | arc42 | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
+| [arc42](https://arc42.org/) | arc42 | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Dataset or feed | Free |
 | [Arch Linux Security Tracker](https://security.archlinux.org/) | Arch Linux | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [Architectural Decision Records](https://adr.github.io/) | ADR GitHub organization | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
 | [ArchWiki](https://wiki.archlinux.org/title/Main_page) | Arch Linux | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#linux-servers) | Reference | Free |
@@ -410,7 +410,7 @@
 | [Cloudsplaining](https://github.com/salesforce/cloudsplaining) | Salesforce | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [CloudSploit](https://github.com/aquasecurity/cloudsploit) | Aqua Security | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
 | [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free with account |
-| [CMDBuild](https://www.cmdbuild.org/en) | Tecnoteca srl | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
+| [CMDBuild](https://www.cmdbuild.org/en) | PAT Srl | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
 | [CNCF Landscape](https://landscape.cncf.io/) | Cloud Native Computing Foundation (The Linux Foundation) | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Reference | Free |
 | [CNCF TAG Security](https://tag-security.cncf.io/) | Cloud Native Computing Foundation | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Organization | Free |
 | [Coalition for Content Provenance and Authenticity (C2PA)](https://c2pa.org/) | Coalition for Content Provenance and Authenticity | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Organization | Free |
@@ -609,7 +609,7 @@
 | [Dragos OT-CERT](https://www.dragos.com/community/ot-cert) | Dragos | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Organization | Free with account |
 | [Dragos Threat Groups](https://www.dragos.com/threat-groups/) | Dragos | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
 | [DRAKVUF Sandbox](https://github.com/CERT-Polska/drakvuf-sandbox) | CERT Polska, part of NASK | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Tool | Free |
-| [draw.io](https://www.drawio.com/) | draw.io Ltd and draw.io AG | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
+| [draw.io](https://www.drawio.com/) | draw.io Ltd and draw.io AG | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Freemium |
 | [Drupal security advisories](https://www.drupal.org/security) | Drupal | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
 | [DuckyScript Quick Reference](https://documentation.hak5.org/hak5-usb-rubber-ducky/duckyscript-tm-quick-reference) | Hak5 | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Reference | Free |
 | [Duo Documentation](https://duo.com/docs) | Cisco | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Vendor documentation | Free |
@@ -775,7 +775,7 @@
 | [Glasgow Interface Explorer](https://glasgow-embedded.org/en/intro.html) | Glasgow Embedded | [Security hardware and gear](domains/security-hardware-and-gear.md#hardware-debug-and-bus-tools) | Vendor documentation | Free |
 | [Globalping](https://globalping.io/) | Globalping Limited | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Online service | Freemium |
 | [GLPI](https://www.glpi-project.org/en/) | Teclib' | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
-| [GLPI Agent](https://github.com/glpi-project/glpi-agent) | GLPI Project | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Free |
+| [GLPI Agent](https://github.com/glpi-project/glpi-agent) | Teclib' | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Free |
 | [GNU Bash manual](https://www.gnu.org/software/bash/manual/) | GNU Project (Free Software Foundation) | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Vendor documentation | Free |
 | [GNU coreutils manual](https://www.gnu.org/software/coreutils/manual/) | GNU Project (Free Software Foundation) | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Vendor documentation | Free |
 | [GNU ddrescue](https://www.gnu.org/software/ddrescue/) | GNU Project (Free Software Foundation) | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
@@ -788,7 +788,7 @@
 | [GoAccess](https://goaccess.io/) | Gerardo O. (allinurl) | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Tool | Free |
 | [GOAD (Game of Active Directory)](https://github.com/Orange-Cyberdefense/GOAD) | Orange Cyberdefense | [Labs and training](domains/labs-and-training.md#vulnerable-applications-and-lab-builders) | Training or lab | Free |
 | [GoAlert](https://github.com/target/goalert) | Target | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Free |
-| [The Good Docs Project](https://www.thegooddocsproject.dev/) | The Good Docs Project | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
+| [The Good Docs Project](https://www.thegooddocsproject.dev/) | The Good Docs Project | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Dataset or feed | Free |
 | [Google Admin Toolbox](https://toolbox.googleapps.com/apps/main/) | Google | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Free |
 | [Google Cloud Blog: Security & Identity](https://cloud.google.com/blog/products/identity-security) | Google Cloud | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#provider-security-pages-and-research) | News | Free |
 | [Google Cloud Customer Care](https://cloud.google.com/support) | Google Cloud | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#support-plans-and-portals) | Vendor documentation | Freemium |
@@ -871,7 +871,7 @@
 | [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Yamato Security | [Detection and response](domains/detection-and-response.md#detection-platforms) | Tool | Free |
 | [hcxdumptool](https://github.com/ZerBea/hcxdumptool) | Mike (ZerBea) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
 | [hcxtools](https://github.com/ZerBea/hcxtools) | Mike (ZerBea) | [Security hardware and gear](domains/security-hardware-and-gear.md#wi-fi-and-bluetooth-test-tools) | Tool | Free |
-| [HDI](https://www.thinkhdi.com/) | Informa TechTarget | [IT service management and operations](domains/it-service-management-and-operations.md#frameworks-and-standards) | Organization | Paid |
+| [HDI](https://www.thinkhdi.com/) | Informa TechTarget | [IT service management and operations](domains/it-service-management-and-operations.md#frameworks-and-standards) | Organization | Freemium |
 | [Healthchecks.io](https://healthchecks.io/) | SIA Monkey See Monkey Do | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#alerting-and-practice) | Online service | Freemium |
 | [HEARTH](https://github.com/THORCollective/HEARTH) | THOR Collective | [Detection and response](domains/detection-and-response.md#threat-hunting) | Dataset or feed | Free |
 | [Helm documentation](https://helm.sh/docs/) | Helm, a CNCF project | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#containers-and-kubernetes) | Vendor documentation | Free |
@@ -919,7 +919,7 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
-| [i-doit Open](https://i-doit.org/en/) | i-doit GmbH | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Free with account |
+| [i-doit Open](https://i-doit.org/en/) | i-doit GmbH | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
 | [IACR Conferences](https://www.iacr.org/meetings/) | IACR | [Conferences and community events](domains/conferences-and-community-events.md#academic-conferences) | Community | Free |
 | [IAF CertSearch](https://www.iafcertsearch.org/) | IAF CertSearch | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Freemium |
 | [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) | Bishop Fox | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Training or lab | Paid |
@@ -1051,7 +1051,7 @@
 | [Kaspersky ICS CERT](https://ics-cert.kaspersky.com/) | Kaspersky | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#threats-and-research) | Research blog | Free |
 | [KC7](https://kc7cyber.com/) | KC7 Foundation | [Labs and training](domains/labs-and-training.md#defensive-practice-labs) | Training or lab | Free |
 | [KCS v6 Practices Guide](https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide) | Consortium for Service Innovation | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Reference | Free |
-| [Keep](https://www.keephq.dev/) | Keep | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Freemium |
+| [Keep](https://www.keephq.dev/) | Keep (part of Elastic) | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Freemium |
 | [KeePassXC](https://keepassxc.org/) | KeePassXC Team | [Identity and data protection](domains/identity-and-data-protection.md#passwords-and-secrets) | Tool | Free |
 | [Kener](https://github.com/rajnandan1/kener) | Raj Nandan Sharma (rajnandan1) | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Free |
 | [Kerbrute](https://github.com/ropnop/kerbrute) | Ronnie Flathers (ropnop) | [Offensive security](domains/offensive-security.md#active-directory-and-windows) | Tool | Free |
@@ -1110,7 +1110,7 @@
 | [LevelBlue Open Threat Exchange (OTX)](https://otx.alienvault.com/) | LevelBlue | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Online service | Free with account |
 | [libFuzzer](https://llvm.org/docs/LibFuzzer.html) | LLVM Project | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Vendor documentation | Free |
 | [libnfc](https://github.com/nfc-tools/libnfc) | nfc-tools | [Security hardware and gear](domains/security-hardware-and-gear.md#rfid-and-nfc-research-tools) | Tool | Free |
-| [libredesk](https://libredesk.io/) | libredesk | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Free |
+| [libredesk](https://libredesk.io/) | Abhinav Raut (abhinavxd) | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Free |
 | [LibreNMS Docs](https://docs.librenms.org/) | LibreNMS | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Vendor documentation | Free |
 | [libvirt documentation](https://libvirt.org/docs.html) | libvirt | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#virtualization) | Vendor documentation | Free |
 | [LIEF](https://lief.re/) | LIEF project | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
@@ -1180,7 +1180,7 @@
 | [MemProcFS](https://github.com/ufrisk/MemProcFS) | Ulf Frisk (ufrisk) | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Tool | Free |
 | [Memtest86+](https://www.memtest.org/) | Samuel Demeulemeester | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
 | [Mend Vulnerability Database](https://www.mend.io/vulnerability-database/) | Mend.io | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
-| [Mermaid](https://mermaid.js.org/) | Mermaid | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
+| [Mermaid](https://mermaid.js.org/) | Mermaid | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Freemium |
 | [Mess with DNS](https://messwithdns.net/) | Wizard Zines | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#quick-references-and-practice) | Training or lab | Free |
 | [Metasploit Framework](https://github.com/rapid7/metasploit-framework) | Rapid7 | [Offensive security](domains/offensive-security.md#command-and-control-frameworks) | Tool | Free |
 | [Metasploit Modules (Rapid7 database)](https://www.rapid7.com/db/modules/) | Rapid7 | [Vulnerability management](domains/vulnerability-management.md#exploits-and-proof-of-concept) | Dataset or feed | Free |
@@ -1345,11 +1345,11 @@
 | [NIST Risk Management Framework (RMF)](https://csrc.nist.gov/projects/risk-management/about-rmf) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Standard | Free |
 | [NIST RPKI Monitor](https://rpki-monitor.antd.nist.gov/) | NIST | [Network security](domains/network-security.md#device-hardening-routing-and-dns-security) | Online service | Free |
 | [NIST SI Resource Center (AIRC)](https://airc.nist.gov/) | NIST | [AI and emerging tech](domains/ai-and-emerging-tech.md#frameworks-and-standards) | Reference | Free |
-| [NIST SP 1800-5](https://csrc.nist.gov/pubs/sp/1800/5/final) | NIST | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Reference | Free |
+| [NIST SP 1800-5](https://csrc.nist.gov/pubs/sp/1800/5/final) | NIST | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Standard | Free |
 | [NIST SP 800-101 Rev. 1](https://csrc.nist.gov/pubs/sp/800/101/r1/final) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#memory-and-mobile-forensics) | Standard | Free |
 | [NIST SP 800-121 Rev. 2](https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
 | [NIST SP 800-124 Rev. 2](https://csrc.nist.gov/pubs/sp/800/124/r2/final) | NIST | [Platform hardening](domains/platform-hardening.md#baselines-and-benchmarks) | Standard | Free |
-| [NIST SP 800-128](https://csrc.nist.gov/pubs/sp/800/128/upd1/final) | NIST | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Reference | Free |
+| [NIST SP 800-128](https://csrc.nist.gov/pubs/sp/800/128/upd1/final) | NIST | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Standard | Free |
 | [NIST SP 800-144: Guidelines on Security and Privacy in Public Cloud Computing](https://csrc.nist.gov/pubs/sp/800/144/final) | NIST | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#frameworks-and-guidance) | Standard | Free |
 | [NIST SP 800-153](https://csrc.nist.gov/pubs/sp/800/153/final) | NIST | [Security hardware and gear](domains/security-hardware-and-gear.md#defending-against-rogue-devices-and-radios) | Standard | Free |
 | [NIST SP 800-161 Rev. 1](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final) | NIST | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
@@ -2150,7 +2150,7 @@
 
 | Resource | Run by | Domain | Kind | Cost |
 |---|---|---|---|---|
-| [Vale](https://vale.sh/) | Joseph Kato | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
+| [Vale](https://vale.sh/) | Joseph Kato | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Freemium |
 | [Valkey Documentation](https://valkey.io/docs/) | Valkey contributors | [Databases and data platforms](domains/databases-and-data-platforms.md#non-relational-streaming-and-data-platforms) | Vendor documentation | Free |
 | [Various Licenses and Comments about Them](https://www.gnu.org/licenses/license-list.html) | GNU Project (Free Software Foundation) | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Reference | Free |
 | [The Vector documentation](https://vector.dev/docs/) | Datadog | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#logs-and-log-pipelines) | Vendor documentation | Free |
@@ -2260,7 +2260,7 @@
 | [x64dbg](https://github.com/x64dbg/x64dbg) | x64dbg | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [XCP-ng documentation](https://docs.xcp-ng.org/) | XCP-ng Project | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#virtualization) | Vendor documentation | Free |
 | [Xen Security Advisories](https://xenbits.xen.org/xsa/) | Xen Project | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#open-source-infrastructure-software) | Advisory source | Free |
-| [XWiki](https://www.xwiki.org/xwiki/bin/view/Main/WebHome) | XWiki.org community | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
+| [XWiki](https://www.xwiki.org/xwiki/bin/view/Main/WebHome) | XWiki.org community | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Freemium |
 
 ## Y
 
