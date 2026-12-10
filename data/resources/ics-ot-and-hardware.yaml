@@ -353,6 +353,7 @@
   url: "https://industrialcyber.co/"
   publisher: "Industrial Cyber"
   section: threats-and-research
+  also_in: [news-and-research/news]
   kind: news
   cost: free
   description: "News site covering industrial cybersecurity: attacks and vulnerabilities, regulation and standards, vendor announcements, and features on securing critical infrastructure."

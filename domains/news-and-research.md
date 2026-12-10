@@ -2,15 +2,17 @@
 
 # News and research
 
-> Security news sites, commentary, newsletters, podcasts, and communities.
+> Security news sites, commentary, newsletters, podcasts, communities, research papers and zines, and policy research with incident timelines.
 
-Part of the [domain list](README.md). 31 resources in 3 sections. Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains.
+Part of the [domain list](README.md). 69 resources in 5 sections. Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains.
 
 | Section | The question it answers | Resources |
 |---|---|---|
-| [News sites](#news-sites) | What happened today? | 19 |
-| [Analysis, newsletters, and podcasts](#analysis-newsletters-and-podcasts) | Who explains what it means? | 11 |
-| [Communities](#communities) | Where do practitioners discuss it? | 1 |
+| [News sites](#news-sites) | What happened today? | 27 |
+| [Analysis, newsletters, and podcasts](#analysis-newsletters-and-podcasts) | Who explains what it means? | 28 |
+| [Communities](#communities) | Where do practitioners discuss it? | 6 |
+| [Papers and zines](#papers-and-zines) | Where is new research published? | 4 |
+| [Policy research and incident timelines](#policy-research-and-incident-timelines) | Who keeps the long record of incidents and policy? | 4 |
 
 ## News sites
 
@@ -37,6 +39,17 @@ What happened today?
 | [TechCrunch: Security](https://techcrunch.com/category/security/) | TechCrunch | TechCrunch's security category: reporting, investigations, and analysis on breaches, hacks, and cyberattacks. | News | Free |
 | [WIRED: Security](https://www.wired.com/category/security/) | Condé Nast | WIRED's coverage of cybersecurity, hacks, privacy, and national security. | News | Freemium |
 | [404 Media](https://www.404media.co/) | 404 Media | Independent technology news outlet started by four journalists; its coverage includes a Hacking section. | News | Freemium |
+| [SC Media](https://www.scworld.com/) | CyberRisk Alliance | Security news site from CyberRisk Alliance, with news stories and opinion pieces under Perspectives; it also carries the Security Weekly podcasts. | News | Free |
+| [BankInfoSecurity](https://www.bankinfosecurity.com/) | Information Security Media Group (ISMG) | ISMG's news site on security, fraud, and risk in banking and finance, with news articles, interviews, and blog posts. | News | Free |
+| [Decipher](https://decipher.sc/) | Dennis Fisher and Lindsey O'Donnell-Welch | Security news site run by two reporters, with stories on attacks and software flaws, pages that track one incident or CVE, and a podcast. | News | Free |
+| [TechTarget Cybersecurity](https://www.techtarget.com/topic/cybersecurity/) | Informa TechTarget | Informa TechTarget's cybersecurity section, with news, expert advice, and opinion by topic; some articles ask for an email sign-up to read past the opening. | News | Free with account |
+| [Computer Weekly: IT Security](https://www.computerweekly.com/resources/IT-security) | Informa TechTarget | Computer Weekly's IT security section, with news, opinion, in-depth pieces, and blog posts; some articles ask for an email sign-up to read past the opening. | News | Free with account |
+| [Nextgov/FCW: Cybersecurity](https://www.nextgov.com/cybersecurity/) | GovExec | Nextgov/FCW's cybersecurity section, reporting on security policy, incidents, and technology in the United States federal government. | News | Free |
+| [LWN.net Security](https://lwn.net/Security/) | Eklektix, Inc. | LWN.net's security page, with recent articles, an article index by topic, and a database of distributors' security alerts; subscribers read new articles first. | News | Freemium |
+| [iTnews: Security](https://www.itnews.com.au/security) | nextmedia | Security section of iTnews, an Australian technology news site for IT managers, with news stories and analysis. | News | Free |
+| [Industrial Cyber](https://industrialcyber.co/) | Industrial Cyber | News site covering industrial cybersecurity: attacks and vulnerabilities, regulation and standards, vendor announcements, and features on securing critical infrastructure. | News | Free |
+
+Listed here from another domain: Industrial Cyber ([ICS, OT, and hardware](ics-ot-and-hardware.md#threats-and-research)).
 
 ## Analysis, newsletters, and podcasts
 
@@ -55,6 +68,29 @@ Who explains what it means?
 | [SANS NewsBites](https://www.sans.org/newsletters/newsbites/) | SANS Institute | Twice-weekly SANS newsletter that summarizes the main security news stories, with commentary on each item from experts in the SANS community. | News | Free |
 | [N2K CyberWire](https://thecyberwire.com/) | N2K Networks | Concise cybersecurity news briefings and podcasts. | News | Freemium |
 | [Security Now](https://twit.tv/shows/security-now) | TWiT | Weekly podcast, out on Tuesdays, in which Steve Gibson and Leo Laporte explain the week's security news and what to do about it. | News | Free |
+| [Zero Day](https://www.zetter-zeroday.com/) | Kim Zetter | Journalist Kim Zetter's publication of reported stories on cybersecurity and national security; most are free to read, and some are for paying subscribers. | News | Freemium |
+| [This Week in Security](https://this.weekinsecurity.com/) | Zack Whittaker | Zack Whittaker's weekly newsletter rounding up the week's security news, with past issues on the site; a paid subscription opens the paywalled articles. | News | Freemium |
+| [Vulnerable U](https://www.vulnu.com/) | Matt Johansen | Matt Johansen's weekly newsletter running through the week's security news, with issues readable on the site; a paid membership adds a private community. | News | Freemium |
+| [Return on Security](https://www.returnonsecurity.com/) | Mike Privette | Mike Privette's weekly newsletter about the security industry as a market, with longer analyses and breakdowns by product category. | News | Free |
+| [Feisty Duck Cryptography and Security Newsletter](https://www.feistyduck.com/newsletter/) | Feisty Duck Limited | Monthly newsletter from Feisty Duck with commentary and news on cryptography, TLS, and PKI; issues can be read on the site. | News | Free |
+| [AWS Security Digest](https://awssecuritydigest.com/) | Plerion | Weekly digest of AWS security changes, from blog posts and CVEs to IAM and API changes, compiled by Plerion; past issues are on the site. | News | Free |
+| [SANS @RISK](https://www.sans.org/newsletters/at-risk) | SANS Institute | Weekly SANS newsletter on new vulnerabilities and the exploits in use against them, with back issues readable on the site. | News | Free |
+| [Executive Offense](https://executiveoffense.beehiiv.com/) | Jason Haddix | Jason Haddix's newsletter on offensive security and security strategy, published about every two weeks, with posts readable on the site. | News | Free |
+| [A Few Thoughts on Cryptographic Engineering](https://blog.cryptographyengineering.com/) | Matthew Green | Blog by Matthew Green, a Johns Hopkins University professor and cryptographer, with long explanatory posts on cryptographic systems and how they fail. | News | Free |
+| [Smashing Security](https://www.smashingsecurity.com/) | Cluley Associates Limited | Weekly podcast in which Graham Cluley and guests discuss cybercrime and hacking stories; Smashing Security PLUS adds bonus episodes and early listening without ads. | News | Freemium |
+| [Defensive Security Podcast](https://defensivesecurity.org/) | Jerry Bell and Andrew Kalat | Podcast in which Jerry Bell and Andrew Kalat go through recent security news stories and draw out lessons for people who defend organizations. | News | Free |
+| [Lock and Code](https://www.malwarebytes.com/blog/category/podcast) | Malwarebytes | Malwarebytes podcast hosted by David Ruiz, with interviews about online scams, surveillance, and privacy. | News | Free |
+| [Critical Thinking - Bug Bounty Podcast](https://www.criticalthinkingpodcast.io/) | Justin Gardner and Joseph Thacker | Technical podcast on bug bounty hunting and security research, hosted by two full-time bounty hunters; a premium Discord tier adds guides and classes. | News | Freemium |
+| [Off The Hook](https://www.2600.com/offthehook/) | 2600 Enterprises, Inc. | Weekly hacker radio show from 2600 magazine, broadcast on WBAI in New York, with recordings of past shows to download by year. | News | Free |
+| [Hacked](https://www.hackedpodcast.com/) | Jordan Bloemen and Scott Francis Winder | Narrative podcast by two hosts telling stories of hacks, online fraud, and cybercrime, with some interview episodes. | News | Free |
+| [Security Cryptography Whatever](https://securitycryptographywhatever.com/) | David Adrian, Deirdre Connolly, and Thomas Ptacek | Podcast in which three hosts and their guests discuss cryptography and computer security from an engineering point of view; episodes have pages on the site. | News | Free |
+| [Open Source Security](https://opensourcesecurity.io/) | Josh Bressers | Josh Bressers's podcast of interviews with people working on the security of open source projects. | News | Free |
+| [CloudSecList](https://cloudseclist.com/) | Marco Lancini | Weekly newsletter of hand-picked cloud security news and research, with past issues readable on the site. | News | Free |
+| [Detection Engineering Weekly](https://www.detectionengineering.net/) | Zack Allen | Zack Allen's newsletter of news and how-to articles on detection engineering. | News | Free |
+| [This Week in 4n6](https://thisweekin4n6.com/) | Phill Moore | Weekly digest, written by Phill Moore, that collects the past week's posts and news from the DFIR community. | News | Free |
+| [Risk and Cybersecurity (Phil Venables)](https://www.philvenables.com/) | Phil Venables | Phil Venables's blog on running security programs and managing risk, written from a long career as a chief information security officer. | News | Free |
+
+Listed here from another domain: CloudSecList ([Cloud and infrastructure](cloud-and-infrastructure.md#provider-security-pages-and-research)), Detection Engineering Weekly ([Detection and response](detection-and-response.md#detection-engineering-and-soc-practice)), This Week in 4n6 ([DFIR and malware analysis](dfir-and-malware-analysis.md#standards-references-and-learning)), Risk and Cybersecurity (Phil Venables) ([GRC and security program](grc-and-security-program.md#building-and-running-the-program)).
 
 ## Communities
 
@@ -63,5 +99,39 @@ Where do practitioners discuss it?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [Infosec Exchange](https://infosec.exchange/) | Infosec Exchange | A Mastodon instance for people who work in or follow information security. | Community | Free |
+| [Hacker News](https://news.ycombinator.com/) | Y Combinator | Y Combinator's site of user-submitted technology links ranked by votes, each with a comment thread; reading needs no account. | Community | Free |
+| [Lobsters: security tag](https://lobste.rs/t/security) | Lobsters | Stories tagged security on Lobsters, a computing-focused link-sharing community with comment threads; reading needs no account. | Community | Free |
+| [Information Security Stack Exchange](https://security.stackexchange.com/) | Stack Exchange Inc | Stack Exchange's question-and-answer site on information security, with questions tagged by topic such as encryption, TLS, authentication, passwords, and web applications. | Community | Free |
+| [Reverse Engineering Stack Exchange](https://reverseengineering.stackexchange.com/) | Stack Exchange Inc | Stack Exchange's question-and-answer site on reverse engineering, with questions tagged by tool and topic such as IDA, disassembly, debugging, binary analysis, and decompilation. | Community | Free |
+| [Cryptography Stack Exchange](https://crypto.stackexchange.com/) | Stack Exchange Inc | Stack Exchange's question-and-answer site on cryptography, with questions tagged by topic such as encryption, hash functions, RSA, AES, elliptic curves, and cryptanalysis. | Community | Free |
+| [oss-security mailing list](https://www.openwall.com/lists/oss-security/) | Openwall | Archive of the oss-security mailing list, hosted by Openwall. | Community | Free |
+| [Full Disclosure mailing list](https://seclists.org/fulldisclosure/) | SecLists.org | Public mailing list for posting and discussing vulnerability details and exploitation; this is its SecLists.org archive, with an RSS feed. | Community | Free |
 
-Of the 31 addresses on this page, 29 were opened and read between 2026-11-25 and 2026-12-10. The 2 marked \* refused every client used for checking, a script and a browser, so each of those entries was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Listed here from another domain: oss-security mailing list ([Vulnerability management](vulnerability-management.md#disclosure-venues-and-research)), Full Disclosure mailing list ([Vulnerability management](vulnerability-management.md#disclosure-venues-and-research)).
+
+## Papers and zines
+
+Where is new research published?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [arXiv: Cryptography and Security (cs.CR)](https://arxiv.org/list/cs.CR/recent) | arXiv | arXiv's listing of recent preprints in its Cryptography and Security category, by submission date, each linked to its abstract and full text. | Reference | Free |
+| [Cryptology ePrint Archive](https://eprint.iacr.org/) | International Association for Cryptologic Research (IACR) | IACR's preprint server for cryptology papers, posted by their authors after a scope check rather than refereeing, with search and a list of recent papers. | Reference | Free |
+| [Paged Out!](https://pagedout.institute/) | Paged Out! Institute | Technical zine in which every article fits on one page, on programming tricks, security, retro computing, and electronics; issues are free PDFs. | News | Free |
+| [2600: The Hacker Quarterly](https://www.2600.com/Magazine/DigitalEditions) | 2600 Enterprises, Inc. | Quarterly hacker magazine sold in print and in digital editions, by subscription or by issue, with annual digests of older volumes. | News | Paid |
+| [USENIX Papers](https://www.usenix.org/publications/proceedings) | USENIX | USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors. | Reference | Free |
+
+Listed here from another domain: USENIX Papers ([Conferences and community events](conferences-and-community-events.md#recorded-talks-and-proceedings)).
+
+## Policy research and incident timelines
+
+Who keeps the long record of incidents and policy?
+
+| Resource | Run by | What it is and when to use it | Kind | Cost |
+|---|---|---|---|---|
+| [Cyber Statecraft Initiative](https://www.atlanticcouncil.org/programs/cyber-statecraft-initiative/) | Atlantic Council | The Atlantic Council's program on cybersecurity policy and geopolitics, publishing reports and issue briefs. | Organization | Free |
+| [Significant Cyber Incidents](https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents) | Center for Strategic and International Studies (CSIS) | CSIS timeline of major cyber incidents since 2006, month by month, covering attacks on governments, defense and technology companies, and costly economic crimes. | Reference | Free |
+| [EuRepoC: European Repository of Cyber Incidents](https://eurepoc.eu/) | European Repository of Cyber Incidents (EuRepoC) | Open database of cyber incidents around the world kept by a European research consortium, with a dashboard, a table view, and pages on threat actors. | Dataset or feed | Free |
+| [Binding Hook](https://bindinghook.com/) | Virtual Routes | Virtual Routes' publication of expert commentary on how digital technology affects security, from cyber conflict to AI and law. | News | Free |
+
+Of the 77 addresses on this page, 75 were opened and read between 2026-11-25 and 2026-12-10. The 2 marked \* refused every client used for checking, a script and a browser, so each of those entries was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

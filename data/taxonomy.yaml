@@ -289,12 +289,14 @@ domains:
   - id: news-and-research
     group: own
     title: "News and research"
-    covers: "Security news sites, commentary, newsletters, podcasts, and communities."
+    covers: "Security news sites, commentary, newsletters, podcasts, communities, research papers and zines, and policy research with incident timelines."
     boundary: "Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains."
     sections:
       - {id: news, title: "News sites", question: "What happened today?"}
       - {id: analysis-and-commentary, title: "Analysis, newsletters, and podcasts", question: "Who explains what it means?"}
       - {id: communities, title: "Communities", question: "Where do practitioners discuss it?"}
+      - {id: papers-and-zines, title: "Papers and zines", question: "Where is new research published?"}
+      - {id: policy-and-incident-timelines, title: "Policy research and incident timelines", question: "Who keeps the long record of incidents and policy?"}
 
   # ---- gear and community
   - id: security-hardware-and-gear
