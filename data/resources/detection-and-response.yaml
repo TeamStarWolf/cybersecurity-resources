@@ -1010,11 +1010,11 @@
   cost: free
   description: "Zack Allen's newsletter of news and how-to articles on detection engineering."
   checked:
-    date: "2026-12-02"
+    date: "2026-12-10"
     status: 200
     final: "https://www.detectionengineering.net/"
     how: script
-  notes: "Hosted on Substack. The archive, read in a browser the same day, showed the newest post dated Nov 25, 2026 and no paid-only posts."
+  notes: "Hosted on Substack. Cost: the about page (https://www.detectionengineering.net/about, requested 2026-12-10) says the newsletter has no paywall and offers a $5 a month subscription as a way to support the author. On the same day the archive page's own data marked its 12 newest posts as open to everyone, the newest dated 2026-12-03, and three older posts, from 2022, 2024, and 2025, opened without a paywall or a sign-in. A paid subscription that adds nothing to read is a donation, so the cost stays free. Subscribing by email takes a form; none was filled."
 
 - id: awesome-detection-engineering
   name: "Awesome Detection Engineering"

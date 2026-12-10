@@ -763,14 +763,14 @@
   publisher: "OpenVPN Inc."
   section: transport-encryption-and-vpns
   kind: tool
-  cost: free
-  description: "Downloads, source code, and documentation for the open-source OpenVPN software, plus the community's forum, meetings, and mailing lists; the company's commercial products are separate."
+  cost: freemium
+  description: "Downloads, source code, and documentation for the open-source OpenVPN software, plus the community's forum, meetings, and mailing lists; the company sells Access Server and CloudConnexa."
   checked:
-    date: "2026-12-02"
+    date: "2026-12-10"
     status: 200
     final: "https://openvpn.net/community/"
     how: script
-  notes: "The page names the company's commercial products, Access Server and CloudConnexa, which this record does not describe. No installer was downloaded."
+  notes: "Cost: the community edition is free to download, and the page says businesses use the company's commercial solutions, Access Server or CloudConnexa. The Access Server page (https://openvpn.net/access-server/, requested 2026-12-10) says it is built on the code of the OpenVPN open source project; its pricing page (https://openvpn.net/access-server/pricing/, requested the same day) lists a free tier of up to 2 connections, a Growth plan priced per connection, and an Enterprise plan with custom pricing. The CloudConnexa page (https://openvpn.net/cloud-vpn/, requested the same day) calls it a cloud-delivered service. The mailing lists are kept on SourceForge: the openvpn-users archive answered a script with 403 and, in a browser on 2026-12-10 UTC, listed messages by month without signing in; the forum (https://forums.openvpn.net/) read the same way that day. No installer was downloaded."
 
 - id: strongswan
   name: "strongSwan"

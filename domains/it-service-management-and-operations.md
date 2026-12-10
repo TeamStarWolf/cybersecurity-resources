@@ -79,7 +79,7 @@ How do I keep track of what we own and how it is set up?
 | [NIST SP 1800-5](https://csrc.nist.gov/pubs/sp/1800/5/final) | NIST | NIST publication of September 2018 on IT asset management for the financial services sector, describing a solution that ties physical and virtual assets together. | Standard | Free |
 | [NIST SP 800-128](https://csrc.nist.gov/pubs/sp/800/128/upd1/final) | NIST | NIST guidelines on managing the configuration of information systems with security in view, published August 2011 and updated in October 2019. | Standard | Free |
 | [The ITAM Review](https://itassetmanagement.net/) | ITAM Review | Independent analysis site on IT asset management, with articles on ITAM tools, audits, careers, and AI. | News | Free |
-| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | Open source application for documenting and modeling a network, from cabling to device configuration, kept as the authoritative record for network automation. | Tool | Free |
+| [NetBox](https://github.com/netbox-community/netbox) | NetBox Community | Open source application for documenting and modeling a network, from cabling to device configuration, to drive automation; NetBox Labs sells hosted and enterprise editions. | Tool | Freemium |
 | [ISO/IEC 19770-1:2017](https://www.iso.org/standard/68531.html) | ISO | ISO's page for ISO/IEC 19770-1:2017, the standard for IT asset management systems, with its abstract, an amendment, a preview, and the document for sale. | Standard | Paid |
 | [endoflife.date](https://endoflife.date/) | endoflife.date project | End-of-life dates and support schedules for hundreds of products, with an API and iCalendar support. | Reference | Free |
 

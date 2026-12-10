@@ -98,7 +98,7 @@ What do I patch in the business and operations software?
 | [Adobe Security Bulletins and Advisories](https://www.adobe.com/trust/security/bulletins-and-advisories.html) | Adobe | Adobe's security bulletins and advisories for its products; those dated earlier than January 2026 remain on HelpX. | Advisory source | Free |
 | [Atlassian Security Advisories & Bulletins](https://www.atlassian.com/trust/security/advisories) | Atlassian | Security advisories and bulletins for Atlassian products, published in the Atlassian Trust Center. | Advisory source | Free |
 | [Jenkins Security Advisories](https://www.jenkins.io/security/advisories/) | Jenkins project | Security advisories for Jenkins and its plugins, with the project's advisory schedule. | Advisory source | Free |
-| [Splunk Security Advisories](https://advisory.splunk.com/) | Splunk | Splunk's advisories, which gather the disclosures and fixes for product versions still under support; a mailing list and RSS feed announce new ones. | Advisory source | Free |
+| [Splunk Security Advisories](https://advisory.splunk.com/) | Splunk | Splunk's advisories, which gather the disclosures and fixes for product versions still under support; an RSS feed announces new ones. | Advisory source | Free |
 | [Okta security advisories](https://trust.okta.com/security-advisories/) | Okta | Okta's security advisories, newest first, with an RSS feed. | Advisory source | Free |
 | [Elastic Security Announcements](https://discuss.elastic.co/c/announcements/security-announcements/31) | Elastic | The category of Elastic's discussion forum where it posts security announcements about the Elastic Stack. | Advisory source | Free |
 | [HashiCorp security updates](https://discuss.hashicorp.com/c/security/52) | HashiCorp | The security category of HashiCorp's discussion forum, where the company posts updates about its products and services; only employees can post. | Advisory source | Free |
@@ -172,4 +172,4 @@ What affects the control systems?
 
 Listed here from another domain: CISA Industrial Control Systems ([Government and CERT alerts](government-and-cert-alerts.md#united-states)), CISA ICS Advisories ([Government and CERT alerts](government-and-cert-alerts.md#united-states)).
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

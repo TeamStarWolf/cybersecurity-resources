@@ -79,12 +79,13 @@
   section: news
   kind: news
   cost: free
-  description: "Security news for enterprise readers, with a CISO section, industry announcements, videos, and daily and weekly email newsletters."
+  description: "Security news for enterprise readers, with a CISO section, industry announcements, and videos."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.helpnetsecurity.com/"
     how: script
+  notes: "The site also sends daily, weekly, and other newsletters by email. Its newsletter page (https://www.helpnetsecurity.com/newsletter/, requested 2026-12-10) offers them through a sign-up form that takes an email address and a confirmation link, and links no archive of past issues, so they are left out of the sentence and the cost. No form was filled."
 
 - id: databreaches-net
   name: "DataBreaches.net"

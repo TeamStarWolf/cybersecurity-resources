@@ -181,4 +181,4 @@ What do I do when a detection turns out to be real?
 
 Listed here from another domain: CISA Stop Ransomware ([Government and CERT alerts](government-and-cert-alerts.md#united-states)), FIRST ([Government and CERT alerts](government-and-cert-alerts.md#coordination-bodies-and-law-enforcement)), The No More Ransom Project ([Government and CERT alerts](government-and-cert-alerts.md#coordination-bodies-and-law-enforcement)), Incident Response Guide (PagerDuty) ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#alerting-and-practice)), Cortex ([Threat intelligence and adversaries](threat-intelligence.md#platforms-and-standards)).
 
-Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
