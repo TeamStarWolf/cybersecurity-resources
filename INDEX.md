@@ -753,7 +753,7 @@
 | [Gapps](https://github.com/bmarsh9/gapps) | bmarsh9 | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
 | [garak](https://github.com/NVIDIA/garak) | NVIDIA | [AI and emerging tech](domains/ai-and-emerging-tech.md#red-teaming-and-evaluation-tools) | Tool | Free |
 | [Gatekeeper](https://open-policy-agent.github.io/gatekeeper/website/) | Open Policy Agent, a CNCF project | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#kubernetes-and-container-security) | Tool | Free |
-| [Gatus](https://github.com/TwiN/gatus) | TwiN | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Free |
+| [Gatus](https://github.com/TwiN/gatus) | TwiN | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Freemium |
 | [GCA Cybersecurity Toolkit](https://gcatoolkit.org/) | Global Cyber Alliance | [GRC and security program](domains/grc-and-security-program.md#building-and-running-the-program) | Reference | Free |
 | [gcloud reference](https://docs.cloud.google.com/sdk/gcloud/reference) | Google | [Cloud platform administration](domains/cloud-platform-administration.md#google-cloud) | Vendor documentation | Free |
 | [GCVE](https://gcve.eu/) | GCVE initiative | [Vulnerability management](domains/vulnerability-management.md#formats-and-exchange-standards) | Standard | Free |
@@ -1307,7 +1307,7 @@
 | [National Online Informative References Program (OLIR)](https://csrc.nist.gov/projects/olir) | NIST | [GRC and security program](domains/grc-and-security-program.md#nist-publications-and-tools) | Online service | Free |
 | [National Software Reference Library (NSRL)](https://www.nist.gov/itl/csd/secure-systems-and-applications/national-software-reference-library-nsrl) | NIST | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Dataset or feed | Free |
 | [National Vulnerability Database (NVD)](https://nvd.nist.gov/) | NIST | [Vulnerability management](domains/vulnerability-management.md#vulnerability-databases) | Dataset or feed | Free |
-| [Nautobot](https://github.com/nautobot/nautobot) | Network to Code | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Free |
+| [Nautobot](https://github.com/nautobot/nautobot) | Network to Code | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
 | [Ncat](https://nmap.org/ncat/) | Nmap Project | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#network-reachability-and-speed) | Tool | Free |
 | [NCC Group Research](https://www.nccgroup.com/research/) | NCC Group | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [ncdu](https://dev.yorhel.nl/ncdu) | Yorhel | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |
@@ -2287,12 +2287,12 @@
 | [Zeek](https://zeek.org/) | The Zeek Project | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
 | [Zeek documentation](https://docs.zeek.org/en/master/) | The Zeek Project | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Vendor documentation | Free |
 | [Zeek Package Browser](https://packages.zeek.org/) | The Zeek Project | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Dataset or feed | Free |
-| [Zensical](https://github.com/zensical/zensical) | Zensical | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Free |
+| [Zensical](https://github.com/zensical/zensical) | Zensical | [IT service management and operations](domains/it-service-management-and-operations.md#knowledge-and-documentation) | Tool | Freemium |
 | [Zero Day Initiative published advisories](https://www.zerodayinitiative.com/advisories/published/) | TrendAI Zero Day Initiative | [Vulnerability management](domains/vulnerability-management.md#disclosure-venues-and-research) | Advisory source | Free |
 | [Zero trust architecture design principles](https://www.ncsc.gov.uk/collection/zero-trust/architecture-design-principles) | NCSC, a part of GCHQ | [Identity and data protection](domains/identity-and-data-protection.md#zero-trust-and-privileged-access) | Reference | Free |
 | [Zero Trust Guidance Center](https://learn.microsoft.com/en-us/security/zero-trust/) | Microsoft | [Identity and data protection](domains/identity-and-data-protection.md#zero-trust-and-privileged-access) | Vendor documentation | Free |
 | [Zircolite](https://github.com/wagga40/Zircolite) | Wagga (wagga40) | [Detection and response](domains/detection-and-response.md#detection-platforms) | Tool | Free |
-| [Znuny](https://www.znuny.org/en) | Znuny GmbH | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Free |
+| [Znuny](https://www.znuny.org/en) | Znuny GmbH | [IT service management and operations](domains/it-service-management-and-operations.md#service-desk-and-ticketing) | Tool | Freemium |
 | [Zonemaster](https://zonemaster.net/en/) | AFNIC and The Swedish Internet Foundation | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#lookup-and-test-tools) | Online service | Free |
 | [ZoomEye](https://www.zoomeye.ai/) | KnownSec Hong Kong | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Freemium |
 | [Zscaler Blog: Security Research](https://www.zscaler.com/blogs?type=security-research) | Zscaler | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |

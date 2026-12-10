@@ -560,14 +560,14 @@
   publisher: "Znuny GmbH"
   section: service-desk-and-ticketing
   kind: tool
-  cost: free
-  description: "Open source service desk and ticketing system, a fork of the ((OTRS)) Community Edition kept up with long-term support releases by Znuny GmbH."
+  cost: freemium
+  description: "Open source service desk and ticketing system, a fork of the ((OTRS)) Community Edition with long-term support releases; Znuny GmbH sells hosting, support, and consulting."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.znuny.org/en"
     how: script
-  notes: "The page listed two long-term support lines that day: 7.5.2, dated 2026-12-09, and 6.5.27, dated 2026-11-25. It calls the software free, and links Znuny's professional services, which are not covered here. Publisher from the footer's copyright line and the imprint (https://www.znuny.org/en/imprint, requested 2026-12-10)."
+  notes: "The page listed two long-term support lines that day: 7.5.2, dated 2026-12-09, and 6.5.27, dated 2026-11-25. Cost: the page calls the software free, and its menu links Znuny's professional services; that page (https://www.znuny.com/services/, requested 2026-12-10) offers support, hosting, consulting, training, and development. Prices were not read. Publisher from the footer's copyright line and the imprint (https://www.znuny.org/en/imprint, requested 2026-12-10)."
 
 - id: otobo
   name: "OTOBO"
@@ -785,14 +785,14 @@
   publisher: "Network to Code"
   section: asset-and-configuration-management
   kind: tool
-  cost: free
-  description: "Open source platform that serves as a network's source of truth and a base for network automation, sponsored and stewarded by Network to Code."
+  cost: freemium
+  description: "Open source platform that serves as a network's source of truth and a base for network automation; Network to Code, its steward, sells commercial editions."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://github.com/nautobot/nautobot"
     how: script
-  notes: "Apache-2.0 per GitHub. Publisher from the README, which says Network to Code is the sponsor and official steward of Nautobot; GitHub names the organization Nautobot. Last commit 2026-12-09."
+  notes: "Apache-2.0 per GitHub. Cost: the README says commercial editions from Network to Code build on the same open source core, and names Nautobot Professional, Nautobot Enterprise, and Nautobot Cloud, a managed SaaS offering; prices were not read. Publisher from the README, which says Network to Code is the sponsor and official steward of Nautobot; GitHub names the organization Nautobot. Last commit 2026-12-09."
 
 - id: nist-sp-1800-5
   name: "NIST SP 1800-5"
@@ -831,13 +831,13 @@
   section: asset-and-configuration-management
   kind: news
   cost: free
-  description: "Independent analysis site on IT asset management, with articles on ITAM tools, audits, careers, and AI, and a newsletter."
+  description: "Independent analysis site on IT asset management, with articles on ITAM tools, audits, careers, and AI."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://itassetmanagement.net/"
     how: script
-  notes: "Publisher from the footer's copyright line. The about page (https://itassetmanagement.net/about-the-itam-review/, requested 2026-12-10), signed by Martin Thompson in January 2026, calls the site his independent work, privately owned, and says it is becoming a separate entity again as the ITAM Forum transitions into the Linux Foundation. The newest article on the home page was dated December 2, 2026. The ITAM Forum's own address, itamforum.org, showed a domain-parking page in a browser on 2026-12-10 and has no record here."
+  notes: "Publisher from the footer's copyright line. The about page (https://itassetmanagement.net/about-the-itam-review/, requested 2026-12-10), signed by Martin Thompson in January 2026, calls the site his independent work, privately owned, and says it is becoming a separate entity again as the ITAM Forum transitions into the Linux Foundation. The newest article on the home page was dated December 2, 2026. The home page also offers a newsletter sign-up; no form was filled, and the newsletter is not part of the cost here. The ITAM Forum's own address, itamforum.org, showed a domain-parking page in a browser on 2026-12-10 and has no record here."
 
 - id: outline
   name: "Outline"
@@ -920,14 +920,14 @@
   publisher: "Zensical"
   section: knowledge-and-documentation
   kind: tool
-  cost: free
-  description: "Static site generator for documentation written in Markdown, from the makers of Material for MkDocs and meant to work with existing MkDocs projects; MIT licensed."
+  cost: freemium
+  description: "Static site generator for Markdown documentation from the makers of Material for MkDocs; MIT licensed, with paid Studio plans and Spark memberships sold alongside."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://github.com/zensical/zensical"
     how: script
-  notes: "MIT per GitHub, which names the organization Zensical. That it works with existing MkDocs projects is from the Material for MkDocs page (https://squidfunk.github.io/mkdocs-material/, requested 2026-12-10). The README also names Zensical Studio, which the project's site (https://zensical.org/studio/license/, requested the same day) calls a commercial product that is not open source, and Zensical Spark, a paid membership; neither is covered here. Last commit 2026-12-08."
+  notes: "MIT per GitHub, which names the organization Zensical. Cost: the generator is free; the README names Zensical Studio and Zensical Spark, and the project's sustainability page (https://zensical.org/about/sustainability/, requested 2026-12-10) says the two add optional commercial value, that neither is required to build or publish a site, and that revenue from them funds the work. The Studio license page (https://zensical.org/studio/license/, requested the same day) calls Studio a commercial product that is not open source, and says the Studio edition is free while Studio Pro and Studio Team add paid automation. The pricing pages gave a script no text, so no price is given here. The Material for MkDocs page (https://squidfunk.github.io/mkdocs-material/, requested the same day) says Zensical is built to work with existing MkDocs projects. Last commit 2026-12-08."
 
 - id: read-the-docs
   name: "Read the Docs"
@@ -1176,7 +1176,7 @@
   section: incident-and-change-practice
   kind: news
   cost: free
-  description: "Weekly newsletter of links with short comments on keeping sites and services available, from outages to human factors, readable on the site or by email."
+  description: "Weekly newsletter of links with short comments on keeping sites and services available, from outages to human factors, with issues readable on the site."
   checked:
     date: "2026-12-10"
     status: 200
@@ -1310,14 +1310,14 @@
   publisher: "TwiN"
   section: on-call-and-status
   kind: tool
-  cost: free
-  description: "Self-hosted health dashboard and status page that checks services over HTTP, ICMP, TCP, or DNS against conditions you set and alerts through tools like Slack."
+  cost: freemium
+  description: "Open source health dashboard and status page that checks services over HTTP, ICMP, TCP, or DNS and sends alerts; its author sells a managed version."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://github.com/TwiN/gatus"
     how: script
-  notes: "Apache-2.0 per GitHub. Publisher: a personal account on GitHub that shows no display name, so the account name stands. The checks and alerting are from the README (https://raw.githubusercontent.com/TwiN/gatus/master/README.md, requested 2026-12-10), which also points to a managed service at gatus.io; that service is not covered here. Last commit 2026-12-02."
+  notes: "Apache-2.0 per GitHub. Publisher: a personal account on GitHub that shows no display name, so the account name stands. The checks and alerting are from the README (https://raw.githubusercontent.com/TwiN/gatus/master/README.md, requested 2026-12-10), which also points to a managed solution at Gatus.io. Cost: the software is free to host yourself; gatus.io gives a script no text, and its pricing page (https://gatus.io/pricing, read in a browser on 2026-12-10 UTC) lists plans from $10 a month, each with a free 7-day trial. Its FAQ (https://gatus.io/faq, read the same way) answers in the first person as the project's author and says that paying funds work on Gatus; the footer's copyright line names Gatus Technologies. Last commit 2026-12-02."
 
 - id: kener
   name: "Kener"
