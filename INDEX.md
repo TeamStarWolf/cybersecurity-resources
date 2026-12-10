@@ -1583,7 +1583,7 @@
 | [Packet Storm Security](https://packetstorm.news/) | Packet Storm Security, LLC | [Vulnerability management](domains/vulnerability-management.md#exploits-and-proof-of-concept) | Dataset or feed | Freemium |
 | [Packetry](https://packetry.readthedocs.io/en/latest/) | Great Scott Gadgets | [Security hardware and gear](domains/security-hardware-and-gear.md#usb-attack-and-test-tools) | Vendor documentation | Free |
 | [Pacu](https://github.com/RhinoSecurityLabs/pacu) | Rhino Security Labs | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
-| [Paged Out!](https://pagedout.institute/) | Paged Out! Institute | [News and research](domains/news-and-research.md#papers-and-zines) | News | Free |
+| [Paged Out!](https://pagedout.institute/) | HexArcana Cybersecurity GmbH | [News and research](domains/news-and-research.md#papers-and-zines) | News | Free |
 | [PagerDuty Postmortem Best Practices](https://docs.pagerduty.com/ops-guides/postmortem-best-practices) | PagerDuty | [IT service management and operations](domains/it-service-management-and-operations.md#incident-and-change-practice) | Reference | Free |
 | [PageSpeed Insights](https://pagespeed.web.dev/) | Google | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#web-and-tls-testers) | Online service | Free |
 | [PAI's Responsible Practices for Synthetic Media](https://syntheticmedia.partnershiponai.org/) | Partnership on AI | [AI and emerging tech](domains/ai-and-emerging-tech.md#synthetic-media-and-provenance) | Standard | Free |

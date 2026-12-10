@@ -555,7 +555,7 @@
     status: 200
     final: "https://www.computerweekly.com/resources/IT-security"
     how: script
-  notes: "The about page (https://www.computerweekly.com/about) says Computer Weekly is part of Informa TechTarget and began as a weekly IT newspaper in 1966; the footer reads TechTarget, Inc. d/b/a Informa TechTarget. Cost: read in the built-in browser on 2026-12-10, one news story (https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026), marked Published: 07 Dec 2026, showed in full, also when opened again; two other news stories showed only their opening lines above a block headed Continue Reading This Article, with a field for a corporate email address and a sign-in link for existing members. A script received the first story's text with no such line. No payment is asked. The items on the section page are dated up to 08 Dec 2026. The site also has a CW+ membership and a Premium Content page (https://www.computerweekly.com/eproducts) of e-zines and handbooks; the sentence does not name them."
+  notes: "The about page (https://www.computerweekly.com/about) says Computer Weekly is part of Informa TechTarget and began as a weekly IT newspaper in 1966; the footer reads TechTarget, Inc. d/b/a Informa TechTarget. Cost: read in the built-in browser on 2026-12-10, one news story (https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026), marked Published: 07 Dec 2026, showed in full, also when opened again; two other news stories showed only their opening lines above a block headed Continue Reading This Article, with a field for a corporate email address and a sign-in link for existing members. A script received the first story's text with no such line; that page's source marks the story body as not free to access and allows one page per reader, which fits what the browser showed. No payment is asked. The items on the section page are dated up to 08 Dec 2026. The site also has a CW+ membership and a Premium Content page (https://www.computerweekly.com/eproducts) of e-zines and handbooks; the sentence does not name them."
 
 - id: nextgov-cybersecurity
   name: "Nextgov/FCW: Cybersecurity"
@@ -570,7 +570,7 @@
     status: 200
     final: "https://www.nextgov.com/cybersecurity/"
     how: script
-  notes: "The about page (https://www.nextgov.com/about/) says Nextgov/FCW is owned by GovExec and that FCW began as a print weekly in 1987. Cost: no pricing page was found; a story (https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/), dated December 2, 2026, gave a script its text with no sign-up line in it on 2026-12-10. The newest story on the section page is dated December 9, 2026. The newsletter is by a registration form, which the sentence does not name."
+  notes: "The about page (https://www.nextgov.com/about/) says Nextgov/FCW is owned by GovExec and that FCW began as a print weekly in 1987; the same page's copyright line names Government Media Executive Group LLC. Cost: no pricing page was found; a story (https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/), dated December 2, 2026, gave a script its text with no sign-up line in it on 2026-12-10. The newest story on the section page is dated December 9, 2026. The newsletter is by a registration form, which the sentence does not name."
 
 - id: lwn-security
   name: "LWN.net Security"
@@ -660,7 +660,7 @@
     status: 200
     final: "https://www.returnonsecurity.com/"
     how: script
-  notes: "Cost: the about page (https://www.returnonsecurity.com/about) says Return on Security is free to read, thanks to sponsors, with no paywalls or gated content, and offers a membership as a way to support it. The same page names Mike Privette as the person behind it and lists long-form industry analyses, deep dives, and category breakdowns. The weekly issue Security, Funded #273 (https://www.returnonsecurity.com/p/security-funded-273), signed Mike Privette and dated Dec 7, 2026, gave a script its text with no sign-up line in it on 2026-12-10; a longer analysis featured on the front page is dated Sep 11, 2026. The Get the Briefing form is for email delivery, which the sentence does not name. The menu links The Signal (https://signal.returnonsecurity.com/), the same publisher's market-intelligence site on security funding and acquisitions, a different product whose terms were not read."
+  notes: "Cost: the about page (https://www.returnonsecurity.com/about) says Return on Security is free to read, thanks to sponsors, with no paywalls or gated content, and offers a membership as a way to support it. The same page names Mike Privette as the person behind it and lists long-form industry analyses, deep dives, and category breakdowns. The weekly issue Security, Funded #273 (https://www.returnonsecurity.com/p/security-funded-273), signed Mike Privette and dated Dec 7, 2026, gave a script its text with no sign-up line in it on 2026-12-10; a longer analysis featured on the front page is dated Sep 11, 2026. The Get the Briefing form is for email delivery, which the sentence does not name. The menu links The Signal (https://signal.returnonsecurity.com/), the same publisher's market-intelligence site on security funding and acquisitions; its front page names a free plan and a Pro tier that includes market overviews and investor portfolios. It is a data site and a different product, which the sentence does not name."
 
 - id: feisty-duck-newsletter
   name: "Feisty Duck Cryptography and Security Newsletter"
@@ -714,13 +714,13 @@
   section: analysis-and-commentary
   kind: news
   cost: free
-  description: "Jason Haddix's newsletter on offensive security and security strategy, published about every two weeks, with posts readable on the site."
+  description: "Jason Haddix's newsletter on offensive security and security strategy, with posts readable on the site."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://executiveoffense.beehiiv.com/"
     how: script
-  notes: "Every post listed on the front page carries Jason Haddix's byline; the newest five are dated Dec 05, Nov 20, Nov 06, Oct 22, and Oct 09, 2026. Cost: a post (https://executiveoffense.beehiiv.com/p/team-arcanum) opened in full without an account on 2026-12-10. The subscribe form is for email delivery, which the sentence does not name. The footer credits Executive Offense and says the site is powered by beehiiv."
+  notes: "Every post listed on the front page carries Jason Haddix's byline; the newest five are dated Dec 05, Nov 20, Nov 06, Oct 22, and Oct 09, 2026. The page states no schedule, so the sentence gives none. Cost: a post (https://executiveoffense.beehiiv.com/p/team-arcanum) opened in full without an account on 2026-12-10. The subscribe form is for email delivery, which the sentence does not name. The footer credits Executive Offense and says the site is powered by beehiiv."
 
 - id: cryptography-engineering
   name: "A Few Thoughts on Cryptographic Engineering"
@@ -750,7 +750,7 @@
     status: 200
     final: "https://www.smashingsecurity.com/"
     how: script
-  notes: "The footer credits Cluley Associates Limited. Cost: the front page offers listening for free and, through Smashing Security PLUS, listening early and ad-free; the episodes page (https://www.smashingsecurity.com/episodes/) lists a preview marked as a PLUS bonus. The PLUS page sent a scripted request on to Patreon, which refused it, so no price was read. The hosts page (https://www.smashingsecurity.com/people/) lists Graham Cluley as host from 2016 to the present, two former hosts, and everyone else as guests. The newest episode on the episodes page is dated December 10, 2026, with Graham Cluley and a guest, Paul Ducklin, named."
+  notes: "The footer credits Cluley Associates Limited. Cost: the front page offers listening for free and, through Smashing Security PLUS, listening early and ad-free; the episodes page (https://www.smashingsecurity.com/episodes/) lists a preview marked as a PLUS bonus. The front page calls PLUS an ad-free premium feed for supporters. The PLUS page sent a scripted request on to Patreon, which refused it, so no price was read. The hosts page (https://www.smashingsecurity.com/people/) lists Graham Cluley as host from 2016 to the present, two former hosts, and everyone else as guests. The newest episode on the episodes page is dated December 10, 2026, with Graham Cluley and a guest, Paul Ducklin, named."
 
 - id: defensive-security-podcast
   name: "Defensive Security Podcast"
@@ -939,13 +939,13 @@
   section: papers-and-zines
   kind: reference
   cost: free
-  description: "arXiv's listing of recent preprints in its Cryptography and Security category, by submission date, each linked to its abstract and full text."
+  description: "arXiv's listing of recent preprints in its Cryptography and Security category, grouped by day, each linked to its abstract and full text."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://arxiv.org/list/cs.CR/recent"
     how: script
-  notes: "The listing is headed Authors and titles for recent submissions and showed entries for Thu, 10 Dec 2026. The about page (https://info.arxiv.org/about) says that after decades of partnership with Cornell University, arXiv is establishing itself as an independent nonprofit organization. Cost: the listing opened without an account; no paper file was downloaded."
+  notes: "The listing is headed Authors and titles for recent submissions and showed entries for Thu, 10 Dec 2026. The day headings are listing days: the first entry under that heading (https://arxiv.org/abs/2612.15483) reads Submitted on 9 Dec 2026. The about page (https://info.arxiv.org/about) says that after decades of partnership with Cornell University, arXiv is establishing itself as an independent nonprofit organization. Cost: the listing opened without an account; no paper file was downloaded."
 
 - id: iacr-eprint
   name: "Cryptology ePrint Archive"
@@ -965,7 +965,7 @@
 - id: paged-out
   name: "Paged Out!"
   url: "https://pagedout.institute/"
-  publisher: "Paged Out! Institute"
+  publisher: "HexArcana Cybersecurity GmbH"
   section: papers-and-zines
   kind: news
   cost: free
@@ -975,7 +975,7 @@
     status: 200
     final: "https://pagedout.institute/"
     how: script
-  notes: "The about page (https://pagedout.institute/?page=about.php) says the project was created by Gynvael Coldwind with others helping, and that issues will always be free to download, share and print. The front page credits Paged Out! Institute, marks Issue #9 as Jul'26, and gave 30 September 2026 as the submission deadline for Issue #10. Printed copies are sold through a bookseller and the page asks for support on Patreon; the sentence names neither. No PDF was downloaded."
+  notes: "The about page (https://pagedout.institute/?page=about.php) says the project was created by Gynvael Coldwind with others helping, and that issues will always be free to download, share and print. The same page says that, as of August'23, Paged Out! is managed by HexArcana Cybersecurity GmbH, and that Paged Out! Institute, the name in the footer, is what the team behind the magazine is called. The front page marks Issue #9 as Jul'26, and gave 30 September 2026 as the submission deadline for Issue #10. Printed copies are sold through a bookseller and the page asks for support on Patreon; the sentence names neither. No PDF was downloaded."
 
 - id: hacker-quarterly-2600
   name: "2600: The Hacker Quarterly"
@@ -1014,13 +1014,13 @@
   section: policy-and-incident-timelines
   kind: reference
   cost: free
-  description: "CSIS timeline of major cyber incidents since 2006, month by month, covering attacks on governments, defense and technology companies, and costly economic crimes."
+  description: "CSIS's running list of notable cyber incidents since 2006, each a short paragraph labelled with its month, newest first, kept by the Strategic Technologies Program."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents"
     how: script
-  notes: "The page says the timeline records incidents since 2006 and includes economic crimes with losses of more than a million dollars. The newest entries on 2026-12-10 were headed October 2026. The page offers the list as a download, which was not started. The footer credits the Center for Strategic & International Studies. Cost: the page opened without an account."
+  notes: "The page says the timeline records incidents since 2006, focuses on attacks on government agencies and on defense and high tech companies, and includes economic crimes with losses of more than a million dollars; its title places it under the Strategic Technologies Program. The newest entries on 2026-12-10 were headed October 2026. The page offers the list as a download, which was not started. The footer credits the Center for Strategic & International Studies. Cost: the page opened without an account."
 
 - id: eurepoc
   name: "EuRepoC: European Repository of Cyber Incidents"
@@ -1035,7 +1035,7 @@
     status: 200
     final: "https://eurepoc.eu/"
     how: script
-  notes: "The about page (https://eurepoc.eu/about-us/) calls EuRepoC an independent research consortium launched in November 2022, lists Heidelberg University and the German Institute for International and Security Affairs (SWP) among its members, and names the German Federal Foreign Office and the Danish Foreign Ministry as major funders. The front page calls the database open-access and updated daily. Cost: the front page opened without an account. Read in the built-in browser on 2026-12-10, the table view page (https://eurepoc.eu/table-view/) showed its filters and the incident table, and the dashboard page (https://eurepoc.eu/dashboard/) showed its figures, each in an embedded frame and with no sign-in asked. A script receives only the page around the frame."
+  notes: "The about page (https://eurepoc.eu/about-us/) calls EuRepoC an independent research consortium launched in November 2022, lists Heidelberg University and the German Institute for International and Security Affairs (SWP) among its members, and names the German Federal Foreign Office and the Danish Foreign Ministry as major funders. The legal notice (https://eurepoc.eu/legal-notice/) says the website is published by Heidelberg University; the publisher field names the consortium, as the about page does. The front page calls the database open-access and updated daily. Cost: the front page opened without an account. Read in the built-in browser on 2026-12-10, the table view page (https://eurepoc.eu/table-view/) showed its filters and the incident table, and the dashboard page (https://eurepoc.eu/dashboard/) showed its figures, each in an embedded frame and with no sign-in asked. A script receives only the page around the frame."
 
 - id: binding-hook
   name: "Binding Hook"

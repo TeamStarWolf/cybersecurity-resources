@@ -75,7 +75,7 @@ Who explains what it means?
 | [Feisty Duck Cryptography and Security Newsletter](https://www.feistyduck.com/newsletter/) | Feisty Duck Limited | Monthly newsletter from Feisty Duck with commentary and news on cryptography, TLS, and PKI; issues can be read on the site. | News | Free |
 | [AWS Security Digest](https://awssecuritydigest.com/) | Plerion | Weekly digest of AWS security changes, from blog posts and CVEs to IAM and API changes, compiled by Plerion; past issues are on the site. | News | Free |
 | [SANS @RISK](https://www.sans.org/newsletters/at-risk) | SANS Institute | Weekly SANS newsletter on new vulnerabilities and the exploits in use against them, with back issues readable on the site. | News | Free |
-| [Executive Offense](https://executiveoffense.beehiiv.com/) | Jason Haddix | Jason Haddix's newsletter on offensive security and security strategy, published about every two weeks, with posts readable on the site. | News | Free |
+| [Executive Offense](https://executiveoffense.beehiiv.com/) | Jason Haddix | Jason Haddix's newsletter on offensive security and security strategy, with posts readable on the site. | News | Free |
 | [A Few Thoughts on Cryptographic Engineering](https://blog.cryptographyengineering.com/) | Matthew Green | Blog by Matthew Green, a Johns Hopkins University professor and cryptographer, with long explanatory posts on cryptographic systems and how they fail. | News | Free |
 | [Smashing Security](https://www.smashingsecurity.com/) | Cluley Associates Limited | Weekly podcast in which Graham Cluley and guests discuss cybercrime and hacking stories; Smashing Security PLUS adds bonus episodes and early listening without ads. | News | Freemium |
 | [Defensive Security Podcast](https://defensivesecurity.org/) | Jerry Bell and Andrew Kalat | Podcast in which Jerry Bell and Andrew Kalat go through recent security news stories and draw out lessons for people who defend organizations. | News | Free |
@@ -115,9 +115,9 @@ Where is new research published?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [arXiv: Cryptography and Security (cs.CR)](https://arxiv.org/list/cs.CR/recent) | arXiv | arXiv's listing of recent preprints in its Cryptography and Security category, by submission date, each linked to its abstract and full text. | Reference | Free |
+| [arXiv: Cryptography and Security (cs.CR)](https://arxiv.org/list/cs.CR/recent) | arXiv | arXiv's listing of recent preprints in its Cryptography and Security category, grouped by day, each linked to its abstract and full text. | Reference | Free |
 | [Cryptology ePrint Archive](https://eprint.iacr.org/) | International Association for Cryptologic Research (IACR) | IACR's preprint server for cryptology papers, posted by their authors after a scope check rather than refereeing, with search and a list of recent papers. | Reference | Free |
-| [Paged Out!](https://pagedout.institute/) | Paged Out! Institute | Technical zine in which every article fits on one page, on programming tricks, security, retro computing, and electronics; issues are free PDFs. | News | Free |
+| [Paged Out!](https://pagedout.institute/) | HexArcana Cybersecurity GmbH | Technical zine in which every article fits on one page, on programming tricks, security, retro computing, and electronics; issues are free PDFs. | News | Free |
 | [2600: The Hacker Quarterly](https://www.2600.com/Magazine/DigitalEditions) | 2600 Enterprises, Inc. | Quarterly hacker magazine sold in print and in digital editions, by subscription or by issue, with annual digests of older volumes. | News | Paid |
 | [USENIX Papers](https://www.usenix.org/publications/proceedings) | USENIX | USENIX's searchable list of papers presented at its conferences and workshops, each shown with its conference, title, and authors. | Reference | Free |
 
@@ -130,7 +130,7 @@ Who keeps the long record of incidents and policy?
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
 | [Cyber Statecraft Initiative](https://www.atlanticcouncil.org/programs/cyber-statecraft-initiative/) | Atlantic Council | The Atlantic Council's program on cybersecurity policy and geopolitics, publishing reports and issue briefs. | Organization | Free |
-| [Significant Cyber Incidents](https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents) | Center for Strategic and International Studies (CSIS) | CSIS timeline of major cyber incidents since 2006, month by month, covering attacks on governments, defense and technology companies, and costly economic crimes. | Reference | Free |
+| [Significant Cyber Incidents](https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents) | Center for Strategic and International Studies (CSIS) | CSIS's running list of notable cyber incidents since 2006, each a short paragraph labelled with its month, newest first, kept by the Strategic Technologies Program. | Reference | Free |
 | [EuRepoC: European Repository of Cyber Incidents](https://eurepoc.eu/) | European Repository of Cyber Incidents (EuRepoC) | Open database of cyber incidents around the world kept by a European research consortium, with a dashboard, a table view, and pages on threat actors. | Dataset or feed | Free |
 | [Binding Hook](https://bindinghook.com/) | Virtual Routes | Virtual Routes' publication of expert commentary on how digital technology affects security, from cyber conflict to AI and law. | News | Free |
 
