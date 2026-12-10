@@ -111,6 +111,7 @@
   url: "https://github.com/louislam/uptime-kuma"
   publisher: "Louis Lam (louislam)"
   section: metrics-and-monitoring-systems
+  also_in: [it-service-management-and-operations/on-call-and-status]
   kind: tool
   cost: free
   description: "Self-hosted monitoring tool that checks uptime over HTTP, TCP, ping, DNS, and other monitor types and sends notifications through many services; with a live demo."
@@ -510,6 +511,7 @@
   url: "https://sre.google/sre-book/table-of-contents/"
   publisher: "Google"
   section: alerting-and-practice
+  also_in: [it-service-management-and-operations/incident-and-change-practice]
   kind: reference
   cost: free
   description: "Table of contents of Google's book Site Reliability Engineering, readable online: principles such as service level objectives, eliminating toil, and monitoring distributed systems, then practices."
@@ -525,6 +527,7 @@
   url: "https://sre.google/workbook/table-of-contents/"
   publisher: "Google"
   section: alerting-and-practice
+  also_in: [it-service-management-and-operations/incident-and-change-practice]
   kind: reference
   cost: free
   description: "Table of contents of Google's Site Reliability Workbook, readable online: implementing SLOs, monitoring, alerting on SLOs, on-call, incident response, and postmortem culture."
@@ -540,7 +543,7 @@
   url: "https://docs.pagerduty.com/ops-guides/incident-response-guide"
   publisher: "PagerDuty"
   section: alerting-and-practice
-  also_in: [detection-and-response/incident-response]
+  also_in: [detection-and-response/incident-response, it-service-management-and-operations/incident-and-change-practice]
   kind: reference
   cost: free
   description: "PagerDuty's public version of its internal incident response process: being on call, crisis response, training, and what to do before, during, and after an incident."

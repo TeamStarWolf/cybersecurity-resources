@@ -368,3 +368,7 @@ entries:
     only: ci
     reason: "GitHub-hosted runners do not trust the site's certificate chain (unknown issuer, on two runs in a row); the page opens in a browser, and scripts/check_links.py reaches it."
     opened: "2026-12-02"
+  - url: "https://www.peoplecert.org/Frameworks-Professionals/ITIL-framework"
+    match: exact
+    reason: "Answered 200 to scripted requests at first, then 403 to every automated client, on two runs of scripts/check_links.py the same day; opens in a browser."
+    opened: "2026-12-10"

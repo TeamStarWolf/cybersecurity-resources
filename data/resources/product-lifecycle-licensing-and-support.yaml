@@ -690,6 +690,7 @@
   url: "https://www.iso.org/standard/68531.html"
   publisher: "ISO"
   section: licensing-references
+  also_in: [it-service-management-and-operations/asset-and-configuration-management]
   kind: standard
   cost: paid
   description: "ISO's page for ISO/IEC 19770-1:2017, the standard for IT asset management systems, with its abstract, an amendment, a preview, and the document for sale."

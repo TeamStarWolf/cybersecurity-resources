@@ -557,6 +557,7 @@
   url: "https://github.com/netbox-community/netbox"
   publisher: "NetBox Community"
   section: lookup-and-diagnostic-tools
+  also_in: [it-service-management-and-operations/asset-and-configuration-management]
   kind: tool
   cost: free
   description: "Open source application for documenting and modeling a network, from cabling to device configuration, kept as the authoritative record for network automation."

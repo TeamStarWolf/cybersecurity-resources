@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 2095 resources in 34 domains. 2089 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 2157 resources in 34 domains. 2151 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -44,6 +44,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | Check whether a Windows update or a Microsoft service has a known problem | [Microsoft 365 and Windows administration: Release health, updates, and roadmap](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) |
 | Run a directory or debug a sign-in | [Identity and directory services administration](domains/identity-and-directory-administration.md) |
 | Deploy, manage, and patch devices | [Endpoint and device management](domains/endpoint-and-device-management.md) |
+| Run a help desk, track IT assets, or write up an incident | [IT service management and operations](domains/it-service-management-and-operations.md) |
 <!-- start-here:end -->
 
 ## What's inside
@@ -97,7 +98,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Automation and scripting](domains/automation-and-scripting.md) | PowerShell, shell, Python, and infrastructure as code: language references, module galleries, and configuration management documentation. | 46 |
 | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md) | Metrics, logs, traces, and alerting for infrastructure and applications. | 39 |
 | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md) | Backup products and practices, disaster recovery planning, and resilience guidance. | 35 |
-| [IT service management and operations](domains/it-service-management-and-operations.md) | Service desks, change and incident management, asset management, and the frameworks that describe them. | 29 |
+| [IT service management and operations](domains/it-service-management-and-operations.md) | Service desks, asset and configuration management, documentation, incident and change practice, on-call and status pages, and the frameworks that describe them. | 91 |
 | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md) | Mail flow and authentication (SPF, DKIM, DMARC), DNS operations and lookup tools, and collaboration platforms. | 48 |
 | [Databases and data platforms](domains/databases-and-data-platforms.md) | Relational and non-relational database engines and data platforms: documentation, tuning references, and administration tools. | 43 |
 | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md) | Vendor lifecycle and end-of-support pages, licensing references, and support portals. | 60 |
@@ -209,7 +210,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 82 entries, 26 of which apply to the CI check alone. Together they cover 87 of the 2099 addresses the catalog publishes (4.1%). The validator fails if that share passes 10%.
+The ignore list holds 83 entries, 26 of which apply to the CI check alone. Together they cover 88 of the 2161 addresses the catalog publishes (4.1%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.

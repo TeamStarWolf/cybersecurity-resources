@@ -138,6 +138,7 @@
   url: "https://www.isaca.org/resources/cobit"
   publisher: "ISACA"
   section: frameworks-and-controls
+  also_in: [it-service-management-and-operations/frameworks-and-standards]
   kind: standard
   cost: freemium
   description: "ISACA's framework for governing enterprise IT; version 7 comes as a digital platform, free at its basic level, with paid premium and bundle access."
