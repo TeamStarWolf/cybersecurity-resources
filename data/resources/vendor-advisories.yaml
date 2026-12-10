@@ -683,13 +683,13 @@
   section: network-and-security-vendors
   kind: advisories
   cost: free
-  description: "Security advisories from Arista's PSIRT, with RSS, CSAF, and email subscriptions."
+  description: "Security advisories from Arista's PSIRT, with RSS and CSAF feeds."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.arista.com/en/support/advisories-notices"
     how: browser
-  notes: "Answers 406 to a plain HTTP client; opened in a browser."
+  notes: "Answers 406 to a plain HTTP client; opened in a browser. The page also links an email subscription, which opened Arista's sign-in page in a browser on 2026-12-10 UTC and so needs an account; it is left out of the sentence and the cost. No account was made."
 
 - id: zyxel-security-advisories
   name: "Zyxel Security Advisories"
@@ -770,12 +770,13 @@
   section: network-and-security-vendors
   kind: advisories
   cost: free
-  description: "QNAP's current advisories, with how to report a flaw to the company, a FAQ, and a subscription for new advisories."
+  description: "QNAP's current advisories, with how to report a flaw to the company, a FAQ, and an RSS feed."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.qnap.com/en/security-advisories"
     how: script
+  notes: "The page also offers a subscription to security advisories news by email, through a form that sends a confirmation link to the address given; it is left out of the sentence and the cost, and no form was filled. The feed the page links (https://www.qnap.com/en/security-advisory/feed) answered 200 as RSS on 2026-12-10."
 
 - id: openvpn-security-advisories
   name: "OpenVPN Security Advisories"
@@ -1356,13 +1357,13 @@
   section: ics-and-ot-vendors
   kind: advisories
   cost: free
-  description: "Rockwell Automation's security advisories for validated vulnerabilities, with an RSS feed and alert sign-up."
+  description: "Rockwell Automation's security advisories for validated vulnerabilities, with an RSS feed."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.rockwellautomation.com/en-us/trust-center/security-advisories.html"
     how: browser
-  notes: "Answers 403 to a plain HTTP client; opened in a browser."
+  notes: "Answers 403 to a plain HTTP client; opened in a browser. The page's link to sign up for alerts opened Rockwell Automation's sign-in page in a browser on 2026-12-10 UTC and so needs an account; it is left out of the sentence and the cost. No account was made."
 
 - id: abb-cyber-security-alerts
   name: "ABB cyber security alerts and notifications"
@@ -1427,12 +1428,13 @@
   section: ics-and-ot-vendors
   kind: advisories
   cost: free
-  description: "Hitachi Energy's cybersecurity advisories and notices for its products, with the vulnerability handling policy, a subscription, and its PGP key."
+  description: "Hitachi Energy's cybersecurity advisories and notices for its products, with the vulnerability handling policy and its PGP key."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-10"
     status: 200
     final: "https://www.hitachienergy.com/us/en/products-and-solutions/cybersecurity/alerts-and-notifications"
     how: script
+  notes: "The page also links a subscription to its alerts and notifications: a form (https://www.hitachienergy.com/us/en/products-and-solutions/cybersecurity/alerts-and-notifications/subscribe, read in a browser on 2026-12-10 UTC) that asks for an email address; it is left out of the sentence and the cost, and no form was filled. The page links no feed."
 
 - id: bosch-psirt-advisories
   name: "Bosch PSIRT Security Advisories"
