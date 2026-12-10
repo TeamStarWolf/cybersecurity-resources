@@ -139,7 +139,7 @@ Who publishes original threat research?
 | [Datadog Security Labs](https://securitylabs.datadoghq.com/) | Datadog | Security research and tooling that Datadog publishes for the community. | Research blog | Free |
 | [Netskope Threat Research](https://www.netskope.com/the-lens/threat-research) | Netskope | Articles and sector reports from Netskope Threat Labs, for example on malware loaders, phishing kits, and web skimmers. | Research blog | Free |
 | [Binarly Blog](https://www.binarly.io/blog) | Binarly | Binarly's research posts on flaws in boot and device firmware, such as U-Boot and UEFI, plus container and binary analysis and product news. | Research blog | Free |
-| [DomainTools Investigations](https://dti.domaintools.com/) | DomainTools | Research from DomainTools Investigations: intelligence assessments of campaigns and their infrastructure, with a newsletter and a podcast. | Research blog | Free |
+| [DomainTools Investigations](https://dti.domaintools.com/) | DomainTools | Research from DomainTools Investigations: intelligence assessments of campaigns and their infrastructure, with newsletter editions published on the site. | Research blog | Free |
 
 ## Recurring threat reports
 
@@ -173,4 +173,4 @@ Where do I store and exchange intelligence?
 | [Traffic Light Protocol (TLP)](https://www.first.org/tlp/) | FIRST | FIRST's Traffic Light Protocol standard, with definitions and usage guidance; the page gives version 2.0 as current. | Standard | Free |
 | [Cortex](https://github.com/TheHive-Project/Cortex) | TheHive Project | Analysis and response engine: analysts send in observables, singly or in bulk, and its analyzers examine them; works with TheHive and MISP. | Tool | Free |
 
-Of the 112 addresses on this page, 111 were opened and read on 2026-11-25. The one marked \* refused every client used for checking, a script and a browser, so that entry was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Of the 112 addresses on this page, 111 were opened and read between 2026-11-25 and 2026-12-10. The one marked \* refused every client used for checking, a script and a browser, so that entry was written from another page of the same publisher: its feed, its documentation, its vendor site, or its repository. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

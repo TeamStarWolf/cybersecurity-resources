@@ -17,7 +17,7 @@
 | [11 Strategies of a World-Class Cybersecurity Operations Center](https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center) | MITRE | [Detection and response](domains/detection-and-response.md#detection-engineering-and-soc-practice) | Reference | Free |
 | [13Cubed training](https://training.13cubed.com/) | 13Cubed Studios LLC | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#standards-references-and-learning) | Training or lab | Paid |
 | [2600 Meetings](https://www.2600.com/meetings) | 2600 Enterprises, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
-| [389 Directory Server](https://www.port389.org/) | Red Hat | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Free |
+| [389 Directory Server](https://www.port389.org/) | Red Hat | [Identity and directory services administration](domains/identity-and-directory-administration.md#other-directories-and-identity-providers) | Tool | Freemium |
 | [404 Media](https://www.404media.co/) | 404 Media | [News and research](domains/news-and-research.md#news-sites) | News | Freemium |
 | [44CON](https://44con.com/) | Sense/Net Ltd | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [47 CFR Part 15: Radio Frequency Devices](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15) | Office of the Federal Register | [Security hardware and gear](domains/security-hardware-and-gear.md#software-defined-radio) | Standard | Free |

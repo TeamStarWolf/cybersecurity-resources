@@ -49,7 +49,7 @@ What about the other identity systems?
 | [Keycloak](https://www.keycloak.org/) | Keycloak, a CNCF project | Open source server for identity management: single sign-on, identity brokering, social login, user federation with LDAP or Active Directory, and authorization services. | Tool | Free |
 | [FreeIPA](https://www.freeipa.org/) | FreeIPA | Open source identity, policy, and audit system for managing Linux users and hosts. | Tool | Free |
 | [OpenLDAP](https://www.openldap.org/) | OpenLDAP Foundation | Home of the community-developed OpenLDAP software, with its documentation. | Tool | Free |
-| [389 Directory Server](https://www.port389.org/) | Red Hat | LDAP directory server for Linux, developed in the open, with documentation, release notes, and mailing lists on this site. | Tool | Free |
+| [389 Directory Server](https://www.port389.org/) | Red Hat | Open source LDAP directory server for Linux, with documentation, release notes, and mailing lists; Red Hat sells a subscription version, Red Hat Directory Server. | Tool | Freemium |
 | [Authelia](https://www.authelia.com/) | Authelia | Open source server for authentication and authorization that is certified as an OpenID Connect provider. | Tool | Free |
 | [authentik](https://goauthentik.io/) | Authentik Security | Identity provider that you host yourself, with an open source core and paid enterprise plans. | Tool | Freemium |
 
@@ -79,4 +79,4 @@ What do I debug a sign-in with?
 | [jwt.io](https://www.jwt.io/) | Okta | Debugger for decoding, verifying, and generating JSON Web Tokens. | Online service | Free |
 | [OneLogin SAML online tools](https://developers.onelogin.com/docs/saml/online-tools/) | OneLogin | Browser tools for SAML work: decode and validate requests and responses, build metadata, format certificates, and generate a self-signed certificate. | Online service | Free |
 
-Every address on this page was opened and read on 2026-11-25. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
