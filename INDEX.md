@@ -2127,7 +2127,7 @@
 | [UnpacMe](https://www.unpac.me/) | OpenAnalysis Inc | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#sandboxes-and-sample-analysis) | Online service | Freemium |
 | [The Update Framework (TUF)](https://theupdateframework.io/) | TUF Authors | [Application and supply chain security](domains/application-and-supply-chain.md#supply-chain-frameworks-and-specifications) | Standard | Free |
 | [Update history for Microsoft 365 Apps (listed by date)](https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date) | Microsoft | [Microsoft 365 and Windows administration](domains/microsoft-365-and-windows-administration.md#release-health-updates-and-roadmap) | Reference | Free |
-| [Upptime](https://upptime.js.org/) | Koj | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Free |
+| [Upptime](https://upptime.js.org/) | Koj | [IT service management and operations](domains/it-service-management-and-operations.md#on-call-and-status-pages) | Tool | Free with account |
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Louis Lam (louislam) | [Monitoring, logging, and observability](domains/monitoring-logging-and-observability.md#metrics-and-monitoring-systems) | Tool | Free |
 | [UrBackup](https://www.urbackup.org/) | Martin Raiber | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Freemium |
 | [URLhaus](https://urlhaus.abuse.ch/) | abuse.ch and Spamhaus | [Threat intelligence and adversaries](domains/threat-intelligence.md#indicator-lookup-and-sharing) | Dataset or feed | Free with account |

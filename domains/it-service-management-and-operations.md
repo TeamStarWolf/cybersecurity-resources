@@ -153,7 +153,7 @@ Who gets paged, and how do we tell people what is happening?
 |---|---|---|---|---|
 | [GoAlert](https://github.com/target/goalert) | Target | Target's open source tool for on-call schedules, automatic escalation, and alert notifications by SMS or voice call, distributed as one binary and as container images. | Tool | Free |
 | [Cachet](https://cachethq.io/) | Alt Three Services Limited | Self-hosted, open source software for publishing a status page that tells customers about downtime and incidents; free, and funded by sponsors. | Tool | Free |
-| [Upptime](https://upptime.js.org/) | Koj | Open source uptime monitoring and status page that run from a GitHub repository, with Actions checking sites on a schedule and keeping response-time history. | Tool | Free |
+| [Upptime](https://upptime.js.org/) | Koj | Open source uptime monitoring and status page that run from a GitHub repository, with Actions checking sites on a schedule and keeping response-time history. | Tool | Free with account |
 | [cState](https://github.com/cstate/cstate) | cState | Open source static status page generated with Hugo, needing no server-side code, with a read-only API, badges, and support for very old browsers; MIT licensed. | Tool | Free |
 | [OneUptime](https://oneuptime.com/) | HackerBay, Inc. | Open source platform combining status pages, monitoring, on-call alerting, incident management, and observability; free plan on the hosted service, with paid plans, or self-hosted. | Tool | Freemium |
 | [Keep](https://www.keephq.dev/) | Keep | Open source AIOps platform that gathers alerts from monitoring tools into one view, groups them, and automates responses with YAML workflows; paid hosted plans exist. | Tool | Freemium |

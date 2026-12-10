@@ -1250,14 +1250,14 @@
   publisher: "Koj"
   section: on-call-and-status
   kind: tool
-  cost: free
+  cost: free-with-account
   description: "Open source uptime monitoring and status page that run from a GitHub repository, with Actions checking sites on a schedule and keeping response-time history."
   checked:
     date: "2026-12-10"
     status: 200
     final: "https://upptime.js.org/"
     how: script
-  notes: "Publisher from the footer, which calls Upptime an open-source project by Koj. The page says checks run every 5 minutes. MIT per GitHub (upptime/upptime), where the last commit was on 2026-12-09 per GitHub's API on 2026-12-10. Running it takes a GitHub account, since it runs in a repository there."
+  notes: "Cost: free with an account, because the getting-started page (https://upptime.js.org/docs/get-started, requested 2026-12-10) begins by creating a repository on GitHub from the project's template, which takes a GitHub account, though the page does not use that word; its billing note says GitHub's build minutes are free for a public repository and paid for a private one. Publisher from the footer, which calls Upptime an open-source project by Koj. The page says checks run every 5 minutes. MIT per GitHub (upptime/upptime), where the last commit was on 2026-12-09 per GitHub's API on 2026-12-10."
 
 - id: cstate
   name: "cState"
