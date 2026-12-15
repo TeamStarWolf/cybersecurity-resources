@@ -1651,7 +1651,7 @@
 | [Postman Docs](https://learning.postman.com/) | Postman | [Automation and scripting](domains/automation-and-scripting.md#apis-and-workflow-automation) | Vendor documentation | Free |
 | [Postmortem Templates](https://github.com/dastergon/postmortem-templates) | Pavlos Ratis (dastergon) | [IT service management and operations](domains/it-service-management-and-operations.md#incident-and-change-practice) | Dataset or feed | Free |
 | [PowerDNS Documentation](https://doc.powerdns.com/index.html) | PowerDNS.com B.V. | [Email, DNS, and collaboration](domains/email-dns-and-collaboration.md#dns-servers-and-services) | Vendor documentation | Free |
-| [Powerpipe](https://powerpipe.io/) | Turbot | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
+| [Powerpipe](https://powerpipe.io/) | Turbot | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Freemium |
 | [PowerShell (GitHub repository)](https://github.com/PowerShell/PowerShell) | PowerShell Team (Microsoft) | [Automation and scripting](domains/automation-and-scripting.md#powershell) | Tool | Free |
 | [PowerShell 101](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/00-introduction) | Microsoft | [Automation and scripting](domains/automation-and-scripting.md#powershell) | Training or lab | Free |
 | [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/) | Microsoft | [Automation and scripting](domains/automation-and-scripting.md#powershell) | Vendor documentation | Free |
@@ -2024,7 +2024,7 @@
 | [STAR Registry](https://cloudsecurityalliance.org/star/registry) | Cloud Security Alliance | [GRC and security program](domains/grc-and-security-program.md#audits-and-certification-programs) | Online service | Free |
 | [State of Cloud Security](https://www.datadoghq.com/state-of-cloud-security/) | Datadog | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#provider-security-pages-and-research) | Report | Free |
 | [Status of Python versions](https://devguide.python.org/versions/) | Python Software Foundation | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#languages-databases-and-runtimes) | Reference | Free |
-| [Steampipe](https://steampipe.io/) | Turbot | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
+| [Steampipe](https://steampipe.io/) | Turbot | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Freemium |
 | [STIX and TAXII documentation](https://oasis-open.github.io/cti-documentation/) | OASIS Cyber Threat Intelligence Technical Committee | [Threat intelligence and adversaries](domains/threat-intelligence.md#platforms-and-standards) | Standard | Free |
 | [Storage Spaces Direct overview](https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/storage-spaces-direct-overview) | Microsoft | [Servers, virtualization, and storage](domains/servers-virtualization-and-storage.md#windows-server) | Vendor documentation | Free |
 | [strace](https://strace.io/) | strace | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#rescue-and-system-diagnostics) | Tool | Free |

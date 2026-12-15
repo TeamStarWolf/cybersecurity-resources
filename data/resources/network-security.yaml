@@ -117,11 +117,11 @@
   cost: free
   description: "Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections."
   checked:
-    date: "2026-12-02"
+    date: "2026-12-15"
     status: 200
     final: "https://github.com/activecm/rita"
     how: script
-  notes: "GPL-3.0. The README names Zeek logs in TSV or JSON as input and points readers who want more to the maker's commercial product, AC-Hunter, which this record does not describe. The README names BHIS as sponsor. Last commit 2026-11-17."
+  notes: "GPL-3.0. The README names Zeek logs in TSV or JSON as input and points readers who want hunting automation, visualizations, and data enrichment to the maker's product AC-Hunter. Cost: AC-Hunter is taken as a different product, so the record stays free. On 2026-12-15 no page read says AC-Hunter includes RITA or is built on it: not the README, not the maker's RITA page (https://www.activecountermeasures.com/free-tools/rita/), and not AC-Hunter's how-it-works page (https://www.activecountermeasures.com/ac-hunter-how-it-works/), which names Zeek and AC-Hunter as its two components. AC-Hunter has a free Community Edition and a paid Enterprise Edition (https://www.activecountermeasures.com/ac-hunter-community-edition/); no price was read. The README names BHIS as sponsor. Last commit 2026-11-17."
 
 - id: ja4
   name: "JA4+ network fingerprinting"
