@@ -27,8 +27,8 @@ Is this account or cluster configured safely?
 | [kube-bench](https://github.com/aquasecurity/kube-bench) | Aqua Security | Checks a Kubernetes cluster against the CIS Kubernetes Benchmark, with tests defined in YAML and job files for EKS, AKS, GKE, and other managed services. | Tool | Free |
 | [kube-hunter](https://github.com/aquasecurity/kube-hunter) | Aqua Security | Probes a Kubernetes cluster from outside or from inside a pod for weaknesses; its README now recommends Trivy for this work. *No longer actively maintained.* | Tool | Free |
 | [Falco](https://github.com/falcosecurity/falco) | The Falco Project | CNCF graduated project, created by Sysdig, that watches Linux kernel events and raises alerts when they match its rules for abnormal behavior. | Tool | Free |
-| [Steampipe](https://steampipe.io/) | Turbot | Open-source command-line tool from Turbot that queries cloud services and other APIs with SQL through plugins, with no database to set up. | Tool | Free |
-| [Powerpipe](https://powerpipe.io/) | Turbot | Turbot's open-source tool for dashboards over cloud configuration, with a library of benchmarks for grading an account's security posture and custom dashboards written as code. | Tool | Free |
+| [Steampipe](https://steampipe.io/) | Turbot | Turbot's open-source command-line tool that queries cloud services and APIs with SQL through plugins; Turbot Pipes hosts it, with a free tier and paid plans. | Tool | Freemium |
+| [Powerpipe](https://powerpipe.io/) | Turbot | Turbot's open-source tool for dashboards over cloud configuration, with benchmarks that grade security posture; Turbot Pipes hosts it, with a free tier and paid plans. | Tool | Freemium |
 | [Cloud Custodian](https://cloudcustodian.io/) | Cloud Custodian, a CNCF project | Rules engine for managing cloud resources: YAML policies filter resources and apply actions to them, for security and cost control across AWS, Azure, and GCP. | Tool | Free |
 | [Cartography](https://github.com/cartography-cncf/cartography) | Cartography project | Python tool that loads infrastructure assets and the relationships between them into a Neo4j graph, across AWS, Azure, GCP, Kubernetes, Okta, GitHub, and other platforms. | Tool | Free |
 | [CloudSploit](https://github.com/aquasecurity/cloudsploit) | Aqua Security | Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations and other security risks. | Tool | Free |
@@ -152,4 +152,4 @@ What does the provider say about security?
 
 Listed here from another domain: Datadog Security Labs ([Threat intelligence and adversaries](threat-intelligence.md#research-blogs)), AWS Security Bulletins ([Vendor advisories and PSIRTs](vendor-advisories.md#microsoft-and-cloud-providers)), Google Cloud security bulletins ([Vendor advisories and PSIRTs](vendor-advisories.md#microsoft-and-cloud-providers)).
 
-Every address on this page was opened and read between 2026-11-25 and 2026-12-02. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-15. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).

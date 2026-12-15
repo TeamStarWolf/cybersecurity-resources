@@ -50,7 +50,7 @@ What can I run a help desk on?
 | [Request Tracker](https://requesttracker.com/request-tracker/) | Best Practical Solutions, LLC | Open source ticketing from Best Practical: requests arrive by email, form, or portal and route through rule-driven queues with SLAs; hosted plans are sold. | Tool | Freemium |
 | [Spiceworks Cloud Help Desk](https://www.spiceworks.com/free-cloud-help-desk-software/) | Spiceworks (owned by Ziff Davis Inc) | Hosted help desk with a web portal for tickets, automatic routing, custom queues, and a knowledge base; free for up to five technician seats. | Online service | Freemium |
 | [FreeScout](https://freescout.net/) | FreeScout | Self-hosted help desk with a shared mailbox, open source and written in PHP on Laravel, light enough for shared hosting; extra modules are sold. | Tool | Freemium |
-| [Znuny](https://www.znuny.org/en) | Znuny GmbH | Open source service desk and ticketing system, a fork of the ((OTRS)) Community Edition with long-term support releases; Znuny GmbH sells hosting, support, and consulting. | Tool | Freemium |
+| [Znuny](https://www.znuny.org/en) | Znuny GmbH | Open source service desk and ticketing system, forked from ((OTRS)) Community Edition with long-term support releases; Znuny GmbH sells hosting, plus add-ons for support customers. | Tool | Freemium |
 | [OTOBO](https://otobo.io/en/) | Rother OSS GmbH | Open source platform for IT and customer service management, forked from the ((OTRS)) Community Edition; Rother OSS sells consulting, support, and managed operation. | Tool | Freemium |
 | [UVdesk Open Source](https://www.uvdesk.com/en/opensource/) | Webkul Software Pvt Ltd | Open source edition of the UVdesk help desk, a PHP ticket system that uses Symfony; a hosted edition is sold by subscription. | Tool | Freemium |
 | [Frappe Helpdesk](https://frappe.io/helpdesk) | Frappe Technologies Pvt. Ltd. | Ticketing system for support teams, open source and free to self-host, with email intake, assignment rules, SLAs, and customer self-service; Frappe sells hosting per site. | Tool | Freemium |
@@ -165,4 +165,4 @@ Who gets paged, and how do we tell people what is happening?
 
 Listed here from another domain: Uptime Kuma ([Monitoring, logging, and observability](monitoring-logging-and-observability.md#metrics-and-monitoring-systems)).
 
-Every address on this page was opened and read between 2026-11-25 and 2026-12-10. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
+Every address on this page was opened and read between 2026-11-25 and 2026-12-15. Kind and Cost are defined in the [README](../README.md#how-to-read-an-entry).
