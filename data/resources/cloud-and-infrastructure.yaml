@@ -262,14 +262,14 @@
   publisher: "Aqua Security"
   section: assessment-tools
   kind: tool
-  cost: free
-  description: "Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations and other security risks."
+  cost: freemium
+  description: "Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations; Aqua also hosts a commercial version."
   checked:
-    date: "2026-12-02"
+    date: "2026-12-15"
     status: 200
     final: "https://github.com/aquasecurity/cloudsploit"
     how: script
-  notes: "GPL-3.0. The README describes two options: the open-source version run on the reader's own machine, which the sentence describes, and a commercial version hosted at Aqua Wave. It examines accounts the reader already has. Last commit 2026-09-22."
+  notes: "GPL-3.0 per GitHub for aquasecurity/cloudsploit, whose last commit was 2026-09-22. On 2026-12-15 the README lists two deployment options: Self-Hosted, the open-source version run on the reader's own machine, and Hosted at Aqua Wave, which it calls a commercial version of CloudSploit, with a link to a sign-up page (https://cloud.aquasec.com/signup). The repository's notes page (https://raw.githubusercontent.com/aquasecurity/cloudsploit/master/docs/notes.md) calls that the hosted scanner. Cost: a commercial version hosted by the maker is a hosted version, so the record is freemium. No price or plan name was read: the sign-up page, requested by script, shows neither, and no account was created. Run on the reader's own machine, the scripts ask for read-only permission to the reader's cloud account, so they examine accounts the reader already has."
 
 - id: cloudsplaining
   name: "Cloudsplaining"

@@ -58,7 +58,7 @@ What do I run the detections on?
 
 | Resource | Run by | What it is and when to use it | Kind | Cost |
 |---|---|---|---|---|
-| [Wazuh](https://wazuh.com/) | Wazuh, Inc. | Open source agent-and-server platform for endpoint and cloud workload monitoring: file integrity, configuration assessment, vulnerability detection, and log analysis, with a paid hosted option. | Tool | Free |
+| [Wazuh](https://wazuh.com/) | Wazuh, Inc. | Open source agent-and-server platform for endpoint and cloud workload monitoring: file integrity, configuration assessment, vulnerability detection, and log analysis, with a paid hosted option. | Tool | Freemium |
 | [Elastic Security documentation](https://www.elastic.co/docs/solutions/security) | Elastic | Elastic's documentation for its Security solution: detecting, investigating, and responding to threats on data held in Elasticsearch and viewed in Kibana. | Vendor documentation | Free |
 | [Microsoft Sentinel documentation](https://learn.microsoft.com/en-us/azure/sentinel/) | Microsoft | Microsoft's documentation hub for Sentinel, its cloud SIEM: overview, onboarding, deployment, best practices, and what is new. | Vendor documentation | Free |
 | [Microsoft Defender XDR documentation](https://learn.microsoft.com/en-us/defender-xdr/) | Microsoft | Microsoft's documentation hub for Defender XDR: what the product is, recent changes, evaluation and pilot guides, and its component products. | Vendor documentation | Free |
