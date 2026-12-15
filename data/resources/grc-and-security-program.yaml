@@ -1303,6 +1303,7 @@
   url: "https://www.philvenables.com/"
   publisher: "Phil Venables"
   section: program-building-and-policy
+  also_in: [news-and-research/analysis-and-commentary]
   kind: news
   cost: free
   description: "Phil Venables's blog on running security programs and managing risk, written from a long career as a chief information security officer."

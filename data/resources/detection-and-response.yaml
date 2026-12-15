@@ -1006,6 +1006,7 @@
   url: "https://www.detectionengineering.net/"
   publisher: "Zack Allen"
   section: detection-engineering-practice
+  also_in: [news-and-research/analysis-and-commentary]
   kind: news
   cost: free
   description: "Zack Allen's newsletter of news and how-to articles on detection engineering."

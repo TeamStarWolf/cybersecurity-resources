@@ -1003,6 +1003,7 @@
   url: "https://cloudseclist.com/"
   publisher: "Marco Lancini"
   section: provider-security
+  also_in: [news-and-research/analysis-and-commentary]
   kind: news
   cost: free
   description: "Weekly newsletter of hand-picked cloud security news and research, with past issues readable on the site."

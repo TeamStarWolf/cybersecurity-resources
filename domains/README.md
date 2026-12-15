@@ -4,7 +4,7 @@
 
 > The catalog, grouped by domain. Each domain page lists its resources by the question a practitioner asks, with one sentence on what each resource is, who runs it, what kind of thing it is, and what it costs.
 
-2157 resources in 34 domains. A domain is listed without a link until it holds its first resource.
+2195 resources in 34 domains. A domain is listed without a link until it holds its first resource.
 
 ## Security domains
 
@@ -36,7 +36,7 @@ The areas this collection started from.
 | [Government and CERT alerts](government-and-cert-alerts.md) | Alerts, advisories, and guidance from national cyber security agencies and coordination centers. | Standards and frameworks from the same agencies sit in GRC and security program. | 38 |
 | [DFIR and malware analysis](dfir-and-malware-analysis.md) | Malware sandboxes and static analysis tools, forensic collection and analysis for disks, memory, and phones, reverse engineering tools, and the standards and references behind the work. | Detection rules and platforms sit in Detection and response; indicator lookup sits in Threat intelligence and adversaries. | 96 |
 | [Labs and training](labs-and-training.md) | Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications. | Reference material you read rather than practice on sits in the domain it is about. | 54 |
-| [News and research](news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains. | 31 |
+| [News and research](news-and-research.md) | Security news sites, commentary, newsletters, podcasts, communities, research papers and zines, and policy research with incident timelines. | Vendor research blogs sit in Threat intelligence and adversaries; advisories sit in the two advisory domains. | 69 |
 
 ## Gear and community
 

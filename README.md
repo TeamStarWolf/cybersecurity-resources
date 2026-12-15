@@ -3,7 +3,7 @@
 A checked catalog of cybersecurity and enterprise IT resources, organized by domain, with a compact bookmark set that you can import into a browser.
 
 <!-- counts:start (written by scripts/build.py; do not edit) -->
-The catalog holds 2157 resources in 34 domains. 2151 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
+The catalog holds 2195 resources in 34 domains. 2189 were opened and read before they were described. The other 6 refused every client used for checking, so each was described from another page of the same publisher and is marked \* on its domain page. The compact bookmark set holds 493 bookmarks in 15 folders. The data also keeps 7 records that are not shown, because the address is retired, could not be read at the last check, or is held out for safety.
 <!-- counts:end -->
 
 Each entry gives the resource's own name, who runs it, one sentence on what it is and when you reach for it, what kind of thing it is, and what it costs. For references, how-to guides, and learning paths on the same subjects, see the [TeamStarWolf library](https://github.com/TeamStarWolf/TeamStarWolf).
@@ -76,7 +76,7 @@ Each entry gives the resource's own name, who runs it, one sentence on what it i
 | [Government and CERT alerts](domains/government-and-cert-alerts.md) | Alerts, advisories, and guidance from national cyber security agencies and coordination centers. | 38 |
 | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md) | Malware sandboxes and static analysis tools, forensic collection and analysis for disks, memory, and phones, reverse engineering tools, and the standards and references behind the work. | 96 |
 | [Labs and training](domains/labs-and-training.md) | Practice labs, vulnerable applications and lab builders to run yourself, courses, capture-the-flag events, and guides to careers and certifications. | 54 |
-| [News and research](domains/news-and-research.md) | Security news sites, commentary, newsletters, podcasts, and communities. | 31 |
+| [News and research](domains/news-and-research.md) | Security news sites, commentary, newsletters, podcasts, communities, research papers and zines, and policy research with incident timelines. | 69 |
 
 **Gear and community.** Security test hardware and how to work with it, and the conferences, local groups, and recorded talks where practitioners meet.
 
@@ -210,7 +210,7 @@ An address that cannot be read is not described from memory. When a site refuses
 The link checks cannot read every site. An address that refuses automated clients is named in `data/link-check-ignore.yaml` with the reason and the date it was last opened by hand, and the link checks skip it. Passing the link check therefore says nothing about those addresses.
 
 <!-- link-check:start (written by scripts/build.py; do not edit) -->
-The ignore list holds 84 entries, 27 of which apply to the CI check alone. Together they cover 89 of the 2161 addresses the catalog publishes (4.1%). The validator fails if that share passes 10%.
+The ignore list holds 84 entries, 27 of which apply to the CI check alone. Together they cover 89 of the 2199 addresses the catalog publishes (4.0%). The validator fails if that share passes 10%.
 <!-- link-check:end -->
 
 Corrections are welcome through [issues](https://github.com/TeamStarWolf/cybersecurity-resources/issues) and pull requests.
