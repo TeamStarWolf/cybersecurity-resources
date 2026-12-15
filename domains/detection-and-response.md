@@ -76,7 +76,7 @@ What do I run the detections on?
 | [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | WithSecure | Command-line tool for rapidly searching and hunting through Windows forensic artifacts. | Tool | Free |
 | [osquery](https://osquery.io/) | osquery, a Linux Foundation project | Exposes an operating system as SQL tables, so that you can query processes, users, and configuration on macOS, Windows, and Linux. | Tool | Free |
 | [Zeek](https://zeek.org/) | The Zeek Project | Open source, scriptable network monitor, originally developed under the name Bro. | Tool | Free |
-| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections. | Tool | Free |
+| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | Framework that reads Zeek logs and hunts for signs of command and control such as beaconing and long connections; the paid AC-Hunter builds on it. | Tool | Freemium |
 | [Suricata](https://suricata.io/) | Open Information Security Foundation (OISF) | Open-source IDS and IPS engine for threat detection and network analysis, maintained by the nonprofit OISF; the site has downloads and feature descriptions. | Tool | Free |
 | [Security Onion](https://securityonionsolutions.com/software/) | Security Onion Solutions, LLC | Open monitoring platform, free to download, that combines Suricata, Zeek, packet capture, host visibility, case management, and log search; a paid Pro license adds features. | Tool | Freemium |
 

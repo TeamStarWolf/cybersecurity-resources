@@ -1818,7 +1818,7 @@
 | [Risk Management (ENISA)](https://www.enisa.europa.eu/topics/risk-management) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risk management (NCSC)](https://www.ncsc.gov.uk/collection/risk-management) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risky Business](https://risky.biz/) | Risky Business Media | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
-| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
+| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Freemium |
 | [Rizin](https://rizin.re/) | Rizin | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [roadmap.sh: Cyber Security](https://roadmap.sh/cyber-security) | roadmap.sh | [Labs and training](domains/labs-and-training.md#careers-and-certifications) | Reference | Free |
 | [ROADtools](https://github.com/dirkjanm/ROADtools) | Dirk-jan (dirkjanm) | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
