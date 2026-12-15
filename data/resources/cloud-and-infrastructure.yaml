@@ -209,7 +209,7 @@
     status: 200
     final: "https://steampipe.io/"
     how: script
-  notes: "On 2026-12-15 the page counted more than 150 data sources and offered Turbot Pipes with the words Cloud, free for developers. Cost: the Pipes page the footer links (https://turbot.com/pipes) says Pipes has Steampipe at its core, and its pricing page (https://turbot.com/pipes/pricing) lists Steampipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. The Team plan adds shared team workspaces, automatic data sync, and role-based access control; Enterprise adds multi-org management, IP restrictions, and SAML. Run on the reader's own machine, the tool uses the reader's own cloud credentials (https://steampipe.io/docs), so it examines accounts the reader already has. AGPL-3.0 per GitHub for turbot/steampipe, whose last commit was 2026-12-11."
+  notes: "On 2026-12-15 the page counted more than 150 data sources and offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) says Pipes has Steampipe at its core, and its pricing page (https://turbot.com/pipes/pricing) lists Steampipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. The Team plan adds shared team workspaces, automatic data sync, and role-based access control; Enterprise adds multi-org management, IP restrictions, and SAML. Run on the reader's own machine, the tool uses the reader's own cloud credentials (https://steampipe.io/docs), so it examines accounts the reader already has. AGPL-3.0 per GitHub for turbot/steampipe, whose last commit was 2026-12-11."
 
 - id: powerpipe
   name: "Powerpipe"
@@ -224,7 +224,7 @@
     status: 200
     final: "https://powerpipe.io/"
     how: script
-  notes: "On 2026-12-15 the page offered Turbot Pipes with the words Cloud, free for developers. Cost: the Pipes page the footer links (https://turbot.com/pipes) names Powerpipe as one of the tools that power Pipes, and its pricing page (https://turbot.com/pipes/pricing) lists Powerpipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. AGPL-3.0 per GitHub for turbot/powerpipe, whose last commit was 2026-12-15."
+  notes: "On 2026-12-15 the page offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) names Powerpipe as one of the tools that power Pipes, and its pricing page (https://turbot.com/pipes/pricing) lists Powerpipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. AGPL-3.0 per GitHub for turbot/powerpipe, whose last commit was 2026-12-15."
 
 - id: cloud-custodian
   name: "Cloud Custodian"
