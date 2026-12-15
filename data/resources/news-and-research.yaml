@@ -504,28 +504,28 @@
   section: news
   kind: news
   cost: free
-  description: "ISMG's news site on security, fraud, and risk in banking and finance, with news articles, interviews, and blog posts."
+  description: "ISMG's news site on security, fraud, and risk in banking and finance, with news articles and blog posts."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.bankinfosecurity.com/"
     how: script
-  notes: "The about page (https://www.bankinfosecurity.com/about-us) says the site is published by Information Security Media Group, Corp. (ISMG). Cost: a story (https://www.bankinfosecurity.com/hijacked-ai-attack-tools-raise-cost-security-debt-a-33638) opened in full without an account on 2026-12-10; the stories listed beside it are dated December 10, 2026. The site also offers accounts and a Become A Premium Member link, which led to the CyberEd.io course catalog; the sentence names neither."
+  notes: "The about page (https://www.bankinfosecurity.com/about-us) says the site is published by Information Security Media Group, Corp. (ISMG). Cost: a story (https://www.bankinfosecurity.com/hijacked-ai-attack-tools-raise-cost-security-debt-a-33638) and a blog post (https://www.bankinfosecurity.com/blogs/how-attackers-took-over-water-utility-control-systems-p-4279) gave a script their text without an account on 2026-12-15; the newest story listed beside them is dated December 15, 2026. The site also carries interviews, which the sentence leaves out because their audio did not behave alike: in the built-in browser on 2026-12-15, pressing play on one (https://www.bankinfosecurity.com/interviews/how-agentic-ai-reshaping-modern-soc-i-5554) left the player paused and opened a Sign in to ISMG window, on each of two visits, while another (https://www.bankinfosecurity.com/interviews/how-renown-health-reshaping-its-digital-id-strategy-i-5553) played with no sign-in. No sign-in was attempted, and what an ISMG account costs was not read. The site also offers accounts and a Become A Premium Member link, which leads to a page about the CyberEd.io course catalog; the sentence names neither."
 
 - id: decipher
   name: "Decipher"
   url: "https://decipher.sc/"
-  publisher: "Dennis Fisher and Lindsey O'Donnell-Welch"
+  publisher: "Decipher"
   section: news
   kind: news
   cost: free
   description: "Security news site run by two reporters, with stories on attacks and software flaws, pages that track one incident or CVE, and a podcast."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://decipher.sc/"
     how: script
-  notes: "The about page (https://decipher.sc/about/) says Decipher is Dennis Fisher and Lindsey O'Donnell-Welch, that it is reader and sponsor supported, and that no vendor owns it; it counts episodes of Decipher TV and the podcast back to 2018 and describes incident and CVE pages. The older address https://duo.com/decipher redirected to this site on 2026-12-10. Cost: a story (https://decipher.sc/2026/12/09/exploits-target-nemesiis-flaw/), dated DECEMBER 9, 2026, gave a script its text with no sign-up line in it on 2026-12-10; the newsletter page (https://decipher.sc/newsletter/) says sign-up opens when the newsletter launches. Older front-page items are marked DEC 8."
+  notes: "The colophon (https://decipher.sc/colophon/) has a Publisher line that reads Decipher, independent security journalism, and an Editors line naming Dennis Fisher and Lindsey O'Donnell-Welch; the footer's copyright line also names Decipher. The publisher field follows the site's own Publisher line. The about page (https://decipher.sc/about/) says Decipher is Dennis Fisher and Lindsey O'Donnell-Welch, that it is reader and sponsor supported, and that no vendor owns it; it counts episodes of Decipher TV and the podcast back to 2018 and describes incident and CVE pages. The older address https://duo.com/decipher redirected to this site on 2026-12-15. Cost: a story (https://decipher.sc/2026/12/09/exploits-target-nemesiis-flaw/), dated DECEMBER 9, 2026, gave a script its text with no sign-up line in it on 2026-12-15; the newsletter page (https://decipher.sc/newsletter/) says sign-up opens when the newsletter launches. The newest front-page items are marked DEC 11."
 
 - id: techtarget-cybersecurity
   name: "TechTarget Cybersecurity"
@@ -536,11 +536,11 @@
   cost: free-with-account
   description: "Informa TechTarget's cybersecurity section, with news, expert advice, and opinion by topic; some articles ask for an email sign-up to read past the opening."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.techtarget.com/topic/cybersecurity/"
     how: script
-  notes: "The footer says the website is owned and operated by Informa TechTarget. The address https://www.techtarget.com/searchsecurity/ redirected to this page on 2026-12-10. Cost: read in the built-in browser on 2026-12-10, the first article opened, a news story (https://www.techtarget.com/news/hashicorp-tells-users-to-pause-upgrades-after-signing-keys-stolen/876773/), showed in full; the next three, among them an Expert Advice piece (https://www.techtarget.com/news/how-to-enforce-consistent-security-across-aws-azure-and-google-cloud/876667/), were cut off after the opening paragraphs by a block headed Continue Reading This Article with a field for a corporate email address, and the first article was cut off the same way when opened again. A script receives each article's text together with the line Continue reading for free and a form to sign up for the daily newsletter to access the article. Both articles are marked Published Dec. 8, 2026. No payment is asked. The topics on the section page include Identity & Access Management, Data Security & Privacy, and Security Operations."
+  notes: "The footer says the website is owned and operated by Informa TechTarget. The address https://www.techtarget.com/searchsecurity/ redirected to this page on 2026-12-15. Cost: read in the built-in browser on 2026-12-15, a news story (https://www.techtarget.com/news/hashicorp-tells-users-to-pause-upgrades-after-signing-keys-stolen/876773/) showed in full, and an Expert Advice piece (https://www.techtarget.com/news/how-to-enforce-consistent-security-across-aws-azure-and-google-cloud/876667/) was cut off after its opening paragraphs with nothing shown in its place. The page's markup holds the form that belongs there, headed Continue reading for free, with the line Sign up for our daily newsletter to access this article and a field marked Work email address; a script receives the same form with each article's text. On 2026-12-10 the same browser cut off three of the four articles opened, and the first one too when it was opened again. Both articles are marked Published Dec. 8, 2026. No payment is asked. The topics on the section page include Identity & Access Management, Data Security & Privacy, and Security Operations."
 
 - id: computer-weekly-security
   name: "Computer Weekly: IT Security"
@@ -573,7 +573,7 @@
   notes: "The about page (https://www.nextgov.com/about/) says Nextgov/FCW is owned by GovExec and that FCW began as a print weekly in 1987; the same page's copyright line names Government Media Executive Group LLC. Cost: no pricing page was found; a story (https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/), dated December 2, 2026, gave a script its text with no sign-up line in it on 2026-12-10. The newest story on the section page is dated December 9, 2026. The newsletter is by a registration form, which the sentence does not name."
 
 - id: lwn-security
-  name: "LWN.net Security"
+  name: "LWN Security Resources"
   url: "https://lwn.net/Security/"
   publisher: "Eklektix, Inc."
   section: news
@@ -581,11 +581,11 @@
   cost: freemium
   description: "LWN.net's security page, with recent articles, an article index by topic, and a database of distributors' security alerts; subscribers read new articles first."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://lwn.net/Security/"
     how: script
-  notes: "The footer credits Eklektix, Inc. Cost: the subscription page (https://lwn.net/subscribe/) says subscribers get access to all LWN.net content from the moment of publication, with no waiting period, so the paid tier adds earlier access. The page points to the security alert database and the weekly edition security page; the newest article it lists is dated December 1, 2026, and the alert list shows entries dated 2026-12-09."
+  notes: "The page's title and first heading read LWN Security Resources. The footer credits Eklektix, Inc. Cost: the subscription page (https://lwn.net/subscribe/) says subscribers get access to all LWN.net content from the moment of publication, with no waiting period, so the paid tier adds earlier access. The page points to the security alert database and the weekly edition security page; on 2026-12-15 the newest article it lists is dated December 1, 2026, and the alert list shows entries dated 2026-12-15."
 
 - id: itnews-security
   name: "iTnews: Security"
@@ -626,11 +626,11 @@
   cost: freemium
   description: "Zack Whittaker's weekly newsletter rounding up the week's security news, with past issues on the site; a paid subscription opens the paywalled articles."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://this.weekinsecurity.com/"
     how: script
-  notes: "The about page (https://this.weekinsecurity.com/about/) says the newsletter has been written weekly by Zack Whittaker since 2018, calls it free, and asks readers to consider a subscription for paywalled content. The past issues page (https://this.weekinsecurity.com/past-issues/) lists the december 6 2026 edition. The page writes the name in lower case between tildes."
+  notes: "The about page (https://this.weekinsecurity.com/about/) says the newsletter has been written weekly by Zack Whittaker since 2018, calls it free, and asks readers to consider a subscription for paywalled content. Some articles ask for a free account instead: one dated 29 Nov 2026 (https://this.weekinsecurity.com/last-minute-cybersecurity-and-privacy-gifts-that-your-friends-and-family-will-not-hate/) stops at a block headed Keep reading for free, which says many articles sit behind a members-only wall and offers Subscribe now and Sign in; the sentence does not name that sign-up. The past issues page (https://this.weekinsecurity.com/past-issues/) lists the december 13 2026 edition (https://this.weekinsecurity.com/this-week-in-security-december-13-2026-edition/), which gave a script its text with no such block. All read by script on 2026-12-15. The page writes the name in lower case between tildes."
 
 - id: vulnerable-u
   name: "Vulnerable U"
@@ -639,13 +639,13 @@
   section: analysis-and-commentary
   kind: news
   cost: freemium
-  description: "Matt Johansen's weekly newsletter running through the week's security news, with issues readable on the site; a paid membership adds a private community."
+  description: "Matt Johansen's weekly newsletter on the week's security news, with issues readable on the site; paid plans add a private community and some subscriber-only posts."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.vulnu.com/"
     how: script
-  notes: "Cost: the membership page (https://www.vulnu.com/upgrade) sells a private community for security professionals by the month or the year and says the newsletter and YouTube videos stay free; on 2026-12-10 that page answered a script with status 200 and showed a browser a human check instead. Issue #197 (https://www.vulnu.com/p/vulnerable-u-197), dated Dec 4, 2026, opened in full without an account on 2026-12-10."
+  notes: "Cost: the membership page (https://www.vulnu.com/upgrade) sells a private community for security professionals by the month or the year and says the newsletter and YouTube videos stay free; it gave a script its text on 2026-12-15, after showing a browser a human check instead on 2026-12-10. Subscriber-only posts also exist: the tag page (https://www.vulnu.com/t/vulnu-premium) lists three posts headed VulnU - Premium, dated Aug 20, Sep 4, and Oct 9, 2025, and one of them (https://www.vulnu.com/p/vulnu-premium-003-rachel-tobac), opened in the built-in browser on 2026-12-15, showed its title and teaser above a block saying that a paying subscriber of VulnU Premium gets access to the post and other subscriber-only content. No page read says whether the community membership includes those posts. Issue #198 (https://www.vulnu.com/p/vulnerable-u-198), dated Dec 11, 2026, gave a script its text without an account on 2026-12-15."
 
 - id: return-on-security
   name: "Return on Security"
@@ -653,14 +653,14 @@
   publisher: "Mike Privette"
   section: analysis-and-commentary
   kind: news
-  cost: free
-  description: "Mike Privette's weekly newsletter about the security industry as a market, with longer analyses and breakdowns by product category."
+  cost: freemium
+  description: "Mike Privette's weekly newsletter on the security industry as a market, with longer analyses and category breakdowns; paying supporters can read the occasional gated post."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.returnonsecurity.com/"
     how: script
-  notes: "Cost: the about page (https://www.returnonsecurity.com/about) says Return on Security is free to read, thanks to sponsors, with no paywalls or gated content, and offers a membership as a way to support it. The same page names Mike Privette as the person behind it and lists long-form industry analyses, deep dives, and category breakdowns. The weekly issue Security, Funded #273 (https://www.returnonsecurity.com/p/security-funded-273), signed Mike Privette and dated Dec 7, 2026, gave a script its text with no sign-up line in it on 2026-12-10; a longer analysis featured on the front page is dated Sep 11, 2026. The Get the Briefing form is for email delivery, which the sentence does not name. The menu links The Signal (https://signal.returnonsecurity.com/), the same publisher's market-intelligence site on security funding and acquisitions; its front page names a free plan and a Pro tier that includes market overviews and investor portfolios. It is a data site and a different product, which the sentence does not name."
+  notes: "Cost: a post dated Apr 12, 2025 (https://www.returnonsecurity.com/p/saturday-special-the-uncertainty-era) stops part-way at a block headed Upgrade to read the rest, which says becoming a supporting member gives access to the post; read by script on 2026-12-15. The upgrade page (https://www.returnonsecurity.com/upgrade), titled Upgrade to Premium and read in the built-in browser the same day, sells RoS Backer plans by the month, by the year, and as a single payment, each described as support with no extra perks, while the page's own description speaks of full access to premium market intelligence and the complete Security, Funded archive. Paying opens at least that post, which the cost table makes freemium; the archive was not searched for other gated posts. The about page (https://www.returnonsecurity.com/about) says Return on Security is free to read, thanks to sponsors, with no paywalls or gated content, which the gated post contradicts, and offers a membership as a way to support it. The same page names Mike Privette as the person behind it and lists long-form industry analyses, deep dives, and category breakdowns. The weekly issue Security, Funded #274 (https://www.returnonsecurity.com/p/security-funded-274), signed Mike Privette and dated Dec 14, 2026, gave a script its text with no upgrade block in it on 2026-12-15; a longer analysis featured on the front page is dated Sep 11, 2026. The Get the Briefing form is for email delivery, which the sentence does not name. The menu links The Signal (https://signal.returnonsecurity.com/), the same publisher's market-intelligence site on security funding and acquisitions; its front page names a free plan and a Pro tier that includes market overviews and investor portfolios. It is a data site and a different product, which the sentence does not name."
 
 - id: feisty-duck-newsletter
   name: "Feisty Duck Cryptography and Security Newsletter"
@@ -671,11 +671,11 @@
   cost: free
   description: "Monthly newsletter from Feisty Duck with commentary and news on cryptography, TLS, and PKI; issues can be read on the site."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.feistyduck.com/newsletter/"
     how: script
-  notes: "The page calls it a periodic dispatch enjoyed every month, lists issue #143 dated 1 Dec 2026, and links a complete archive. Cost: issue #143 (https://www.feistyduck.com/newsletter/issue_143_keep_calm_and_focus_on_cryptographic_agility) opened in full without a form on 2026-12-10. The subscription form is for email delivery, which the sentence does not name. The page also advertises the company's training courses and books, different products. The page's own title uses an ampersand: Cryptography & Security Newsletter. The publisher's name is written as in the catalog's record for the same company's OpenSSL Cookbook."
+  notes: "The page calls it a periodic dispatch enjoyed every month, lists issue #143 dated 1 Dec 2026, and links a complete archive. Cost: issue #143 (https://www.feistyduck.com/newsletter/issue_143_keep_calm_and_focus_on_cryptographic_agility) gave a script its text without a form on 2026-12-15. The subscription form is for email delivery, which the sentence does not name. The page also advertises the company's training courses and books, different products. The page's own title uses an ampersand: Cryptography & Security Newsletter. Publisher: the terms of use page (https://www.feistyduck.com/about/website_terms_of_use) says the website is provided by Feisty Duck Limited."
 
 - id: aws-security-digest
   name: "AWS Security Digest"
@@ -731,11 +731,11 @@
   cost: free
   description: "Blog by Matthew Green, a Johns Hopkins University professor and cryptographer, with long explanatory posts on cryptographic systems and how they fail."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://blog.cryptographyengineering.com/"
     how: script
-  notes: "The page's author note describes Matthew Green as a cryptographer and professor at Johns Hopkins University, and the subtitle mentions notes from a course he teaches. The newest post is dated October 11, 2026. Cost: no subscription page was found; the posts read in full on the front page."
+  notes: "The page's author note describes Matthew Green as a cryptographer and professor at Johns Hopkins University, and the subtitle mentions notes from a course he teaches. On 2026-12-15 the newest post is dated December 11, 2026. Cost: nothing is sold on the pages read, and the posts read in full on the front page. The menu links a tip jar page (https://blog.cryptographyengineering.com/bitcoin-tipjar/) that takes cryptocurrency donations, and the page carries a WordPress.com Subscribe box with a Sign me up button; the sentence names neither."
 
 - id: smashing-security
   name: "Smashing Security"
@@ -759,13 +759,13 @@
   section: analysis-and-commentary
   kind: news
   cost: free
-  description: "Podcast in which Jerry Bell and Andrew Kalat go through recent security news stories and draw out lessons for people who defend organizations."
+  description: "Jerry Bell and Andrew Kalat's podcast for defenders, each episode working through a few recent security news stories and what they teach."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://defensivesecurity.org/"
     how: script
-  notes: "The about page (https://defensivesecurity.org/about/) names the two hosts and says the podcast and site are not affiliated with their employers. The newest episode on the front page is Episode 363, posted November 29, 2026. Cost: no paid tier was found; the front page links a donation page and a merchandise store, which the sentence does not name."
+  notes: "The about page (https://defensivesecurity.org/about/) names the two hosts and says the podcast and site are not affiliated with their employers. On 2026-12-15 the newest episode on the front page is Episode 366, posted December 14, 2026. Cost: no paid tier was found on the site; the front page links a merchandise store and a Donate! link to Patreon. The podcast's page there (https://www.patreon.com/cw/defensivesec) answered a plain request on 2026-12-15 with a creator page whose text asks listeners to help offset the podcast's running costs and whose latest post is headed Episode 366; its membership tiers did not come with the request, and the built-in browser would not open patreon.com, so what a membership gives was not read. No page read names anything that paying adds, so the record stays free; the sentence names neither the store nor the donations."
 
 - id: lock-and-code
   name: "Lock and Code"
@@ -785,17 +785,17 @@
 - id: critical-thinking-bug-bounty
   name: "Critical Thinking - Bug Bounty Podcast"
   url: "https://www.criticalthinkingpodcast.io/"
-  publisher: "Justin Gardner and Joseph Thacker"
+  publisher: "Critical Thinking - Bug Bounty Podcast"
   section: analysis-and-commentary
   kind: news
   cost: freemium
-  description: "Technical podcast on bug bounty hunting and security research, hosted by two full-time bounty hunters; a premium Discord tier adds guides and classes."
+  description: "Weekly technical podcast on bug bounty hunting, covering exploit techniques, new research, and live hacking events; a paid Discord tier adds guides and classes."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.criticalthinkingpodcast.io/"
     how: script
-  notes: "The about page (https://www.criticalthinkingpodcast.io/about/) names the hosts, Justin Gardner and Joseph Thacker, and describes each as a full-time bug bounty hunter. Cost: the Discord page (https://www.criticalthinkingpodcast.io/discord-landing/) offers a premium tier for supporting the podcast whose listed benefits include guides and master classes; no price was read. Episode 203 is dated Dec. 3, 2026."
+  notes: "Publisher: no page read names an organization. The footer reads Critical Thinking - Bug Bounty Podcast, and the feed (https://media.rss.com/ctbbpodcast/feed.xml) gives its copyright as Critical Thinking Podcast, so the field takes the project's own name. The pages differ on the hosts: the about page (https://www.criticalthinkingpodcast.io/about/) lists two, Justin Gardner and Joseph Thacker, each described as a full-time bug bounty hunter, while an episode page (https://www.criticalthinkingpodcast.io/ctbb-live-at-prompt2pwn/) says to follow your hosts Rhynorater, rez0 and gr3pme, and the feed's author line names three people, adding Brandyn Murtagh; the sentence therefore gives no number of hosts. The about page says a new episode comes out weekly. Cost: the Discord page (https://www.criticalthinkingpodcast.io/discord-landing/) offers a premium tier for supporting the podcast whose listed benefits include guides and master classes, and the blueprint page (https://www.criticalthinkingpodcast.io/how-to-go-full-time-bug-bounty/) prices the Critical Thinkers tier at $25/month. The front page dates Episode 203 Dec. 10, 2026. All read by script on 2026-12-15."
 
 - id: off-the-hook
   name: "Off The Hook"
@@ -806,11 +806,11 @@
   cost: free
   description: "Weekly hacker radio show from 2600 magazine, broadcast on WBAI in New York, with recordings of past shows to download by year."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.2600.com/offthehook/"
     how: script
-  notes: "The page says the show airs every Wednesday night on listener supported WBAI 99.5 FM in New York City and is simulcast online. The 2026 archive page (https://www.2600.com/offthehook/2026/1226.html) lists shows of 12 / 02 / 2026 and 12 / 09 / 2026. The footer credits 2600 Enterprises, Inc. Cost: no paid tier of the show was found; the page's menu links the 2600 Store and magazine subscriptions, a different product. The recordings are audio files and none was downloaded."
+  notes: "The page says the show airs every Wednesday night on listener supported WBAI 99.5 FM in New York City and is simulcast online. The December 2026 page (https://www.2600.com/offthehook/2026/1226.html), read on 2026-12-15, lists shows of 12 / 02 / 2026 and 12 / 09 / 2026. The footer credits 2600 Enterprises, Inc. Cost: no paid tier of the show was found; the page's menu links the 2600 Store and magazine subscriptions, a different product. The recordings are audio files and none was downloaded."
 
 - id: hacked-podcast
   name: "Hacked"
@@ -821,11 +821,11 @@
   cost: free
   description: "Narrative podcast by two hosts telling stories of hacks, online fraud, and cybercrime, with some interview episodes."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.hackedpodcast.com/"
     how: script
-  notes: "The about page (https://www.hackedpodcast.com/about) names the hosts, Jordan Bloemen and Scott Francis Winder. The episodes page (https://www.hackedpodcast.com/episodes/) dates the newest episode, an interview, 1 Dec 2026. Cost: no paid tier was found on the site; the support page (https://www.hackedpodcast.com/support) calls the show independent and links Patreon and a merch store as ways to keep it going, and no page read says what a Patreon membership adds. Patreon's own page was not opened. The address https://hackedpodcast.com/ redirected to this one on 2026-12-10."
+  notes: "The about page (https://www.hackedpodcast.com/about) names the hosts, Jordan Bloemen and Scott Francis Winder. The episodes page (https://www.hackedpodcast.com/episodes/) dates the newest episode, an interview, 1 Dec 2026. Cost: no paid tier was found on the site; the support page (https://www.hackedpodcast.com/support) calls the show independent and links Patreon and a merch store as ways to keep it going, and no page read says what a Patreon membership adds. The show's Patreon page (https://www.patreon.com/cw/hackedpodcast) answered a plain request on 2026-12-15 with a creator page headed Jordan + Scott: a Join for free button, a Membership options heading whose tiers did not come with the request, and a latest post dated Feb 13, 2025 and marked Locked. The built-in browser would not open patreon.com, so the paid tiers and what they give were not read, and the record stays free on the rule that no page read names what paying adds. The address https://hackedpodcast.com/ redirected to this one on 2026-12-15."
 
 - id: security-cryptography-whatever
   name: "Security Cryptography Whatever"
@@ -896,11 +896,11 @@
   cost: free
   description: "Stack Exchange's question-and-answer site on information security, with questions tagged by topic such as encryption, TLS, authentication, passwords, and web applications."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://security.stackexchange.com/"
     how: script
-  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-10. A question thread (https://security.stackexchange.com/questions/288507/pros-and-cons-of-checking-permssions-on-the-owning-service-vs-on-a-frontend-serv) answered a script with a verification page (403) and opened in the built-in browser the same day, with its question and answers and no sign-in. Asking and answering take an account, which the sentence does not name. The publisher's name is written as in the catalog's other Stack Exchange records."
+  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-15. A question thread (https://security.stackexchange.com/questions/288507/pros-and-cons-of-checking-permssions-on-the-owning-service-vs-on-a-frontend-serv) answered a script with a verification page (403) and opened in the built-in browser the same day, after a brief automatic check page, with its question and answers and no sign-in. The help page (https://security.stackexchange.com/help/why-register) says registration is not required to take part on most Stack Exchange sites, that an anonymous user can read, answer, and suggest edits, and that some things, such as voting, need an account; the sentence names none of these. The publisher's name is written as in the catalog's other Stack Exchange records."
 
 - id: reverse-engineering-stack-exchange
   name: "Reverse Engineering Stack Exchange"
@@ -911,11 +911,11 @@
   cost: free
   description: "Stack Exchange's question-and-answer site on reverse engineering, with questions tagged by tool and topic such as IDA, disassembly, debugging, binary analysis, and decompilation."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://reverseengineering.stackexchange.com/"
     how: script
-  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-10. A question thread (https://reverseengineering.stackexchange.com/questions/14262/problems-calculating-checksum-for-airconditioner) answered a script with a verification page (403) and opened in the built-in browser the same day, with its question and answers and no sign-in. Asking and answering take an account, which the sentence does not name."
+  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-15. A question thread (https://reverseengineering.stackexchange.com/questions/14262/problems-calculating-checksum-for-airconditioner) answered a script with a verification page (403) and opened in the built-in browser the same day, with its question and answers and no sign-in; under Your Answer it offered posting as a guest with a name and an email address. The help page (https://reverseengineering.stackexchange.com/help/why-register) says registration is not required to take part on most Stack Exchange sites, that an anonymous user can read, answer, and suggest edits, and that some things, such as voting, need an account; the sentence names none of these."
 
 - id: cryptography-stack-exchange
   name: "Cryptography Stack Exchange"
@@ -926,11 +926,11 @@
   cost: free
   description: "Stack Exchange's question-and-answer site on cryptography, with questions tagged by topic such as encryption, hash functions, RSA, AES, elliptic curves, and cryptanalysis."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://crypto.stackexchange.com/"
     how: script
-  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-10. A question thread (https://crypto.stackexchange.com/questions/103784/crystals-kyber-versus-frodokem-what-makes-each-of-them-different-than-the-other) answered a script with a verification page (403) and opened in the built-in browser the same day, with its question and answers and no sign-in. Asking and answering take an account, which the sentence does not name."
+  notes: "The footer credits Stack Exchange Inc, with user contributions licensed under CC BY-SA. Cost: the question list opened without an account on 2026-12-15. A question thread (https://crypto.stackexchange.com/questions/103784/crystals-kyber-versus-frodokem-what-makes-each-of-them-different-than-the-other) answered a script with a verification page (403) and opened in the built-in browser the same day, with its question and answers and no sign-in. The help page (https://crypto.stackexchange.com/help/why-register) says registration is not required to take part on most Stack Exchange sites, that an anonymous user can read, answer, and suggest edits, and that some things, such as voting, need an account; the sentence names none of these."
 
 - id: arxiv-cs-cr
   name: "arXiv: Cryptography and Security (cs.CR)"
@@ -1016,11 +1016,11 @@
   cost: free
   description: "CSIS's running list of notable cyber incidents since 2006, each a short paragraph labelled with its month, newest first, kept by the Strategic Technologies Program."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents"
     how: script
-  notes: "The page says the timeline records incidents since 2006, focuses on attacks on government agencies and on defense and high tech companies, and includes economic crimes with losses of more than a million dollars; its title places it under the Strategic Technologies Program. The newest entries on 2026-12-10 were headed October 2026. The page offers the list as a download, which was not started. The footer credits the Center for Strategic & International Studies. Cost: the page opened without an account."
+  notes: "The page says the timeline records incidents since 2006, focuses on attacks on government agencies and on defense and high tech companies, and includes economic crimes with losses of more than a million dollars; its title places it under the Strategic Technologies Program. On 2026-12-15 the entries on the page itself ran from October 2026 back to April 2022 and stopped there. The page offers a download titled Significant Cyber Events List, which was not started, so whether it holds the earlier years was not read. The footer credits the Center for Strategic & International Studies. Cost: the page opened without an account."
 
 - id: eurepoc
   name: "EuRepoC: European Repository of Cyber Incidents"

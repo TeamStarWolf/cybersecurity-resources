@@ -451,7 +451,7 @@
 | [crAPI](https://github.com/OWASP/crAPI) | OWASP Foundation | [Labs and training](domains/labs-and-training.md#vulnerable-applications-and-lab-builders) | Training or lab | Free |
 | [Creative Commons License Chooser](https://creativecommons.org/chooser/) | Creative Commons | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Online service | Free |
 | [Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/) | Microsoft | [Platform hardening](domains/platform-hardening.md#windows-hardening) | Vendor documentation | Free |
-| [Critical Thinking - Bug Bounty Podcast](https://www.criticalthinkingpodcast.io/) | Justin Gardner and Joseph Thacker | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Freemium |
+| [Critical Thinking - Bug Bounty Podcast](https://www.criticalthinkingpodcast.io/) | Critical Thinking - Bug Bounty Podcast | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Freemium |
 | [crontab guru](https://crontab.guru/) | Cronitor | [Automation and scripting](domains/automation-and-scripting.md#shell-and-command-line) | Online service | Free |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | CrowdSec | [Network security](domains/network-security.md#intrusion-detection-and-honeypots) | Tool | Freemium |
 | [CrowdStrike adversary profiles](https://www.crowdstrike.com/en-us/adversaries/) | CrowdStrike | [Threat intelligence and adversaries](domains/threat-intelligence.md#adversary-and-malware-tracking) | Reference | Free |
@@ -553,7 +553,7 @@
 | [Debian Security Bug Tracker](https://security-tracker.debian.org/tracker/) | Debian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Dataset or feed | Free |
 | [Debian Security Information](https://www.debian.org/security/) | Debian | [Vendor advisories and PSIRTs](domains/vendor-advisories.md#operating-systems-and-browsers) | Advisory source | Free |
 | [Decider](https://github.com/cisagov/decider) | CISA | [Threat-informed defense and ATT&CK](domains/threat-informed-defense.md#attck-tools-and-data) | Tool | Free |
-| [Decipher](https://decipher.sc/) | Dennis Fisher and Lindsey O'Donnell-Welch | [News and research](domains/news-and-research.md#news-sites) | News | Free |
+| [Decipher](https://decipher.sc/) | Decipher | [News and research](domains/news-and-research.md#news-sites) | News | Free |
 | [Decompiler Explorer](https://dogbolt.org/) | Decompiler Explorer | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Online service | Free |
 | [DEF CON](https://defcon.org/) | DEF CON Communications, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#international-conferences) | Community | Freemium |
 | [DEF CON Groups](https://forum.defcon.org/social-groups) | DEF CON Communications, Inc. | [Conferences and community events](domains/conferences-and-community-events.md#local-groups-and-meetups) | Community | Free |
@@ -1155,7 +1155,7 @@
 | [LOLRMM](https://lolrmm.io/) | LOLRMM | [Detection and response](domains/detection-and-response.md#rules-and-analytics) | Reference | Free |
 | [Ludus](https://ludus.cloud/) | Bad Sector Labs | [Detection and response](domains/detection-and-response.md#test-data-and-lab-builds) | Tool | Freemium |
 | [Lula](https://github.com/defenseunicorns/lula) | Defense Unicorns | [GRC and security program](domains/grc-and-security-program.md#grc-and-compliance-automation) | Tool | Free |
-| [LWN.net Security](https://lwn.net/Security/) | Eklektix, Inc. | [News and research](domains/news-and-research.md#news-sites) | News | Freemium |
+| [LWN Security Resources](https://lwn.net/Security/) | Eklektix, Inc. | [News and research](domains/news-and-research.md#news-sites) | News | Freemium |
 | [Lynis](https://cisofy.com/lynis/) | CISOfy | [Platform hardening](domains/platform-hardening.md#audit-and-assessment-tools) | Tool | Freemium |
 
 ## M
@@ -1777,7 +1777,7 @@
 | [Responder](https://github.com/lgandx/Responder) | lgandx | [Offensive security](domains/offensive-security.md#active-directory-and-windows) | Tool | Free |
 | [restic](https://restic.net/) | restic | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#backup-tools) | Tool | Free |
 | [RESTler](https://github.com/microsoft/restler-fuzzer) | Microsoft | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free |
-| [Return on Security](https://www.returnonsecurity.com/) | Mike Privette | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
+| [Return on Security](https://www.returnonsecurity.com/) | Mike Privette | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Freemium |
 | [REUSE](https://reuse.software/) | Free Software Foundation Europe | [Product lifecycle, licensing, and support](domains/product-lifecycle-licensing-and-support.md#licensing-references) | Standard | Free |
 | [Reverse Engineering 101](https://malwareunicorn.org/workshops/re101.html) | Malware Unicorn | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Training or lab | Free |
 | [Reverse Engineering Stack Exchange](https://reverseengineering.stackexchange.com/) | Stack Exchange Inc | [News and research](domains/news-and-research.md#communities) | Community | Free |
