@@ -578,11 +578,11 @@
   cost: freemium
   description: "Open source platform for IT and customer service management, forked from the ((OTRS)) Community Edition; Rother OSS sells consulting, support, and managed operation."
   checked:
-    date: "2026-12-10"
+    date: "2026-12-15"
     status: 200
     final: "https://otobo.io/en/"
     how: script
-  notes: "Cost: the page calls OTOBO 100% open source and license-free, and offers paid consulting, training, support, and managed services, including full operation in a German data center. The fork from the ((OTRS)) Community Edition 6 is from the company page (https://otobo.io/en/company/, requested 2026-12-10). The page announced OTOBO 11.1 that day. Publisher from the footer's copyright line."
+  notes: "On 2026-12-15 the page calls OTOBO 100% open source and license-free and announces OTOBO 11.1; its news list shows 11.1.3 and 11.0.20, both dated 15 December 2026. Cost: the menu's services are consulting, training, support, customizing, migration from OTRS, and Managed Services (https://otobo.io/en/services/managed-services/). There Rother OSS provides a ready-to-use OTOBO instance on a virtual or dedicated server in a German data center and administers it, under four yearly plans: Professional at 11,400 euros, Professional Plus at 12,900, Enterprise at 26,000, and Enterprise Plus at 27,500, the Plus plans on a dedicated server; each lists access to add-ons not yet released. The maker running the tool for the customer for a fee is a hosted version, so the record is freemium. Support for a copy the customer runs (https://otobo.io/en/services/support/) has three yearly plans: Entry at 3,900 euros, Professional at 9,900, and Enterprise at 24,500. The fork from the ((OTRS)) Community Edition 6 is from the company page (https://otobo.io/en/company/). Publisher from the footer's copyright line."
 
 - id: uvdesk
   name: "UVdesk Open Source"

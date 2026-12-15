@@ -413,7 +413,7 @@
 | [CloudSecDocs](https://cloudsecdocs.com/) | Marco Lancini | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#provider-security-pages-and-research) | Reference | Free |
 | [CloudSecList](https://cloudseclist.com/) | Marco Lancini | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#provider-security-pages-and-research) | News | Free |
 | [Cloudsplaining](https://github.com/salesforce/cloudsplaining) | Salesforce | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
-| [CloudSploit](https://github.com/aquasecurity/cloudsploit) | Aqua Security | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Free |
+| [CloudSploit](https://github.com/aquasecurity/cloudsploit) | Aqua Security | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#audit-posture-and-runtime-tools) | Tool | Freemium |
 | [ClusterFuzz](https://google.github.io/clusterfuzz/) | Google | [Application and supply chain security](domains/application-and-supply-chain.md#fuzzing) | Tool | Free with account |
 | [CMDBuild](https://www.cmdbuild.org/en) | PAT Srl | [IT service management and operations](domains/it-service-management-and-operations.md#asset-and-configuration-management) | Tool | Freemium |
 | [CNCF Landscape](https://landscape.cncf.io/) | Cloud Native Computing Foundation (The Linux Foundation) | [Cloud platform administration](domains/cloud-platform-administration.md#multi-cloud-and-infrastructure-as-code) | Reference | Free |
@@ -1818,7 +1818,7 @@
 | [Risk Management (ENISA)](https://www.enisa.europa.eu/topics/risk-management) | European Union Agency for Cybersecurity (ENISA) | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risk management (NCSC)](https://www.ncsc.gov.uk/collection/risk-management) | NCSC, a part of GCHQ | [GRC and security program](domains/grc-and-security-program.md#risk-assessment-and-quantification) | Reference | Free |
 | [Risky Business](https://risky.biz/) | Risky Business Media | [News and research](domains/news-and-research.md#analysis-newsletters-and-podcasts) | News | Free |
-| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Free |
+| [RITA (Real Intelligence Threat Analytics)](https://github.com/activecm/rita) | Active Countermeasures | [Network security](domains/network-security.md#traffic-capture-and-analysis) | Tool | Freemium |
 | [Rizin](https://rizin.re/) | Rizin | [DFIR and malware analysis](domains/dfir-and-malware-analysis.md#reverse-engineering) | Tool | Free |
 | [roadmap.sh: Cyber Security](https://roadmap.sh/cyber-security) | roadmap.sh | [Labs and training](domains/labs-and-training.md#careers-and-certifications) | Reference | Free |
 | [ROADtools](https://github.com/dirkjanm/ROADtools) | Dirk-jan (dirkjanm) | [Cloud and infrastructure](domains/cloud-and-infrastructure.md#cloud-attack-techniques-and-practice) | Tool | Free |
@@ -2231,7 +2231,7 @@
 | [watchTowr Labs](https://labs.watchtowr.com/) | watchTowr | [Threat intelligence and adversaries](domains/threat-intelligence.md#research-blogs) | Research blog | Free |
 | [WaterISAC](https://www.waterisac.org/) | WaterISAC | [ICS, OT, and hardware](domains/ics-ot-and-hardware.md#training-and-communities) | Organization | Freemium |
 | [Wayback Machine](https://web.archive.org/) | Internet Archive | [Threat intelligence and adversaries](domains/threat-intelligence.md#internet-scan-and-exposure-data) | Online service | Free |
-| [Wazuh](https://wazuh.com/) | Wazuh, Inc. | [Detection and response](domains/detection-and-response.md#detection-platforms) | Tool | Free |
+| [Wazuh](https://wazuh.com/) | Wazuh, Inc. | [Detection and response](domains/detection-and-response.md#detection-platforms) | Tool | Freemium |
 | [wbadmin](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin) | Microsoft | [Backup, recovery, and resilience](domains/backup-recovery-and-resilience.md#platform-and-vendor-backup) | Vendor documentation | Free |
 | [Web LLM attacks](https://portswigger.net/web-security/llm-attacks) | PortSwigger | [AI and emerging tech](domains/ai-and-emerging-tech.md#practice-and-training) | Training or lab | Free with account |
 | [Webhook.site](https://webhook.site/) | Webhook ApS | [The troubleshooting toolbox](domains/troubleshooting-toolbox.md#packet-capture-and-http-debugging) | Online service | Freemium |

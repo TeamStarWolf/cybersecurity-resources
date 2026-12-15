@@ -98,14 +98,14 @@
   publisher: "Wazuh, Inc."
   section: platforms
   kind: tool
-  cost: free
+  cost: freemium
   description: "Open source agent-and-server platform for endpoint and cloud workload monitoring: file integrity, configuration assessment, vulnerability detection, and log analysis, with a paid hosted option."
   checked:
-    date: "2026-11-25"
+    date: "2026-12-15"
     status: 200
     final: "https://wazuh.com/"
     how: script
-  notes: "The software has no license cost; Wazuh also sells a hosted cloud service with a free trial. The agent and server components are named in the documentation (https://documentation.wazuh.com/current/getting-started/components/index.html); the home page says single agent and platform architecture. The hosted service is on https://wazuh.com/cloud/."
+  notes: "On 2026-12-15 the page says Wazuh is available at no cost, with no license cost. Cost: its menu links Wazuh Cloud (https://wazuh.com/cloud/), which the page describes as managed, ready-to-use cloud environments; the trial page (https://wazuh.com/cloud/trial-experience/) says Wazuh Cloud hosts and manages the installation, scaling, and updates of the Wazuh central components. The maker running the tool for the customer for a fee is a hosted version, so the record is freemium. The cloud page names no plans: a calculator sizes an environment by active agents, peak events per second, indexed data retention and capacity, archive retention, and a support plan, Standard or Premium, with prices in US dollars and a 14-day free trial. Opened in a browser the same day, the calculator's starting selection, up to 100 active agents at 500 events per second with Standard Support, showed $609 a month billed monthly or $6,694 billed annually. The menu also lists professional support, consulting, and training. The documentation's components page (https://documentation.wazuh.com/current/getting-started/components/index.html) names four components: the Wazuh agent on the monitored endpoints and three central ones, the indexer, the manager, and the dashboard. The home page says single agent and platform architecture."
 
 - id: detectionlab
   name: "DetectionLab"

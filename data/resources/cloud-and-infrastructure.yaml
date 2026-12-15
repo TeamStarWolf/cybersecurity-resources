@@ -209,7 +209,7 @@
     status: 200
     final: "https://steampipe.io/"
     how: script
-  notes: "On 2026-12-15 the page counted more than 150 data sources and offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) says Pipes has Steampipe at its core, and its pricing page (https://turbot.com/pipes/pricing) lists Steampipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. The Team plan adds shared team workspaces, automatic data sync, and role-based access control; Enterprise adds multi-org management, IP restrictions, and SAML. Run on the reader's own machine, the tool uses the reader's own cloud credentials (https://steampipe.io/docs), so it examines accounts the reader already has. AGPL-3.0 per GitHub for turbot/steampipe, whose last commit was 2026-12-11."
+  notes: "On 2026-12-15 the page counted more than 150 data sources and offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) says Pipes has Steampipe at its core, and its pricing page (https://turbot.com/pipes/pricing) lists Steampipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. The Team plan adds shared team workspaces, automatic data sync, and role-based access control; Enterprise adds multi-org management, IP restrictions, and SAML. The tool's own docs page (https://steampipe.io/docs) says Pipes provides hosted Steampipe database instances. Run on the reader's own machine, the tool uses the reader's own cloud credentials, per the same page, so it examines accounts the reader already has. AGPL-3.0 per GitHub for turbot/steampipe, whose last commit was 2026-12-11."
 
 - id: powerpipe
   name: "Powerpipe"
@@ -224,7 +224,7 @@
     status: 200
     final: "https://powerpipe.io/"
     how: script
-  notes: "On 2026-12-15 the page offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) names Powerpipe as one of the tools that power Pipes, and its pricing page (https://turbot.com/pipes/pricing) lists Powerpipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. AGPL-3.0 per GitHub for turbot/powerpipe, whose last commit was 2026-12-15."
+  notes: "On 2026-12-15 the page offered Turbot Pipes with the words Cloud, free for developers. Cost, read the same day: the Pipes page the footer links (https://turbot.com/pipes) lists powerpipe.io among four open source tools from Turbot under the heading The Pipes ecosystem, and its pricing page (https://turbot.com/pipes/pricing) lists Powerpipe hosted in Pipes under three plans: Developer, free for 1 user, Team at $49 a month, and Enterprise at $249 a month. AGPL-3.0 per GitHub for turbot/powerpipe, whose last commit was 2026-12-15."
 
 - id: cloud-custodian
   name: "Cloud Custodian"
@@ -262,14 +262,14 @@
   publisher: "Aqua Security"
   section: assessment-tools
   kind: tool
-  cost: free
-  description: "Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations and other security risks."
+  cost: freemium
+  description: "Aqua Security's open-source scripts that check AWS, Azure, Google Cloud, Oracle Cloud, and GitHub accounts for misconfigurations; Aqua also hosts a commercial version."
   checked:
-    date: "2026-12-02"
+    date: "2026-12-15"
     status: 200
     final: "https://github.com/aquasecurity/cloudsploit"
     how: script
-  notes: "GPL-3.0. The README describes two options: the open-source version run on the reader's own machine, which the sentence describes, and a commercial version hosted at Aqua Wave. It examines accounts the reader already has. Last commit 2026-09-22."
+  notes: "GPL-3.0 per GitHub for aquasecurity/cloudsploit, whose last commit was 2026-09-22. On 2026-12-15 the README lists two deployment options: Self-Hosted, the open-source version run on the reader's own machine, and Hosted at Aqua Wave, which it calls a commercial version of CloudSploit, with a link to a sign-up page (https://cloud.aquasec.com/signup). The repository's notes page (https://raw.githubusercontent.com/aquasecurity/cloudsploit/master/docs/notes.md) calls that the hosted scanner. Cost: a commercial version hosted by the maker is a hosted version, so the record is freemium. No price or plan name was read: the sign-up page, requested by script, shows neither, and no account was created. Run on the reader's own machine, the scripts ask for read-only permission to the reader's cloud account, so they examine accounts the reader already has."
 
 - id: cloudsplaining
   name: "Cloudsplaining"
